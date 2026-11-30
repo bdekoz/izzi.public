@@ -1,0 +1,100 @@
+{
+  "$schema": "../../../schemas/izzi.guilloche-scene-1.schema.json",
+  "schema_version": "izzi.guilloche-scene/1",
+  "scene_id": "indexed-cam",
+  "canvas": {
+    "width": 460,
+    "height": 460,
+    "background": "#F7F3E9",
+    "transparent": true
+  },
+  "content": {
+    "kind": "none",
+    "accessible_label": "One cam and four index schedules"
+  },
+  "treatment": {
+    "kind": "floral-cycloid",
+    "seed": 24,
+    "floral_group_range": [
+      1,
+      1
+    ],
+    "petal_range": [
+      5,
+      5
+    ],
+    "cycloid_amplitude": 0,
+    "density": "experimental"
+  },
+  "layout": {
+    "kind": "radial",
+    "symmetry_order": 2,
+    "center": [
+      230.0,
+      230.0
+    ],
+    "radius": 153.33333333333334,
+    "include_radial_field": false,
+    "geometries": [
+      {
+        "id": "aligned",
+        "kind": "indexed_cut",
+        "origin": [
+          115,
+          115
+        ],
+        "index_steps": [
+          0
+        ]
+      },
+      {
+        "id": "half-index",
+        "kind": "indexed_cut",
+        "origin": [
+          345,
+          115
+        ],
+        "index_steps": [
+          0.5
+        ]
+      },
+      {
+        "id": "progressive",
+        "kind": "indexed_cut",
+        "origin": [
+          115,
+          345
+        ],
+        "index_steps": [
+          0.0625
+        ]
+      },
+      {
+        "id": "uneven",
+        "kind": "indexed_cut",
+        "origin": [
+          345,
+          345
+        ],
+        "index_steps": [
+          0.2,
+          -0.08,
+          0.27,
+          -0.39
+        ]
+      }
+    ]
+  },
+  "palette": {
+    "colors": [
+      "#193B50"
+    ],
+    "stroke_width": 0.6,
+    "opacity": 1,
+    "blend": "normal"
+  },
+  "review": {
+    "profile": "experimental",
+    "human_acceptance": "PENDING"
+  }
+}

@@ -1,7 +1,7 @@
 # Workflows
 
 Status: DOCUMENTATION-REFRESH; LOCAL-DIAGRAMS-AWAITING-REVIEW
-Recorded: 2026-08-18; updated 2026-11-16, America/Los_Angeles.
+Recorded: 2026-08-18; updated 2026-11-17, America/Los_Angeles.
 Hardware observations remain dated October 27; later MOSS/SAM roles come from
 the saved production records. This pass does not re-inventory live services.
 
@@ -50,6 +50,7 @@ flowchart LR
         CARTO["Cartofreako<br/>cartographic visualization"]
         IZZI["Izzi<br/>2D / 4D visualization"]
         CLUSTEROPS["Clusterops<br/>ansible, python utilities"]
+        REPLAY["HLT local animation · Python<br/>CPU replay · saved assets, PCM and captions"]
     end
     subgraph DATABASE["Local Database"]
         direction TB
@@ -59,16 +60,16 @@ flowchart LR
         direction TB
         AUDIO["Kokoro voices + Whisper checks<br/>rizal CPU · current HLT audio"]
         PRIOR["Qwen image editing + Higgs TTS<br/>eureka · retained earlier paths"]
-        MOSS["MOSS-Image-Base + appearance LoRA<br/>rizal GPU · saved bird and scenery assets"]
+        MOSS["MOSS-Image-Base + appearance LoRA<br/>rizal GPU · accepted step 512 · saved artwork"]
         SAM["SAM 2.1 segmentation<br/>rizal CPU · saved pose extraction"]
         DS["DeepSeek V4 Flash<br/>eureka · ds4 / ROCm · on-demand runner"]
         ORN["Ornith 1.5 · 35B<br/>eureka · Ollama · Q4_K_M"]
     end
     subgraph HOSTEDAI["Hosted AI"]
         direction TB
-        CLOUD["Motion generation<br/>seedance2ai.io / fal.ai"]
-        IMAGE["Image generation<br/>gpt-sol-6.1 / gpt-astra-6"]
-        CODING["Coding<br/>gpt-sol-6.1 / deepseek-v4"]
+        CLOUD["Motion generation<br/>fal.ai · Seedance 2.0 reference clips"]
+        IMAGE["Image generation<br/>Saved anchors · new fal models proposed"]
+        CODING["Coding<br/>Codex · GPT-family authoring"]
     end
     REVIEW["situationshipin.space<br/>Human review"]
     I --> DS
@@ -82,6 +83,7 @@ flowchart LR
     I --> CARTO
     I --> IZZI
     I --> CLUSTEROPS
+    I --> REPLAY
     I --> IPINFO
     I -.-> CLOUD
     I -.-> IMAGE
@@ -92,10 +94,11 @@ flowchart LR
     NATIVE --> REVIEW
     CARTO --> REVIEW
     IZZI --> REVIEW
+    REPLAY --> REVIEW
     CLOUD -.-> REVIEW
     IMAGE -.-> REVIEW
     classDef node fill:#e6e6e6,stroke:#666666,color:#222222,stroke-width:2px
-    class I,AUDIO,PRIOR,MOSS,SAM,NATIVE,CARTO,IZZI,CLUSTEROPS,IPINFO,DS,ORN,CLOUD,IMAGE,CODING,REVIEW node
+    class I,AUDIO,PRIOR,MOSS,SAM,NATIVE,CARTO,IZZI,CLUSTEROPS,REPLAY,IPINFO,DS,ORN,CLOUD,IMAGE,CODING,REVIEW node
     style SOFTWARE fill:#d9d9d9,stroke:#999999,color:#222222
     style DATABASE fill:#d9d9d9,stroke:#999999,color:#222222
     style LOCALAI fill:#d9d9d9,stroke:#999999,color:#222222
@@ -107,11 +110,13 @@ flowchart LR
 
 The grayscale layout incorporates [review #80](https://github.com/bdekoz/situationshipin.space/issues/80)
 and subsequent layout feedback. Custom Software contains FFmpeg / Inkscape / Ghostscript,
-Cartofreako, Izzi and Clusterops. Local Database contains Ipinfo between Custom Software
+Cartofreako, Izzi, Clusterops and the HLT CPU animation renderer. Local Database contains Ipinfo between Custom Software
 and Local AI's media models and both local LLMs. Hosted AI groups Motion generation,
 Image generation and Coding below Local AI, with dotted connections to and from its nodes.
 The enclosing groups use 15% gray; individual boxes use 10% gray.
-The hosted-model labels retain the exact names requested in review #80.
+The hosted labels were refreshed for [review #82](https://github.com/bdekoz/situationshipin.space/issues/82).
+The October #80 labels remain in Git history. Coding-agent names are no longer
+presented as image-generation API model identifiers.
 The devp.ac and situationshipin.space boxes share the center horizontal row;
 media paths connect directly to human review.
 
@@ -120,6 +125,21 @@ appearance generation and segmentation used to prepare saved assets; the
 delivered local film replays those assets on CPUs. Native portrait engraving is
 a separate C++ path in Izzi. The task guides above show their distinct inputs,
 outputs and review boundaries.
+
+**Current production:** the full 52:35.375 HLT episode uses frozen MOSS
+bird/scenery artwork, saved Seedance poses, SAM masks and authored motion controls.
+Its Python/Pillow/NumPy/SciPy/OpenCV renderer runs on CPUs and FFmpeg assembles
+the movie with the saved dialogue and captions. Replay invokes no inference.
+MOSS training and SAM extraction are earlier asset-preparation phases.
+See the [Stage 5 record](development/sessions/20261030.local_rendering_exploration_stage_5.md)
+and [durable workflow](development/sessions/20261030.local_rendering_exploration_stage_5_durable_workflow.md).
+
+The [November fal plan](development/sessions/20261117.fal.ai_stage_4.md) phases
+out seedance2.ai for new cloud acquisition, retaining old clips as saved inputs.
+fal Seedance 2.0 has project canary evidence; Wan 3.0, Seedance 2.5 and the new
+image-model comparison are proposed trials, not completed jobs. The map records
+software roles and dated evidence, not currently running services or automatic
+model routing.
 
 | Local model | Installed configuration | Evidence and current availability |
 | --- | --- | --- |

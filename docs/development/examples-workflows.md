@@ -10,6 +10,20 @@ The native-form command family is now `examples-forms` (formerly
 `examples-study`). The renderer's `study` kind, `EXAMPLES_STUDY_` overrides,
 artifact paths and reel delivery names retain their existing names.
 
+For a 2D and 3D survey of the polyhedral catalog, use `make polyhedral-atlas`.
+It draws the 123 convex solids, four regular star polyhedra and twelve
+star-prism parameter pairs. Run `make geometry-check` for the corresponding
+native checks. [Geometry build targets and output paths](../building.md#polyhedra-and-geometry-forms)
+
+The `make examples-forms` study book includes the original Fuller views and nets.
+To render just the cube pair in that workflow, run the native study renderer
+with both form IDs.
+
+```sh
+python3 scripts/render-examples.py study --form fuller-cube --form fuller-cube-net \
+  --strict --output build/fuller-cube-study
+```
+
 ```sh
 make examples-forms
 make examples-composition

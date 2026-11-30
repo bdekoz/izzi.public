@@ -26,6 +26,7 @@ video, print and publication. Its shared [method](visual_workflow/method.md),
 | Workflow | Scope | Detailed documentation |
 | --- | --- | --- |
 | SVG authoring | Compose native shapes, text, patterns, colors, movement and data visualizations in C++20. Use the examples as starting points and the family guides for controls and construction methods. | [Examples](../examples), [patterns](generative_patterns.md), [colors](generative_colors.md), [movement](generative_movement.md), [visualization](generative_visualization.md) |
+| Polyhedral geometry | Select a solid by name or Johnson number, draw an SVG wireframe, unfold a convex mesh, or compare the winding fills of a star face. | [C++ headers and example](development/20261129.non_platonic_geometry.md#header-names-and-call-sites), [interactive atlas](../outputs/polyhedral-atlas/index.html), [print PDF](../outputs/polyhedral-atlas/polyhedral-atlas.pdf) |
 | Native form studies | Render individual forms and parameter comparisons, check controls and temporal behavior, and export an HTML/SVG/PNG study book, compact PDF or reels. | [Examples workflows](development/examples-workflows.md), [forms commands](building.md#example-forms-and-compositions) |
 | Authored compositions | Combine native families into wild scenes and two- or three-family crossovers. Check each component's contribution, motion exits and composition coverage; export a separate book and reels. | [Examples workflows](development/examples-workflows.md), [selected forms and scenes](development/examples-workflows.md#individual-forms-and-scenes) |
 | Typed graph boundary | Turn typed radial-orbit or linear-chord data and layout specifications into deterministic, renderer-neutral scenes. Validate authoring JSON and emit resolved geometry, stable IDs, reading order and diagnostics. | [Typed graph boundary](graph.md), [Kusama and chord rendering guide](generative_visualization/kusama-and-chord.md) |
@@ -46,6 +47,7 @@ video, print and publication. Its shared [method](visual_workflow/method.md),
 
 | Workflow | Scope | Detailed documentation |
 | --- | --- | --- |
+| Shadow type for signage | Choose a solar hour, print 10 cm capitals, or rebuild the five OpenType faces. | [AtkinsonNextEL Outside fonts and specimen](visual_workflow/tool_shadow_type.md) |
 | Portrait and print editions | Combine photograph engraving with masks or whole-photo layouts, guilloche, color and typography. Reproduce holiday-card or anniversary editions as SVG, 600 dpi PNG, galleries and print PDFs, then select designs and inspect physical proofs. | [Portrait and print workflow](visual_workflow/tool_portrait_print.md) |
 | Print books, mobile PDFs and EPUB | Package original artwork, text, fonts and source hashes through a publication manifest. Produce portrait, landscape-facing or full-bleed print interiors, reflowable EPUB, ebook covers and optional mobile PDFs; validate and review the exports. | [Publication workflow](visual_workflow/tool_publication.md), [manifest and CLI reference](publication.md), [standalone example](../examples/publication/README.md) |
 

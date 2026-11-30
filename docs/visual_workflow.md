@@ -36,6 +36,7 @@ status and evidence.
 
 | Route | Detailed documentation |
 | --- | --- |
+| Shadow type for signage | [Choose, print and rebuild the five AtkinsonNextEL Outside fonts](visual_workflow/tool_shadow_type.md) |
 | Portrait and print editions | [DLH engraving, holiday/anniversary editions, print exports and checks](visual_workflow/tool_portrait_print.md) |
 | Print books, mobile PDFs and EPUB | [Publication workflow](visual_workflow/tool_publication.md), [manifest and CLI reference](publication.md), [standalone example](../examples/publication/README.md) |
 

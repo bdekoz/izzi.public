@@ -3,6 +3,7 @@
 ## Documentation
 
 * [Examples](docs/examples_detail.md)
+* [Polyhedral geometry](docs/development/20261129.non_platonic_geometry.md#header-names-and-call-sites) — C++ mesh construction, duals, and nets. [Interactive atlas](outputs/polyhedral-atlas/index.html) · [Print PDF](outputs/polyhedral-atlas/polyhedral-atlas.pdf)
 * **API reference:** [Doxygen](docs/html/index.html), [Screen Glitch](docs/html/screen-glitch/index.html)
 * **Generative families**
   * [Pattern](docs/generative_patterns.md) — hamonshu, guilloche, moire, surface tension, edge tension, radial, damped harmonograph, grignani, roulette
@@ -13,6 +14,7 @@
 * [Edge tension](docs/generative_patterns/edge_tension.md) — cubic bundles, sixteen recipes and eighty parameter studies
 * [Dutch guilloche stage 6](docs/generative_patterns/guilloche.md#stage-6--rectified-dutch-security-panel) — reconstruction, ten variations and reproduction workflow
 * [Dutch guilloche stage 7](docs/generative_patterns/guilloche.md#stage-7--scalloped-medallion-and-scroll-frame) — scalloped medallion, ten varied compositions, script OTF and local review
+* [AtkinsonNextEL Outside](docs/visual_workflow/tool_shadow_type.md) — five installable signage fonts with shadows from sunrise to sunset
 * **Workflows**
   * [Compute and production routes](docs/workflows.md)
   * [Visual](docs/visual_workflow/)

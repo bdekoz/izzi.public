@@ -1,0 +1,154 @@
+{
+  "$schema": "../../../schemas/izzi.guilloche-scene-1.schema.json",
+  "schema_version": "izzi.guilloche-scene/1",
+  "scene_id": "rainbow-field",
+  "canvas": {
+    "width": 332,
+    "height": 70,
+    "background": "#F7F3E9",
+    "transparent": true
+  },
+  "content": {
+    "kind": "none",
+    "accessible_label": "A shared spatial ink field across diagonal rulings"
+  },
+  "treatment": {
+    "kind": "floral-cycloid",
+    "seed": 24,
+    "floral_group_range": [
+      1,
+      1
+    ],
+    "petal_range": [
+      5,
+      5
+    ],
+    "cycloid_amplitude": 0,
+    "density": "experimental"
+  },
+  "layout": {
+    "kind": "radial",
+    "symmetry_order": 2,
+    "center": [
+      166.0,
+      35.0
+    ],
+    "radius": 23.333333333333332,
+    "include_radial_field": false,
+    "geometries": [
+      {
+        "id": "mesh-0",
+        "kind": "relief_ruling",
+        "origin": [
+          166,
+          35
+        ],
+        "surface": "plane",
+        "aperture": "rectangle",
+        "width": 328,
+        "height": 62,
+        "angle": -0.38,
+        "pitch": 3.4,
+        "interval": 10,
+        "lateral_throw": 0,
+        "plate_index": 0
+      },
+      {
+        "id": "mesh-1",
+        "kind": "relief_ruling",
+        "origin": [
+          166,
+          35
+        ],
+        "surface": "plane",
+        "aperture": "rectangle",
+        "width": 328,
+        "height": 62,
+        "angle": 0.56,
+        "pitch": 5.6,
+        "interval": 10,
+        "lateral_throw": 0,
+        "plate_index": 1
+      }
+    ]
+  },
+  "palette": {
+    "colors": [
+      "#193B50",
+      "#B23757"
+    ],
+    "stroke_width": 0.8,
+    "opacity": 1,
+    "blend": "normal",
+    "paint": [
+      {
+        "plate_index": 0,
+        "spatial_ink": {
+          "space": "sheet",
+          "start": [
+            8,
+            0
+          ],
+          "end": [
+            324,
+            0
+          ],
+          "stops": [
+            {
+              "offset": 0,
+              "color": "#193B50"
+            },
+            {
+              "offset": 0.34,
+              "color": "#087E76"
+            },
+            {
+              "offset": 0.66,
+              "color": "#BC802E"
+            },
+            {
+              "offset": 1,
+              "color": "#B23757"
+            }
+          ]
+        }
+      },
+      {
+        "plate_index": 1,
+        "spatial_ink": {
+          "space": "sheet",
+          "start": [
+            8,
+            0
+          ],
+          "end": [
+            324,
+            0
+          ],
+          "stops": [
+            {
+              "offset": 0,
+              "color": "#193B50"
+            },
+            {
+              "offset": 0.34,
+              "color": "#087E76"
+            },
+            {
+              "offset": 0.66,
+              "color": "#BC802E"
+            },
+            {
+              "offset": 1,
+              "color": "#B23757"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "review": {
+    "profile": "experimental",
+    "human_acceptance": "PENDING"
+  }
+}

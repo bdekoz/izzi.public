@@ -394,6 +394,18 @@
           },
           {
             "$ref": "#/$defs/contour_loop"
+          },
+          {
+            "$ref": "#/$defs/indexed_cut"
+          },
+          {
+            "$ref": "#/$defs/compound_eccentric"
+          },
+          {
+            "$ref": "#/$defs/routed_braid"
+          },
+          {
+            "$ref": "#/$defs/relief_ruling"
           }
         ]
       }
@@ -1556,6 +1568,45 @@
             "multiply",
             "screen"
           ]
+        },
+        "paint": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 8,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "plate_index"
+            ],
+            "properties": {
+              "plate_index": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 7
+              },
+              "reserve_from": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 7
+              },
+              "spatial_ink": {
+                "$ref": "#/$defs/spatial_ink"
+              }
+            },
+            "anyOf": [
+              {
+                "required": [
+                  "reserve_from"
+                ]
+              },
+              {
+                "required": [
+                  "spatial_ink"
+                ]
+              }
+            ]
+          }
         }
       }
     },
@@ -1656,7 +1707,11 @@
             "anemone",
             "arabesque",
             "water",
-            "optical-treatment"
+            "optical-treatment",
+            "indexed-cut",
+            "compound-eccentric",
+            "routed-braid",
+            "relief-ruling"
           ]
         }
       }
@@ -1750,12 +1805,23 @@
           ]
         },
         "growth_stage": {
-          "enum": ["leaf", "vegetative", "early-flower", "full-flower", "late-flower"],
+          "enum": [
+            "leaf",
+            "vegetative",
+            "early-flower",
+            "full-flower",
+            "late-flower"
+          ],
           "default": "leaf",
           "description": "Cannabis drawing stage: isolated leaf or a whole plant with stage-specific foliage and flowers."
         },
         "leaf_form": {
-          "enum": ["natural", "slender", "broad", "folded"],
+          "enum": [
+            "natural",
+            "slender",
+            "broad",
+            "folded"
+          ],
           "default": "natural"
         },
         "flower_fullness": {
@@ -1765,11 +1831,16 @@
           "default": 1
         },
         "plants": {
-          "type": "integer", "minimum": 1, "maximum": 5, "default": 1,
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5,
+          "default": 1,
           "description": "Number of whole cannabis plants in a stand."
         },
         "rotation": {
-          "type": "number", "minimum": -6.283185307179586, "maximum": 6.283185307179586,
+          "type": "number",
+          "minimum": -6.283185307179586,
+          "maximum": 6.283185307179586,
           "default": 0
         },
         "stems": {
@@ -1789,8 +1860,20 @@
       },
       "allOf": [
         {
-          "if": {"properties": {"growth_stage": {"const": "leaf"}}},
-          "then": {"properties": {"plants": {"const": 1}}}
+          "if": {
+            "properties": {
+              "growth_stage": {
+                "const": "leaf"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "plants": {
+                "const": 1
+              }
+            }
+          }
         },
         {
           "if": {
@@ -2331,6 +2414,420 @@
         }
       },
       "$comment": "Native validation also requires sum(abs(mode amplitudes)) <= .45, radius*max(x_scale,y_scale) <= 8192, and samples >= 32*(max(1, mode frequencies) + (cycles+ceil(abs(phase_modulation)*phase_frequency))*(secondary != 0 ? 2 : 1))."
+    },
+    "indexed_cut": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "kind"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "kind": {
+          "const": "indexed_cut"
+        },
+        "origin": {
+          "$ref": "#/$defs/point"
+        },
+        "plate_index": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 7
+        },
+        "course": {
+          "enum": [
+            "rotary",
+            "straight"
+          ]
+        },
+        "profile": {
+          "enum": [
+            "smooth",
+            "rounded",
+            "asymmetric"
+          ]
+        },
+        "follower": {
+          "enum": [
+            "point",
+            "roller"
+          ]
+        },
+        "motion": {
+          "enum": [
+            "rocking",
+            "pumping"
+          ]
+        },
+        "radius": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 8192
+        },
+        "span": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 16384
+        },
+        "amplitude": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 4096
+        },
+        "feed": {
+          "type": "number",
+          "minimum": -8192,
+          "maximum": 8192
+        },
+        "depth_width": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 16
+        },
+        "lobes": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 256
+        },
+        "passes": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 512
+        },
+        "samples": {
+          "type": "integer",
+          "minimum": 16,
+          "maximum": 32768
+        },
+        "index_steps": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 512,
+          "items": {
+            "type": "number",
+            "minimum": -256,
+            "maximum": 256
+          }
+        }
+      }
+    },
+    "compound_eccentric": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "kind"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "kind": {
+          "const": "compound_eccentric"
+        },
+        "origin": {
+          "$ref": "#/$defs/point"
+        },
+        "plate_index": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 7
+        },
+        "stages": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 8,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "radius",
+              "numerator",
+              "denominator"
+            ],
+            "properties": {
+              "radius": {
+                "type": "number",
+                "maximum": 8192,
+                "minimum": 0
+              },
+              "numerator": {
+                "type": "integer",
+                "minimum": -256,
+                "maximum": 256
+              },
+              "denominator": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 256
+              },
+              "phase": {
+                "type": "number"
+              }
+            }
+          }
+        },
+        "samples_per_turn": {
+          "type": "integer",
+          "minimum": 16,
+          "maximum": 32768
+        },
+        "x_scale": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 8
+        },
+        "y_scale": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 8
+        },
+        "strands": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 128
+        },
+        "phase_step": {
+          "type": "number"
+        }
+      }
+    },
+    "routed_braid": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "kind"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "kind": {
+          "const": "routed_braid"
+        },
+        "origin": {
+          "$ref": "#/$defs/point"
+        },
+        "plate_index": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 7
+        },
+        "course": {
+          "enum": [
+            "straight",
+            "circle",
+            "frame"
+          ]
+        },
+        "width": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 16384
+        },
+        "height": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 16384
+        },
+        "radius": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 16384
+        },
+        "corner_radius": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 16384
+        },
+        "pitch": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 16384
+        },
+        "lane_spacing": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 16384
+        },
+        "filament_spacing": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 16384
+        },
+        "clearance": {
+          "type": "number",
+          "minimum": 0
+        },
+        "cords": {
+          "type": "integer",
+          "minimum": 2,
+          "maximum": 8
+        },
+        "filaments": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 12
+        },
+        "samples": {
+          "type": "integer",
+          "minimum": 8,
+          "maximum": 256
+        },
+        "crossings": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 64,
+          "items": {
+            "type": "integer",
+            "minimum": -7,
+            "maximum": 7,
+            "not": {
+              "const": 0
+            }
+          }
+        },
+        "cord_inks": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 8,
+          "items": {
+            "$ref": "#/$defs/color"
+          }
+        }
+      }
+    },
+    "relief_ruling": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "kind"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "kind": {
+          "const": "relief_ruling"
+        },
+        "origin": {
+          "$ref": "#/$defs/point"
+        },
+        "plate_index": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 7
+        },
+        "surface": {
+          "enum": [
+            "plane",
+            "dome",
+            "hollow",
+            "step"
+          ]
+        },
+        "aperture": {
+          "enum": [
+            "rectangle",
+            "ellipse"
+          ]
+        },
+        "width": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 8192
+        },
+        "height": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 8192
+        },
+        "angle": {
+          "type": "number"
+        },
+        "pitch": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "lateral_throw": {
+          "type": "number",
+          "minimum": -8192,
+          "maximum": 8192
+        },
+        "interval": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "height_offset": {
+          "type": "number",
+          "minimum": -1,
+          "maximum": 1
+        },
+        "stroke_width": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 256
+        }
+      }
+    },
+    "spatial_ink": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "start",
+        "end",
+        "stops"
+      ],
+      "properties": {
+        "start": {
+          "$ref": "#/$defs/ink_point"
+        },
+        "end": {
+          "$ref": "#/$defs/ink_point"
+        },
+        "space": {
+          "enum": [
+            "sheet",
+            "plate"
+          ]
+        },
+        "stops": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 16,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "offset",
+              "color"
+            ],
+            "properties": {
+              "offset": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "color": {
+                "$ref": "#/$defs/color"
+              }
+            }
+          }
+        }
+      }
+    },
+    "ink_point": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {
+        "type": "number"
+      }
     }
   }
 }

@@ -1,5 +1,5 @@
 <map id="svg::make_octahedron" name="svg::make_octahedron">
-<area shape="rect" id="Node000001" title="Make octahedron shape (8) in 2D simulated 3D @ret group element of polygon_elements." alt="" coords="5,196,150,220"/>
+<area shape="rect" id="Node000001" title="Draw the twelve edges in the original octahedron marker projection." alt="" coords="5,196,150,220"/>
 <area shape="rect" id="Node000002" href="$group__elements.html#ada0333b46b2547c6152f3f5811016a12" title=" " alt="" coords="379,5,512,42"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="87,194,131,147,162,121,196,97,237,77,281,60,366,37,362,41,283,65,240,82,199,102,165,125,135,151,91,197"/>
 <area shape="rect" id="Node000004" href="$group__elements.html#a7995b78d94e1c299065c9dd3569fef7c" title=" " alt="" coords="198,112,331,149"/>

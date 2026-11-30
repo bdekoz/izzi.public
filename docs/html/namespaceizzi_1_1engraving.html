@@ -78,6 +78,7 @@ $(function() {
 <div id="doc-content">
 <div class="header">
   <div class="summary">
+<a href="#namespaces">Namespaces</a> &#124;
 <a href="#nested-classes">Classes</a> &#124;
 <a href="#enum-members">Enumerations</a> &#124;
 <a href="#func-members">Functions</a> &#124;
@@ -86,8 +87,15 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 <table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
+Namespaces</h2></td></tr>
+<tr class="memitem:braid_5Fdetail" id="r_braid_5Fdetail"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi_1_1engraving_1_1braid__detail.html">braid_detail</a></td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
+<tr class="memitem:routed_5Fbraid_5Fspec" id="r_routed_5Fbraid_5Fspec"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1engraving_1_1routed__braid__spec.html">routed_braid_spec</a></td></tr>
+<tr class="memitem:braid_5Fpoint" id="r_braid_5Fpoint"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1engraving_1_1braid__point.html">braid_point</a></td></tr>
+<tr class="memitem:braid_5Frun" id="r_braid_5Frun"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1engraving_1_1braid__run.html">braid_run</a></td></tr>
 <tr class="memitem:point" id="r_point"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1engraving_1_1point.html">point</a></td></tr>
 <tr class="memitem:path" id="r_path"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1engraving_1_1path.html">path</a></td></tr>
 <tr class="memitem:pattern_5Fspec" id="r_pattern_5Fspec"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1engraving_1_1pattern__spec.html">pattern_spec</a></td></tr>
@@ -95,6 +103,10 @@ Classes</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
 Enumerations</h2></td></tr>
+<tr class="memitem:ac8b16ffdb8bc0d44b789fa144570c8bd" id="r_ac8b16ffdb8bc0d44b789fa144570c8bd"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#ac8b16ffdb8bc0d44b789fa144570c8bd">braid_course</a> { <a class="el" href="#ac8b16ffdb8bc0d44b789fa144570c8bda3a7ec495eedbc3be120e8fd13e007b92">straight</a>
+, <a class="el" href="#ac8b16ffdb8bc0d44b789fa144570c8bda9b6ddeba5b33e577c07c35d8505c6072">circle</a>
+, <a class="el" href="#ac8b16ffdb8bc0d44b789fa144570c8bdadcf3e36ee8115282aad46485cab6a4be">frame</a>
+ }</td></tr>
 <tr class="memitem:a575be10c7959844407014feb7e96d169" id="r_a575be10c7959844407014feb7e96d169"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#a575be10c7959844407014feb7e96d169">construction</a> { <br />
 &#160;&#160;<a class="el" href="#a575be10c7959844407014feb7e96d169a987296184ac5025dee995e29bb666c53">pen_scroll</a>
 , <a class="el" href="#a575be10c7959844407014feb7e96d169a24604976b6d9f7d6c80bfa73dc7c0bd7">over_under_braid</a>
@@ -122,6 +134,9 @@ Enumerations</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
+<tr class="memitem:a8e4fd4924879c2470949f9f4784a3c1e" id="r_a8e4fd4924879c2470949f9f4784a3c1e"><td class="memTemplParams" colspan="2">template&lt;typename Error, typename <a class="el" href="structPoint.html">Point</a>&gt; </td></tr>
+<tr class="memitem:a8e4fd4924879c2470949f9f4784a3c1e template"><td class="memItemLeft">std::vector&lt; <a class="el" href="structPoint.html">Point</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a8e4fd4924879c2470949f9f4784a3c1e">burin_outline</a> (const std::vector&lt; <a class="el" href="structPoint.html">Point</a> &gt; &amp;points, const std::vector&lt; double &gt; &amp;widths, double minimum, double taper, double tolerance, bool closed=false)</td></tr>
+<tr class="memitem:a2b34403ad3abd371fc612fc2b914a366" id="r_a2b34403ad3abd371fc612fc2b914a366"><td class="memItemLeft">std::vector&lt; <a class="el" href="structizzi_1_1engraving_1_1braid__run.html">braid_run</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a2b34403ad3abd371fc612fc2b914a366">routed_braid</a> (const <a class="el" href="structizzi_1_1engraving_1_1routed__braid__spec.html">routed_braid_spec</a> &amp;s, double stroke_width=0.6, std::size_t maximum_paths=20 '000, std::size_t maximum_points=2 '000 '000)</td></tr>
 <tr class="memitem:ae9dcd73338969c4820359a3df5bac95a" id="r_ae9dcd73338969c4820359a3df5bac95a"><td class="memItemLeft">std::vector&lt; <a class="el" href="structizzi_1_1engraving_1_1path.html">path</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ae9dcd73338969c4820359a3df5bac95a">resolve</a> (const <a class="el" href="structizzi_1_1engraving_1_1pattern__spec.html">pattern_spec</a> &amp;s, const <a class="el" href="structizzi_1_1engraving_1_1resource__budget.html">resource_budget</a> &amp;budget={})</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
@@ -130,6 +145,33 @@ Variables</h2></td></tr>
 <tr class="memitem:a21369438f8840680150eeed1b7d513dd" id="r_a21369438f8840680150eeed1b7d513dd"><td class="memItemLeft">constexpr std::string_view&#160;</td><td class="memItemRight"><a class="el" href="#a21369438f8840680150eeed1b7d513dd">names</a> [] ={&quot;pen-scroll&quot;,&quot;over-under-braid&quot;,&quot;diamond-repeat&quot;,&quot;hexagonal-lattice&quot;,&quot;triangular-lattice&quot;,&quot;segmented-annulus&quot;,&quot;stepped-fan&quot;,&quot;folded-star&quot;,&quot;repeated-terminals&quot;,&quot;orthogonal-meander&quot;,&quot;spiral-comb&quot;,&quot;ribbon-knot&quot;,&quot;chevron-field&quot;,&quot;radial-checkerboard&quot;,&quot;circle-packing&quot;,&quot;phyllotaxis&quot;,&quot;pinwheel&quot;,&quot;truchet-tile&quot;,&quot;orbit-net&quot;}</td></tr>
 </table>
 <a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Enumeration Type Documentation</h2>
+<a id="ac8b16ffdb8bc0d44b789fa144570c8bd" name="ac8b16ffdb8bc0d44b789fa144570c8bd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac8b16ffdb8bc0d44b789fa144570c8bd">&#9670;&#160;</a></span>braid_course</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#ac8b16ffdb8bc0d44b789fa144570c8bd">izzi::engraving::braid_course</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="ac8b16ffdb8bc0d44b789fa144570c8bda3a7ec495eedbc3be120e8fd13e007b92" name="ac8b16ffdb8bc0d44b789fa144570c8bda3a7ec495eedbc3be120e8fd13e007b92"></a>straight&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ac8b16ffdb8bc0d44b789fa144570c8bda9b6ddeba5b33e577c07c35d8505c6072" name="ac8b16ffdb8bc0d44b789fa144570c8bda9b6ddeba5b33e577c07c35d8505c6072"></a>circle&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ac8b16ffdb8bc0d44b789fa144570c8bdadcf3e36ee8115282aad46485cab6a4be" name="ac8b16ffdb8bc0d44b789fa144570c8bdadcf3e36ee8115282aad46485cab6a4be"></a>frame&#160;</td><td class="fielddoc"></td></tr>
+</table>
+
+</div>
+</div>
 <a id="a575be10c7959844407014feb7e96d169" name="a575be10c7959844407014feb7e96d169"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a575be10c7959844407014feb7e96d169">&#9670;&#160;</a></span>construction</h2>
 
@@ -174,6 +216,96 @@ Variables</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
+<a id="a8e4fd4924879c2470949f9f4784a3c1e" name="a8e4fd4924879c2470949f9f4784a3c1e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8e4fd4924879c2470949f9f4784a3c1e">&#9670;&#160;</a></span>burin_outline()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Error, typename <a class="el" href="structPoint.html">Point</a>&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; <a class="el" href="structPoint.html">Point</a> &gt; izzi::engraving::burin_outline </td>
+          <td>(</td>
+          <td class="paramtype">const std::vector&lt; <a class="el" href="structPoint.html">Point</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>points</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::vector&lt; double &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>widths</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>minimum</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>taper</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>tolerance</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>closed</em></span><span class="paramdefsep"> = </span><span class="paramdefval">false</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a2b34403ad3abd371fc612fc2b914a366" name="a2b34403ad3abd371fc612fc2b914a366"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2b34403ad3abd371fc612fc2b914a366">&#9670;&#160;</a></span>routed_braid()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; <a class="el" href="structizzi_1_1engraving_1_1braid__run.html">braid_run</a> &gt; izzi::engraving::routed_braid </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structizzi_1_1engraving_1_1routed__braid__spec.html">routed_braid_spec</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>s</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>stroke_width</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0.6</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::size_t</td>          <td class="paramname"><span class="paramname"><em>maximum_paths</em></span><span class="paramdefsep"> = </span><span class="paramdefval">20'000</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::size_t</td>          <td class="paramname"><span class="paramname"><em>maximum_points</em></span><span class="paramdefsep"> = </span><span class="paramdefval">2'000'000</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="ae9dcd73338969c4820359a3df5bac95a" name="ae9dcd73338969c4820359a3df5bac95a"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ae9dcd73338969c4820359a3df5bac95a">&#9670;&#160;</a></span>resolve()</h2>
 

@@ -26,8 +26,11 @@ var searchData=
   ['gray75_23',['gray75',['../namespacesvg.html#a0e622bba4eee0e6528a9261d6aa251d1a116401922cb0c1d9f8c369cafe267715',1,'svg']]],
   ['gray80_24',['gray80',['../namespacesvg.html#a0e622bba4eee0e6528a9261d6aa251d1a18557e3b439a0dba2ffa2482e149eedc',1,'svg']]],
   ['gray90_25',['gray90',['../namespacesvg.html#a0e622bba4eee0e6528a9261d6aa251d1ab59c9e6f73e479e98218d76f765354e6',1,'svg']]],
-  ['green_26',['green',['../namespacesvg.html#a0e622bba4eee0e6528a9261d6aa251d1a9f27410725ab8cc8854a2769c7a516b8',1,'svg']]],
-  ['greenyellow_27',['greenyellow',['../namespacesvg.html#a0e622bba4eee0e6528a9261d6aa251d1add675e7d49f43ce4437518439af03897',1,'svg']]],
-  ['grid_28',['grid',['../namespacesvg.html#ac8061963317131e6bd4d517ed84880bcaff4a008470319a22d9cf3d14af485977',1,'svg::grid'],['../namespacesvg.html#a85424dde0d1dcd35e40a82ff8ef874c2aff4a008470319a22d9cf3d14af485977',1,'svg::grid']]],
-  ['grooved_5fbrain_29',['grooved_brain',['../namespaceizzi_1_1guilloche.html#a094bcb02852bf8a6bfe223a35ed60a5ca742c2eb4c1712abb838541a4376d7add',1,'izzi::guilloche']]]
+  ['great_5fdodecahedron_26',['great_dodecahedron',['../namespaceizzi_1_1polyhedra.html#a17826d5bed019eb25b2f0e09222e7b6aa29112805bf0cddd9faad8eb661a35631',1,'izzi::polyhedra']]],
+  ['great_5ficosahedron_27',['great_icosahedron',['../namespaceizzi_1_1polyhedra.html#a17826d5bed019eb25b2f0e09222e7b6aa96f8b930caa9d02f0db816cd74f740fa',1,'izzi::polyhedra']]],
+  ['great_5fstellated_5fdodecahedron_28',['great_stellated_dodecahedron',['../namespaceizzi_1_1polyhedra.html#a17826d5bed019eb25b2f0e09222e7b6aab78fdcc54652b20dd867e7f6bba8954a',1,'izzi::polyhedra']]],
+  ['green_29',['green',['../namespacesvg.html#a0e622bba4eee0e6528a9261d6aa251d1a9f27410725ab8cc8854a2769c7a516b8',1,'svg']]],
+  ['greenyellow_30',['greenyellow',['../namespacesvg.html#a0e622bba4eee0e6528a9261d6aa251d1add675e7d49f43ce4437518439af03897',1,'svg']]],
+  ['grid_31',['grid',['../namespacesvg.html#ac8061963317131e6bd4d517ed84880bcaff4a008470319a22d9cf3d14af485977',1,'svg::grid'],['../namespacesvg.html#a85424dde0d1dcd35e40a82ff8ef874c2aff4a008470319a22d9cf3d14af485977',1,'svg::grid']]],
+  ['grooved_5fbrain_32',['grooved_brain',['../namespaceizzi_1_1guilloche.html#a094bcb02852bf8a6bfe223a35ed60a5ca742c2eb4c1712abb838541a4376d7add',1,'izzi::guilloche']]]
 ];

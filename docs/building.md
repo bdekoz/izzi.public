@@ -9,6 +9,8 @@ Makefile wrappers:
 make configure          # cmake -S . -B build/cmake -DBUILD_TESTING=ON
 make all                # build the library and tests
 make clean              # remove compiled artifacts, keeping CMake configuration
+make geometry-check     # check the geometry headers, meshes, nets and star surfaces
+make polyhedral-atlas   # render the interactive atlas, vector PDF and SVG sampler
 make examples-forms     # validate native forms and controls; export a study book
 make examples-composition # validate authored scenes; export a composition book
 make check              # full suite: migration contract CANONICAL-READY,
@@ -44,6 +46,29 @@ that directory has not been configured. For example, `make clean
 BUILD_DIR=build/clang` cleans the Clang build. It delegates to CMake's `clean`
 target, removing compiler and linker outputs while preserving CMake's cache and
 other configuration files, so the tree can be rebuilt without reconfiguration.
+
+## Polyhedra and geometry forms
+
+Run these targets from the source checkout with Make, CMake, a C++20 compiler
+and Python 3. Atlas publication also uses the Python `reportlab` package.
+
+| Make target | What it does |
+| --- | --- |
+| `make geometry-check` | Compiles the geometry umbrella, its four family headers, the mesh header and both SVG entry points individually. Builds and runs the native catalog test for convex meshes, nets, star surfaces and drawing adapters. |
+| `make polyhedral-atlas` | Builds `izzi_polyhedral_atlas` and renders 139 entries into an [offline explorer](../outputs/polyhedral-atlas/index.html), a [39-page vector PDF](../outputs/polyhedral-atlas/polyhedral-atlas.pdf) and an [editable SVG sampler](../outputs/polyhedral-atlas/polyhedral-atlas.svg). |
+
+The atlas writes all three files to `outputs/polyhedral-atlas/`. Set
+`POLYHEDRAL_ATLAS_OUTPUT` for a different destination. Both targets accept
+`BUILD_DIR`, `BUILD_TYPE` and `CXX`. Set `PYTHON` to the interpreter with
+ReportLab installed when building the atlas.
+
+```sh
+make geometry-check BUILD_DIR=build/geometry BUILD_TYPE=Release
+make polyhedral-atlas BUILD_DIR=build/geometry BUILD_TYPE=Release POLYHEDRAL_ATLAS_OUTPUT=build/atlas-preview
+```
+
+The [geometry guide](development/20261129.non_platonic_geometry.md#reproduce-the-examples)
+also gives the underlying CMake targets, CTest label and native mesh export.
 
 ## Example forms and compositions
 
@@ -100,8 +125,8 @@ Mermaid block; installation instructions are in [Workflow diagrams](workflows.md
 It does not check external URLs or promise a complete Jekyll anchor emulation.
 
 `docs-api` builds both the main and Screen Glitch references in a temporary
-build directory, disables source listings, checks required portrait/focused
-pages and audits HTML links before replacing `docs/html`. The old tree and
+build directory, disables source listings, checks the geometry, portrait and
+Screen Glitch entry points, and audits HTML links before replacing `docs/html`. The old tree and
 generation logs remain in that build directory. It does not commit or publish.
 Use `scripts/publish-public-mirror.sh --dry-run` after committing the intended
 source to audit the curated public snapshot; `--push` publishes that snapshot.

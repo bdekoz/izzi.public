@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Added `izzi-geometry.h` for C++ drawings and `izzi-polyhedra.h` for native meshes, duals, and nets. The atlas illustrates 123 convex solids, four regular star polyhedra, and twelve star-prism parameter pairs. [Geometry guide](docs/development/20261129.non_platonic_geometry.md) · [Print atlas](outputs/polyhedral-atlas/polyhedral-atlas.pdf)
+- Added AtkinsonNextEL Outside v1, five OpenType signage fonts with cast shadows modeled from 07:00 to 19:00. [Fonts, specimen and build instructions](docs/visual_workflow/tool_shadow_type.md)
+- Added indexed cuts, compound eccentric curves, routed braids and relief ruling to the guilloche scene API. Plate paint now supports paper reserves and spatial ink transitions. Eight editable scenes demonstrate the controls on a layered 22 × 17 inch comparison sheet. [Authoring guide and examples](docs/generative_patterns/guilloche-expanded-field.md)
+
 ## v4.20261116 — 2026-11-16
 
 This release brings together the native graphics, media, print and workflow

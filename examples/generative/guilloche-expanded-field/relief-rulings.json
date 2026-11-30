@@ -1,0 +1,98 @@
+{
+  "$schema": "../../../schemas/izzi.guilloche-scene-1.schema.json",
+  "schema_version": "izzi.guilloche-scene/1",
+  "scene_id": "relief-rulings",
+  "canvas": {
+    "width": 340,
+    "height": 136,
+    "background": "#F7F3E9",
+    "transparent": true
+  },
+  "content": {
+    "kind": "none",
+    "accessible_label": "One ruling set on a plane, a dome and a hollow"
+  },
+  "treatment": {
+    "kind": "floral-cycloid",
+    "seed": 24,
+    "floral_group_range": [
+      1,
+      1
+    ],
+    "petal_range": [
+      5,
+      5
+    ],
+    "cycloid_amplitude": 0,
+    "density": "experimental"
+  },
+  "layout": {
+    "kind": "radial",
+    "symmetry_order": 2,
+    "center": [
+      170.0,
+      68.0
+    ],
+    "radius": 45.333333333333336,
+    "include_radial_field": false,
+    "geometries": [
+      {
+        "id": "plane",
+        "kind": "relief_ruling",
+        "origin": [
+          59,
+          68
+        ],
+        "surface": "plane",
+        "width": 100,
+        "height": 100,
+        "angle": -0.22,
+        "pitch": 2.9,
+        "lateral_throw": 22,
+        "interval": 1.6
+      },
+      {
+        "id": "dome",
+        "kind": "relief_ruling",
+        "origin": [
+          170,
+          68
+        ],
+        "surface": "dome",
+        "width": 100,
+        "height": 100,
+        "angle": -0.22,
+        "pitch": 2.9,
+        "lateral_throw": 22,
+        "interval": 1.6
+      },
+      {
+        "id": "hollow",
+        "kind": "relief_ruling",
+        "origin": [
+          281,
+          68
+        ],
+        "surface": "hollow",
+        "width": 100,
+        "height": 100,
+        "angle": -0.22,
+        "pitch": 2.9,
+        "lateral_throw": 22,
+        "interval": 1.6
+      }
+    ]
+  },
+  "palette": {
+    "colors": [
+      "#193B50"
+    ],
+    "stroke_width": 0.64,
+    "opacity": 1,
+    "blend": "normal"
+  },
+  "review": {
+    "profile": "experimental",
+    "human_acceptance": "PENDING"
+  }
+}

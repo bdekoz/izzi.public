@@ -83,6 +83,8 @@ local review index.
 
 ## Native guilloche patterns
 
+The expanded field guide pairs eight editable scene files with a layered 22 × 17 inch print comparison of indexed cuts, eccentric lace, interlace, spatial ink and relief ruling. [Authoring guide and examples](generative_patterns/guilloche-expanded-field.md)
+
 These constructions are implemented in the native C++ geometry, JSON
 authoring, profiles and graph adapters. **Foliate** means vines,
 scrolls and vegetal forms; **arabesque** means Islamic geometric patterns.

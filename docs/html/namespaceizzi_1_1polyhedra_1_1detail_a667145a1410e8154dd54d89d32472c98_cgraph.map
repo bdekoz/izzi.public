@@ -1,0 +1,7 @@
+<map id="izzi::polyhedra::detail::front_facing" name="izzi::polyhedra::detail::front_facing">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,23,147,60"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi_1_1polyhedra.html#a664045046efb6ffd67abde9fb7365260" title=" " alt="" coords="195,5,333,29"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="146,30,182,27,177,29,147,35"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi_1_1polyhedra.html#a36d10eb03c47079d96630c1614548d72" title=" " alt="" coords="199,53,329,77"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="147,48,186,55,180,55,147,53"/>
+</map>

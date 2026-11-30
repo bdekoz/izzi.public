@@ -6,6 +6,11 @@ host inventory or a generic model-training service.
 
 ## Current state
 
+[Review the complete local film](https://situationshipin.space/review/here-lies-trouble-local-full-20261117/)
+and the [current Stage 5 records](https://situationshipin.space/plans.html).
+The November 17 public copy is a full-length 720p derivative, with original
+dialogue and optional English captions, of the November 1 production delivery.
+
 The MOSS appearance pilot and step-512 refinement are complete. The user
 accepted the appearance direction. Later animation revisions combine saved
 MOSS bird/scenery artwork with saved Seedance quadruped poses and SAM masks.

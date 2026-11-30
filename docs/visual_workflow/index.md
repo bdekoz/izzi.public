@@ -27,6 +27,7 @@ production routes and review. Its task groups are mirrored below.
 
 ## Print and publication
 
+- [AtkinsonNextEL Outside signage fonts](tool_shadow_type.md)
 - [Portrait and print editions](tool_portrait_print.md)
 - [Print books, mobile PDFs and EPUB](tool_publication.md)
 

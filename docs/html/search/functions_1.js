@@ -15,6 +15,6 @@ var searchData=
   ['bowl_12',['bowl',['../namespaceizzi_1_1review_1_1edge__recipes.html#a4705daf3416dcf3907804bfda21f7173',1,'izzi::review::edge_recipes']]],
   ['brain_5fnetwork_13',['brain_network',['../namespaceizzi_1_1guilloche_1_1meta.html#aec31f461273edf8862be5939c6bc4f56',1,'izzi::guilloche::meta']]],
   ['build_5ftile_5fgraph_14',['build_tile_graph',['../namespaceizzi_1_1guilloche_1_1detail.html#a059fbd7c0cb6bd0b8223d16672533809',1,'izzi::guilloche::detail']]],
-  ['burin_5foutline_15',['burin_outline',['../namespaceizzi_1_1portrait_1_1detail.html#ad38b5eda74d68d82cdf047a9b86b6b4b',1,'izzi::portrait::detail']]],
+  ['burin_5foutline_15',['burin_outline',['../namespaceizzi_1_1engraving.html#a8e4fd4924879c2470949f9f4784a3c1e',1,'izzi::engraving::burin_outline()'],['../namespaceizzi_1_1portrait_1_1detail.html#ad38b5eda74d68d82cdf047a9b86b6b4b',1,'izzi::portrait::detail::burin_outline()']]],
   ['byte_16',['byte',['../classizzi_1_1portrait_1_1detail_1_1sha256.html#a714ef672de47fe29ae2b6f8996d6dec7',1,'izzi::portrait::detail::sha256']]]
 ];

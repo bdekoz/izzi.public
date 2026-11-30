@@ -1,0 +1,19 @@
+<map id="izzi::polyhedra::convex_mesh" name="izzi::polyhedra::convex_mesh">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,166,189,190"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi_1_1polyhedra.html#a9872049e018285d6492c2fdefca46083" title="Unit&#45;radius polar about the origin, which must lie inside the maximal face planes." alt="" coords="237,138,406,162"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="188,164,224,162,219,164,190,169"/>
+<area shape="rect" id="Node000009" href="$namespaceizzi_1_1polyhedra_1_1detail.html#a1a0a38730759b46df17ae30d29d017ac" title=" " alt="" coords="251,187,392,223"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="189,187,238,194,233,195,189,192"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi_1_1polyhedra_1_1detail.html#ae41c2595fd92fcffe0b23c74af6da298" title=" " alt="" coords="470,5,612,42"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="335,136,385,96,453,52,468,47,463,50,455,57,388,100,338,140"/>
+<area shape="rect" id="Node000004" href="$namespaceizzi_1_1polyhedra.html#a664045046efb6ffd67abde9fb7365260" title=" " alt="" coords="472,66,610,90"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="353,136,453,100,481,94,476,96,455,105,355,140"/>
+<area shape="rect" id="Node000005" href="$namespaceizzi_1_1polyhedra.html#a2cc9632af4654ad2721a3ae2da933d0f" title=" " alt="" coords="477,114,605,138"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="406,138,464,134,459,136,407,144"/>
+<area shape="rect" id="Node000006" href="$namespaceizzi_1_1polyhedra.html#a773d1c407332cbee285981a2a9879537" title="Construct a closed convex mesh from outward face rings. Coordinates keep their metric." alt="" coords="454,162,628,186"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="406,157,441,163,436,163,407,162"/>
+<area shape="rect" id="Node000007" href="$namespaceizzi_1_1polyhedra.html#a36d10eb03c47079d96630c1614548d72" title=" " alt="" coords="476,210,606,234"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="372,160,407,172,455,196,478,206,472,205,453,201,405,177,371,165"/>
+<area shape="rect" id="Node000008" href="$namespaceizzi_1_1polyhedra.html#a620ed77808534edd89ab2c82b7ec9d7c" title=" " alt="" coords="476,258,607,282"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="385,160,408,172,424,191,432,209,440,227,456,244,465,252,459,251,452,248,435,230,428,211,420,193,404,176,384,165"/>
+</map>

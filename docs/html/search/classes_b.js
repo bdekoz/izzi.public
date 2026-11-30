@@ -20,7 +20,7 @@ var searchData=
   ['matrix_5foptions_17',['matrix_options',['../structsvg_1_1matrix__options.html',1,'svg']]],
   ['matrix_5frow_18',['matrix_row',['../structsvg_1_1matrix__row.html',1,'svg']]],
   ['medallion_5fspec_19',['medallion_spec',['../structizzi_1_1guilloche_1_1medallion__spec.html',1,'izzi::guilloche']]],
-  ['mesh_20',['mesh',['../structsvg_1_1polyhedral_1_1mesh.html',1,'svg::polyhedral']]],
+  ['mesh_20',['mesh',['../structizzi_1_1polyhedra_1_1mesh.html',1,'izzi::polyhedra']]],
   ['meter_21',['meter',['../structizzi_1_1portrait_1_1detail_1_1meter.html',1,'izzi::portrait::detail']]],
   ['modulation_5fspec_22',['modulation_spec',['../structizzi_1_1guilloche_1_1modulation__spec.html',1,'izzi::guilloche']]],
   ['motif_5fbudget_23',['motif_budget',['../structsvg_1_1hamonshu_1_1motif__budget.html',1,'svg::hamonshu']]],

@@ -5,7 +5,7 @@ artifacts, cross-cutting proposals, and archived history. Vertical plans here
 are the source tree for the plan-vertical review class on
 situationshipin.space; the portal holds the reviewed copies.
 
-## Current entry points — November 14, 2026
+## Current entry points
 
 Use task guides for reproduction and dated records for decisions and evidence.
 Historical milestones stay in place; a later status summary supersedes an older
@@ -13,11 +13,15 @@ in-progress sentence without rewriting the original receipts.
 
 | Area | Current state | Guide and records |
 | --- | --- | --- |
-| Print books and EPUB | Landscape facing legends and full-bleed portrait spreads implemented; 16 tests pass; v4 real books have 162/38 pages | [Publication workflow](../visual_workflow/tool_publication.md), [layout reference](../publication.md), [delivery evidence](sessions/20261114.publication_production.md) |
+| Polyhedral geometry | Stages 1–5 cover 123 convex solids and their nets, four regular star polyhedra, and parameterized star prisms. Stages 6–7 are proposed. | [C++ guide and plan](20261129.non_platonic_geometry.md), [November 29 session](sessions/20261129.non_platonic_geometry.md), [39-page print atlas](../../outputs/polyhedral-atlas/polyhedral-atlas.pdf) |
+| Shadow type experiment | V1 ships five installable OpenType faces with colored shadows and monochrome silhouettes. | [Fonts and specimen](../visual_workflow/tool_shadow_type.md), [design and source record](sessions/20261121.type_experiment_shadow.md#implemented-v1) |
+| Print books and EPUB | Landscape facing legends and full-bleed portrait spreads implemented; 16 tests pass; v4 real books have 162/38 pages | [Publication workflow](../visual_workflow/tool_publication.md), [layout reference](../publication.md), [production session](sessions/20261114.publication_production.md), [mobile PDF record](sessions/20261114_pdf_optimization_mobile.md), [landscape/portrait plan](sessions/20261114_pod_expanded_v2.md), [v4 spreads](sessions/20261114_pod_expanded_v4.md) |
 | Portrait API and banknote controls | Implemented; JSON C++ adapter and solid shadow masses remain proposed | [API entry](../portrait.md), [banknote exploration](20261114_banknote_portrait_api.md) |
-| Anniversary currency | Stage 3: 20 pairs and 124-case explorer; stage 4: portrait-only refresh complete | [Print workflow](../visual_workflow/tool_portrait_print.md), [stage 3](sessions/20261114.guilloche_anniversary_24_stage_3.md), [stage 4](sessions/20261114.guilloche_anniversary_24_stage_4.md) |
+| Anniversary currency | Stage 7 pairs the v7.0 normal-blend front with the v7.1 wild guilloche sheet. Both have twelve editable cell layers and a 600 dpi proof. | [Current proof set](sessions/20261122.guilloche_anniversary_24_stage_7.md#current-proof-set), [print workflow](../visual_workflow/tool_portrait_print.md), [stage 3](sessions/20261114.guilloche_anniversary_24_stage_3.md), [stage 4](sessions/20261114.guilloche_anniversary_24_stage_4.md) |
+| Expanded guilloche field | A 35-entry French, Dutch, Italian and American survey led to four native geometries and two plate paint operations. Eight editable scenes accompany the print comparison. | [Survey and implementation record](sessions/20261122.guilloche_expanded_field.md), [authoring guide](../generative_patterns/guilloche-expanded-field.md), [sheet preview](../generative_patterns/images/guilloche-expanded-field.png) |
 | Holiday cards | V1 complete; v2 trials superseded; v3 and v4 each complete with 50 designs | [V1](sessions/20261114.dk_2026_holiday_v1.md), [v2](sessions/20261114.dk_2026_holiday_v2.md), [v3](sessions/20261114.dk_2026_holiday_v3.md), [v4 / fall-crazy-pants](sessions/20261114.dk_2026_holiday_v4.md) |
-| MOSS and Here Lies Trouble | Appearance pilot/refinement complete; opening-v7 approved; full episode delivered, full-length review open | [MOSS/local workflow](../visual_workflow/tool_moss_local.md), [durable production record](sessions/20261030.local_rendering_exploration_stage_5_durable_workflow.md) |
+| MOSS and Here Lies Trouble | Full local episode delivered; H3 speech-reference input and local mouth adapter prepared; no H3 inference or new mouth performance accepted | [MOSS/local workflow](../visual_workflow/tool_moss_local.md), [durable production record](sessions/20261030.local_rendering_exploration_stage_5_durable_workflow.md), [H3 local/fal analysis](sessions/20261118_model_minimax_h3_explore.md), [fal Stage 4](sessions/20261117.fal.ai_stage_4.md) |
+| Duotone 111 | Stage 4 delivered the 52:15.750 portrait episode on Rizal. All 100 museum entrances passed playback checks. Ten Seedance takes yielded 864 reusable poses. | [Full episode and verification](sessions/20261125.moebius_style_transfer_stage_4.md#full-episode-performance-cut), [Rizal file paths](sessions/20261125.moebius_style_transfer_stage_4.md#console-paths), [Qwen and Higgs trials](sessions/20261125.moebius_style_transfer_stage_4.md#local-image-and-voice-trials), [eight perspective cues](duotone-111-01-m337-cu73/plan-draft-v1.md#star-girls-three-perspectives-in-the-vertical-edition) |
 | Native examples and Organica | Separate form/composition books; botanical revision and group selectors implemented | [Examples commands](examples-workflows.md), [Organica](../generative_patterns/organica.md), [botanical record](sessions/20261107.botanical_papyrus_cannabis_v2.md) |
 | MSP projection and print setup | Metric grids accepted; printer and installation checks remain physical work | [Grid record](sessions/20261108.projection_grid_msp_3x3_metric.md), [P9000 notes](20261108_epson_9000_low_ink_gamut.md) |
 | Documentation and reproduction | Guides, generated APIs and diagrams published; holiday v3/v4 preflight, isolated candidates and restore checks complete | [Review and results](sessions/20261114.documentation_review.md) |
@@ -35,6 +39,7 @@ in-progress sentence without rewriting the original receipts.
 
 Dated exploration logs live in [`sessions/`](sessions/):
 
+- [2026-11-29 Polyhedral geometry](sessions/20261129.non_platonic_geometry.md) — geometry headers, the 123-solid convex catalog, the print atlas, and the two open implementation stages.
 - [2026-10-30 Local Stage 5 durable workflow](sessions/20261030.local_rendering_exploration_stage_5_durable_workflow.md) —
   Opening-v7 approved November 1; the complete 52:35.375 episode is delivered for review.
   The accepted treatment uses complete walking surfaces,
@@ -128,6 +133,7 @@ Dated exploration logs live in [`sessions/`](sessions/):
 
 ## Cross-cutting
 
+- [Geometry headers, polyhedral catalog, and print atlas](20261129.non_platonic_geometry.md)
 - [Epson P9000 Commercial Edition low-ink colors and gamut notes](20261108_epson_9000_low_ink_gamut.md)
   — Metallic Photo Paper Glossy, confirmed ink inventory, reconstructed PDF
   swatches, MSP palette context, and Fedora/CUPS profile and status retrieval.

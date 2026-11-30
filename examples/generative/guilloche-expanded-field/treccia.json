@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schemas/izzi.guilloche-scene-1.schema.json",
+  "schema_version": "izzi.guilloche-scene/1",
+  "scene_id": "treccia",
+  "canvas": {
+    "width": 193,
+    "height": 163,
+    "background": "#F7F3E9",
+    "transparent": true
+  },
+  "content": {
+    "kind": "none",
+    "accessible_label": "Trace the same three cords around all four corners"
+  },
+  "treatment": {
+    "kind": "floral-cycloid",
+    "seed": 24,
+    "floral_group_range": [
+      1,
+      1
+    ],
+    "petal_range": [
+      5,
+      5
+    ],
+    "cycloid_amplitude": 0,
+    "density": "experimental"
+  },
+  "layout": {
+    "kind": "radial",
+    "symmetry_order": 2,
+    "center": [
+      96.5,
+      81.5
+    ],
+    "radius": 54.333333333333336,
+    "include_radial_field": false,
+    "geometries": [
+      {
+        "id": "frame",
+        "kind": "routed_braid",
+        "origin": [
+          96.5,
+          81.5
+        ],
+        "course": "frame",
+        "width": 164,
+        "height": 132,
+        "corner_radius": 24,
+        "cords": 3,
+        "filaments": 3,
+        "filament_spacing": 1.25,
+        "pitch": 25,
+        "lane_spacing": 8,
+        "clearance": 0.7,
+        "crossings": [
+          1,
+          -2
+        ],
+        "cord_inks": [
+          "#193B50",
+          "#087E76",
+          "#B23757"
+        ]
+      }
+    ]
+  },
+  "palette": {
+    "colors": [
+      "#193B50"
+    ],
+    "stroke_width": 0.65,
+    "opacity": 1,
+    "blend": "normal"
+  },
+  "review": {
+    "profile": "experimental",
+    "human_acceptance": "PENDING"
+  }
+}

@@ -19,7 +19,7 @@ var searchData=
   ['inside_16',['inside',['../namespaceizzi_1_1portrait_1_1detail.html#a6727a04babb087168b30dc0bd8841b35',1,'izzi::portrait::detail::inside(const filled_path &amp;p, double x, double y)'],['../namespaceizzi_1_1portrait_1_1detail.html#ae8172fe2ae8e9508f4fca4d8253ba5a5',1,'izzi::portrait::detail::inside(const mark &amp;m, double x, double y)'],['../namespacesvg_1_1graph_1_1detail.html#a9544c87034e5199a0675ae4ddd79d9d8',1,'svg::graph::detail::inside()']]],
   ['integer_17',['integer',['../classizzi_1_1portrait_1_1detail_1_1sha256.html#ae40a127355e06f37efdd4cfbabb68540',1,'izzi::portrait::detail::sha256']]],
   ['integer_5fmetadata_18',['integer_metadata',['../namespacesvg_1_1matrix__detail.html#ad49d81c39d5ab9c7d8cb3ec409a71a47',1,'svg::matrix_detail']]],
-  ['interior_5foverlap_19',['interior_overlap',['../namespacesvg_1_1polyhedral.html#a260542e5b4e4a55a5f8d2795b0e616ef',1,'svg::polyhedral']]],
+  ['interior_5foverlap_19',['interior_overlap',['../namespaceizzi_1_1polyhedra.html#a3c40a6f24e305b77236c86de4903a33c',1,'izzi::polyhedra']]],
   ['interpolate_20',['interpolate',['../namespaceizzi_1_1level__set.html#acc5fa91bc40c6a3e977b3775d0e665de',1,'izzi::level_set::interpolate()'],['../namespaceizzi_1_1surface__tension_1_1detail.html#acc5fa91bc40c6a3e977b3775d0e665de',1,'izzi::surface_tension::detail::interpolate()']]],
   ['is_5fenriched_21',['is_enriched',['../namespaceizzi_1_1guilloche_1_1detail.html#a5afef41a99f976dbf5000c7e6af56dc2',1,'izzi::guilloche::detail']]],
   ['is_5fvisible_22',['is_visible',['../structsvg_1_1render__state__base.html#aa16790fbf40ef61f416151c89c267ef3',1,'svg::render_state_base']]],

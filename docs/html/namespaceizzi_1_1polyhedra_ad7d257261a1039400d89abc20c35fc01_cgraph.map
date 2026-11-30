@@ -1,0 +1,5 @@
+<map id="izzi::polyhedra::validate_mesh" name="izzi::polyhedra::validate_mesh">
+<area shape="rect" id="Node000001" title="Check the geometry, polygon cycles and stored edge incidence of a caller&#45;owned mesh." alt="" coords="5,12,195,36"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi_1_1polyhedra_1_1detail.html#ae41c2595fd92fcffe0b23c74af6da298" title=" " alt="" coords="243,5,384,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="195,21,230,24,224,24,195,26"/>
+</map>

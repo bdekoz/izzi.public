@@ -1,7 +1,7 @@
 var searchData=
 [
   ['ochre_0',['ochre',['../namespacesvg.html#a0e622bba4eee0e6528a9261d6aa251d1a3190fd3f786f09fd80f60f0d846c383e',1,'svg']]],
-  ['octahedron_1',['octahedron',['../namespacesvg.html#a7c30513e0ec17ac816f135b43687f7eaa764b06b3283259dcb5fb27107afaed7a',1,'svg']]],
+  ['octahedron_1',['octahedron',['../namespaceizzi_1_1polyhedra.html#a0d796f54d97c447ef77110c96a0ab608a764b06b3283259dcb5fb27107afaed7a',1,'izzi::polyhedra::octahedron'],['../namespacesvg.html#a7c30513e0ec17ac816f135b43687f7eaa764b06b3283259dcb5fb27107afaed7a',1,'svg::octahedron']]],
   ['odd_2',['odd',['../namespacesvg.html#ac8061963317131e6bd4d517ed84880bcaa2b6f2a6066ed8700d83335fc50a2b8e',1,'svg']]],
   ['open_5fcycle_3',['open_cycle',['../namespaceizzi_1_1guilloche.html#a41b521cb48e479fc99c6b4ae43618e43a0f88dba5570ed650823d86b095a43cea',1,'izzi::guilloche']]],
   ['opposed_5fbands_4',['opposed_bands',['../namespaceizzi_1_1edge__tension.html#a759ee128d872006ebc8a309eeae09411a7ddc1901f6f2aef3bb19bed002a8911d',1,'izzi::edge_tension']]],

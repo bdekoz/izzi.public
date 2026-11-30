@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['centerline_5fgeometry_0',['centerline_geometry',['../namespaceizzi_1_1guilloche.html#a5d240192d2000c30bbf6377a86095676',1,'izzi::guilloche']]],
+  ['centerline_5fgeometry_0',['centerline_geometry',['../namespaceizzi_1_1guilloche.html#a0df33d1d3ea032d0bf1e06773064a13c',1,'izzi::guilloche']]],
   ['color_1',['color',['../namespaceizzi_1_1guilloche_1_1meta.html#aa051a712f84096ed36956ac0100c7a43',1,'izzi::guilloche::meta::color'],['../namespaceizzi_1_1guilloche_1_1muqarnas.html#a3f053926036dc142fa5dcae4b4be6bca',1,'izzi::guilloche::muqarnas::color']]],
   ['color_5fqfs_2',['color_qfs',['../namespacesvg.html#a31b44353b6b8f041674818d5bca35205',1,'svg']]],
   ['color_5fqis_3',['color_qis',['../namespacesvg.html#a437287c508ad0dbdfe56362eb43d3c0a',1,'svg']]],

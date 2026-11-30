@@ -78,12 +78,18 @@ $(function() {
 <div id="doc-content">
 <div class="header">
   <div class="summary">
+<a href="#nested-classes">Classes</a> &#124;
 <a href="#typedef-members">Typedefs</a> &#124;
-<a href="#func-members">Functions</a>  </div>
+<a href="#func-members">Functions</a> &#124;
+<a href="#var-members">Variables</a>  </div>
   <div class="headertitle"><div class="title">izzi::guilloche::json_detail Namespace Reference</div></div>
 </div><!--header-->
 <div class="contents">
 <table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Classes</h2></td></tr>
+<tr class="memitem:field_5Freader" id="r_field_5Freader"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1guilloche_1_1json__detail_1_1field__reader.html">field_reader</a></td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
 Typedefs</h2></td></tr>
 <tr class="memitem:a68fc8a6f5d91b6be8567aeac9948aee0" id="r_a68fc8a6f5d91b6be8567aeac9948aee0"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#a68fc8a6f5d91b6be8567aeac9948aee0">json_value</a> = rapidjson::Value</td></tr>
@@ -105,6 +111,8 @@ Functions</h2></td></tr>
 <tr class="memitem:ac5edd87ce6e322e339caf3780f64bcad" id="r_ac5edd87ce6e322e339caf3780f64bcad"><td class="memItemLeft">std::optional&lt; bool &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ac5edd87ce6e322e339caf3780f64bcad">read_boolean</a> (const <a class="el" href="#a68fc8a6f5d91b6be8567aeac9948aee0">json_value</a> *value, const std::string &amp;pointer, std::vector&lt; <a class="el" href="structizzi_1_1guilloche_1_1scene__json__diagnostic.html">scene_json_diagnostic</a> &gt; &amp;diagnostics)</td></tr>
 <tr class="memitem:a6abbc7bb6ad6c04e90383ffaa3c1f6cc" id="r_a6abbc7bb6ad6c04e90383ffaa3c1f6cc"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a6abbc7bb6ad6c04e90383ffaa3c1f6cc">valid_identifier</a> (const std::string_view value)</td></tr>
 <tr class="memitem:aeca3c2b5708ef36946197b2428e365ee" id="r_aeca3c2b5708ef36946197b2428e365ee"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aeca3c2b5708ef36946197b2428e365ee">valid_color</a> (const std::string_view value)</td></tr>
+<tr class="memitem:a9b6c5ce1a4b15ebde9d59056d9ae9824" id="r_a9b6c5ce1a4b15ebde9d59056d9ae9824"><td class="memItemLeft"><a class="el" href="structizzi_1_1guilloche_1_1composition__spec.html">composition_spec</a>&#160;</td><td class="memItemRight"><a class="el" href="#a9b6c5ce1a4b15ebde9d59056d9ae9824">read_expanded_geometry</a> (std::string_view kind, <a class="el" href="structizzi_1_1guilloche_1_1point.html">point</a> origin, const <a class="el" href="structizzi_1_1guilloche_1_1json__detail_1_1field__reader.html">field_reader</a> &amp;r)</td></tr>
+<tr class="memitem:a6de39ba4f474d9b543704f37cd3e7670" id="r_a6de39ba4f474d9b543704f37cd3e7670"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a6de39ba4f474d9b543704f37cd3e7670">read_plate_paint</a> (const <a class="el" href="structizzi_1_1guilloche_1_1json__detail_1_1field__reader.html">field_reader</a> &amp;palette, std::vector&lt; <a class="el" href="structizzi_1_1guilloche_1_1plate__spec.html">plate_spec</a> &gt; &amp;plates)</td></tr>
 <tr class="memitem:a31c8ea8188ee5e10b950b193d9fd7f29" id="r_a31c8ea8188ee5e10b950b193d9fd7f29"><td class="memItemLeft">std::vector&lt; <a class="el" href="structizzi_1_1guilloche_1_1composition__spec.html">composition_spec</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a31c8ea8188ee5e10b950b193d9fd7f29">read_authored_geometries</a> (const <a class="el" href="#a68fc8a6f5d91b6be8567aeac9948aee0">json_value</a> *value, const <a class="el" href="structizzi_1_1guilloche_1_1point.html">point</a> default_origin, const double default_radius, std::vector&lt; <a class="el" href="structizzi_1_1guilloche_1_1scene__json__diagnostic.html">scene_json_diagnostic</a> &gt; &amp;diagnostics)</td></tr>
 <tr class="memitem:a3f499126ff76d7d7695a9813f0f37c66" id="r_a3f499126ff76d7d7695a9813f0f37c66"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a3f499126ff76d7d7695a9813f0f37c66">valid_number_text</a> (const std::string_view value)</td></tr>
 <tr class="memitem:aad24aa0b547e142bfea805838e7528a1" id="r_aad24aa0b547e142bfea805838e7528a1"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aad24aa0b547e142bfea805838e7528a1">valid_hash</a> (const std::string_view value)</td></tr>
@@ -122,6 +130,17 @@ Functions</h2></td></tr>
 <tr class="memitem:ab422257dde35cf30679733fba143fcda" id="r_ab422257dde35cf30679733fba143fcda"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab422257dde35cf30679733fba143fcda">write_enriched_geometry</a> (rapidjson::PrettyWriter&lt; rapidjson::StringBuffer &gt; &amp;writer, const <a class="el" href="structizzi_1_1guilloche_1_1composition__spec.html">composition_spec</a> &amp;c, const <a class="el" href="structizzi_1_1guilloche_1_1resolved__scene.html">resolved_scene</a> &amp;scene)</td></tr>
 <tr class="memitem:a1c3b6b66774a7660cf2bdc91a9091656" id="r_a1c3b6b66774a7660cf2bdc91a9091656"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#a1c3b6b66774a7660cf2bdc91a9091656">serialize_resolved</a> (const <a class="el" href="structizzi_1_1guilloche_1_1scene__json__document.html">scene_json_document</a> &amp;document, const <a class="el" href="structizzi_1_1guilloche_1_1resolved__scene.html">resolved_scene</a> &amp;scene)</td></tr>
 <tr class="memitem:aa09add80b80affdb57f601120501d0be" id="r_aa09add80b80affdb57f601120501d0be"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#aa09add80b80affdb57f601120501d0be">serialize_profile_bundle</a> (const <a class="el" href="structizzi_1_1guilloche_1_1scene__json__document.html">scene_json_document</a> &amp;authored, const std::array&lt; <a class="el" href="structizzi_1_1guilloche_1_1scene__profile__variant.html">scene_profile_variant</a>, 3 &gt; &amp;variants)</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
+Variables</h2></td></tr>
+<tr class="memitem:ae7a4d112cb6bad28c4a4866c86561335" id="r_ae7a4d112cb6bad28c4a4866c86561335"><td class="memItemLeft">constexpr auto&#160;</td><td class="memItemRight"><a class="el" href="#ae7a4d112cb6bad28c4a4866c86561335">cut_courses</a> =std::to_array&lt;std::string_view&gt;({&quot;rotary&quot;,&quot;straight&quot;})</td></tr>
+<tr class="memitem:a690d6ea9687ae73376fd37729391bfbe" id="r_a690d6ea9687ae73376fd37729391bfbe"><td class="memItemLeft">constexpr auto&#160;</td><td class="memItemRight"><a class="el" href="#a690d6ea9687ae73376fd37729391bfbe">cam_profiles</a> =std::to_array&lt;std::string_view&gt;({&quot;smooth&quot;,&quot;rounded&quot;,&quot;asymmetric&quot;})</td></tr>
+<tr class="memitem:a45cadd74b81aa1e8c05fa16f3ae0eabc" id="r_a45cadd74b81aa1e8c05fa16f3ae0eabc"><td class="memItemLeft">constexpr auto&#160;</td><td class="memItemRight"><a class="el" href="#a45cadd74b81aa1e8c05fa16f3ae0eabc">cam_followers</a> =std::to_array&lt;std::string_view&gt;({&quot;point&quot;,&quot;roller&quot;})</td></tr>
+<tr class="memitem:a315af5434fc8cc9615150f43cf66dfca" id="r_a315af5434fc8cc9615150f43cf66dfca"><td class="memItemLeft">constexpr auto&#160;</td><td class="memItemRight"><a class="el" href="#a315af5434fc8cc9615150f43cf66dfca">spindle_motions</a> =std::to_array&lt;std::string_view&gt;({&quot;rocking&quot;,&quot;pumping&quot;})</td></tr>
+<tr class="memitem:acf784bd0907dbf5be1c38c7de5f2dd0a" id="r_acf784bd0907dbf5be1c38c7de5f2dd0a"><td class="memItemLeft">constexpr auto&#160;</td><td class="memItemRight"><a class="el" href="#acf784bd0907dbf5be1c38c7de5f2dd0a">braid_courses</a> =std::to_array&lt;std::string_view&gt;({&quot;straight&quot;,&quot;circle&quot;,&quot;frame&quot;})</td></tr>
+<tr class="memitem:a9196073e10d1c8f0f8e24e526c354f3f" id="r_a9196073e10d1c8f0f8e24e526c354f3f"><td class="memItemLeft">constexpr auto&#160;</td><td class="memItemRight"><a class="el" href="#a9196073e10d1c8f0f8e24e526c354f3f">relief_surfaces</a> =std::to_array&lt;std::string_view&gt;({&quot;plane&quot;,&quot;dome&quot;,&quot;hollow&quot;,&quot;step&quot;})</td></tr>
+<tr class="memitem:a44bef989c3d27b512b3c1f84c7dd944f" id="r_a44bef989c3d27b512b3c1f84c7dd944f"><td class="memItemLeft">constexpr auto&#160;</td><td class="memItemRight"><a class="el" href="#a44bef989c3d27b512b3c1f84c7dd944f">ruling_apertures</a> =std::to_array&lt;std::string_view&gt;({&quot;rectangle&quot;,&quot;ellipse&quot;})</td></tr>
+<tr class="memitem:ab0c5ae00d78ceed4f06668bf150adcec" id="r_ab0c5ae00d78ceed4f06668bf150adcec"><td class="memItemLeft">constexpr auto&#160;</td><td class="memItemRight"><a class="el" href="#ab0c5ae00d78ceed4f06668bf150adcec">ink_spaces</a> =std::to_array&lt;std::string_view&gt;({&quot;sheet&quot;,&quot;plate&quot;})</td></tr>
 </table>
 <a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Typedef Documentation</h2>
 <a id="a68fc8a6f5d91b6be8567aeac9948aee0" name="a68fc8a6f5d91b6be8567aeac9948aee0"></a>
@@ -706,6 +725,69 @@ Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="a9b6c5ce1a4b15ebde9d59056d9ae9824" name="a9b6c5ce1a4b15ebde9d59056d9ae9824"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9b6c5ce1a4b15ebde9d59056d9ae9824">&#9670;&#160;</a></span>read_expanded_geometry()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structizzi_1_1guilloche_1_1composition__spec.html">composition_spec</a> izzi::guilloche::json_detail::read_expanded_geometry </td>
+          <td>(</td>
+          <td class="paramtype">std::string_view</td>          <td class="paramname"><span class="paramname"><em>kind</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structizzi_1_1guilloche_1_1point.html">point</a></td>          <td class="paramname"><span class="paramname"><em>origin</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structizzi_1_1guilloche_1_1json__detail_1_1field__reader.html">field_reader</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>r</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a6de39ba4f474d9b543704f37cd3e7670" name="a6de39ba4f474d9b543704f37cd3e7670"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6de39ba4f474d9b543704f37cd3e7670">&#9670;&#160;</a></span>read_plate_paint()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void izzi::guilloche::json_detail::read_plate_paint </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structizzi_1_1guilloche_1_1json__detail_1_1field__reader.html">field_reader</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>palette</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::vector&lt; <a class="el" href="structizzi_1_1guilloche_1_1plate__spec.html">plate_spec</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>plates</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a31c8ea8188ee5e10b950b193d9fd7f29" name="a31c8ea8188ee5e10b950b193d9fd7f29"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a31c8ea8188ee5e10b950b193d9fd7f29">&#9670;&#160;</a></span>read_authored_geometries()</h2>
 
@@ -1167,7 +1249,7 @@ template&lt;typename Writer&gt; </div>
 <div id="dynsection-14-summary" class="dynsummary" style="display:block;">
 </div>
 <div id="dynsection-14-content" class="dyncontent" style="display:none;">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceizzi_1_1guilloche_1_1json__detail_ab422257dde35cf30679733fba143fcda_cgraph.svg" width="390" height="171"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceizzi_1_1guilloche_1_1json__detail_ab422257dde35cf30679733fba143fcda_cgraph.svg" width="574" height="232"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
@@ -1202,7 +1284,7 @@ template&lt;typename Writer&gt; </div>
 <div id="dynsection-15-summary" class="dynsummary" style="display:block;">
 </div>
 <div id="dynsection-15-content" class="dyncontent" style="display:none;">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceizzi_1_1guilloche_1_1json__detail_a1c3b6b66774a7660cf2bdc91a9091656_cgraph.svg" width="600" height="228"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceizzi_1_1guilloche_1_1json__detail_a1c3b6b66774a7660cf2bdc91a9091656_cgraph.svg" width="100%" height="505"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -1239,6 +1321,183 @@ template&lt;typename Writer&gt; </div>
 <div id="dynsection-16-content" class="dyncontent" style="display:none;">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceizzi_1_1guilloche_1_1json__detail_aa09add80b80affdb57f601120501d0be_cgraph.svg" width="338" height="110"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
+
+</div>
+</div>
+<a name="doc-var-members" id="doc-var-members"></a><h2 id="header-doc-var-members" class="groupheader">Variable Documentation</h2>
+<a id="ae7a4d112cb6bad28c4a4866c86561335" name="ae7a4d112cb6bad28c4a4866c86561335"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae7a4d112cb6bad28c4a4866c86561335">&#9670;&#160;</a></span>cut_courses</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto izzi::guilloche::json_detail::cut_courses =std::to_array&lt;std::string_view&gt;({&quot;rotary&quot;,&quot;straight&quot;})</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a690d6ea9687ae73376fd37729391bfbe" name="a690d6ea9687ae73376fd37729391bfbe"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a690d6ea9687ae73376fd37729391bfbe">&#9670;&#160;</a></span>cam_profiles</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto izzi::guilloche::json_detail::cam_profiles =std::to_array&lt;std::string_view&gt;({&quot;smooth&quot;,&quot;rounded&quot;,&quot;asymmetric&quot;})</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a45cadd74b81aa1e8c05fa16f3ae0eabc" name="a45cadd74b81aa1e8c05fa16f3ae0eabc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a45cadd74b81aa1e8c05fa16f3ae0eabc">&#9670;&#160;</a></span>cam_followers</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto izzi::guilloche::json_detail::cam_followers =std::to_array&lt;std::string_view&gt;({&quot;point&quot;,&quot;roller&quot;})</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a315af5434fc8cc9615150f43cf66dfca" name="a315af5434fc8cc9615150f43cf66dfca"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a315af5434fc8cc9615150f43cf66dfca">&#9670;&#160;</a></span>spindle_motions</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto izzi::guilloche::json_detail::spindle_motions =std::to_array&lt;std::string_view&gt;({&quot;rocking&quot;,&quot;pumping&quot;})</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="acf784bd0907dbf5be1c38c7de5f2dd0a" name="acf784bd0907dbf5be1c38c7de5f2dd0a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acf784bd0907dbf5be1c38c7de5f2dd0a">&#9670;&#160;</a></span>braid_courses</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto izzi::guilloche::json_detail::braid_courses =std::to_array&lt;std::string_view&gt;({&quot;straight&quot;,&quot;circle&quot;,&quot;frame&quot;})</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a9196073e10d1c8f0f8e24e526c354f3f" name="a9196073e10d1c8f0f8e24e526c354f3f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9196073e10d1c8f0f8e24e526c354f3f">&#9670;&#160;</a></span>relief_surfaces</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto izzi::guilloche::json_detail::relief_surfaces =std::to_array&lt;std::string_view&gt;({&quot;plane&quot;,&quot;dome&quot;,&quot;hollow&quot;,&quot;step&quot;})</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a44bef989c3d27b512b3c1f84c7dd944f" name="a44bef989c3d27b512b3c1f84c7dd944f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a44bef989c3d27b512b3c1f84c7dd944f">&#9670;&#160;</a></span>ruling_apertures</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto izzi::guilloche::json_detail::ruling_apertures =std::to_array&lt;std::string_view&gt;({&quot;rectangle&quot;,&quot;ellipse&quot;})</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ab0c5ae00d78ceed4f06668bf150adcec" name="ab0c5ae00d78ceed4f06668bf150adcec"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab0c5ae00d78ceed4f06668bf150adcec">&#9670;&#160;</a></span>ink_spaces</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto izzi::guilloche::json_detail::ink_spaces =std::to_array&lt;std::string_view&gt;({&quot;sheet&quot;,&quot;plate&quot;})</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
 
 </div>
 </div>

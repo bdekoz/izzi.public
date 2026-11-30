@@ -1,0 +1,100 @@
+{
+  "$schema": "../../../schemas/izzi.guilloche-scene-1.schema.json",
+  "schema_version": "izzi.guilloche-scene/1",
+  "scene_id": "pumping",
+  "canvas": {
+    "width": 260,
+    "height": 112,
+    "background": "#F7F3E9",
+    "transparent": true
+  },
+  "content": {
+    "kind": "none",
+    "accessible_label": "Straight rocking and pumping with one asymmetric roller cam"
+  },
+  "treatment": {
+    "kind": "floral-cycloid",
+    "seed": 24,
+    "floral_group_range": [
+      1,
+      1
+    ],
+    "petal_range": [
+      5,
+      5
+    ],
+    "cycloid_amplitude": 0,
+    "density": "experimental"
+  },
+  "layout": {
+    "kind": "radial",
+    "symmetry_order": 2,
+    "center": [
+      130.0,
+      56.0
+    ],
+    "radius": 37.333333333333336,
+    "include_radial_field": false,
+    "geometries": [
+      {
+        "id": "rocking",
+        "kind": "indexed_cut",
+        "origin": [
+          130,
+          18
+        ],
+        "motion": "rocking",
+        "course": "straight",
+        "profile": "asymmetric",
+        "follower": "roller",
+        "span": 240,
+        "lobes": 12,
+        "passes": 7,
+        "feed": 3.6,
+        "amplitude": 2.2,
+        "depth_width": 0.55,
+        "index_steps": [
+          0.125
+        ],
+        "samples": 384,
+        "plate_index": 0
+      },
+      {
+        "id": "pumping",
+        "kind": "indexed_cut",
+        "origin": [
+          130,
+          70
+        ],
+        "motion": "pumping",
+        "course": "straight",
+        "profile": "asymmetric",
+        "follower": "roller",
+        "span": 240,
+        "lobes": 12,
+        "passes": 7,
+        "feed": 3.6,
+        "amplitude": 2.2,
+        "depth_width": 0.55,
+        "index_steps": [
+          0.125
+        ],
+        "samples": 384,
+        "plate_index": 1
+      }
+    ]
+  },
+  "palette": {
+    "colors": [
+      "#193B50",
+      "#087E76"
+    ],
+    "stroke_width": 0.6,
+    "opacity": 1,
+    "blend": "normal"
+  },
+  "review": {
+    "profile": "experimental",
+    "human_acceptance": "PENDING"
+  }
+}

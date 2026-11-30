@@ -1,0 +1,15 @@
+<map id="izzi::polyhedra::dual_mesh" name="izzi::polyhedra::dual_mesh">
+<area shape="rect" id="Node000001" title="Unit&#45;radius polar about the origin, which must lie inside the maximal face planes." alt="" coords="5,138,175,162"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi_1_1polyhedra_1_1detail.html#ae41c2595fd92fcffe0b23c74af6da298" title=" " alt="" coords="239,5,380,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="104,136,154,96,221,52,237,47,232,50,224,57,157,100,107,140"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi_1_1polyhedra.html#a664045046efb6ffd67abde9fb7365260" title=" " alt="" coords="241,66,379,90"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="122,136,222,100,249,94,245,96,224,105,124,140"/>
+<area shape="rect" id="Node000004" href="$namespaceizzi_1_1polyhedra.html#a2cc9632af4654ad2721a3ae2da933d0f" title=" " alt="" coords="246,114,374,138"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="174,139,233,134,228,136,176,144"/>
+<area shape="rect" id="Node000005" href="$namespaceizzi_1_1polyhedra.html#a773d1c407332cbee285981a2a9879537" title="Construct a closed convex mesh from outward face rings. Coordinates keep their metric." alt="" coords="223,162,397,186"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="175,157,210,162,205,164,176,162"/>
+<area shape="rect" id="Node000006" href="$namespaceizzi_1_1polyhedra.html#a36d10eb03c47079d96630c1614548d72" title=" " alt="" coords="245,210,375,234"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="123,160,224,196,250,206,244,206,222,201,123,165"/>
+<area shape="rect" id="Node000007" href="$namespaceizzi_1_1polyhedra.html#a620ed77808534edd89ab2c82b7ec9d7c" title=" " alt="" coords="244,258,376,282"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="105,160,156,201,189,224,224,244,241,253,236,253,221,249,186,229,153,206,104,165"/>
+</map>

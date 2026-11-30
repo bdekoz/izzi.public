@@ -1,40 +1,41 @@
 <map id="izzi::review::append_guilloche" name="izzi::review::append_guilloche">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,317,136,354"/>
-<area shape="poly" id="edge11_Node000001_Node000001" title=" " alt="" coords="35,317,32,308,37,299,50,293,71,291,92,293,106,301,101,303,91,298,70,296,52,298,41,303,37,309,40,317"/>
-<area shape="rect" id="Node000002" href="$namespaceizzi_1_1review.html#a55c15b18dc591302474bed49f766e808" title=" " alt="" coords="198,63,328,99"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="74,316,88,276,110,223,141,167,182,116,198,105,195,110,186,120,145,170,115,225,93,278,80,318"/>
-<area shape="rect" id="Node000005" href="$namespaceizzi_1_1review.html#a5df14380f0ffabaab50797cf2fd978cb" title=" " alt="" coords="405,124,535,148"/>
-<area shape="poly" id="edge16_Node000001_Node000005" title=" " alt="" coords="77,316,92,285,115,248,145,211,182,180,232,156,286,141,340,133,392,131,387,134,341,139,288,146,234,161,185,185,149,214,119,251,97,288,82,318"/>
-<area shape="rect" id="Node000006" href="$namespaceizzi_1_1review.html#a5cdfcbe716c801ea1deae2359494d4d4" title=" " alt="" coords="410,176,531,200"/>
-<area shape="poly" id="edge18_Node000001_Node000006" title=" " alt="" coords="81,316,121,265,150,238,182,217,235,197,291,186,345,181,397,181,392,184,346,186,292,191,237,203,185,222,153,243,125,268,86,318"/>
-<area shape="rect" id="Node000007" href="$namespaceizzi_1_1review.html#aa71249e36ce187893a6ff18557e8b410" title=" " alt="" coords="615,201,720,225"/>
-<area shape="poly" id="edge15_Node000001_Node000007" title=" " alt="" coords="92,315,133,286,183,261,264,243,377,230,602,215,597,218,377,235,265,249,185,266,136,291,96,318"/>
-<area shape="rect" id="Node000008" href="$namespaceizzi_1_1review.html#aabc93e92d89fd393414dbea0428ab8a1" title=" " alt="" coords="196,276,330,300"/>
-<area shape="poly" id="edge12_Node000001_Node000008" title=" " alt="" coords="135,317,199,302,196,306,138,322"/>
-<area shape="rect" id="Node000009" href="$namespaceizzi_1_1review.html#a6444d199799853b42de0c843ae912575" title=" " alt="" coords="195,324,331,348"/>
-<area shape="poly" id="edge13_Node000001_Node000009" title=" " alt="" coords="135,333,181,334,177,337,137,338"/>
-<area shape="rect" id="Node000010" href="$namespaceizzi_1_1review.html#ac13f2e3a584da9ff6df8305238033e40" title=" " alt="" coords="184,372,342,396"/>
-<area shape="poly" id="edge14_Node000001_Node000010" title=" " alt="" coords="135,349,200,366,195,369,137,354"/>
-<area shape="rect" id="Node000011" href="$namespaceizzi_1_1review.html#a4c98d890ab2dd6571731b78ce057b309" title=" " alt="" coords="404,478,536,502"/>
-<area shape="poly" id="edge17_Node000001_Node000011" title=" " alt="" coords="78,352,95,385,117,424,147,462,165,478,185,491,212,502,241,510,301,515,359,512,412,505,407,507,359,517,301,521,240,515,210,507,182,495,162,482,143,466,112,427,90,388,78,357"/>
-<area shape="rect" id="Node000012" href="$namespaceizzi_1_1review.html#a218181e2b9ef364bfdb440bd046940fd" title=" " alt="" coords="201,556,324,580"/>
-<area shape="poly" id="edge19_Node000001_Node000012" title=" " alt="" coords="78,352,94,391,115,440,146,491,185,535,204,549,199,549,182,539,142,494,111,442,89,393,77,357"/>
-<area shape="rect" id="Node000013" href="$namespaceizzi_1_1review.html#abdcde49a1591c2ccb9c3cc22658a1287" title=" " alt="" coords="203,444,322,481"/>
-<area shape="poly" id="edge20_Node000001_Node000013" title=" " alt="" coords="100,352,223,434,219,437,100,357"/>
-<area shape="rect" id="Node000014" href="$namespaceizzi_1_1review.html#afde0e3f585fa0d8d5d8cd836cf9e17c5" title=" " alt="" coords="204,628,322,665"/>
-<area shape="poly" id="edge23_Node000001_Node000014" title=" " alt="" coords="76,352,92,399,113,461,145,528,186,590,216,619,211,619,182,593,140,530,108,463,87,401,76,357"/>
-<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="227,62,224,53,230,44,243,38,263,36,284,38,298,46,293,48,283,44,263,41,244,43,233,48,229,54,232,62"/>
-<area shape="rect" id="Node000003" href="$namespaceizzi_1_1review.html#ac841e601500800756726103f3656f995" title=" " alt="" coords="390,72,550,96"/>
-<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="327,79,376,81,372,84,330,84"/>
-<area shape="rect" id="Node000004" href="$namespaceizzi_1_1review.html#a734327c267521cc97844c5e6e26797c7" title=" " alt="" coords="598,29,737,66"/>
-<area shape="poly" id="edge7_Node000002_Node000004" title=" " alt="" coords="303,60,345,45,390,33,439,27,490,26,585,34,581,36,490,31,440,33,390,38,346,50,307,64"/>
-<area shape="poly" id="edge8_Node000002_Node000005" title=" " alt="" coords="328,96,410,118,405,121,329,101"/>
-<area shape="poly" id="edge9_Node000002_Node000006" title=" " alt="" coords="290,97,338,127,391,157,417,169,412,171,389,162,335,132,291,103"/>
-<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="437,71,431,63,434,53,448,47,470,45,495,48,508,56,503,58,493,53,470,50,449,52,438,57,436,62,442,71"/>
-<area shape="poly" id="edge5_Node000003_Node000004" title=" " alt="" coords="538,69,585,62,581,64,540,74"/>
-<area shape="poly" id="edge6_Node000004_Node000004" title=" " alt="" coords="631,28,628,20,634,11,647,5,668,3,690,5,704,13,699,14,688,10,667,8,648,10,637,15,633,21,636,30"/>
-<area shape="poly" id="edge10_Node000006_Node000007" title=" " alt="" coords="531,193,603,204,598,205,532,198"/>
-<area shape="poly" id="edge21_Node000013_Node000011" title=" " alt="" coords="322,468,391,479,386,480,323,473"/>
-<area shape="poly" id="edge22_Node000013_Node000013" title=" " alt="" coords="227,443,224,435,230,425,243,419,263,417,284,420,298,428,293,429,283,425,263,423,244,425,233,429,229,435,232,444"/>
-<area shape="poly" id="edge24_Node000014_Node000014" title=" " alt="" coords="227,626,224,619,230,609,243,603,263,601,284,604,298,613,293,612,283,609,263,607,244,609,233,613,229,619,232,629"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,303,136,340"/>
+<area shape="poly" id="edge12_Node000001_Node000001" title=" " alt="" coords="35,303,32,293,37,284,50,278,71,276,92,279,106,286,101,289,91,284,70,282,52,283,41,288,37,294,40,302"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi_1_1review.html#a55c15b18dc591302474bed49f766e808" title=" " alt="" coords="198,72,328,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="76,301,90,265,113,219,144,170,182,126,199,115,196,119,185,130,148,173,118,222,95,267,81,303"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi_1_1review.html#ac841e601500800756726103f3656f995" title=" " alt="" coords="390,29,550,53"/>
+<area shape="poly" id="edge11_Node000001_Node000003" title=" " alt="" coords="70,302,76,247,92,172,106,133,126,95,151,61,182,34,210,18,241,9,273,4,305,3,367,9,422,23,417,26,366,15,305,8,273,9,242,14,213,23,185,38,155,65,130,98,111,135,97,173,81,247,75,303"/>
+<area shape="rect" id="Node000005" href="$namespaceizzi_1_1review.html#a5df14380f0ffabaab50797cf2fd978cb" title=" " alt="" coords="405,132,535,156"/>
+<area shape="poly" id="edge17_Node000001_Node000005" title=" " alt="" coords="80,301,120,246,149,217,182,192,233,170,287,155,341,146,392,143,387,146,341,151,288,160,235,175,185,197,152,221,124,250,85,304"/>
+<area shape="rect" id="Node000006" href="$namespaceizzi_1_1review.html#a5cdfcbe716c801ea1deae2359494d4d4" title=" " alt="" coords="410,185,531,209"/>
+<area shape="poly" id="edge19_Node000001_Node000006" title=" " alt="" coords="86,301,127,262,154,242,183,227,236,209,291,199,345,193,396,193,391,196,346,198,292,204,237,214,185,232,156,247,131,266,90,304"/>
+<area shape="rect" id="Node000007" href="$namespaceizzi_1_1review.html#aa71249e36ce187893a6ff18557e8b410" title=" " alt="" coords="615,211,720,234"/>
+<area shape="poly" id="edge16_Node000001_Node000007" title=" " alt="" coords="106,300,143,284,183,271,296,247,411,232,516,224,602,222,598,224,516,229,411,238,297,252,184,276,145,289,110,304"/>
+<area shape="rect" id="Node000008" href="$namespaceizzi_1_1review.html#aabc93e92d89fd393414dbea0428ab8a1" title=" " alt="" coords="196,285,330,309"/>
+<area shape="poly" id="edge13_Node000001_Node000008" title=" " alt="" coords="135,311,183,306,179,309,138,315"/>
+<area shape="rect" id="Node000009" href="$namespaceizzi_1_1review.html#a6444d199799853b42de0c843ae912575" title=" " alt="" coords="195,333,331,357"/>
+<area shape="poly" id="edge14_Node000001_Node000009" title=" " alt="" coords="135,327,181,333,177,336,137,332"/>
+<area shape="rect" id="Node000010" href="$namespaceizzi_1_1review.html#ac13f2e3a584da9ff6df8305238033e40" title=" " alt="" coords="184,381,342,405"/>
+<area shape="poly" id="edge15_Node000001_Node000010" title=" " alt="" coords="112,337,185,367,207,375,202,377,183,372,113,343"/>
+<area shape="rect" id="Node000011" href="$namespaceizzi_1_1review.html#a4c98d890ab2dd6571731b78ce057b309" title=" " alt="" coords="404,471,536,494"/>
+<area shape="poly" id="edge18_Node000001_Node000011" title=" " alt="" coords="88,338,131,378,157,398,185,415,236,436,289,453,391,474,386,476,288,458,234,441,182,420,154,402,127,382,89,343"/>
+<area shape="rect" id="Node000012" href="$namespaceizzi_1_1review.html#a218181e2b9ef364bfdb440bd046940fd" title=" " alt="" coords="201,565,324,589"/>
+<area shape="poly" id="edge20_Node000001_Node000012" title=" " alt="" coords="76,337,89,383,110,440,141,500,162,527,185,551,192,557,186,557,182,555,158,531,137,503,105,442,84,384,75,343"/>
+<area shape="rect" id="Node000013" href="$namespaceizzi_1_1review.html#abdcde49a1591c2ccb9c3cc22658a1287" title=" " alt="" coords="203,504,322,541"/>
+<area shape="poly" id="edge21_Node000001_Node000013" title=" " alt="" coords="85,337,129,395,186,459,225,494,220,495,182,463,125,398,85,343"/>
+<area shape="rect" id="Node000014" href="$namespaceizzi_1_1review.html#afde0e3f585fa0d8d5d8cd836cf9e17c5" title=" " alt="" coords="204,638,322,674"/>
+<area shape="poly" id="edge24_Node000001_Node000014" title=" " alt="" coords="76,337,90,389,111,456,142,531,163,566,186,599,216,629,211,628,182,603,158,569,138,533,106,458,85,390,75,343"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="227,72,224,63,230,54,243,48,263,46,284,48,298,56,293,58,283,53,263,51,244,53,233,58,229,63,232,72"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="327,73,404,56,400,59,330,77"/>
+<area shape="rect" id="Node000004" href="$namespaceizzi_1_1review.html#a734327c267521cc97844c5e6e26797c7" title=" " alt="" coords="598,48,737,85"/>
+<area shape="poly" id="edge7_Node000002_Node000004" title=" " alt="" coords="327,84,585,70,581,73,329,89"/>
+<area shape="poly" id="edge8_Node000002_Node000005" title=" " alt="" coords="328,105,409,126,404,129,329,110"/>
+<area shape="poly" id="edge9_Node000002_Node000006" title=" " alt="" coords="291,107,338,136,391,166,419,179,414,180,389,170,335,141,292,112"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="437,29,431,21,434,11,448,5,470,3,495,5,508,14,503,15,493,11,470,8,449,10,438,15,436,20,442,29"/>
+<area shape="poly" id="edge5_Node000003_Node000004" title=" " alt="" coords="550,49,585,55,580,57,552,54"/>
+<area shape="poly" id="edge6_Node000004_Node000004" title=" " alt="" coords="631,47,628,39,634,30,647,24,668,22,690,24,704,32,699,33,688,29,667,27,648,29,637,34,633,39,636,48"/>
+<area shape="poly" id="edge10_Node000006_Node000007" title=" " alt="" coords="531,202,603,213,598,215,532,208"/>
+<area shape="poly" id="edge22_Node000013_Node000011" title=" " alt="" coords="322,509,393,497,388,499,324,514"/>
+<area shape="poly" id="edge23_Node000013_Node000013" title=" " alt="" coords="227,503,224,495,230,486,243,480,263,478,284,480,298,489,293,489,283,485,263,483,244,485,233,490,229,495,232,505"/>
+<area shape="poly" id="edge25_Node000014_Node000014" title=" " alt="" coords="227,636,224,628,230,619,243,613,263,611,284,613,298,622,293,622,283,618,263,616,244,618,233,623,229,629,232,638"/>
 </map>

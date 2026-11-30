@@ -39,11 +39,12 @@ var searchData=
   ['distance_36',['distance',['../structizzi_1_1film__decay__v2_1_1layout.html#a1f3da3c053cae8ca11f34a9794a77642',1,'izzi::film_decay_v2::layout::distance()'],['../structPoint.html#a55f046664f9be012b8b89800c9d1a836',1,'Point::distance()'],['../structizzi_1_1portrait_1_1detail_1_1hedcut__index.html#a5cf31e48186e687877008c9c492ae636',1,'izzi::portrait::detail::hedcut_index::distance(point_mm p, point_mm a, point_mm b)'],['../structizzi_1_1portrait_1_1detail_1_1hedcut__index.html#a6c239126cb3d782db54962943108c6fd',1,'izzi::portrait::detail::hedcut_index::distance(const capsule &amp;a, const capsule &amp;b)'],['../namespacesvg_1_1graph_1_1detail.html#a410d427c50e1097aa40e496521ed3657',1,'svg::graph::detail::distance()']]],
   ['distance_5fcartesian_37',['distance_cartesian',['../namespacesvg.html#ad731faf1d114f53f85c018df27e301e2',1,'svg']]],
   ['distort_38',['distort',['../namespaceizzi_1_1moire_1_1detail.html#a551f7338548adb7c6a79abe40ac0a541',1,'izzi::moire::detail']]],
-  ['dot_39',['dot',['../namespacesvg_1_1polyhedral.html#ad2d4d1e858082b4f9e3f3baa5be21658',1,'svg::polyhedral']]],
+  ['dot_39',['dot',['../namespaceizzi_1_1polyhedra.html#a2cc9632af4654ad2721a3ae2da933d0f',1,'izzi::polyhedra']]],
   ['dot_5fgrid_5fseq_40',['dot_grid_seq',['../namespacesvg.html#a01a6d733d565faa3b230634430da4f3f',1,'svg']]],
   ['draw_5fcell_41',['draw_cell',['../namespaceizzi_1_1guilloche_1_1muqarnas.html#aedc7ae0a0d553b92c792c1202171fc68',1,'izzi::guilloche::muqarnas']]],
   ['draw_5fillusion_42',['draw_illusion',['../namespaceizzi_1_1guilloche_1_1meta.html#a5c2ec334168d429da71a522afbd35468',1,'izzi::guilloche::meta']]],
   ['draw_5fswarm_5fmetadata_5fkusama_43',['draw_swarm_metadata_kusama',['../namespacesvg.html#a15ce72496cbfcf3f9c1cf0f0c9b9e695',1,'svg']]],
   ['drawing_44',['drawing',['../structizzi_1_1guilloche_1_1meta_1_1drawing.html#a3cc980b057481d1f5d6a690324e83e29',1,'izzi::guilloche::meta::drawing']]],
-  ['dump_45',['dump',['../namespacesvg_1_1screen__glitch_1_1json.html#a76f036b65eccf8f880a8fe74fcad355c',1,'svg::screen_glitch::json']]]
+  ['dual_5fmesh_45',['dual_mesh',['../namespaceizzi_1_1polyhedra.html#a9872049e018285d6492c2fdefca46083',1,'izzi::polyhedra']]],
+  ['dump_46',['dump',['../namespacesvg_1_1screen__glitch_1_1json.html#a76f036b65eccf8f880a8fe74fcad355c',1,'svg::screen_glitch::json']]]
 ];

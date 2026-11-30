@@ -1,0 +1,23 @@
+<map id="izzi::polyhedra::johnson_mesh" name="izzi::polyhedra::johnson_mesh">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,189,195,213"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi_1_1polyhedra.html#aa770576bcb83222a90d631342923a1fe" title=" " alt="" coords="243,165,426,189"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="195,189,230,187,225,189,196,194"/>
+<area shape="rect" id="Node000011" href="$namespaceizzi_1_1polyhedra.html#a7c1e6a33957feacea4860870416ee42f" title=" " alt="" coords="250,213,419,237"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="195,208,237,214,231,215,195,213"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi_1_1polyhedra.html#a9872049e018285d6492c2fdefca46083" title="Unit&#45;radius polar about the origin, which must lie inside the maximal face planes." alt="" coords="474,138,643,162"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="426,163,461,162,456,163,427,169"/>
+<area shape="rect" id="Node000010" href="$namespaceizzi_1_1polyhedra_1_1detail.html#a1a0a38730759b46df17ae30d29d017ac" title=" " alt="" coords="488,187,629,223"/>
+<area shape="poly" id="edge9_Node000002_Node000010" title=" " alt="" coords="426,186,475,194,470,194,427,191"/>
+<area shape="rect" id="Node000004" href="$namespaceizzi_1_1polyhedra_1_1detail.html#ae41c2595fd92fcffe0b23c74af6da298" title=" " alt="" coords="708,5,849,42"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="573,136,622,96,690,52,701,50,706,48,693,57,626,100,575,140"/>
+<area shape="rect" id="Node000005" href="$namespaceizzi_1_1polyhedra.html#a664045046efb6ffd67abde9fb7365260" title=" " alt="" coords="709,66,848,90"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="591,135,690,100,713,96,718,94,692,105,592,141"/>
+<area shape="rect" id="Node000006" href="$namespaceizzi_1_1polyhedra.html#a2cc9632af4654ad2721a3ae2da933d0f" title=" " alt="" coords="714,114,843,138"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="644,138,702,134,697,135,644,144"/>
+<area shape="rect" id="Node000007" href="$namespaceizzi_1_1polyhedra.html#a773d1c407332cbee285981a2a9879537" title="Construct a closed convex mesh from outward face rings. Coordinates keep their metric." alt="" coords="691,162,866,186"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="644,157,679,163,673,163,644,162"/>
+<area shape="rect" id="Node000008" href="$namespaceizzi_1_1polyhedra.html#a36d10eb03c47079d96630c1614548d72" title=" " alt="" coords="713,210,844,234"/>
+<area shape="poly" id="edge7_Node000003_Node000008" title=" " alt="" coords="609,160,644,172,692,196,715,206,710,205,690,201,642,177,609,165"/>
+<area shape="rect" id="Node000009" href="$namespaceizzi_1_1polyhedra.html#a620ed77808534edd89ab2c82b7ec9d7c" title=" " alt="" coords="713,258,844,282"/>
+<area shape="poly" id="edge8_Node000003_Node000009" title=" " alt="" coords="622,160,645,172,662,191,670,209,677,227,693,244,702,252,697,251,690,248,673,230,665,211,657,193,642,176,621,165"/>
+</map>

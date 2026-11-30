@@ -1,0 +1,113 @@
+{
+  "$schema": "../../../schemas/izzi.guilloche-scene-1.schema.json",
+  "schema_version": "izzi.guilloche-scene/1",
+  "scene_id": "paper-reserve",
+  "canvas": {
+    "width": 332,
+    "height": 136,
+    "background": "#F7F3E9",
+    "transparent": true
+  },
+  "content": {
+    "kind": "none",
+    "accessible_label": "Circular paper reserve through two inks"
+  },
+  "treatment": {
+    "kind": "floral-cycloid",
+    "seed": 24,
+    "floral_group_range": [
+      1,
+      1
+    ],
+    "petal_range": [
+      5,
+      5
+    ],
+    "cycloid_amplitude": 0,
+    "density": "experimental"
+  },
+  "layout": {
+    "kind": "radial",
+    "symmetry_order": 2,
+    "center": [
+      166.0,
+      68.0
+    ],
+    "radius": 45.333333333333336,
+    "include_radial_field": false,
+    "geometries": [
+      {
+        "id": "mesh-0",
+        "kind": "relief_ruling",
+        "origin": [
+          166,
+          68
+        ],
+        "surface": "plane",
+        "aperture": "rectangle",
+        "width": 330,
+        "height": 132,
+        "angle": 0.06,
+        "pitch": 3.4,
+        "interval": 10,
+        "lateral_throw": 0,
+        "plate_index": 0
+      },
+      {
+        "id": "mesh-1",
+        "kind": "relief_ruling",
+        "origin": [
+          166,
+          68
+        ],
+        "surface": "plane",
+        "aperture": "rectangle",
+        "width": 330,
+        "height": 132,
+        "angle": 1.18,
+        "pitch": 4.4,
+        "interval": 10,
+        "lateral_throw": 0,
+        "plate_index": 1
+      },
+      {
+        "id": "aperture",
+        "kind": "vignette",
+        "origin": [
+          111,
+          68
+        ],
+        "radius": 96,
+        "feather": 0.5,
+        "steps": 1,
+        "annular_steps": false,
+        "inner_opacity": 1,
+        "plate_index": 2
+      }
+    ]
+  },
+  "palette": {
+    "colors": [
+      "#193B50",
+      "#087E76",
+      "#030303"
+    ],
+    "stroke_width": 0.7,
+    "opacity": 1,
+    "blend": "normal",
+    "paint": [
+      {
+        "plate_index": 0,
+        "reserve_from": 2
+      },
+      {
+        "plate_index": 1,
+        "reserve_from": 2
+      }
+    ]
+  },
+  "review": {
+    "profile": "experimental",
+    "human_acceptance": "PENDING"
+  }
+}

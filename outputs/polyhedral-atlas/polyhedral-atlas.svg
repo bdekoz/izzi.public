@@ -1,0 +1,215 @@
+<svg xml:space="preserve"
+     xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:html="http://www.w3.org/1999/xhtml"
+id="polyhedral-atlas" x="0px" y="0px"
+width="760.000000px" height="225.000000px"
+viewBox="0 0 760.000000 225.000000" enable-background="new 0 0 760.000000 225.000000" role="img">
+<title>
+polyhedral-atlas
+</title>
+<g>
+<title>
+Dodecahedron
+</title>
+<line x1="30.144409" y1="92.187721" x2="77.470716" y2="85.326596" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="30.144409" y1="92.187721" x2="25.524397" y2="141.470959" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="30.144409" y1="92.187721" x2="25.524397" y2="63.372978" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="77.470716" y1="85.326596" x2="102.099970" y2="130.369426" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="77.470716" y1="85.326596" x2="102.099970" y2="52.271445" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="25.524397" y1="141.470959" x2="69.995379" y2="165.068550" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="25.524397" y1="141.470959" x2="18.049060" y2="143.114933" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="102.099970" y1="130.369426" x2="69.995379" y2="165.068550" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="102.099970" y1="130.369426" x2="141.950940" y2="125.152274" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="69.995379" y1="165.068550" x2="90.004621" y2="181.296637" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="82.529284" y1="134.673404" x2="129.855591" y2="127.812279" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="82.529284" y1="134.673404" x2="57.900030" y2="167.728555" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="82.529284" y1="134.673404" x2="57.900030" y2="89.630574" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="129.855591" y1="127.812279" x2="134.475603" y2="156.627022" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="129.855591" y1="127.812279" x2="134.475603" y2="78.529041" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="57.900030" y1="167.728555" x2="90.004621" y2="181.296637" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="57.900030" y1="167.728555" x2="18.049060" y2="143.114933" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="134.475603" y1="156.627022" x2="90.004621" y2="181.296637" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="134.475603" y1="156.627022" x2="141.950940" y2="125.152274" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="25.524397" y1="63.372978" x2="69.995379" y2="38.703363" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="25.524397" y1="63.372978" x2="18.049060" y2="94.847726" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="102.099970" y1="52.271445" x2="69.995379" y2="38.703363" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="102.099970" y1="52.271445" x2="141.950940" y2="76.885067" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="69.995379" y1="38.703363" x2="90.004621" y2="54.931450" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="57.900030" y1="89.630574" x2="90.004621" y2="54.931450" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="57.900030" y1="89.630574" x2="18.049060" y2="94.847726" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="134.475603" y1="78.529041" x2="90.004621" y2="54.931450" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="134.475603" y1="78.529041" x2="141.950940" y2="76.885067" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="18.049060" y1="143.114933" x2="18.049060" y2="94.847726" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="141.950940" y1="125.152274" x2="141.950940" y2="76.885067" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+</g>
+<g>
+<title>
+Truncated icosahedron
+</title>
+<line x1="257.461435" y1="118.625078" x2="257.461435" y2="145.918995" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="257.461435" y1="118.625078" x2="275.615791" y2="99.003577" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="257.461435" y1="118.625078" x2="232.314189" y2="105.281221" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="202.538565" y1="74.081005" x2="202.538565" y2="101.374922" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="202.538565" y1="74.081005" x2="227.685811" y2="60.130945" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="202.538565" y1="74.081005" x2="184.384209" y2="66.408589" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="257.461435" y1="145.918995" x2="275.615791" y2="153.591411" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="257.461435" y1="145.918995" x2="232.314189" y2="159.869055" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="202.538565" y1="101.374922" x2="227.685811" y2="114.718779" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="202.538565" y1="101.374922" x2="184.384209" y2="120.996423" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="243.380931" y1="41.816374" x2="216.619069" y2="45.696171" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="243.380931" y1="41.816374" x2="265.915673" y2="55.734771" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="243.380931" y1="41.816374" x2="247.608050" y2="40.886747" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="243.380931" y1="174.303829" x2="216.619069" y2="178.183626" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="243.380931" y1="174.303829" x2="265.915673" y2="171.353658" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="243.380931" y1="174.303829" x2="247.608050" y2="156.505634" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="216.619069" y1="45.696171" x2="212.391950" y2="63.494366" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="216.619069" y1="45.696171" x2="194.084327" y2="48.646342" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="216.619069" y1="178.183626" x2="212.391950" y2="179.113253" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="216.619069" y1="178.183626" x2="194.084327" y2="164.265229" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="300.609768" y1="105.171826" x2="289.295035" y2="95.995242" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="300.609768" y1="105.171826" x2="297.997265" y2="88.877798" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="300.609768" y1="105.171826" x2="297.997265" y2="133.040284" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="289.295035" y1="95.995242" x2="275.367798" y2="70.524631" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="289.295035" y1="95.995242" x2="275.367798" y2="114.687117" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="170.704965" y1="124.004758" x2="159.390232" y2="114.828174" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="170.704965" y1="124.004758" x2="184.632202" y2="105.312883" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="170.704965" y1="124.004758" x2="184.632202" y2="149.475369" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="159.390232" y1="114.828174" x2="162.002735" y2="86.959716" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="159.390232" y1="114.828174" x2="162.002735" y2="131.122202" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="265.915673" y1="55.734771" x2="261.688554" y2="73.532966" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="265.915673" y1="55.734771" x2="284.070029" y2="63.407187" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="247.608050" y1="40.886747" x2="225.073307" y2="43.836918" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="247.608050" y1="40.886747" x2="272.755295" y2="54.230604" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="265.915673" y1="171.353658" x2="261.688554" y2="172.283285" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="265.915673" y1="171.353658" x2="284.070029" y2="151.732158" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="247.608050" y1="156.505634" x2="225.073307" y2="142.587237" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="247.608050" y1="156.505634" x2="272.755295" y2="142.555574" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="212.391950" y1="63.494366" x2="234.926693" y2="77.412763" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="212.391950" y1="63.494366" x2="187.244705" y2="77.444426" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="194.084327" y1="48.646342" x2="198.311446" y2="47.716715" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="194.084327" y1="48.646342" x2="175.929971" y2="68.267842" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="212.391950" y1="179.113253" x2="234.926693" y2="176.163082" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="212.391950" y1="179.113253" x2="187.244705" y2="165.769396" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="194.084327" y1="164.265229" x2="198.311446" y2="146.467034" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="194.084327" y1="164.265229" x2="175.929971" y2="156.592813" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="297.997265" y1="88.877798" x2="284.070029" y2="63.407187" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="297.997265" y1="88.877798" x2="293.770146" y2="106.675993" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="275.367798" y1="70.524631" x2="272.755295" y2="54.230604" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="275.367798" y1="70.524631" x2="252.833056" y2="73.474802" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="297.997265" y1="133.040284" x2="284.070029" y2="151.732158" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="297.997265" y1="133.040284" x2="293.770146" y2="133.969910" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="275.367798" y1="114.687117" x2="272.755295" y2="142.555574" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="275.367798" y1="114.687117" x2="252.833056" y2="100.768719" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="184.632202" y1="105.312883" x2="187.244705" y2="77.444426" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="184.632202" y1="105.312883" x2="207.166944" y2="119.231281" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="162.002735" y1="86.959716" x2="175.929971" y2="68.267842" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="162.002735" y1="86.959716" x2="166.229854" y2="86.030090" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="184.632202" y1="149.475369" x2="187.244705" y2="165.769396" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="184.632202" y1="149.475369" x2="207.166944" y2="146.525198" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="162.002735" y1="131.122202" x2="175.929971" y2="156.592813" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="162.002735" y1="131.122202" x2="166.229854" y2="113.324007" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="275.615791" y1="99.003577" x2="261.688554" y2="73.532966" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="275.615791" y1="99.003577" x2="293.770146" y2="106.675993" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="227.685811" y1="60.130945" x2="225.073307" y2="43.836918" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="227.685811" y1="60.130945" x2="252.833056" y2="73.474802" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="275.615791" y1="153.591411" x2="261.688554" y2="172.283285" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="275.615791" y1="153.591411" x2="293.770146" y2="133.969910" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="227.685811" y1="114.718779" x2="225.073307" y2="142.587237" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="227.685811" y1="114.718779" x2="252.833056" y2="100.768719" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="232.314189" y1="105.281221" x2="234.926693" y2="77.412763" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="232.314189" y1="105.281221" x2="207.166944" y2="119.231281" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="184.384209" y1="66.408589" x2="198.311446" y2="47.716715" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="184.384209" y1="66.408589" x2="166.229854" y2="86.030090" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="232.314189" y1="159.869055" x2="234.926693" y2="176.163082" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="232.314189" y1="159.869055" x2="207.166944" y2="146.525198" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="184.384209" y1="120.996423" x2="198.311446" y2="146.467034" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="184.384209" y1="120.996423" x2="166.229854" y2="113.324007" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="261.688554" y1="73.532966" x2="234.926693" y2="77.412763" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="225.073307" y1="43.836918" x2="198.311446" y2="47.716715" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="261.688554" y1="172.283285" x2="234.926693" y2="176.163082" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="225.073307" y1="142.587237" x2="198.311446" y2="146.467034" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="284.070029" y1="63.407187" x2="272.755295" y2="54.230604" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="284.070029" y1="151.732158" x2="272.755295" y2="142.555574" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="187.244705" y1="77.444426" x2="175.929971" y2="68.267842" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="187.244705" y1="165.769396" x2="175.929971" y2="156.592813" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="293.770146" y1="106.675993" x2="293.770146" y2="133.969910" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="252.833056" y1="73.474802" x2="252.833056" y2="100.768719" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="207.166944" y1="119.231281" x2="207.166944" y2="146.525198" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="166.229854" y1="86.030090" x2="166.229854" y2="113.324007" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+</g>
+<g>
+<title>
+Rhombic dodecahedron
+</title>
+<line x1="380.000000" y1="177.634835" x2="332.822744" y2="137.254650" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="380.000000" y1="177.634835" x2="399.139135" y2="127.640440" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="380.000000" y1="177.634835" x2="360.860865" y2="159.994395" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="380.000000" y1="177.634835" x2="427.177256" y2="150.380185" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="351.961879" y1="87.260255" x2="332.822744" y2="137.254650" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="351.961879" y1="87.260255" x2="399.139135" y2="127.640440" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="351.961879" y1="87.260255" x2="332.822744" y2="69.619815" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="351.961879" y1="87.260255" x2="399.139135" y2="60.005605" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="332.822744" y1="137.254650" x2="313.683608" y2="119.614210" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="399.139135" y1="127.640440" x2="446.316392" y2="100.385790" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="408.038121" y1="132.739745" x2="360.860865" y2="159.994395" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="408.038121" y1="132.739745" x2="427.177256" y2="150.380185" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="408.038121" y1="132.739745" x2="360.860865" y2="92.359560" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="408.038121" y1="132.739745" x2="427.177256" y2="82.745350" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="360.860865" y1="159.994395" x2="313.683608" y2="119.614210" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="427.177256" y1="150.380185" x2="446.316392" y2="100.385790" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="380.000000" y1="42.365165" x2="332.822744" y2="69.619815" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="380.000000" y1="42.365165" x2="399.139135" y2="60.005605" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="380.000000" y1="42.365165" x2="360.860865" y2="92.359560" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="380.000000" y1="42.365165" x2="427.177256" y2="82.745350" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="332.822744" y1="69.619815" x2="313.683608" y2="119.614210" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="399.139135" y1="60.005605" x2="446.316392" y2="100.385790" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="360.860865" y1="92.359560" x2="313.683608" y2="119.614210" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="427.177256" y1="82.745350" x2="446.316392" y2="100.385790" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+</g>
+<g>
+<title>
+J92
+</title>
+<line x1="558.427308" y1="143.305242" x2="520.487439" y2="126.465488" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="558.427308" y1="143.305242" x2="558.427308" y2="98.625078" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="558.427308" y1="143.305242" x2="542.902915" y2="171.479567" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="558.427308" y1="143.305242" x2="580.842785" y2="143.639158" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="520.487439" y1="126.465488" x2="558.427308" y2="98.625078" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="520.487439" y1="126.465488" x2="481.514917" y2="99.552109" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="520.487439" y1="126.465488" x2="481.514917" y2="144.232273" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="558.427308" y1="98.625078" x2="542.902915" y2="54.505381" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="558.427308" y1="98.625078" x2="580.842785" y2="71.345135" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="542.902915" y1="171.479567" x2="580.842785" y2="143.639158" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="542.902915" y1="171.479567" x2="495.368443" y2="172.052504" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="542.902915" y1="171.479567" x2="517.783919" y2="144.772560" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="481.514917" y1="99.552109" x2="481.514917" y2="144.232273" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="481.514917" y1="99.552109" x2="495.368443" y2="55.078318" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="481.514917" y1="99.552109" x2="479.844050" y2="83.252643" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="542.902915" y1="54.505381" x2="580.842785" y2="71.345135" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="542.902915" y1="54.505381" x2="495.368443" y2="55.078318" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="542.902915" y1="54.505381" x2="517.783919" y2="55.412234" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="580.842785" y1="143.639158" x2="594.696311" y2="99.165366" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="580.842785" y1="143.639158" x2="555.723789" y2="116.932151" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="481.514917" y1="144.232273" x2="495.368443" y2="172.052504" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="481.514917" y1="144.232273" x2="479.844050" y2="127.932806" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="580.842785" y1="71.345135" x2="594.696311" y2="99.165366" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="580.842785" y1="71.345135" x2="555.723789" y2="72.251988" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="495.368443" y1="55.078318" x2="479.844050" y2="83.252643" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="495.368443" y1="55.078318" x2="517.783919" y2="55.412234" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="594.696311" y1="99.165366" x2="555.723789" y2="116.932151" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="594.696311" y1="99.165366" x2="555.723789" y2="72.251988" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="495.368443" y1="172.052504" x2="517.783919" y2="144.772560" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="495.368443" y1="172.052504" x2="479.844050" y2="127.932806" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="517.783919" y1="144.772560" x2="555.723789" y2="116.932151" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="517.783919" y1="144.772560" x2="479.844050" y2="127.932806" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="479.844050" y1="83.252643" x2="517.783919" y2="55.412234" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="479.844050" y1="83.252643" x2="479.844050" y2="127.932806" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="517.783919" y1="55.412234" x2="555.723789" y2="72.251988" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+<line x1="555.723789" y1="116.932151" x2="555.723789" y2="72.251988" stroke-dasharray="4 4" style="fill:rgb(255,255,255); fill-opacity:0; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5" />
+</g>
+<g>
+<path d="M618.181326 130.086105 L741.818674 130.086105 L641.793959 57.413895 L680.000000 175.000000 L718.206041 57.413895 Z" style="fill:rgb(128,128,128); fill-opacity:0.45; stroke:rgb(0,0,0); stroke-opacity:1; stroke-width:1.5"  fill-rule="evenodd" />
+</g>
+</svg>
+

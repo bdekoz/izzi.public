@@ -25,6 +25,7 @@ It supports graphing, cartography, scientific documentation, generative design, 
   - [Visualization](https://bdekoz.github.io/izzi.public/docs/generative_visualization.html)
     — grids, tables, line/chord/kusama graphs
 - **API reference:** [Doxygen](docs/html/index.html),
+  [Polyhedral geometry](docs/html/namespaceizzi_1_1polyhedra.html),
   [Screen Glitch](docs/html/screen-glitch/index.html)
 - **Workflows**
   - [General](docs/workflows.md)
@@ -42,6 +43,8 @@ It supports graphing, cartography, scientific documentation, generative design, 
 ```sh
 make all
 make clean
+make geometry-check
+make polyhedral-atlas
 make examples-forms
 make examples-composition
 ```
@@ -56,6 +59,10 @@ PDF, with source hashes and coverage receipts. Evidence lives in
 `outputs`. See [Building and testing](docs/building.md) for dependencies and
 [Examples workflows](docs/development/examples-workflows.md) for commands,
 selectors and output overrides.
+
+`make geometry-check` compiles the public geometry headers and tests meshes,
+nets and star surfaces. `make polyhedral-atlas` writes the interactive HTML,
+39-page vector PDF and SVG sampler to `outputs/polyhedral-atlas/`.
 
 The [Meta guilloche 2 production record](docs/development/sessions/20260929.meta_guilloche_2.md)
 links the September 29 Review 4 stills, 44-page PDF and four technically
@@ -96,3 +103,4 @@ changes before refreshing the public site.
 The three current workflow SVGs and their hardware inventory are copied from
 `resources.static/workflows/` into the snapshot's `docs/workflow-diagrams/`;
 their documentation links are rewritten to those public copies.
+The snapshot also includes the three finished files in `outputs/polyhedral-atlas/`.

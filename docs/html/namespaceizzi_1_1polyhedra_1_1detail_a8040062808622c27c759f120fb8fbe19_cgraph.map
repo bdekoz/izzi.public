@@ -1,0 +1,11 @@
+<map id="izzi::polyhedra::detail::across_hinge" name="izzi::polyhedra::detail::across_hinge">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,71,147,108"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi_1_1polyhedra.html#a664045046efb6ffd67abde9fb7365260" title=" " alt="" coords="195,5,333,29"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="121,68,194,39,214,33,210,36,196,44,123,73"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi_1_1polyhedra.html#a2cc9632af4654ad2721a3ae2da933d0f" title=" " alt="" coords="200,53,328,77"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="146,78,187,74,182,76,148,83"/>
+<area shape="rect" id="Node000004" href="$namespaceizzi_1_1polyhedra.html#a36d10eb03c47079d96630c1614548d72" title=" " alt="" coords="199,101,329,125"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="147,96,186,102,181,104,147,101"/>
+<area shape="rect" id="Node000005" href="$namespaceizzi_1_1polyhedra.html#a620ed77808534edd89ab2c82b7ec9d7c" title=" " alt="" coords="198,149,330,173"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="123,106,196,135,215,144,209,143,194,140,122,111"/>
+</map>

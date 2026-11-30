@@ -4,6 +4,8 @@ Headers: `src/izzi-svg-guilloche.h`, `src/izzi-svg-guilloche-json.h`,
 `src/izzi-svg-graph-guilloche.h`, `src/izzi-svg-lenticular.h` and
 `src/izzi-svg-lenticular-json.h`.
 
+The expanded field guide includes eight runnable scenes and a layered 22 × 17 inch proof of indexed cutting, compound eccentric lace, routed braid, paper reserves, continuous ink and relief ruling. [Guide, examples and comparison sheet](guilloche-expanded-field.md)
+
 The [native enrichment guide](../generative_patterns.md#native-guilloche-patterns) documents the
 September implementation: asymmetric contours and waves, basketweave,
 hobnail, three engraving variants, foliate/botanical/reef forms, Islamic

@@ -1,0 +1,112 @@
+{
+  "$schema": "../../../schemas/izzi.guilloche-scene-1.schema.json",
+  "schema_version": "izzi.guilloche-scene/1",
+  "scene_id": "eccentric-lace",
+  "canvas": {
+    "width": 304,
+    "height": 152,
+    "background": "#F7F3E9",
+    "transparent": true
+  },
+  "content": {
+    "kind": "none",
+    "accessible_label": "Independent positive and negative third gears"
+  },
+  "treatment": {
+    "kind": "floral-cycloid",
+    "seed": 24,
+    "floral_group_range": [
+      1,
+      1
+    ],
+    "petal_range": [
+      5,
+      5
+    ],
+    "cycloid_amplitude": 0,
+    "density": "experimental"
+  },
+  "layout": {
+    "kind": "radial",
+    "symmetry_order": 2,
+    "center": [
+      152.0,
+      76.0
+    ],
+    "radius": 50.666666666666664,
+    "include_radial_field": false,
+    "geometries": [
+      {
+        "id": "forward",
+        "kind": "compound_eccentric",
+        "origin": [
+          76,
+          76
+        ],
+        "stages": [
+          {
+            "radius": 49,
+            "numerator": 1,
+            "denominator": 1
+          },
+          {
+            "radius": 14,
+            "numerator": -7,
+            "denominator": 4
+          },
+          {
+            "radius": 5.6,
+            "numerator": 5,
+            "denominator": 2
+          }
+        ],
+        "samples_per_turn": 192,
+        "strands": 9,
+        "phase_step": 0.24,
+        "plate_index": 0
+      },
+      {
+        "id": "reverse",
+        "kind": "compound_eccentric",
+        "origin": [
+          228,
+          76
+        ],
+        "stages": [
+          {
+            "radius": 49,
+            "numerator": 1,
+            "denominator": 1
+          },
+          {
+            "radius": 14,
+            "numerator": -7,
+            "denominator": 4
+          },
+          {
+            "radius": 5.6,
+            "numerator": -5,
+            "denominator": 2
+          }
+        ],
+        "samples_per_turn": 192,
+        "strands": 9,
+        "phase_step": 0.24,
+        "plate_index": 1
+      }
+    ]
+  },
+  "palette": {
+    "colors": [
+      "#193B50",
+      "#B23757"
+    ],
+    "stroke_width": 0.42,
+    "opacity": 1,
+    "blend": "normal"
+  },
+  "review": {
+    "profile": "experimental",
+    "human_acceptance": "PENDING"
+  }
+}

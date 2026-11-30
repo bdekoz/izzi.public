@@ -3,7 +3,7 @@ var searchData=
   ['latent_5fimage_5fspec_0',['latent_image_spec',['../structizzi_1_1guilloche_1_1latent__image__spec.html',1,'izzi::guilloche']]],
   ['layer_5fink_1',['layer_ink',['../structizzi_1_1portrait_1_1layer__ink.html',1,'izzi::portrait']]],
   ['layer_5fspec_2',['layer_spec',['../structizzi_1_1moire_1_1layer__spec.html',1,'izzi::moire']]],
-  ['layout_3',['layout',['../structizzi_1_1film__decay__v2_1_1layout.html',1,'izzi::film_decay_v2']]],
+  ['layout_3',['layout',['../structizzi_1_1engraving_1_1braid__detail_1_1layout.html',1,'izzi::engraving::braid_detail::layout'],['../structizzi_1_1film__decay__v2_1_1layout.html',1,'izzi::film_decay_v2::layout']]],
   ['layout_5fresult_4',['layout_result',['../structsvg_1_1graph_1_1layout__result.html',1,'svg::graph']]],
   ['lenticular_5farray_5fspec_5',['lenticular_array_spec',['../structizzi_1_1guilloche_1_1lenticular__array__spec.html',1,'izzi::guilloche']]],
   ['lenticular_5fcrop_6',['lenticular_crop',['../structizzi_1_1guilloche_1_1lenticular__crop.html',1,'izzi::guilloche']]],
