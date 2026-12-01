@@ -1,5 +1,5 @@
 <map id="svg::nest_inner_svg_element_centered" name="svg::nest_inner_svg_element_centered">
-<area shape="rect" id="Node000001" title="Take." alt="" coords="5,43,135,80"/>
+<area shape="rect" id="Node000001" title="Return a new nested SVG ready to append to an outer drawing." alt="" coords="5,43,135,80"/>
 <area shape="rect" id="Node000002" href="$group__elements.html#ada0333b46b2547c6152f3f5811016a12" title=" " alt="" coords="991,38,1124,74"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="131,40,182,28,320,7,460,3,674,3,755,6,836,14,978,39,973,39,835,19,755,11,674,8,460,8,321,12,183,33,134,45"/>
 <area shape="rect" id="Node000004" href="$group__elements.html#a3f7b6a0f29695c76b8a9e0c6d939f1b6" title="SVG element end boilerplate." alt="" coords="183,43,338,80"/>

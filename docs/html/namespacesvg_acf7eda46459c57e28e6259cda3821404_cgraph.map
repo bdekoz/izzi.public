@@ -1,5 +1,5 @@
 <map id="svg::make_polygon_marker" name="svg::make_polygon_marker">
-<area shape="rect" id="Node000001" title="Make polygon element." alt="" coords="5,134,174,158"/>
+<area shape="rect" id="Node000001" title="Draw a polygon with an SVG title for use as a marker." alt="" coords="5,134,174,158"/>
 <area shape="rect" id="Node000002" href="$group__elements.html#a710b07abb3539d8f830f2b171eefb3c7" title=" " alt="" coords="222,5,364,42"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="104,132,155,94,220,52,233,47,229,51,223,57,158,99,108,136"/>
 <area shape="rect" id="Node000003" href="$group__elements.html#acafbdd950c6c2639c9d376c3eab696e5" title=" " alt="" coords="226,67,360,103"/>

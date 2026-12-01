@@ -458,7 +458,7 @@ var sectionId = 'dynsection-44';
 <!-- Node22 -->
 <g id="Node000022" class="node">
 <title>Node22</title>
-<g id="a_Node000022"><a xlink:href="namespacesvg.html#a1f7d3202fb81e08877157baf0ad6ccdf" target="_top" xlink:title="Text at.">
+<g id="a_Node000022"><a xlink:href="namespacesvg.html#a1f7d3202fb81e08877157baf0ad6ccdf" target="_top" xlink:title="Append text with an optional SVG transform.">
 <polygon fill="white" stroke="#666666" points="424.12,-343.62 344.38,-343.62 344.38,-325.88 424.12,-325.88 424.12,-343.62"/>
 <text xml:space="preserve" text-anchor="middle" x="384.25" y="-332.02" font-family="SourceSans" font-size="8.00">svg::styled_text</text>
 </a>
@@ -485,7 +485,7 @@ var sectionId = 'dynsection-44';
 <!-- Node23 -->
 <g id="Node000023" class="node">
 <title>Node23</title>
-<g id="a_Node000023"><a xlink:href="namespacesvg.html#a74ca2344cea417d9107d56f4f53c5b0b" target="_top" xlink:title="Text element at.">
+<g id="a_Node000023"><a xlink:href="namespacesvg.html#a74ca2344cea417d9107d56f4f53c5b0b" target="_top" xlink:title="Return a finished text element that the caller can add to a drawing.">
 <polygon fill="white" stroke="#666666" points="557.5,-343.62 483,-343.62 483,-325.88 557.5,-325.88 557.5,-343.62"/>
 <text xml:space="preserve" text-anchor="middle" x="520.25" y="-332.02" font-family="SourceSans" font-size="8.00">svg::style_text</text>
 </a>

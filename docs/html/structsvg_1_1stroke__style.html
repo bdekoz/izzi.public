@@ -93,7 +93,7 @@ $(function() {
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a6a380dc809d171d9854650b3664d845f" id="r_a6a380dc809d171d9854650b3664d845f"><td class="memItemLeft">static string&#160;</td><td class="memItemRight"><a class="el" href="#a6a380dc809d171d9854650b3664d845f">create_dasharray_n</a> (const uint lsize, const uint n)</td></tr>
-<tr class="memdesc:a6a380dc809d171d9854650b3664d845f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create dash array variations with exponentially-increasing spaces. dasharray 1 = solid line dasharray 2 = 1 == 2 2 dasharray 3 = 2 == 2 4 dasharray 4 = 3 == 2 6.  <br /></td></tr>
+<tr class="memdesc:a6a380dc809d171d9854650b3664d845f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the SVG dash and gap lengths as a space-separated pair.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
@@ -141,10 +141,11 @@ Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Create dash array variations with exponentially-increasing spaces. dasharray 1 = solid line dasharray 2 = 1 == 2 2 dasharray 3 = 2 == 2 4 dasharray 4 = 3 == 2 6. </p>
+<p>Return the SVG dash and gap lengths as a space-separated pair. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">lsize</td><td>is <a class="el" href="structsvg_1_1style.html#a466e6ca018dd97a28002a63304c85f93">style._M_stroke_size</a> </td></tr>
+    <tr><td class="paramname">lsize</td><td>Stroke size. The dash length is one unit greater. </td></tr>
+    <tr><td class="paramname">n</td><td>Zero or one gives an empty string for a solid line. Otherwise the gap is the dash length multiplied by n minus one. </td></tr>
   </table>
   </dd>
 </dl>
@@ -269,7 +270,7 @@ Public Attributes</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>/home/bkoz/src/izzi/src/<a class="el" href="izzi-svg-base-types_8h.html">izzi-svg-base-types.h</a></li>
+<li>src/<a class="el" href="izzi-svg-base-types_8h.html">izzi-svg-base-types.h</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

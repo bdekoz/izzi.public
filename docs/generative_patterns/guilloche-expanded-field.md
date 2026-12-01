@@ -87,7 +87,7 @@ The sampler reduces the rational frequencies and finds their common period, incl
 ```cpp
 #include <izzi-svg-guilloche.h>
 
-izzi::guilloche::composition_spec make_lace()
+int main()
 {
   namespace g = izzi::guilloche;
   g::compound_eccentric_spec train;
@@ -96,7 +96,14 @@ izzi::guilloche::composition_spec make_lace()
   auto lace = g::make_compound_eccentric({120, 90}, train);
   lace.family.count = 9;
   lace.family.phase_step = 0.18;
-  return lace;
+  g::scene_spec sheet;
+  sheet.id = "lace";
+  sheet.title = "Compound eccentric lace";
+  sheet.width = 240;
+  sheet.height = 180;
+  sheet.plates = {{"ink", "#213b4d", 0.65}};
+  sheet.compositions = {lace};
+  return g::resolve(sheet).paths.empty();
 }
 ```
 {% endraw %}
@@ -116,6 +123,38 @@ For geometry without a scene, `izzi::engraving::routed_braid(spec, stroke_width)
 `make_relief_ruling` accepts `relief_ruling_spec`. Set the aperture to `ellipse` or `rectangle`, select `angle` and `pitch`, and use `interval` for distance between samples along a pass. At each sample the algorithm evaluates the height and displaces the point along the ruling's normal by `lateral_throw × (height + height_offset)`. An optional `stroke_width` overrides the plate width.
 
 The built-in surfaces are `plane`, `dome`, `hollow` and `step`. The dome uses `max(0, 1 − r²)²` in normalized elliptical coordinates. The hollow reverses its sign. The stepped surface has a flat plateau and a cubic shoulder. A derivative bound rejects a throw large enough to reverse adjacent passes before allocating paths. The proof's portrait control lights the same dome and sends its luminance and aperture through the existing tonal portrait engine. The two methods respond to different inputs. [Native examples and dome illumination](../../examples/guilloche-expanded-field.cc)
+
+## Standalone engraving paths
+
+Include `izzi-engraving-patterns.h` to generate one of nineteen ornamental
+constructions without assembling a scene. Width, height and pitch share the
+caller’s drawing units. Each returned path carries points and flags for
+closure and fill. The caller chooses the aperture and paint.
+[Engraving reference](../html/namespaceizzi_1_1engraving.html)
+
+```cpp
+#include <izzi-engraving-patterns.h>
+
+int main()
+{
+  izzi::engraving::pattern_spec spec;
+  spec.kind = izzi::engraving::construction::diamond_repeat;
+  spec.width = 120;
+  spec.height = 80;
+  spec.pitch = 10;
+  const auto paths = izzi::engraving::resolve(spec);
+  return paths.empty();
+}
+```
+
+For stable cord identities and underpass gaps, call `izzi::engraving::routed_braid`
+with a crossing sequence and stroke width. For a variable-width cut, supply
+`burin_outline` with a sampled centerline, one width per point, and a cap
+tolerance in the same units. A closed centerline repeats its first sample.
+[Routed braid](../html/izzi-engraving-braid_8h.html) · [Burin outlines](../html/izzi-burin_8h.html) · [Guilloche scene API](../html/namespaceizzi_1_1guilloche.html)
+
+Both C++ listings are standalone consumers of the installed package. Each
+returns success when its construction produces paths. [Run the documentation release check](../building.md#documentation-checks-and-api-generation)
 
 ## Spatial ink and paper
 

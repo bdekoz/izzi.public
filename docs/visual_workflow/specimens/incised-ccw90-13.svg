@@ -1,0 +1,15 @@
+<svg aria-labelledby="title desc" xmlns="http://www.w3.org/2000/svg" width="220" height="220" viewBox="0 0 220 220" role="img">
+  <title id="title">AtkinsonNextEL Incised-CCW90, 13:00</title>
+  <desc id="desc">Capital H and lowercase e. The baseline runs bottom to top. The shadow crosses the stems.</desc>
+  <rect width="220" height="220" fill="#faf7ee" />
+  <g transform="translate(110 110) rotate(-90) scale(0.15868263 -0.15868263) translate(-594 -334)">
+    <g transform="translate(0 0)">
+      <path fill="#d89d51" d="M82 0H138V321H528V0H584V668H528V369H138V668H82Z" />
+      <path fill="#172734" d="M584 668H536V0H584V668ZM138 321H90V0H138V321ZM90 668V369H138V668H90ZM82 0H83ZM584 668H583Z" />
+    </g>
+    <g transform="translate(666 0)">
+      <path fill="#d89d51" d="M268 -12C365 -12 421 32 454 81L400 100C375 64 334 36 273 36C203 36 96 82 95 244H481C490 373 413 506 266 506C137 506 40 404 40 245C40 102 125 -12 268 -12ZM97 289C112 414 190 458 266 458C370 458 423 364 424 289Z" />
+      <path fill="#172734" d="M241.909 504.786C373.311 491.196 441.499 365.815 433 244H481C490 373 413 506 266 506C257.836 506 249.8 505.591 241.909 504.786ZM273 36C203 36 96 82 95 244H47C48 82 155 36 225 36H273ZM266 458H218C142 458 64 414 49 289H97C112 414 190 458 266 458ZM400 100C396.83 95.435 393.402 90.999 389.71 86.732L406 81C375.939 36.363 326.791 -4.124 244.95 -10.981C252.455 -11.656 260.14 -12 268 -12C365 -12 421 32 454 81L400 100ZM40 -12H41ZM481.709 506H480.709Z" />
+    </g>
+  </g>
+</svg>

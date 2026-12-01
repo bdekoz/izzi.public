@@ -58,7 +58,7 @@ var sectionId = 'dynsection-126';
 <!-- Node1 -->
 <g id="Node000001" class="node">
 <title>Node1</title>
-<g id="a_Node000001"><a xlink:title="Make waves.">
+<g id="a_Node000001"><a xlink:title="Construct a closed path along a damped sine wave.">
 <polygon fill="#999999" stroke="#666666" points="107.5,-131.62 0,-131.62 0,-113.88 107.5,-113.88 107.5,-131.62"/>
 <text xml:space="preserve" text-anchor="middle" x="53.75" y="-120.03" font-family="SourceSans" font-size="8.00">svg::make_path_ripple</text>
 </a>

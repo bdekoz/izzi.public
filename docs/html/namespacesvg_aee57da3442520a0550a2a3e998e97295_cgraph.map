@@ -6,7 +6,7 @@
 <area shape="poly" id="edge5_Node000001_Node000003" title=" " alt="" coords="72,522,83,437,105,308,121,241,139,180,160,130,184,97,204,84,232,73,303,57,385,46,464,41,460,45,385,52,304,62,233,78,206,88,188,100,165,133,144,182,126,243,111,309,88,438,77,523"/>
 <area shape="rect" id="Node000004" href="$group__elements.html#ada0333b46b2547c6152f3f5811016a12" title=" " alt="" coords="890,307,1024,343"/>
 <area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="71,522,78,472,96,400,111,361,130,323,154,288,184,258,265,197,341,150,415,117,490,98,566,94,645,103,731,127,824,165,863,191,896,224,923,260,942,294,937,293,918,263,892,228,860,195,821,170,729,132,644,109,566,99,491,104,417,122,344,155,268,201,187,262,158,291,134,326,116,363,101,402,84,473,76,523"/>
-<area shape="rect" id="Node000006" href="$namespacesvg.html#a46f7ae9d1be6ae3eb6b89e65e1fee24b" title="Accessibility contract for every emitted visualization: &lt;title&gt;, &lt;desc&gt;, and role=&quot;img&quot; (approved imp..." alt="" coords="225,272,368,309"/>
+<area shape="rect" id="Node000006" href="$namespacesvg.html#a46f7ae9d1be6ae3eb6b89e65e1fee24b" title="Append SVG &lt;title&gt; and &lt;desc&gt; elements to the visualization. Use the document title as the descriptio..." alt="" coords="225,272,368,309"/>
 <area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="73,522,85,482,106,428,139,369,160,342,184,319,212,304,209,309,187,323,164,346,143,372,111,430,90,484,78,523"/>
 <area shape="rect" id="Node000014" href="$namespacesvg_1_1detail.html#a0eea854946c53d280fde22ae1e6d0c67" title=" " alt="" coords="230,333,362,370"/>
 <area shape="poly" id="edge16_Node000001_Node000014" title=" " alt="" coords="77,521,116,457,147,420,184,387,217,371,214,375,187,391,151,424,121,461,82,523"/>
@@ -28,9 +28,9 @@
 <area shape="poly" id="edge38_Node000001_Node000032" title=" " alt="" coords="76,544,92,580,114,626,146,674,165,695,187,714,206,725,201,727,184,718,161,699,141,677,109,628,87,582,77,549"/>
 <area shape="rect" id="Node000034" href="$group__elements.html#ab84e1bc08d2d2a71ab05521af65d7585" title=" " alt="" coords="1302,907,1431,944"/>
 <area shape="poly" id="edge40_Node000001_Node000034" title=" " alt="" coords="72,544,75,612,79,659,87,711,101,765,121,818,150,866,187,907,231,938,271,957,310,965,350,966,436,957,486,952,542,949,958,949,1134,943,1284,934,1289,933,1134,948,958,954,542,954,486,957,437,962,350,972,310,970,270,962,228,943,184,911,145,869,116,820,96,766,82,712,74,659,70,612,72,549"/>
-<area shape="rect" id="Node000035" href="$namespacesvg.html#a1f7d3202fb81e08877157baf0ad6ccdf" title="Text at." alt="" coords="490,440,597,464"/>
+<area shape="rect" id="Node000035" href="$namespacesvg.html#a1f7d3202fb81e08877157baf0ad6ccdf" title="Append text with an optional SVG transform." alt="" coords="490,440,597,464"/>
 <area shape="poly" id="edge42_Node000001_Node000035" title=" " alt="" coords="79,521,120,474,150,449,185,431,224,419,265,412,348,410,425,419,490,435,485,437,424,425,348,416,266,417,225,424,187,436,153,454,124,478,84,523"/>
-<area shape="rect" id="Node000045" href="$namespacesvg.html#ad3c5f59f86bb309de4efd1187e5c004b" title="Text at." alt="" coords="239,445,354,469"/>
+<area shape="rect" id="Node000045" href="$namespacesvg.html#ad3c5f59f86bb309de4efd1187e5c004b" title="Append text rotated about its own anchor." alt="" coords="239,445,354,469"/>
 <area shape="poly" id="edge58_Node000001_Node000045" title=" " alt="" coords="99,520,185,485,233,472,230,476,187,490,102,524"/>
 <area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="406,25,464,31,460,34,409,30"/>
 <area shape="rect" id="Node000005" href="$group__elements.html#ad893ef9c13a15464c96d8a85c08af30f" title=" " alt="" coords="1091,313,1238,337"/>
@@ -79,7 +79,7 @@
 <area shape="poly" id="edge39_Node000032_Node000033" title=" " alt="" coords="374,737,480,739,475,741,375,742"/>
 <area shape="poly" id="edge41_Node000034_Node000026" title=" " alt="" coords="1386,904,1550,746,1555,744,1388,909"/>
 <area shape="poly" id="edge43_Node000035_Node000004" title=" " alt="" coords="591,437,632,425,886,347,882,350,633,430,593,442"/>
-<area shape="rect" id="Node000036" href="$namespacesvg.html#a74ca2344cea417d9107d56f4f53c5b0b" title="Text element at." alt="" coords="702,491,801,514"/>
+<area shape="rect" id="Node000036" href="$namespacesvg.html#a74ca2344cea417d9107d56f4f53c5b0b" title="Return a finished text element that the caller can add to a drawing." alt="" coords="702,491,801,514"/>
 <area shape="poly" id="edge44_Node000035_Node000036" title=" " alt="" coords="595,462,689,486,684,487,596,467"/>
 <area shape="rect" id="Node000037" href="$group__elements.html#aad29e1daf75bdcd69a39575a6807fa0f" title="Either serialize immediately (as below), or create data structure that adds data to data_vec and then..." alt="" coords="894,491,1020,527"/>
 <area shape="poly" id="edge45_Node000036_Node000037" title=" " alt="" coords="801,501,880,506,875,507,802,507"/>
@@ -103,7 +103,7 @@
 <area shape="poly" id="edge51_Node000041_Node000026" title=" " alt="" coords="1447,720,1482,722,1476,723,1447,725"/>
 <area shape="poly" id="edge54_Node000042_Node000027" title=" " alt="" coords="1597,568,1754,678,1748,677,1596,574"/>
 <area shape="poly" id="edge59_Node000045_Node000004" title=" " alt="" coords="312,443,372,402,412,381,454,364,509,349,566,338,681,323,787,318,877,320,872,322,787,324,681,329,567,343,511,354,456,369,414,386,375,407,315,447"/>
-<area shape="rect" id="Node000046" href="$namespacesvg.html#a43b88f0c7e911161e757ccc5a5ccd607" title="Text element at." alt="" coords="490,491,598,514"/>
+<area shape="rect" id="Node000046" href="$namespacesvg.html#a43b88f0c7e911161e757ccc5a5ccd607" title="Return rotated text with a central baseline." alt="" coords="490,491,598,514"/>
 <area shape="poly" id="edge60_Node000045_Node000046" title=" " alt="" coords="354,465,477,489,472,491,355,470"/>
 <area shape="poly" id="edge62_Node000046_Node000036" title=" " alt="" coords="598,500,689,502,684,503,599,505"/>
 <area shape="rect" id="Node000047" href="$structsvg_1_1transform.html#acf9836f4ba647f0dd2b53963a0f714d0" title=" " alt="" coords="681,539,822,562"/>

@@ -59,7 +59,7 @@
 <!-- Node4 -->
 <g id="Node000004" class="node">
 <title>Node4</title>
-<g id="a_Node000004"><a xlink:href="namespaceizzi_1_1guilloche.html#ac9b48ab9eee813f0732da7b1ad2c33c6" target="_top" xlink:title=" ">
+<g id="a_Node000004"><a xlink:href="namespaceizzi_1_1guilloche.html#ac9b48ab9eee813f0732da7b1ad2c33c6" target="_top" xlink:title="Build the closed centerline traced by the eccentric stages.">
 <polygon fill="white" stroke="#666666" points="272,-487.5 167.5,-487.5 167.5,-460 272,-460 272,-487.5"/>
 <text xml:space="preserve" text-anchor="start" x="175.5" y="-475.9" font-family="SourceSans" font-size="8.00">izzi::guilloche::make</text>
 <text xml:space="preserve" text-anchor="middle" x="219.75" y="-466.15" font-family="SourceSans" font-size="8.00">_compound_eccentric</text>
@@ -116,7 +116,7 @@
 <!-- Node7 -->
 <g id="Node000007" class="node">
 <title>Node7</title>
-<g id="a_Node000007"><a xlink:href="namespaceizzi_1_1guilloche.html#a5f12b342769d6dab8db6e5bb931d417c" target="_top" xlink:title=" ">
+<g id="a_Node000007"><a xlink:href="namespaceizzi_1_1guilloche.html#a5f12b342769d6dab8db6e5bb931d417c" target="_top" xlink:title="Build a multi&#45;pass cam cut centered at the supplied origin.">
 <polygon fill="white" stroke="#666666" points="270.12,-349.5 169.38,-349.5 169.38,-322 270.12,-322 270.12,-349.5"/>
 <text xml:space="preserve" text-anchor="start" x="177.38" y="-337.9" font-family="SourceSans" font-size="8.00">izzi::guilloche::make</text>
 <text xml:space="preserve" text-anchor="middle" x="219.75" y="-328.15" font-family="SourceSans" font-size="8.00">_indexed_cut</text>
@@ -192,7 +192,7 @@
 <!-- Node11 -->
 <g id="Node000011" class="node">
 <title>Node11</title>
-<g id="a_Node000011"><a xlink:href="namespaceizzi_1_1guilloche.html#a8c96b6a9947cdba62cbf721491aa2cac" target="_top" xlink:title=" ">
+<g id="a_Node000011"><a xlink:href="namespaceizzi_1_1guilloche.html#a8c96b6a9947cdba62cbf721491aa2cac" target="_top" xlink:title="Build parallel rulings displaced by the selected relief inside its aperture.">
 <polygon fill="white" stroke="#666666" points="270.12,-165.5 169.38,-165.5 169.38,-138 270.12,-138 270.12,-165.5"/>
 <text xml:space="preserve" text-anchor="start" x="177.38" y="-153.9" font-family="SourceSans" font-size="8.00">izzi::guilloche::make</text>
 <text xml:space="preserve" text-anchor="middle" x="219.75" y="-144.15" font-family="SourceSans" font-size="8.00">_relief_ruling</text>
@@ -211,7 +211,7 @@
 <!-- Node12 -->
 <g id="Node000012" class="node">
 <title>Node12</title>
-<g id="a_Node000012"><a xlink:href="namespaceizzi_1_1guilloche.html#ab4bc6286d6f1a899867611af53f91322" target="_top" xlink:title=" ">
+<g id="a_Node000012"><a xlink:href="namespaceizzi_1_1guilloche.html#ab4bc6286d6f1a899867611af53f91322" target="_top" xlink:title="Build a braid with signed over&#45;under crossings and gaps in the lower cords.">
 <polygon fill="white" stroke="#666666" points="270.12,-119.5 169.38,-119.5 169.38,-92 270.12,-92 270.12,-119.5"/>
 <text xml:space="preserve" text-anchor="start" x="177.38" y="-107.9" font-family="SourceSans" font-size="8.00">izzi::guilloche::make</text>
 <text xml:space="preserve" text-anchor="middle" x="219.75" y="-98.15" font-family="SourceSans" font-size="8.00">_routed_braid</text>

@@ -26,6 +26,9 @@ It supports graphing, cartography, scientific documentation, generative design, 
     — grids, tables, line/chord/kusama graphs
 - **API reference:** [Doxygen](docs/html/index.html),
   [Polyhedral geometry](docs/html/namespaceizzi_1_1polyhedra.html),
+  [Engraving](docs/html/namespaceizzi_1_1engraving.html),
+  [Guilloche](docs/html/namespaceizzi_1_1guilloche.html),
+  [Portrait](docs/html/namespaceizzi_1_1portrait.html),
   [Screen Glitch](docs/html/screen-glitch/index.html)
 - **Workflows**
   - [General](docs/workflows.md)
@@ -69,17 +72,16 @@ links the September 29 Review 4 stills, 44-page PDF and four technically
 verified compact reels. See the [guilloche workflow](docs/visual_workflow/tool_guilloche.md)
 for native rendering, complete-background exits and delivery checks.
 
-The [portrait and print workflow](docs/visual_workflow/tool_portrait_print.md)
-maps the completed anniversary and holiday editions. Anniversary stage 4
-refreshes twenty front/back pairs; holiday v3 and v4 each deliver fifty
-whole-photo designs. Holiday v4 retains the output name `fall-crazy-pants`.
-Native DLH controls, guilloche, 600 dpi artwork, PDF exports and validation
-records are linked there. Physical print proofing and final selection remain.
+The Anniversary Stage 7 print pair is the v7.0 Normal-blend front and v7.1
+wild guilloche sheet. Holiday v3 and v4 each deliver fifty whole-photo
+designs. The signage editions model raised and incised letters at five solar
+hours. Compare their three noon shadows at the same cap height.
+[Portrait and print workflow](docs/visual_workflow/tool_portrait_print.md) · [Noon font specimens](docs/visual_workflow/tool_shadow_type.md#compare-the-noon-shadows)
 
 The [development index](docs/development/index.md) tracks recent work and
-distinguishes technical delivery from human acceptance. See the
-[November documentation review](docs/development/sessions/20261114.documentation_review.md)
-for current gaps and the staged improvement plan.
+distinguishes technical delivery from human acceptance. The November
+documentation survey records the public specimens, installed C++ examples,
+Make coverage and warning counts. [Implementation and verification](docs/development/sessions/20261130.documentation_review_2.md#december-1-implementation)
 
 **PUBLISHING THE PUBLIC SITE**
 
@@ -92,11 +94,11 @@ is a curated snapshot of this repository: `docs/`, `examples/`, `schemas/`,
 scripts/publish-public-mirror.sh --push
 ```
 
-Add `--regen-doxygen` to regenerate `docs/html` (with `SOURCE_BROWSER = NO`,
-source-listing pages stripped) and commit that to this repository first. Use
-`--dry-run` to build and audit the snapshot without changing any repository.
-The refresh also regenerates the focused Screen Glitch reference. In the
-snapshot, source-header links use available API pages and links to excluded
+Add `--regen-doxygen` to rebuild the main and focused Screen Glitch references
+in `docs/html` and commit them to the source repository before publication.
+Both editions use `SOURCE_BROWSER = NO`. Use `--dry-run` for a local audit of
+the committed snapshot. In the snapshot, source-header links use available API
+pages and links to excluded
 local artifacts become plain labels; genuinely missing public targets still
 fail the audit. Dry runs use committed `HEAD`, so commit reviewed documentation
 changes before refreshing the public site.

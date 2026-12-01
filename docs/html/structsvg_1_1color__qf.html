@@ -534,8 +534,9 @@ Public Attributes</h2></td></tr>
 <p>Procedural tinting algorithm. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">tp</td><td>tint percentage original color remaining </td></tr>
-    <tr><td class="paramname">trange</td><td>upper/lower bounds for percentage range (0, 100) </td></tr>
+    <tr><td class="paramname">tp</td><td>Percentage of the original saturation to retain. </td></tr>
+    <tr><td class="paramname">rmin</td><td>Lower clamp bound in percent, normally zero. </td></tr>
+    <tr><td class="paramname">rmax</td><td>Upper clamp bound in percent, at least rmin and normally 100. </td></tr>
   </table>
   </dd>
 </dl>
@@ -596,7 +597,7 @@ Public Attributes</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>/home/bkoz/src/izzi/src/<a class="el" href="izzi-svg-color_8h.html">izzi-svg-color.h</a></li>
+<li>src/<a class="el" href="izzi-svg-color_8h.html">izzi-svg-color.h</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

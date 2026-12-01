@@ -11,9 +11,10 @@ lettering and print delivery.
 | --- | --- |
 | Prepare image fields, resolve marks, emit SVG | [Core contract and declarations](development/20261113_portrait_rendering_api.md) |
 | Browse generated declarations | [Core API reference](html/izzi-portrait_8h.html), [SVG adapter](html/izzi-svg-portrait_8h.html) |
+| Draw ornamental engraving paths, routed braids or variable-width burin cuts | [Engraving namespace](html/namespaceizzi_1_1engraving.html), [C++ example](generative_patterns/guilloche-expanded-field.md#standalone-engraving-paths) |
 | Control dots, lines, crosshatching, contours and flow | [Banknote controls and parameter exploration](development/20261114_banknote_portrait_api.md) |
 | Reproduce holiday cards or anniversary currency | [Portrait and print workflow](visual_workflow/tool_portrait_print.md) |
-| Inspect current development and deferred features | [November documentation review](development/sessions/20261114.documentation_review.md) |
+| Inspect current development and deferred features | [November 30 documentation review](development/sessions/20261130.documentation_review_2.md) |
 
 The current banknote path uses `tensor-flow/1` preparation and `banknote/1`
 engraving. The earlier `tone-flow/1` and `tone-flow/2` paths remain supported;

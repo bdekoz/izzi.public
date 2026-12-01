@@ -14,7 +14,8 @@
 * [Edge tension](docs/generative_patterns/edge_tension.md) — cubic bundles, sixteen recipes and eighty parameter studies
 * [Dutch guilloche stage 6](docs/generative_patterns/guilloche.md#stage-6--rectified-dutch-security-panel) — reconstruction, ten variations and reproduction workflow
 * [Dutch guilloche stage 7](docs/generative_patterns/guilloche.md#stage-7--scalloped-medallion-and-scroll-frame) — scalloped medallion, ten varied compositions, script OTF and local review
-* [AtkinsonNextEL Outside](docs/visual_workflow/tool_shadow_type.md) — five installable signage fonts with shadows from sunrise to sunset
+* [AtkinsonNextEL shadow type](docs/visual_workflow/tool_shadow_type.md) — Outside, Incised and Incised-CCW90, each at five solar hours
+* [Expanded guilloche fields](docs/generative_patterns/guilloche-expanded-field.md) — four native constructions, spatial ink and paper reserves
 * **Workflows**
   * [Compute and production routes](docs/workflows.md)
   * [Visual](docs/visual_workflow/)
@@ -27,4 +28,4 @@
 * [Development status and session records](docs/development/index.md)
 * [Portrait engraving](docs/portrait.md)
 * [Organica](docs/generative_patterns/organica.md)
-* [Documentation review and work plan](docs/development/sessions/20261114.documentation_review.md)
+* [November documentation survey and enrichment plan](docs/development/sessions/20261130.documentation_review_2.md)

@@ -37,6 +37,7 @@ video, print and publication. Its shared [method](visual_workflow/method.md),
 | Workflow | Scope | Detailed documentation |
 | --- | --- | --- |
 | MOSS appearance and local animation | Follow the recorded Here Lies Trouble route from curated appearance crops and MOSS stills to a film built from saved artwork, poses, masks and speech timing. Covers training provenance, deterministic CPU replay, restart inputs and full-episode review. | [MOSS appearance and local animation](visual_workflow/tool_moss_local.md) |
+| Duotone 111 museum cut | Reproduce the Stage 4 portrait edit with registered performers, museum sets, locked audio and timed captions. | [Fourth review and frame checks](development/sessions/20261125.moebius_style_transfer_stage_4.md#november-26-fourth-review) |
 | Seedance image-to-video | Produce provider-based motion canaries or scene segments from prepared images. Documents the project's adapter entry points, delivery settings and submission gates. | [Seedance provider adapter](visual_workflow/tool_seedance.md) |
 | Guilloche reels and title cards | Animate native guilloche, moiré and optical forms; prepare still comparisons and review PDFs; render compact portrait and landscape reels with recorded timing and complete motion exits. | [Guilloche production guide](visual_workflow/tool_guilloche.md), [native guilloche constructions](generative_patterns.md#native-guilloche-patterns) |
 | Screen media glitch | Compose ordered film, VCR, TV-broadcast, satellite, receiver and display effects over stationary or moving artwork. Control seeds, clocks and source history, and retain recipes and render receipts. | [Screen media glitch](generative_movement/screen-glitch.md), [film decay](generative_movement/film-decay.md), [video glitch](generative_movement/video-glitch.md), [runnable example](../examples/screen-glitch/main.cc) |
@@ -47,7 +48,7 @@ video, print and publication. Its shared [method](visual_workflow/method.md),
 
 | Workflow | Scope | Detailed documentation |
 | --- | --- | --- |
-| Shadow type for signage | Choose a solar hour, print 10 cm capitals, or rebuild the five OpenType faces. | [AtkinsonNextEL Outside fonts and specimen](visual_workflow/tool_shadow_type.md) |
+| Shadow type for signage | Select a raised, upright incised or quarter-turned incised mounting, then a solar hour. Each family supplies five OTFs for 100 mm capitals. | [Font selection, specimens and build commands](visual_workflow/tool_shadow_type.md) |
 | Portrait and print editions | Combine photograph engraving with masks or whole-photo layouts, guilloche, color and typography. Reproduce holiday-card or anniversary editions as SVG, 600 dpi PNG, galleries and print PDFs, then select designs and inspect physical proofs. | [Portrait and print workflow](visual_workflow/tool_portrait_print.md) |
 | Print books, mobile PDFs and EPUB | Package original artwork, text, fonts and source hashes through a publication manifest. Produce portrait, landscape-facing or full-bleed print interiors, reflowable EPUB, ebook covers and optional mobile PDFs; validate and review the exports. | [Publication workflow](visual_workflow/tool_publication.md), [manifest and CLI reference](publication.md), [standalone example](../examples/publication/README.md) |
 

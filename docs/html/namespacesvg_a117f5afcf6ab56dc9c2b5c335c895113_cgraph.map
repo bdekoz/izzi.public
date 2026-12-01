@@ -2,7 +2,7 @@
 <area shape="rect" id="Node000001" title="Emit a grid visualization as a deterministic SVG (N cells across, one rect per point) with the access..." alt="" coords="5,96,104,120"/>
 <area shape="rect" id="Node000002" href="$group__elements.html#ada0333b46b2547c6152f3f5811016a12" title=" " alt="" coords="762,5,895,42"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="88,93,151,74,307,43,430,26,554,20,714,20,749,22,743,23,714,25,555,25,431,31,308,48,152,80,91,98"/>
-<area shape="rect" id="Node000004" href="$namespacesvg.html#a46f7ae9d1be6ae3eb6b89e65e1fee24b" title="Accessibility contract for every emitted visualization: &lt;title&gt;, &lt;desc&gt;, and role=&quot;img&quot; (approved imp..." alt="" coords="158,89,301,126"/>
+<area shape="rect" id="Node000004" href="$namespacesvg.html#a46f7ae9d1be6ae3eb6b89e65e1fee24b" title="Append SVG &lt;title&gt; and &lt;desc&gt; elements to the visualization. Use the document title as the descriptio..." alt="" coords="158,89,301,126"/>
 <area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="103,105,144,106,140,109,105,110"/>
 <area shape="rect" id="Node000012" href="$namespacesvg.html#a4082d485bfd058b5f64aaad7503dba9b" title="Create rect_element centered at origin." alt="" coords="152,150,307,174"/>
 <area shape="poly" id="edge13_Node000001_Node000012" title=" " alt="" coords="94,117,152,136,177,145,172,146,151,141,95,123"/>

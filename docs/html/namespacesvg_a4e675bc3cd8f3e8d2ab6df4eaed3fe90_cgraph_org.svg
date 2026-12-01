@@ -577,7 +577,7 @@
 <!-- Node35 -->
 <g id="Node000035" class="node">
 <title>Node35</title>
-<g id="a_Node000035"><a xlink:href="namespacesvg.html#a9db6a5b4873d6c5bd09a9d1a1db9d5c2" target="_top" xlink:title="Make lauburu.">
+<g id="a_Node000035"><a xlink:href="namespacesvg.html#a9db6a5b4873d6c5bd09a9d1a1db9d5c2" target="_top" xlink:title="Construct a closed four&#45;armed lauburu.">
 <polygon fill="white" stroke="#666666" points="570.62,-71.03 477.38,-71.03 477.38,-53.28 570.62,-53.28 570.62,-71.03"/>
 <text xml:space="preserve" text-anchor="middle" x="524" y="-59.43" font-family="SourceSans" font-size="8.00">svg::make_lauburu</text>
 </a>
@@ -667,7 +667,7 @@
 <!-- Node49 -->
 <g id="Node000049" class="node">
 <title>Node49</title>
-<g id="a_Node000049"><a xlink:href="namespacesvg.html#a841700121809e584021d614e1b50f629" target="_top" xlink:title="Make waves.">
+<g id="a_Node000049"><a xlink:href="namespacesvg.html#a841700121809e584021d614e1b50f629" target="_top" xlink:title="Construct a closed path along a damped sine wave.">
 <polygon fill="white" stroke="#666666" points="577.75,-146.03 470.25,-146.03 470.25,-128.28 577.75,-128.28 577.75,-146.03"/>
 <text xml:space="preserve" text-anchor="middle" x="524" y="-134.43" font-family="SourceSans" font-size="8.00">svg::make_path_ripple</text>
 </a>

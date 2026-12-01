@@ -11,7 +11,7 @@
 <!-- Node0 -->
 <g id="Node000000" class="node">
 <title>Node0</title>
-<g id="a_Node000000"><a xlink:href="structizzi_1_1portrait_1_1banknote__spec.html" target="_top" xlink:title=" ">
+<g id="a_Node000000"><a xlink:href="structizzi_1_1portrait_1_1banknote__spec.html" target="_top" xlink:title="Tone allocation, contour, flow and maximum&#45;width controls for the banknote/1 engine.">
 <polygon fill="white" stroke="#666666" points="133.75,-17.75 0,-17.75 0,0 133.75,0 133.75,-17.75"/>
 <text xml:space="preserve" text-anchor="middle" x="66.88" y="-6.15" font-family="SourceSans" font-size="8.00">izzi::portrait::banknote_spec</text>
 </a>

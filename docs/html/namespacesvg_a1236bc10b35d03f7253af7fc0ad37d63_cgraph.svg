@@ -105,7 +105,7 @@ var sectionId = 'dynsection-130';
 <!-- Node6 -->
 <g id="Node000006" class="node">
 <title>Node6</title>
-<g id="a_Node000006"><a xlink:href="namespacesvg.html#af7911ee05d0c72fe303f61cca49683ad" target="_top" xlink:title="Compute set of angles, given points for a radial fill of hexagons centered at p.">
+<g id="a_Node000006"><a xlink:href="namespacesvg.html#af7911ee05d0c72fe303f61cca49683ad" target="_top" xlink:title="Return one angle per hexagon center, measured from the positive x axis.">
 <polygon fill="white" stroke="#666666" points="267.5,-235.5 166,-235.5 166,-208 267.5,-208 267.5,-235.5"/>
 <text xml:space="preserve" text-anchor="start" x="174" y="-223.9" font-family="SourceSans" font-size="8.00">svg::get_honeycomb</text>
 <text xml:space="preserve" text-anchor="middle" x="216.75" y="-214.15" font-family="SourceSans" font-size="8.00">_angles</text>
@@ -180,7 +180,7 @@ var sectionId = 'dynsection-130';
 <!-- Node13 -->
 <g id="Node000013" class="node">
 <title>Node13</title>
-<g id="a_Node000013"><a xlink:href="namespacesvg.html#a43b88f0c7e911161e757ccc5a5ccd607" target="_top" xlink:title="Text element at.">
+<g id="a_Node000013"><a xlink:href="namespacesvg.html#a43b88f0c7e911161e757ccc5a5ccd607" target="_top" xlink:title="Return rotated text with a central baseline.">
 <polygon fill="white" stroke="#666666" points="257.38,-105.62 176.12,-105.62 176.12,-87.88 257.38,-87.88 257.38,-105.62"/>
 <text xml:space="preserve" text-anchor="middle" x="216.75" y="-94.03" font-family="SourceSans" font-size="8.00">svg::style_text_r</text>
 </a>
@@ -317,7 +317,7 @@ var sectionId = 'dynsection-130';
 <!-- Node14 -->
 <g id="Node000014" class="node">
 <title>Node14</title>
-<g id="a_Node000014"><a xlink:href="namespacesvg.html#a74ca2344cea417d9107d56f4f53c5b0b" target="_top" xlink:title="Text element at.">
+<g id="a_Node000014"><a xlink:href="namespacesvg.html#a74ca2344cea417d9107d56f4f53c5b0b" target="_top" xlink:title="Return a finished text element that the caller can add to a drawing.">
 <polygon fill="white" stroke="#666666" points="397.5,-106.62 323,-106.62 323,-88.88 397.5,-88.88 397.5,-106.62"/>
 <text xml:space="preserve" text-anchor="middle" x="360.25" y="-95.03" font-family="SourceSans" font-size="8.00">svg::style_text</text>
 </a>

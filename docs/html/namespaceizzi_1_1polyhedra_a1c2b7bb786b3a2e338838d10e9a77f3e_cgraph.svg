@@ -67,7 +67,7 @@ var sectionId = 'dynsection-5';
 <!-- Node2 -->
 <g id="Node000002" class="node">
 <title>Node2</title>
-<g id="a_Node000002"><a xlink:href="namespaceizzi_1_1polyhedra.html#aa770576bcb83222a90d631342923a1fe" target="_top" xlink:title=" ">
+<g id="a_Node000002"><a xlink:href="namespaceizzi_1_1polyhedra.html#aa770576bcb83222a90d631342923a1fe" target="_top" xlink:title="Construct an independently owned mesh for a convex catalog entry.">
 <polygon fill="white" stroke="#666666" points="311,-86.75 173.5,-86.75 173.5,-69 311,-69 311,-86.75"/>
 <text xml:space="preserve" text-anchor="middle" x="242.25" y="-75.15" font-family="SourceSans" font-size="8.00">izzi::polyhedra::convex_mesh</text>
 </a>

@@ -11,7 +11,7 @@
 <!-- Node0 -->
 <g id="Node000000" class="node">
 <title>Node0</title>
-<g id="a_Node000000"><a xlink:href="structizzi_1_1guilloche_1_1spatial__ink__spec.html" target="_top" xlink:title=" ">
+<g id="a_Node000000"><a xlink:href="structizzi_1_1guilloche_1_1spatial__ink__spec.html" target="_top" xlink:title="Linear ink field with ordered color stops, fixed to the sheet or traveling with its plate.">
 <polygon fill="white" stroke="#666666" points="106.75,-27.5 0,-27.5 0,0 106.75,0 106.75,-27.5"/>
 <text xml:space="preserve" text-anchor="start" x="8" y="-15.9" font-family="SourceSans" font-size="8.00">izzi::guilloche::spatial</text>
 <text xml:space="preserve" text-anchor="middle" x="53.38" y="-6.15" font-family="SourceSans" font-size="8.00">_ink_spec</text>

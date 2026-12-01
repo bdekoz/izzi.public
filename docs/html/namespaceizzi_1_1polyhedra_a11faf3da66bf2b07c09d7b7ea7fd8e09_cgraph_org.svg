@@ -20,7 +20,7 @@
 <!-- Node2 -->
 <g id="Node000002" class="node">
 <title>Node2</title>
-<g id="a_Node000002"><a xlink:href="namespaceizzi_1_1polyhedra.html#affbcf1266ce073825528ad0e4184b00c" target="_top" xlink:title=" ">
+<g id="a_Node000002"><a xlink:href="namespaceizzi_1_1polyhedra.html#affbcf1266ce073825528ad0e4184b00c" target="_top" xlink:title="Names and Schläfli symbols for the four regular Kepler–Poinsot surfaces.">
 <polygon fill="white" stroke="#666666" points="263,-73.5 164.5,-73.5 164.5,-46 263,-46 263,-73.5"/>
 <text xml:space="preserve" text-anchor="start" x="172.5" y="-61.9" font-family="SourceSans" font-size="8.00">izzi::polyhedra::star</text>
 <text xml:space="preserve" text-anchor="middle" x="213.75" y="-52.15" font-family="SourceSans" font-size="8.00">_catalog</text>

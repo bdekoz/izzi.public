@@ -1,6 +1,6 @@
 <map id="izzi::polyhedra::star_mesh" name="izzi::polyhedra::star_mesh">
 <area shape="rect" id="Node000001" title=" " alt="" coords="5,42,172,66"/>
-<area shape="rect" id="Node000002" href="$namespaceizzi_1_1polyhedra.html#affbcf1266ce073825528ad0e4184b00c" title=" " alt="" coords="225,5,356,42"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi_1_1polyhedra.html#affbcf1266ce073825528ad0e4184b00c" title="Names and Schläfli symbols for the four regular Kepler–Poinsot surfaces." alt="" coords="225,5,356,42"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="170,39,212,35,207,37,171,44"/>
 <area shape="rect" id="Node000003" href="$namespaceizzi_1_1polyhedra_1_1detail.html#a1a0a38730759b46df17ae30d29d017ac" title=" " alt="" coords="220,67,361,103"/>
 <area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="171,64,207,72,202,72,171,69"/>

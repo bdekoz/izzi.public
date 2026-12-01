@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.16.1"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>izzi: /home/bkoz/src/izzi/src/izzi-svg-guilloche-json.h File Reference</title>
+<title>izzi: src/izzi-svg-guilloche-json.h File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -87,6 +87,9 @@ $(function() {
   <div class="headertitle"><div class="title">izzi-svg-guilloche-json.h File Reference</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Parse authored guilloche scenes and resolve their geometry, ink plates and metadata.
+<a href="#details">More...</a></p>
 <div class="textblock"><code>#include &quot;<a class="el" href="izzi-svg-guilloche_8h.html">izzi-svg-guilloche.h</a>&quot;</code><br />
 <code>#include &lt;rapidjson/document.h&gt;</code><br />
 <code>#include &lt;rapidjson/error/en.h&gt;</code><br />
@@ -195,6 +198,7 @@ Functions</h2></td></tr>
 <tr class="memitem:a1c3b6b66774a7660cf2bdc91a9091656" id="r_a1c3b6b66774a7660cf2bdc91a9091656"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi_1_1guilloche_1_1json__detail.html#a1c3b6b66774a7660cf2bdc91a9091656">izzi::guilloche::json_detail::serialize_resolved</a> (const <a class="el" href="structizzi_1_1guilloche_1_1scene__json__document.html">scene_json_document</a> &amp;document, const <a class="el" href="structizzi_1_1guilloche_1_1resolved__scene.html">resolved_scene</a> &amp;scene)</td></tr>
 <tr class="memitem:aa09add80b80affdb57f601120501d0be" id="r_aa09add80b80affdb57f601120501d0be"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi_1_1guilloche_1_1json__detail.html#aa09add80b80affdb57f601120501d0be">izzi::guilloche::json_detail::serialize_profile_bundle</a> (const <a class="el" href="structizzi_1_1guilloche_1_1scene__json__document.html">scene_json_document</a> &amp;authored, const std::array&lt; <a class="el" href="structizzi_1_1guilloche_1_1scene__profile__variant.html">scene_profile_variant</a>, 3 &gt; &amp;variants)</td></tr>
 <tr class="memitem:a9aa6236cc70f8eab254b5b3c97a0a350" id="r_a9aa6236cc70f8eab254b5b3c97a0a350"><td class="memItemLeft"><a class="el" href="structizzi_1_1guilloche_1_1scene__json__result.html">scene_json_result</a>&#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi_1_1guilloche.html#a9aa6236cc70f8eab254b5b3c97a0a350">izzi::guilloche::parse_guilloche_scene_json</a> (const std::string_view input, <a class="el" href="structizzi_1_1guilloche_1_1scene__json__context.html">scene_json_context</a> context={})</td></tr>
+<tr class="memdesc:a9aa6236cc70f8eab254b5b3c97a0a350"><td class="mdescLeft">&#160;</td><td class="mdescRight">Read an authored scene into a document with diagnostics for invalid inputs.  <br /></td></tr>
 <tr class="memitem:a687f04b584d3252298e7211121b010fa" id="r_a687f04b584d3252298e7211121b010fa"><td class="memItemLeft"><a class="el" href="structizzi_1_1guilloche_1_1resolved__scene__json__result.html">resolved_scene_json_result</a>&#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi_1_1guilloche.html#a687f04b584d3252298e7211121b010fa">izzi::guilloche::resolve_guilloche_scene_document</a> (<a class="el" href="structizzi_1_1guilloche_1_1scene__json__document.html">scene_json_document</a> document)</td></tr>
 <tr class="memitem:a727f648b7ec9d6c979d8315e0bdada4e" id="r_a727f648b7ec9d6c979d8315e0bdada4e"><td class="memItemLeft"><a class="el" href="structizzi_1_1guilloche_1_1resolved__scene__json__result.html">resolved_scene_json_result</a>&#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi_1_1guilloche.html#a727f648b7ec9d6c979d8315e0bdada4e">izzi::guilloche::resolve_guilloche_scene_json</a> (const std::string_view input, <a class="el" href="structizzi_1_1guilloche_1_1scene__json__context.html">scene_json_context</a> context={})</td></tr>
 <tr class="memitem:a6c8eae079279229280e1e718ea239059" id="r_a6c8eae079279229280e1e718ea239059"><td class="memItemLeft"><a class="el" href="structizzi_1_1guilloche_1_1scene__profile__bundle__result.html">scene_profile_bundle_result</a>&#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi_1_1guilloche.html#a6c8eae079279229280e1e718ea239059">izzi::guilloche::resolve_guilloche_scene_profile_bundle</a> (const std::string_view input, <a class="el" href="structizzi_1_1guilloche_1_1scene__json__context.html">scene_json_context</a> context={})</td></tr>
@@ -213,7 +217,9 @@ Variables</h2></td></tr>
 <tr class="memitem:a44bef989c3d27b512b3c1f84c7dd944f" id="r_a44bef989c3d27b512b3c1f84c7dd944f"><td class="memItemLeft">constexpr auto&#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi_1_1guilloche_1_1json__detail.html#a44bef989c3d27b512b3c1f84c7dd944f">izzi::guilloche::json_detail::ruling_apertures</a> =std::to_array&lt;std::string_view&gt;({&quot;rectangle&quot;,&quot;ellipse&quot;})</td></tr>
 <tr class="memitem:ab0c5ae00d78ceed4f06668bf150adcec" id="r_ab0c5ae00d78ceed4f06668bf150adcec"><td class="memItemLeft">constexpr auto&#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi_1_1guilloche_1_1json__detail.html#ab0c5ae00d78ceed4f06668bf150adcec">izzi::guilloche::json_detail::ink_spaces</a> =std::to_array&lt;std::string_view&gt;({&quot;sheet&quot;,&quot;plate&quot;})</td></tr>
 </table>
-</div><!-- contents -->
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>Parse authored guilloche scenes and resolve their geometry, ink plates and metadata. </p>
+</div></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
 Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.16.1

@@ -2,7 +2,7 @@
 <area shape="rect" id="Node000001" title="Emit a chord visualization: nodes on a circle with weighted chords between them (pure deterministic l..." alt="" coords="5,217,151,241"/>
 <area shape="rect" id="Node000002" href="$group__elements.html#ada0333b46b2547c6152f3f5811016a12" title=" " alt="" coords="810,5,944,42"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="99,215,179,171,303,112,377,82,454,55,535,33,615,17,708,11,798,15,793,17,708,16,616,22,536,38,456,60,379,87,306,117,182,176,102,219"/>
-<area shape="rect" id="Node000004" href="$namespacesvg.html#a46f7ae9d1be6ae3eb6b89e65e1fee24b" title="Accessibility contract for every emitted visualization: &lt;title&gt;, &lt;desc&gt;, and role=&quot;img&quot; (approved imp..." alt="" coords="199,180,342,217"/>
+<area shape="rect" id="Node000004" href="$namespacesvg.html#a46f7ae9d1be6ae3eb6b89e65e1fee24b" title="Append SVG &lt;title&gt; and &lt;desc&gt; elements to the visualization. Use the document title as the descriptio..." alt="" coords="199,180,342,217"/>
 <area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="150,215,185,211,181,214,152,220"/>
 <area shape="rect" id="Node000012" href="$namespacesvg.html#a3b4b07213c6b39323069da0ee61cd4f0" title="Make circle element." alt="" coords="215,278,326,302"/>
 <area shape="poly" id="edge13_Node000001_Node000012" title=" " alt="" coords="118,239,219,272,214,275,118,244"/>

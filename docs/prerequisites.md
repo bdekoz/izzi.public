@@ -2,9 +2,11 @@
 
 Back: [izzi](../README.md)
 
-The core toolchain targets Fedora 41 or Alma 9 on multi-core x86_64 hardware.
-
-Some familiarity with Linux, contemporary C++20, and SVG is assumed.
+Use a C++20 compiler for the installed headers. The source build uses CMake
+3.20 or later, and the Make wrappers configure tests with Python 3. Individual
+adapters have additional dependencies. For example, the mesh catalog uses the
+standard library, the printable atlas adds ReportLab, and the guilloche JSON
+adapter uses RapidJSON. [Building and testing](building.md) · [Installing and consuming](installing.md) · [Production dependencies](dependencies.md)
 
 **Text / subtitle / OCR machinery** (used by the time-to-die vertical and the
 subtitle capability):

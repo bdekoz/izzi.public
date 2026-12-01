@@ -325,7 +325,7 @@ var sectionId = 'dynsection-92';
 <!-- Node12 -->
 <g id="Node000012" class="node">
 <title>Node12</title>
-<g id="a_Node000012"><a xlink:href="namespacesvg.html#ad3c5f59f86bb309de4efd1187e5c004b" target="_top" xlink:title="Text at.">
+<g id="a_Node000012"><a xlink:href="namespacesvg.html#ad3c5f59f86bb309de4efd1187e5c004b" target="_top" xlink:title="Append text rotated about its own anchor.">
 <polygon fill="white" stroke="#666666" points="662,-489.75 575.5,-489.75 575.5,-472 662,-472 662,-489.75"/>
 <text xml:space="preserve" text-anchor="middle" x="618.75" y="-478.15" font-family="SourceSans" font-size="8.00">svg::styled_text_r</text>
 </a>
@@ -362,7 +362,7 @@ var sectionId = 'dynsection-92';
 <!-- Node15 -->
 <g id="Node000015" class="node">
 <title>Node15</title>
-<g id="a_Node000015"><a xlink:href="namespacesvg.html#a43b88f0c7e911161e757ccc5a5ccd607" target="_top" xlink:title="Text element at.">
+<g id="a_Node000015"><a xlink:href="namespacesvg.html#a43b88f0c7e911161e757ccc5a5ccd607" target="_top" xlink:title="Return rotated text with a central baseline.">
 <polygon fill="white" stroke="#666666" points="817.5,-404.75 736.25,-404.75 736.25,-387 817.5,-387 817.5,-404.75"/>
 <text xml:space="preserve" text-anchor="middle" x="776.88" y="-393.15" font-family="SourceSans" font-size="8.00">svg::style_text_r</text>
 </a>
@@ -416,7 +416,7 @@ var sectionId = 'dynsection-92';
 <!-- Node17 -->
 <g id="Node000017" class="node">
 <title>Node17</title>
-<g id="a_Node000017"><a xlink:href="namespacesvg.html#a74ca2344cea417d9107d56f4f53c5b0b" target="_top" xlink:title="Text element at.">
+<g id="a_Node000017"><a xlink:href="namespacesvg.html#a74ca2344cea417d9107d56f4f53c5b0b" target="_top" xlink:title="Return a finished text element that the caller can add to a drawing.">
 <polygon fill="white" stroke="#666666" points="964.75,-404.75 890.25,-404.75 890.25,-387 964.75,-387 964.75,-404.75"/>
 <text xml:space="preserve" text-anchor="middle" x="927.5" y="-393.15" font-family="SourceSans" font-size="8.00">svg::style_text</text>
 </a>

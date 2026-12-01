@@ -382,7 +382,7 @@ var sectionId = 'dynsection-51';
 <!-- Node30 -->
 <g id="Node000030" class="node">
 <title>Node30</title>
-<g id="a_Node000030"><a xlink:href="namespacesvg.html#a9db6a5b4873d6c5bd09a9d1a1db9d5c2" target="_top" xlink:title="Make lauburu.">
+<g id="a_Node000030"><a xlink:href="namespacesvg.html#a9db6a5b4873d6c5bd09a9d1a1db9d5c2" target="_top" xlink:title="Construct a closed four&#45;armed lauburu.">
 <polygon fill="white" stroke="#666666" points="570.62,-926.62 477.38,-926.62 477.38,-908.88 570.62,-908.88 570.62,-926.62"/>
 <text xml:space="preserve" text-anchor="middle" x="524" y="-915.02" font-family="SourceSans" font-size="8.00">svg::make_lauburu</text>
 </a>
@@ -472,7 +472,7 @@ var sectionId = 'dynsection-51';
 <!-- Node44 -->
 <g id="Node000044" class="node">
 <title>Node44</title>
-<g id="a_Node000044"><a xlink:href="namespacesvg.html#a841700121809e584021d614e1b50f629" target="_top" xlink:title="Make waves.">
+<g id="a_Node000044"><a xlink:href="namespacesvg.html#a841700121809e584021d614e1b50f629" target="_top" xlink:title="Construct a closed path along a damped sine wave.">
 <polygon fill="white" stroke="#666666" points="577.75,-885.62 470.25,-885.62 470.25,-867.88 577.75,-867.88 577.75,-885.62"/>
 <text xml:space="preserve" text-anchor="middle" x="524" y="-874.02" font-family="SourceSans" font-size="8.00">svg::make_path_ripple</text>
 </a>

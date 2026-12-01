@@ -1,5 +1,5 @@
 <map id="svg::add_visualization_accessibility" name="svg::add_visualization_accessibility">
-<area shape="rect" id="Node000001" title="Accessibility contract for every emitted visualization: &lt;title&gt;, &lt;desc&gt;, and role=&quot;img&quot; (approved imp..." alt="" coords="5,86,149,123"/>
+<area shape="rect" id="Node000001" title="Append SVG &lt;title&gt; and &lt;desc&gt; elements to the visualization. Use the document title as the descriptio..." alt="" coords="5,86,149,123"/>
 <area shape="rect" id="Node000002" href="$group__elements.html#a4a6af4e23b9f79f07d58780c128c5638" title=" " alt="" coords="197,62,374,86"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="148,91,188,87,183,90,150,97"/>
 <area shape="rect" id="Node000007" href="$group__elements.html#a26869d2a66e57c0d83f2df21d25cd875" title=" " alt="" coords="212,113,358,150"/>

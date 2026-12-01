@@ -39,14 +39,16 @@ make check-clang
 make check-compilers
 make check-prefixes
 make check-install
+make docs-release-check
 ```
 
-The current isolated-header/ODR baseline intentionally fails the same 23 of 35
-tests under both observed compilers. Do not hide, skip, or normalize those
-failures. See
-[`docs/development/sessions/20260808.milestone_0_baseline.md`](docs/development/sessions/20260808.milestone_0_baseline.md) for the exact
-inventory. A change is a regression if it adds a failing header/test or makes
-the compiler outcomes diverge without an explicit, reviewed reason.
+Run the full suite under GCC and Clang for a release. Each run checks the
+Make commands in the build guide and builds the geometry and engraving
+listings as consumers of the relocated installation. Run the documentation
+checks on their own with the last command above. The August migration inventory
+records the original 23 failing header and ODR checks. The November release
+passed the full suite under both compilers.
+[Build guide](docs/building.md#documentation-checks-and-api-generation) · [August inventory](docs/development/sessions/20260808.milestone_0_baseline.md) · [November release verification](docs/development/sessions/20261116.release.md#verification-and-publication)
 
 Run a focused test by name:
 

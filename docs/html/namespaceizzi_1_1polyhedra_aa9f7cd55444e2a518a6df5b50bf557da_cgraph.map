@@ -2,7 +2,7 @@
 <area shape="rect" id="Node000001" title="Canonical names accept spaces, underscores or hyphens. J1 through J92 are aliases." alt="" coords="5,164,189,188"/>
 <area shape="rect" id="Node000002" href="$namespaceizzi_1_1polyhedra.html#aa398380a7a3c8c8195f7d4deac338833" title="One entry per convex solid, up to reflection." alt="" coords="256,114,407,138"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="156,161,259,140,255,144,158,166"/>
-<area shape="rect" id="Node000003" href="$namespaceizzi_1_1polyhedra.html#aa770576bcb83222a90d631342923a1fe" title=" " alt="" coords="474,165,657,189"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi_1_1polyhedra.html#aa770576bcb83222a90d631342923a1fe" title="Construct an independently owned mesh for a convex catalog entry." alt="" coords="474,165,657,189"/>
 <area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="189,173,459,174,457,179,189,179"/>
 <area shape="rect" id="Node000012" href="$namespaceizzi_1_1polyhedra.html#af7d5db2030b5b2e2ed13d14b7b80cebd" title=" " alt="" coords="237,213,426,237"/>
 <area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="157,185,259,208,254,211,157,191"/>
@@ -23,6 +23,6 @@
 <area shape="rect" id="Node000010" href="$namespaceizzi_1_1polyhedra.html#a620ed77808534edd89ab2c82b7ec9d7c" title=" " alt="" coords="944,258,1076,282"/>
 <area shape="poly" id="edge9_Node000004_Node000010" title=" " alt="" coords="854,160,876,172,893,191,901,209,909,227,924,244,933,252,928,251,921,248,904,230,896,211,889,193,873,176,853,165"/>
 <area shape="poly" id="edge12_Node000012_Node000003" title=" " alt="" coords="392,210,487,193,492,192,393,215"/>
-<area shape="rect" id="Node000013" href="$namespaceizzi_1_1polyhedra.html#a7c1e6a33957feacea4860870416ee42f" title=" " alt="" coords="481,213,650,237"/>
+<area shape="rect" id="Node000013" href="$namespaceizzi_1_1polyhedra.html#a7c1e6a33957feacea4860870416ee42f" title="Look up a Johnson catalog ID by its conventional number, from 1 through 92." alt="" coords="481,213,650,237"/>
 <area shape="poly" id="edge13_Node000012_Node000013" title=" " alt="" coords="426,222,468,225,463,225,427,228"/>
 </map>

@@ -72,6 +72,9 @@ also gives the underlying CMake targets, CTest label and native mesh export.
 
 ## Example forms and compositions
 
+`make examples` builds both books by running `examples-forms` and
+`examples-composition`. Run either target on its own to rebuild one book.
+
 `make examples-forms` builds native baselines, parameter comparisons and
 temporal studies. `make examples-composition` builds authored wild scenes and
 two- and three-family crossovers. Each command runs its own strict checks and
@@ -96,8 +99,9 @@ make examples-composition-reels
 
 Override the `EXAMPLES_STUDY_` or `EXAMPLES_COMPOSITION_` variables for output
 directories, PDF paths, process counts, scratch space and reel destinations.
-The `-compact` targets rebuild just the compact PDF from completed evidence;
-`-vector` also exports the full vector book. Pilots and selected renderer
+`make examples-forms-compact` and `make examples-composition-compact` rebuild
+the compact PDFs from completed evidence. The vector targets also export the
+full vector books. Pilots and selected renderer
 invocations validate their requested scope without claiming full coverage.
 
 Native worker compilation requires a C++20 compiler and RapidJSON. Rendering
@@ -110,11 +114,30 @@ for selectors, artifact contracts, caching, coverage requirements and direct
 export commands. Historical example-generation evidence remains documented
 in the [September 21 session](development/sessions/20260921.make_examples_review_1.md).
 
+## Engraving, shadow type and publication
+
+| Make target | Inputs, outputs and checks |
+| --- | --- |
+| `make guilloche-expanded-field` | Compiles the C++ scene renderer and produces the layered 22 × 17 inch SVG, 600 dpi PNG, swatches and resolved recipes in `outputs/guilloche-expanded-field/`. Set `GUILLOCHE_EXPANDED_OUTPUT` to redirect them. [Scene authoring and proof checks](generative_patterns/guilloche-expanded-field.md#render-a-sheet-or-a-single-example) |
+| `make type-experiment-shadow-v1`, `make check-type-experiment-shadow-v1` | Builds and checks the five Outside fonts. Both recipes use `TYPE_SHADOW_OUTPUT`. |
+| `make type-experiment-shadow-v2`, `make check-type-experiment-shadow-v2` | Builds and checks the upright Incised fonts and their shaded areas. Both use `TYPE_SHADOW_V2_OUTPUT`. |
+| `make type-experiment-shadow-v3`, `make check-type-experiment-shadow-v3` | Builds and checks the Incised-CCW90 mounting. Both use `TYPE_SHADOW_V3_OUTPUT`. [Font dependencies, specimens and print scale](visual_workflow/tool_shadow_type.md#rebuild-and-verify) |
+| `make check-publication-unit` | Runs the Python admission and page-geometry tests with temporary fixtures. |
+| `make check-publication-integration` | Builds and validates sample packages with the PDF tools, Java and EPUBCheck. Pass `EPUBCHECK_JAR` as the path to the installed jar. |
+| `make examples-publication` | Builds the portrait A4 sampler, reflowable EPUB, mobile PDF and review renders. `PUBLICATION_OUTPUT` defaults to `outputs/publication-example`. |
+| `make examples-publication-landscape` | Builds the landscape sampler with artwork facing its legend. `PUBLICATION_LANDSCAPE_OUTPUT` defaults to `outputs/publication-example-landscape`. |
+| `make examples-publication-spread` | Builds the full-bleed portrait spread sampler. `PUBLICATION_SPREAD_OUTPUT` defaults to `outputs/publication-spread-example`. |
+
+The three publication examples require the same `EPUBCHECK_JAR` and Python
+publishing environment as the integration test. Set `PYTHON` to its interpreter.
+Each layout has its own output directory and validation receipt. [Publication dependencies](dependencies.md#publication-production-november-2026) · [Example inputs and deliverables](../examples/publication/README.md)
+
 ## Documentation checks and API generation
 
 ```sh
 make docs-check
 make docs-check MERMAID_CLI=/tmp/izzi-documentation-mermaid/node_modules/.bin/mmdc
+make docs-release-check
 make docs-api
 ```
 
@@ -124,12 +147,37 @@ are inventoried separately. Supplying the pinned Mermaid CLI also renders every
 Mermaid block; installation instructions are in [Workflow diagrams](workflows.md#provenance-and-diagram-files).
 It does not check external URLs or promise a complete Jekyll anchor emulation.
 
-`docs-api` builds both the main and Screen Glitch references in a temporary
-build directory, disables source listings, checks the geometry, portrait and
-Screen Glitch entry points, and audits HTML links before replacing `docs/html`. The old tree and
-generation logs remain in that build directory. It does not commit or publish.
+`make docs-release-check` runs the documentation release tests with GNU Make,
+CMake, Python 3 and the selected C++20 compiler. These tests also run in the
+ordinary `make check` suite and under each compiler in `make check-compilers`.
+
+- **Make commands.** The check reads GNU Make’s expanded top-level rules and
+  compares the named goals with the commands printed in this guide. An added
+  goal needs a command here. A rename reports both the missing command and the
+  obsolete name. Put each invocation in an inline code span or a shell block.
+  The inventory works in a source archive without Git history.
+- **Installed C++ examples.** The check installs the Development component in a
+  temporary prefix, moves it and builds a separate CMake consumer linked to
+  `izzi::izzi`. It compiles and runs every C++ listing in the geometry and
+  expanded-field guides. Each listing supplies its own `main`. For a proposed
+  interface, place `<!-- docs-example: proposal -->` directly above its fence.
+  A compiler diagnostic identifies the guide and line. Use `BUILD_DIR` and
+  `CXX` to repeat the check with a second compiler.
+  [Geometry example](development/20261129.non_platonic_geometry.md#header-names-and-call-sites) · [Engraving examples](generative_patterns/guilloche-expanded-field.md#native-geometry)
+
+`make docs-api` generates the main and Screen Glitch references in a temporary
+build directory. Both warning logs must be empty before installation. It
+checks the geometry, engraving, guilloche, portrait and Screen Glitch entry
+points, follows the rotated-text overloads and SVG image element to their
+anchors, and audits HTML links before replacing `docs/html`. The receipt,
+generation logs and previous tree remain in the build directory. The API
+landing page links to the published manual, and header pages show paths
+relative to the project.
+
 Use `scripts/publish-public-mirror.sh --dry-run` after committing the intended
-source to audit the curated public snapshot; `--push` publishes that snapshot.
+source to audit the curated public snapshot. The publisher checks the three
+embedded noon specimens along with the other public links. Use `--push` to
+publish the audited snapshot.
 
 ## Direct CMake and compiler checks
 
@@ -158,3 +206,35 @@ of the migration-era known failures, retained for provenance only. See
 [`CONTRIBUTING.md`](../CONTRIBUTING.md) for focused tests, family gates
 (`color-check`, `movement-check`, `visualization-check`), and visual
 candidate generation.
+
+## Additional Make targets
+
+Choose the row for the work you want to reproduce. Review commands generally
+write media to the checkout. The corresponding check or verify command names
+the evidence it exercises in its output.
+
+| Build and release task | Commands |
+| --- | --- |
+| Run the suite with one compiler | `make check-gcc` · `make check-clang` |
+| Check the header migration inventory or test installed and build-tree packages | `make check-prefixes` · `make check-install` |
+| Check tracked files and the resource split, or exercise the resource adapters | `make check-tracked-secrets` · `make resources-check` · `make resources-smoke` |
+| Generate and compare visual fidelity evidence | `make visual-fidelity` · `make visual-fidelity-candidate` · `make visual-fidelity-compare` |
+| Create a project plan or a vertical plan | `make plan-scaffold PRODUCT=short NAME=sample CONCEPT="one-line concept"` · `make plan-vertical-scaffold NAME=sample CONCEPT="one-line concept"` |
+
+| Drawing and motion study | Commands |
+| --- | --- |
+| Color, movement and visualization controls and review plates | `make color-check` · `make color-review` · `make movement-check` · `make movement-review` · `make visualization-check` · `make visualization-review` |
+| Video glitch plates, supercut assembly, and voice selection | `make video-glitch-check` · `make video-glitch-review` · `make supercut-check` · `make voice-selection-check` · `make voice-selection-verify` |
+| Edge tension native checks, gallery plates and selected-form PDF study | `make edge-tension-check` · `make edge-tension-plates` · `make edge-tension-study` |
+| Guilloche native suite, enrichment plates, capability and latent-image studies | `make guilloche-check` · `make guilloche-enrichment-review` · `make guilloche-capability-review` · `make guilloche-latent-review` |
+| Guilloche editions and transitions | `make guilloche-review` · `make guilloche-transitions-review` · `make guilloche-v3-review` · `make guilloche-v3-wild-motion-review` |
+| Guilloche v4, repeatability and the current review round | `make guilloche-v4-review` · `make guilloche-v4-verify` · `make guilloche-v4-determinism` · `make guilloche-current-review` · `make guilloche-current-verify` |
+| Dutch engraving plates and checks by stage | `make guilloche-dutch-review` · `make guilloche-dutch-check` · `make guilloche-dutch-stage5-review` · `make guilloche-dutch-stage5-check` · `make guilloche-dutch-stage6-review` · `make guilloche-dutch-stage6-check` · `make guilloche-dutch-stage7-review` · `make guilloche-dutch-stage7-check` |
+| Moiré, surface tension and the combined pattern review | `make moire-v1-review` · `make moire-v1-verify` · `make surface-tension-v1-review` · `make surface-tension-v1-verify` · `make pattern-review` · `make pattern-review-verify` |
+| Interference motion, independent regeneration and the expanded studies | `make interference-motion-review` · `make interference-motion-verify` · `make interference-motion-determinism` · `make interference-expanded-review` · `make interference-expanded-verify` |
+| 3D, 4D and combined synthesis rounds | `make synthesis-3d-review` · `make synthesis-3d-verify` · `make synthesis-4d-review` · `make synthesis-4d-verify` · `make synthesis-review` · `make synthesis-review-verify` |
+| Danmaku wind, original study and stages 2–3 | `make danmaku-wind-review` · `make danmaku-wind-verify` · `make danmaku-wind-stage-2-review` · `make danmaku-wind-stage-2-verify` · `make danmaku-wind-stage-3-review` · `make danmaku-wind-stage-3-verify` |
+| Danmaku wind, stages 4–6 | `make danmaku-wind-stage-4-review` · `make danmaku-wind-stage-4-verify` · `make danmaku-wind-stage-5-review` · `make danmaku-wind-stage-5-verify` · `make danmaku-wind-stage-6-review` · `make danmaku-wind-stage-6-verify` |
+| Seed-image intake and wild-motion episodes | `make seed-image-stage0-review` · `make seed-image-stage0-verify` · `make wild-motion-episodes-review` · `make wild-motion-episodes-verify` |
+| Assemble and verify the visual review or combined generative pass | `make visual-review-assemble` · `make visual-review-verify` · `make generative-review-pass` · `make generative-review-pass-verify` |
+| Render the generation families or capture the reference-image set | `make generation-families-review` · `make generation-snapshot` |

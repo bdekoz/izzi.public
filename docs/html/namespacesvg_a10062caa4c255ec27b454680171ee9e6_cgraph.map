@@ -10,7 +10,7 @@
 <area shape="poly" id="edge72_Node000001_Node000013" title=" " alt="" coords="90,776,93,696,110,565,126,490,149,414,181,340,223,272,272,214,320,177,377,152,451,130,554,101,598,91,640,86,680,87,723,93,769,108,821,130,839,144,848,159,856,175,869,192,910,222,905,222,866,196,851,178,843,162,835,147,818,135,767,113,722,99,680,92,640,92,599,97,556,106,453,135,379,157,323,182,276,218,227,275,186,343,154,416,131,492,115,566,98,696,95,777"/>
 <area shape="rect" id="Node000017" href="$namespacesvg.html#ad72755f0dd754c3f21db502b5a1aa626" title="Make icosahedron shape (20) in 2D simulated 3D." alt="" coords="240,606,389,630"/>
 <area shape="poly" id="edge16_Node000001_Node000017" title=" " alt="" coords="106,775,286,637,285,642,110,778"/>
-<area shape="rect" id="Node000026" href="$namespacesvg.html#a9db6a5b4873d6c5bd09a9d1a1db9d5c2" title="Make lauburu." alt="" coords="252,1069,376,1092"/>
+<area shape="rect" id="Node000026" href="$namespacesvg.html#a9db6a5b4873d6c5bd09a9d1a1db9d5c2" title="Construct a closed four&#45;armed lauburu." alt="" coords="252,1069,376,1092"/>
 <area shape="poly" id="edge30_Node000001_Node000026" title=" " alt="" coords="96,798,114,841,141,901,179,967,201,999,227,1028,247,1045,272,1061,266,1062,244,1050,223,1032,197,1002,174,970,136,903,109,843,96,803"/>
 <area shape="rect" id="Node000031" href="$namespacesvg.html#a9e778efad22cd48314bc74bec4b94739" title="Draw the twelve edges in the original octahedron marker projection." alt="" coords="242,526,386,550"/>
 <area shape="poly" id="edge39_Node000001_Node000031" title=" " alt="" coords="96,775,143,694,180,641,223,592,247,572,276,555,273,560,251,576,227,596,184,644,147,696,101,777"/>
@@ -20,7 +20,7 @@
 <area shape="poly" id="edge47_Node000001_Node000033" title=" " alt="" coords="105,798,157,840,190,863,226,884,244,892,239,894,223,888,188,868,154,845,106,804"/>
 <area shape="rect" id="Node000034" href="$namespacesvg.html#a89b4e26d36f84efbbbb4de0b1c86efd4" title="Make a polygon marker for line graphs." alt="" coords="240,850,389,874"/>
 <area shape="poly" id="edge49_Node000001_Node000034" title=" " alt="" coords="129,798,264,843,259,846,130,804"/>
-<area shape="rect" id="Node000040" href="$namespacesvg.html#a841700121809e584021d614e1b50f629" title="Make waves." alt="" coords="243,946,386,970"/>
+<area shape="rect" id="Node000040" href="$namespacesvg.html#a841700121809e584021d614e1b50f629" title="Construct a closed path along a damped sine wave." alt="" coords="243,946,386,970"/>
 <area shape="poly" id="edge58_Node000001_Node000040" title=" " alt="" coords="100,798,149,863,185,900,226,932,238,939,233,940,223,936,181,904,145,866,100,804"/>
 <area shape="rect" id="Node000041" href="$namespacesvg.html#a6d74164865f0ce78569fa2bc5ca5dff8" title="Create rectangle element with title and tooltip information." alt="" coords="242,994,386,1018"/>
 <area shape="poly" id="edge60_Node000001_Node000041" title=" " alt="" coords="97,798,116,835,142,884,180,936,202,959,226,980,235,987,230,987,223,984,198,963,175,939,138,887,111,838,97,803"/>

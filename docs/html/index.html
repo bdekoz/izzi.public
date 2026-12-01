@@ -76,38 +76,38 @@ $(function() {
   <div class="headertitle"><div class="title">izzi </div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><p><a class="anchor" id="md__2home_2bkoz_2src_2izzi_2README"></a></p>
+<div class="textblock"><p><a class="anchor" id="md_README"></a></p>
 <p>Izzi is a C++20 header-only library for directly creating visual elements using a shrewdly-selected subset of the full Scalable Vector Graphics <a href="https://www.w3.org/TR/SVG2/">(SVG) standard</a>.</p>
 <p>It supports graphing, cartography, scientific documentation, generative design, generative art, visual thinking, physical artifact generation for large-format inkjet printers, multi-channel animation, vertical video, and web workflows.</p>
 <p><b>DOCUMENTATION</b></p>
 <ul>
 <li><b>Intro</b><ul>
-<li>Prerequisites</li>
-<li>Building and testing</li>
-<li>Installing and consuming</li>
-<li>Using</li>
+<li><a href="https://bdekoz.github.io/izzi.public/docs/prerequisites.html">Prerequisites</a></li>
+<li><a href="https://bdekoz.github.io/izzi.public/docs/building.html">Building and testing</a></li>
+<li><a href="https://bdekoz.github.io/izzi.public/docs/installing.html">Installing and consuming</a></li>
+<li><a href="https://bdekoz.github.io/izzi.public/docs/using.html">Using</a></li>
 </ul>
 </li>
 <li><b>Generative families</b><ul>
 <li><a href="https://bdekoz.github.io/izzi.public/docs/generative_patterns.html">Pattern</a> — hamonshu, guilloche, moire, surface tension, radial, damped harmonograph, grignani, roulette</li>
 <li><a href="https://bdekoz.github.io/izzi.public/docs/generative_colors.html">Color</a> — palettes, bands, RGB/HSV quantization, perceptual tints</li>
 <li><a href="https://bdekoz.github.io/izzi.public/docs/generative_movement.html">Movement</a> — path movement and screen media effects</li>
-<li>Screen media glitch — composition, film decay, and video glitch</li>
+<li><a href="https://bdekoz.github.io/izzi.public/docs/generative_movement/screen-glitch.html">Screen media glitch</a> — composition, <a href="https://bdekoz.github.io/izzi.public/docs/generative_movement/film-decay.html">film decay</a>, and <a href="https://bdekoz.github.io/izzi.public/docs/generative_movement/video-glitch.html">video glitch</a></li>
 <li><a href="https://bdekoz.github.io/izzi.public/docs/generative_visualization.html">Visualization</a> — grids, tables, line/chord/kusama graphs</li>
 </ul>
 </li>
-<li><b>API reference:</b> <a href="index.html">Doxygen</a>, <a href="namespaceizzi_1_1polyhedra.html">Polyhedral geometry</a>, <a href="screen-glitch/index.html">Screen Glitch</a></li>
+<li><b>API reference:</b> <a href="index.html">Doxygen</a>, <a href="namespaceizzi_1_1polyhedra.html">Polyhedral geometry</a>, <a href="namespaceizzi_1_1engraving.html">Engraving</a>, <a href="namespaceizzi_1_1guilloche.html">Guilloche</a>, <a href="namespaceizzi_1_1portrait.html">Portrait</a>, <a href="screen-glitch/index.html">Screen Glitch</a></li>
 <li><b>Workflows</b><ul>
-<li>General</li>
-<li>Visual<ul>
-<li><a href="docs/visual_workflow.md#graphics">Graphics</a></li>
-<li><a href="docs/visual_workflow.md#motion-and-video">Motion and video</a></li>
-<li><a href="docs/visual_workflow.md#print-and-publication">Print and publication</a></li>
+<li><a href="https://bdekoz.github.io/izzi.public/docs/workflows.html">General</a></li>
+<li><a href="https://bdekoz.github.io/izzi.public/docs/visual_workflow.html">Visual</a><ul>
+<li><a href="https://bdekoz.github.io/izzi.public/docs/visual_workflow.html#graphics">Graphics</a></li>
+<li><a href="https://bdekoz.github.io/izzi.public/docs/visual_workflow.html#motion-and-video">Motion and video</a></li>
+<li><a href="https://bdekoz.github.io/izzi.public/docs/visual_workflow.html#print-and-publication">Print and publication</a></li>
 </ul>
 </li>
-<li>Audio<ul>
-<li><a href="docs/audio_workflow.md#speech-and-voices">Speech and voices</a></li>
-<li><a href="docs/audio_workflow.md#transcription">Transcription</a></li>
+<li><a href="https://bdekoz.github.io/izzi.public/docs/audio_workflow.html">Audio</a><ul>
+<li><a href="https://bdekoz.github.io/izzi.public/docs/audio_workflow.html#speech-and-voices">Speech and voices</a></li>
+<li><a href="https://bdekoz.github.io/izzi.public/docs/audio_workflow.html#transcription">Transcription</a></li>
 </ul>
 </li>
 </ul>
@@ -121,15 +121,15 @@ $(function() {
 <div class="line">make polyhedral-atlas</div>
 <div class="line">make examples-forms</div>
 <div class="line">make examples-composition</div>
-</div><!-- fragment --><p><span class="tt">make all</span> configures <span class="tt">build/cmake</span> and compiles the registered library tests and examples. <span class="tt">make clean</span> removes those compiled artifacts while retaining CMake configuration. <span class="tt">make examples-forms</span> validates native form controls and temporal behavior; <span class="tt">make examples-composition</span> validates authored wild scenes and crossovers. Each independently exports an HTML/SVG/PNG book and compact PDF, with source hashes and coverage receipts. Evidence lives in <span class="tt">build/examples-study</span> and <span class="tt">build/examples-composition</span>; dated PDFs live in <span class="tt">outputs</span>. See Building and testing for dependencies and Examples workflows for commands, selectors and output overrides.</p>
+</div><!-- fragment --><p><span class="tt">make all</span> configures <span class="tt">build/cmake</span> and compiles the registered library tests and examples. <span class="tt">make clean</span> removes those compiled artifacts while retaining CMake configuration. <span class="tt">make examples-forms</span> validates native form controls and temporal behavior; <span class="tt">make examples-composition</span> validates authored wild scenes and crossovers. Each independently exports an HTML/SVG/PNG book and compact PDF, with source hashes and coverage receipts. Evidence lives in <span class="tt">build/examples-study</span> and <span class="tt">build/examples-composition</span>; dated PDFs live in <span class="tt">outputs</span>. See <a href="https://bdekoz.github.io/izzi.public/docs/building.html">Building and testing</a> for dependencies and <a href="https://bdekoz.github.io/izzi.public/docs/development/examples-workflows.html">Examples workflows</a> for commands, selectors and output overrides.</p>
 <p><span class="tt">make geometry-check</span> compiles the public geometry headers and tests meshes, nets and star surfaces. <span class="tt">make polyhedral-atlas</span> writes the interactive HTML, 39-page vector PDF and SVG sampler to <span class="tt">outputs/polyhedral-atlas/</span>.</p>
-<p>The Meta guilloche 2 production record links the September 29 Review 4 stills, 44-page PDF and four technically verified compact reels. See the guilloche workflow for native rendering, complete-background exits and delivery checks.</p>
-<p>The portrait and print workflow maps the completed anniversary and holiday editions. Anniversary stage 4 refreshes twenty front/back pairs; holiday v3 and v4 each deliver fifty whole-photo designs. Holiday v4 retains the output name <span class="tt">fall-crazy-pants</span>. Native DLH controls, guilloche, 600 dpi artwork, PDF exports and validation records are linked there. Physical print proofing and final selection remain.</p>
-<p>The development index tracks recent work and distinguishes technical delivery from human acceptance. See the November documentation review for current gaps and the staged improvement plan.</p>
+<p>The <a href="https://bdekoz.github.io/izzi.public/docs/development/sessions/20260929.meta_guilloche_2.html">Meta guilloche 2 production record</a> links the September 29 Review 4 stills, 44-page PDF and four technically verified compact reels. See the <a href="https://bdekoz.github.io/izzi.public/docs/visual_workflow/tool_guilloche.html">guilloche workflow</a> for native rendering, complete-background exits and delivery checks.</p>
+<p>The Anniversary Stage 7 print pair is the v7.0 Normal-blend front and v7.1 wild guilloche sheet. Holiday v3 and v4 each deliver fifty whole-photo designs. The signage editions model raised and incised letters at five solar hours. Compare their three noon shadows at the same cap height. <a href="https://bdekoz.github.io/izzi.public/docs/visual_workflow/tool_portrait_print.html">Portrait and print workflow</a> · <a href="https://bdekoz.github.io/izzi.public/docs/visual_workflow/tool_shadow_type.html#compare-the-noon-shadows">Noon font specimens</a></p>
+<p>The <a href="https://bdekoz.github.io/izzi.public/docs/development/index.html">development index</a> tracks recent work and distinguishes technical delivery from human acceptance. The November documentation survey records the public specimens, installed C++ examples, Make coverage and warning counts. <a href="https://bdekoz.github.io/izzi.public/docs/development/sessions/20261130.documentation_review_2.html#december-1-implementation">Implementation and verification</a></p>
 <p><b>PUBLISHING THE PUBLIC SITE</b></p>
 <p>The public docs site (<a href="https://bdekoz.github.io/izzi.public/">https://bdekoz.github.io/izzi.public/</a>) is a curated snapshot of this repository: <span class="tt">docs/</span>, <span class="tt">examples/</span>, <span class="tt">schemas/</span>, <span class="tt">config/publication/</span>, and the root documentation including <span class="tt">CHANGELOG.md</span>, with <span class="tt">src/</span> and other private trees excluded. Refresh it with:</p>
 <div class="fragment"><div class="line">scripts/publish-public-mirror.sh --push</div>
-</div><!-- fragment --><p>Add <span class="tt">--regen-doxygen</span> to regenerate <span class="tt">docs/html</span> (with <span class="tt">SOURCE_BROWSER = NO</span>, source-listing pages stripped) and commit that to this repository first. Use <span class="tt">--dry-run</span> to build and audit the snapshot without changing any repository. The refresh also regenerates the focused Screen Glitch reference. In the snapshot, source-header links use available API pages and links to excluded local artifacts become plain labels; genuinely missing public targets still fail the audit. Dry runs use committed <span class="tt">HEAD</span>, so commit reviewed documentation changes before refreshing the public site. The three current workflow SVGs and their hardware inventory are copied from <span class="tt">resources.static/workflows/</span> into the snapshot's <span class="tt">docs/workflow-diagrams/</span>; their documentation links are rewritten to those public copies. The snapshot also includes the three finished files in <span class="tt">outputs/polyhedral-atlas/</span>. </p>
+</div><!-- fragment --><p>Add <span class="tt">--regen-doxygen</span> to rebuild the main and focused Screen Glitch references in <span class="tt">docs/html</span> and commit them to the source repository before publication. Both editions use <span class="tt">SOURCE_BROWSER = NO</span>. Use <span class="tt">--dry-run</span> for a local audit of the committed snapshot. In the snapshot, source-header links use available API pages and links to excluded local artifacts become plain labels; genuinely missing public targets still fail the audit. Dry runs use committed <span class="tt">HEAD</span>, so commit reviewed documentation changes before refreshing the public site. The three current workflow SVGs and their hardware inventory are copied from <span class="tt">resources.static/workflows/</span> into the snapshot's <span class="tt">docs/workflow-diagrams/</span>; their documentation links are rewritten to those public copies. The snapshot also includes the three finished files in <span class="tt">outputs/polyhedral-atlas/</span>. </p>
 </div></div><!-- PageDoc -->
 <a href="doxygen_crawl.html"></a>
 </div><!-- contents -->

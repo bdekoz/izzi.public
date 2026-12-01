@@ -449,7 +449,7 @@ var sectionId = 'dynsection-3';
 <!-- Node113 -->
 <g id="Node000113" class="node">
 <title>Node113</title>
-<g id="a_Node000113"><a xlink:href="namespacesvg.html#a9db6a5b4873d6c5bd09a9d1a1db9d5c2" target="_top" xlink:title="Make lauburu.">
+<g id="a_Node000113"><a xlink:href="namespacesvg.html#a9db6a5b4873d6c5bd09a9d1a1db9d5c2" target="_top" xlink:title="Construct a closed four&#45;armed lauburu.">
 <polygon fill="white" stroke="#666666" points="1087.75,-3282.47 994.5,-3282.47 994.5,-3264.72 1087.75,-3264.72 1087.75,-3282.47"/>
 <text xml:space="preserve" text-anchor="middle" x="1041.12" y="-3270.87" font-family="SourceSans" font-size="8.00">svg::make_lauburu</text>
 </a>
@@ -1418,7 +1418,7 @@ var sectionId = 'dynsection-3';
 <!-- Node34 -->
 <g id="Node000034" class="node">
 <title>Node34</title>
-<g id="a_Node000034"><a xlink:href="namespacesvg.html#a46f7ae9d1be6ae3eb6b89e65e1fee24b" target="_top" xlink:title="Accessibility contract for every emitted visualization: &lt;title&gt;, &lt;desc&gt;, and role=&quot;img&quot; (approved imp...">
+<g id="a_Node000034"><a xlink:href="namespacesvg.html#a46f7ae9d1be6ae3eb6b89e65e1fee24b" target="_top" xlink:title="Append SVG &lt;title&gt; and &lt;desc&gt; elements to the visualization. Use the document title as the descriptio...">
 <polygon fill="white" stroke="#666666" points="901.5,-1111.34 794,-1111.34 794,-1083.84 901.5,-1083.84 901.5,-1111.34"/>
 <text xml:space="preserve" text-anchor="start" x="802" y="-1099.74" font-family="SourceSans" font-size="8.00">svg::add_visualization</text>
 <text xml:space="preserve" text-anchor="middle" x="847.75" y="-1089.99" font-family="SourceSans" font-size="8.00">_accessibility</text>
@@ -1606,7 +1606,7 @@ var sectionId = 'dynsection-3';
 <!-- Node59 -->
 <g id="Node000059" class="node">
 <title>Node59</title>
-<g id="a_Node000059"><a xlink:href="namespacesvg.html#a1f7d3202fb81e08877157baf0ad6ccdf" target="_top" xlink:title="Text at.">
+<g id="a_Node000059"><a xlink:href="namespacesvg.html#a1f7d3202fb81e08877157baf0ad6ccdf" target="_top" xlink:title="Append text with an optional SVG transform.">
 <polygon fill="white" stroke="#666666" points="1081,-2178.47 1001.25,-2178.47 1001.25,-2160.72 1081,-2160.72 1081,-2178.47"/>
 <text xml:space="preserve" text-anchor="middle" x="1041.12" y="-2166.87" font-family="SourceSans" font-size="8.00">svg::styled_text</text>
 </a>
@@ -1624,7 +1624,7 @@ var sectionId = 'dynsection-3';
 <!-- Node69 -->
 <g id="Node000069" class="node">
 <title>Node69</title>
-<g id="a_Node000069"><a xlink:href="namespacesvg.html#ad3c5f59f86bb309de4efd1187e5c004b" target="_top" xlink:title="Text at.">
+<g id="a_Node000069"><a xlink:href="namespacesvg.html#ad3c5f59f86bb309de4efd1187e5c004b" target="_top" xlink:title="Append text rotated about its own anchor.">
 <polygon fill="white" stroke="#666666" points="1262,-1939.47 1175.5,-1939.47 1175.5,-1921.72 1262,-1921.72 1262,-1939.47"/>
 <text xml:space="preserve" text-anchor="middle" x="1218.75" y="-1927.87" font-family="SourceSans" font-size="8.00">svg::styled_text_r</text>
 </a>
@@ -2005,7 +2005,7 @@ var sectionId = 'dynsection-3';
 <!-- Node60 -->
 <g id="Node000060" class="node">
 <title>Node60</title>
-<g id="a_Node000060"><a xlink:href="namespacesvg.html#a74ca2344cea417d9107d56f4f53c5b0b" target="_top" xlink:title="Text element at.">
+<g id="a_Node000060"><a xlink:href="namespacesvg.html#a74ca2344cea417d9107d56f4f53c5b0b" target="_top" xlink:title="Return a finished text element that the caller can add to a drawing.">
 <polygon fill="white" stroke="#666666" points="1580.12,-3168.47 1505.62,-3168.47 1505.62,-3150.72 1580.12,-3150.72 1580.12,-3168.47"/>
 <text xml:space="preserve" text-anchor="middle" x="1542.88" y="-3156.87" font-family="SourceSans" font-size="8.00">svg::style_text</text>
 </a>
@@ -2219,7 +2219,7 @@ var sectionId = 'dynsection-3';
 <!-- Node70 -->
 <g id="Node000070" class="node">
 <title>Node70</title>
-<g id="a_Node000070"><a xlink:href="namespacesvg.html#a43b88f0c7e911161e757ccc5a5ccd607" target="_top" xlink:title="Text element at.">
+<g id="a_Node000070"><a xlink:href="namespacesvg.html#a43b88f0c7e911161e757ccc5a5ccd607" target="_top" xlink:title="Return rotated text with a central baseline.">
 <polygon fill="white" stroke="#666666" points="1427.25,-1883.47 1346,-1883.47 1346,-1865.72 1427.25,-1865.72 1427.25,-1883.47"/>
 <text xml:space="preserve" text-anchor="middle" x="1386.62" y="-1871.87" font-family="SourceSans" font-size="8.00">svg::style_text_r</text>
 </a>
@@ -2665,7 +2665,7 @@ var sectionId = 'dynsection-3';
 <!-- Node105 -->
 <g id="Node000105" class="node">
 <title>Node105</title>
-<g id="a_Node000105"><a xlink:href="namespacesvg.html#a05f20ffd56f6e435d7088fb10826709b" target="_top" xlink:title="The number of significant digits in.">
+<g id="a_Node000105"><a xlink:href="namespacesvg.html#a05f20ffd56f6e435d7088fb10826709b" target="_top" xlink:title="Estimate the label width in digits by repeatedly dividing by ten.">
 <polygon fill="white" stroke="#666666" points="728.75,-3132.47 612.25,-3132.47 612.25,-3114.72 728.75,-3114.72 728.75,-3132.47"/>
 <text xml:space="preserve" text-anchor="middle" x="670.5" y="-3120.87" font-family="SourceSans" font-size="8.00">svg::significant_digits_in</text>
 </a>
@@ -3309,7 +3309,7 @@ var sectionId = 'dynsection-3';
 <!-- Node107 -->
 <g id="Node000107" class="node">
 <title>Node107</title>
-<g id="a_Node000107"><a xlink:href="structsvg_1_1stroke__style.html#a6a380dc809d171d9854650b3664d845f" target="_top" xlink:title="Create dash array variations with exponentially&#45;increasing spaces. dasharray 1 = solid line dasharray...">
+<g id="a_Node000107"><a xlink:href="structsvg_1_1stroke__style.html#a6a380dc809d171d9854650b3664d845f" target="_top" xlink:title="Return the SVG dash and gap lengths as a space&#45;separated pair.">
 <polygon fill="white" stroke="#666666" points="1730,-3122.34 1634.5,-3122.34 1634.5,-3094.84 1730,-3094.84 1730,-3122.34"/>
 <text xml:space="preserve" text-anchor="start" x="1642.5" y="-3110.74" font-family="SourceSans" font-size="8.00">svg::stroke_style::</text>
 <text xml:space="preserve" text-anchor="middle" x="1682.25" y="-3100.99" font-family="SourceSans" font-size="8.00">create_dasharray_n</text>
@@ -3346,7 +3346,7 @@ var sectionId = 'dynsection-3';
 <!-- Node126 -->
 <g id="Node000126" class="node">
 <title>Node126</title>
-<g id="a_Node000126"><a xlink:href="namespacesvg.html#ac309f0103d1e70fc884d8e7ef529129c" target="_top" xlink:title="Axis Labels Axis X/Y tick marks X line increments.">
+<g id="a_Node000126"><a xlink:href="namespacesvg.html#ac309f0103d1e70fc884d8e7ef529129c" target="_top" xlink:title="Return the axes, grid and labels selected in the graph state.">
 <polygon fill="white" stroke="#666666" points="900,-1602.34 795.5,-1602.34 795.5,-1574.84 900,-1574.84 900,-1602.34"/>
 <text xml:space="preserve" text-anchor="start" x="803.5" y="-1590.74" font-family="SourceSans" font-size="8.00">svg::make_line_graph</text>
 <text xml:space="preserve" text-anchor="middle" x="847.75" y="-1580.99" font-family="SourceSans" font-size="8.00">_annotations</text>
@@ -3665,7 +3665,7 @@ var sectionId = 'dynsection-3';
 <!-- Node121 -->
 <g id="Node000121" class="node">
 <title>Node121</title>
-<g id="a_Node000121"><a xlink:href="namespacesvg.html#a841700121809e584021d614e1b50f629" target="_top" xlink:title="Make waves.">
+<g id="a_Node000121"><a xlink:href="namespacesvg.html#a841700121809e584021d614e1b50f629" target="_top" xlink:title="Construct a closed path along a damped sine wave.">
 <polygon fill="white" stroke="#666666" points="1272.5,-2947.47 1165,-2947.47 1165,-2929.72 1272.5,-2929.72 1272.5,-2947.47"/>
 <text xml:space="preserve" text-anchor="middle" x="1218.75" y="-2935.87" font-family="SourceSans" font-size="8.00">svg::make_path_ripple</text>
 </a>
@@ -4715,7 +4715,7 @@ var sectionId = 'dynsection-3';
 <!-- Node153 -->
 <g id="Node000153" class="node">
 <title>Node153</title>
-<g id="a_Node000153"><a xlink:href="namespacesvg.html#af7911ee05d0c72fe303f61cca49683ad" target="_top" xlink:title="Compute set of angles, given points for a radial fill of hexagons centered at p.">
+<g id="a_Node000153"><a xlink:href="namespacesvg.html#af7911ee05d0c72fe303f61cca49683ad" target="_top" xlink:title="Return one angle per hexagon center, measured from the positive x axis.">
 <polygon fill="white" stroke="#666666" points="1269.5,-1121.34 1168,-1121.34 1168,-1093.84 1269.5,-1093.84 1269.5,-1121.34"/>
 <text xml:space="preserve" text-anchor="start" x="1176" y="-1109.74" font-family="SourceSans" font-size="8.00">svg::get_honeycomb</text>
 <text xml:space="preserve" text-anchor="middle" x="1218.75" y="-1099.99" font-family="SourceSans" font-size="8.00">_angles</text>

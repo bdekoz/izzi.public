@@ -4,7 +4,7 @@
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="96,222,142,144,179,96,223,52,232,48,228,52,226,56,183,99,146,147,101,225"/>
 <area shape="rect" id="Node000004" href="$group__elements.html#gaab139e518fe9d07003dbcc1fdfdad955" title=" " alt="" coords="230,67,359,103"/>
 <area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="101,222,151,171,186,141,223,113,234,109,230,113,226,118,189,145,155,175,105,225"/>
-<area shape="rect" id="Node000006" href="$namespacesvg.html#af7911ee05d0c72fe303f61cca49683ad" title="Compute set of angles, given points for a radial fill of hexagons centered at p." alt="" coords="227,128,362,165"/>
+<area shape="rect" id="Node000006" href="$namespacesvg.html#af7911ee05d0c72fe303f61cca49683ad" title="Return one angle per hexagon center, measured from the positive x axis." alt="" coords="227,128,362,165"/>
 <area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="119,221,238,169,235,174,122,225"/>
 <area shape="rect" id="Node000007" href="$namespacesvg.html#a4a39a130407d34d7a308106de88f92a3" title="Compute set of points for a radial fill of hexagons centered at p." alt="" coords="225,189,364,226"/>
 <area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="176,221,212,218,207,221,178,226"/>
@@ -12,7 +12,7 @@
 <area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="177,239,402,256,398,260,177,244"/>
 <area shape="rect" id="Node000009" href="$group__elements.html#a5c8c4f93df6e84523f788aa7f98bcab8" title="For groups of elements that have the same name." alt="" coords="230,405,359,442"/>
 <area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="102,245,152,309,187,348,226,384,242,397,237,397,223,388,183,352,148,313,100,250"/>
-<area shape="rect" id="Node000013" href="$namespacesvg.html#a43b88f0c7e911161e757ccc5a5ccd607" title="Text element at." alt="" coords="240,301,348,325"/>
+<area shape="rect" id="Node000013" href="$namespacesvg.html#a43b88f0c7e911161e757ccc5a5ccd607" title="Return rotated text with a central baseline." alt="" coords="240,301,348,325"/>
 <area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="125,245,249,294,245,297,124,251"/>
 <area shape="rect" id="Node000017" href="$namespacesvg.html#ac10e7d47d031b121174fc0e65232980f" title="Convert point_2t to string." alt="" coords="1004,305,1099,329"/>
 <area shape="poly" id="edge28_Node000001_Node000017" title=" " alt="" coords="104,245,155,291,189,315,226,335,295,358,351,366,484,365,673,365,759,361,844,352,986,331,991,330,845,357,759,367,673,370,484,370,351,371,294,363,224,339,186,320,151,295,103,251"/>
@@ -27,7 +27,7 @@
 <area shape="rect" id="Node000012" href="$namespacesvg_1_1detail.html#a0dabd749799988c1aae4474d923c6fd1" title="Escape unescaped character data at its XML serialization boundary. Existing entity spellings are data..." alt="" coords="1392,136,1543,160"/>
 <area shape="poly" id="edge11_Node000011_Node000012" title=" " alt="" coords="1344,159,1379,158,1373,159,1345,165"/>
 <area shape="poly" id="edge13_Node000013_Node000008" title=" " alt="" coords="342,298,425,279,420,281,344,303"/>
-<area shape="rect" id="Node000014" href="$namespacesvg.html#a74ca2344cea417d9107d56f4f53c5b0b" title="Text element at." alt="" coords="436,300,535,324"/>
+<area shape="rect" id="Node000014" href="$namespacesvg.html#a74ca2344cea417d9107d56f4f53c5b0b" title="Return a finished text element that the caller can add to a drawing." alt="" coords="436,300,535,324"/>
 <area shape="poly" id="edge14_Node000013_Node000014" title=" " alt="" coords="348,310,423,312,418,313,349,315"/>
 <area shape="rect" id="Node000015" href="$group__elements.html#aad29e1daf75bdcd69a39575a6807fa0f" title="Either serialize immediately (as below), or create data structure that adds data to data_vec and then..." alt="" coords="609,232,735,269"/>
 <area shape="poly" id="edge15_Node000014_Node000015" title=" " alt="" coords="524,297,558,285,598,275,603,273,560,290,525,302"/>

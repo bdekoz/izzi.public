@@ -14,11 +14,14 @@ production routes and review. Its task groups are mirrored below.
 - [Native form studies](../development/examples-workflows.md)
 - [Authored compositions](../development/examples-workflows.md#what-each-workflow-checks)
 - [Typed graph boundary](../graph.md)
+- [Geometry headers, polyhedral net and 3D atlas](../development/20261129.non_platonic_geometry.md)
+- [Guilloche field geometry and plate paint](../generative_patterns/guilloche-expanded-field.md)
 - [Portrait engraving](../portrait.md)
 
 ## Motion and video
 
 - [MOSS appearance and local animation](tool_moss_local.md)
+- [Duotone 111 museum cut and frame verification](../development/sessions/20261125.moebius_style_transfer_stage_4.md#november-26-fourth-review)
 - [Seedance image-to-video](tool_seedance.md)
 - [Guilloche reels and title cards](tool_guilloche.md)
 - [Screen media glitch](../generative_movement/screen-glitch.md)
@@ -27,7 +30,7 @@ production routes and review. Its task groups are mirrored below.
 
 ## Print and publication
 
-- [AtkinsonNextEL Outside signage fonts](tool_shadow_type.md)
+- [Outside, Incised and Incised-CCW90 signage fonts](tool_shadow_type.md)
 - [Portrait and print editions](tool_portrait_print.md)
 - [Print books, mobile PDFs and EPUB](tool_publication.md)
 

@@ -1,6 +1,6 @@
 <map id="svg::emit_kusama_graph" name="svg::emit_kusama_graph">
 <area shape="rect" id="Node000001" title="Emit a kusama visualization: ids on a radial orbit, values by angle (izzi kusama_ids_orbit_low; pure ..." alt="" coords="5,221,163,245"/>
-<area shape="rect" id="Node000002" href="$namespacesvg.html#a46f7ae9d1be6ae3eb6b89e65e1fee24b" title="Accessibility contract for every emitted visualization: &lt;title&gt;, &lt;desc&gt;, and role=&quot;img&quot; (approved imp..." alt="" coords="852,25,995,62"/>
+<area shape="rect" id="Node000002" href="$namespacesvg.html#a46f7ae9d1be6ae3eb6b89e65e1fee24b" title="Append SVG &lt;title&gt; and &lt;desc&gt; elements to the visualization. Use the document title as the descriptio..." alt="" coords="852,25,995,62"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="126,219,347,157,494,121,644,88,838,55,834,58,645,93,495,126,348,162,130,223"/>
 <area shape="rect" id="Node000012" href="$namespacesvg.html#ac04db45c1bceafa992beba8d17ae8549" title=" " alt="" coords="211,325,377,349"/>
 <area shape="poly" id="edge12_Node000001_Node000012" title=" " alt="" coords="109,243,257,317,252,319,111,248"/>
@@ -38,7 +38,7 @@
 <area shape="poly" id="edge96_Node000012_Node000033" title=" " alt="" coords="297,347,308,404,329,485,346,529,368,573,394,614,427,650,477,685,534,709,592,725,648,735,643,737,591,730,533,714,475,689,423,654,390,617,363,576,341,531,324,486,303,405,296,352"/>
 <area shape="rect" id="Node000067" href="$namespacesvg.html#abdad6c2ba24dc66439ec827282db4d77" title=" " alt="" coords="653,185,791,222"/>
 <area shape="poly" id="edge97_Node000012_Node000067" title=" " alt="" coords="317,323,366,299,424,276,535,243,640,219,636,222,536,248,426,281,368,304,321,326"/>
-<area shape="rect" id="Node000068" href="$namespacesvg.html#a05f20ffd56f6e435d7088fb10826709b" title="The number of significant digits in." alt="" coords="644,246,800,270"/>
+<area shape="rect" id="Node000068" href="$namespacesvg.html#a05f20ffd56f6e435d7088fb10826709b" title="Estimate the label width in digits by repeatedly dividing by ten." alt="" coords="644,246,800,270"/>
 <area shape="poly" id="edge98_Node000012_Node000068" title=" " alt="" coords="361,322,640,272,636,276,364,327"/>
 <area shape="rect" id="Node000014" href="$namespacesvg.html#a010fea242a289d173d521b501140cd72" title="Zero degrees is top, going clockwise (cw)." alt="" coords="1272,422,1440,446"/>
 <area shape="poly" id="edge15_Node000013_Node000014" title=" " alt="" coords="1191,469,1287,449,1283,451,1193,474"/>
@@ -96,14 +96,14 @@
 <area shape="poly" id="edge45_Node000037_Node000038" title=" " alt="" coords="980,627,1057,629,1052,631,981,632"/>
 <area shape="rect" id="Node000051" href="$namespacesvg.html#a27b1041d0851178e4835e1f623a46161" title="Text with typography, arranged cw around points (x,y) on a circle." alt="" coords="1074,570,1198,594"/>
 <area shape="poly" id="edge64_Node000037_Node000051" title=" " alt="" coords="979,614,1066,597,1061,599,981,619"/>
-<area shape="rect" id="Node000039" href="$namespacesvg.html#ad3c5f59f86bb309de4efd1187e5c004b" title="Text at." alt="" coords="1298,618,1414,642"/>
+<area shape="rect" id="Node000039" href="$namespacesvg.html#ad3c5f59f86bb309de4efd1187e5c004b" title="Append text rotated about its own anchor." alt="" coords="1298,618,1414,642"/>
 <area shape="poly" id="edge46_Node000038_Node000039" title=" " alt="" coords="1200,628,1285,630,1280,631,1202,633"/>
 <area shape="poly" id="edge47_Node000039_Node000004" title=" " alt="" coords="1414,628,1487,630,1482,631,1415,633"/>
-<area shape="rect" id="Node000040" href="$namespacesvg.html#a43b88f0c7e911161e757ccc5a5ccd607" title="Text element at." alt="" coords="1513,709,1621,733"/>
+<area shape="rect" id="Node000040" href="$namespacesvg.html#a43b88f0c7e911161e757ccc5a5ccd607" title="Return rotated text with a central baseline." alt="" coords="1513,709,1621,733"/>
 <area shape="poly" id="edge48_Node000039_Node000040" title=" " alt="" coords="1386,640,1526,702,1521,703,1386,645"/>
 <area shape="rect" id="Node000041" href="$structsvg_1_1transform.html#acf9836f4ba647f0dd2b53963a0f714d0" title=" " alt="" coords="1697,757,1838,781"/>
 <area shape="poly" id="edge49_Node000040_Node000041" title=" " alt="" coords="1620,731,1703,753,1698,753,1620,736"/>
-<area shape="rect" id="Node000042" href="$namespacesvg.html#a74ca2344cea417d9107d56f4f53c5b0b" title="Text element at." alt="" coords="1718,709,1817,733"/>
+<area shape="rect" id="Node000042" href="$namespacesvg.html#a74ca2344cea417d9107d56f4f53c5b0b" title="Return a finished text element that the caller can add to a drawing." alt="" coords="1718,709,1817,733"/>
 <area shape="poly" id="edge50_Node000040_Node000042" title=" " alt="" coords="1621,718,1705,720,1700,722,1622,724"/>
 <area shape="rect" id="Node000043" href="$group__elements.html#aad29e1daf75bdcd69a39575a6807fa0f" title="Either serialize immediately (as below), or create data structure that adds data to data_vec and then..." alt="" coords="1890,929,2016,966"/>
 <area shape="poly" id="edge51_Node000042_Node000043" title=" " alt="" coords="1818,729,1843,743,1880,783,1909,829,1930,875,1945,916,1940,914,1926,877,1904,831,1876,786,1840,747,1818,734"/>

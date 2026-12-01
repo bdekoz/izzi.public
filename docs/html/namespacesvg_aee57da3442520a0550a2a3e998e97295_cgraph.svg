@@ -123,7 +123,7 @@ var sectionId = 'dynsection-42';
 <!-- Node6 -->
 <g id="Node000006" class="node">
 <title>Node6</title>
-<g id="a_Node000006"><a xlink:href="namespacesvg.html#a46f7ae9d1be6ae3eb6b89e65e1fee24b" target="_top" xlink:title="Accessibility contract for every emitted visualization: &lt;title&gt;, &lt;desc&gt;, and role=&quot;img&quot; (approved imp...">
+<g id="a_Node000006"><a xlink:href="namespacesvg.html#a46f7ae9d1be6ae3eb6b89e65e1fee24b" target="_top" xlink:title="Append SVG &lt;title&gt; and &lt;desc&gt; elements to the visualization. Use the document title as the descriptio...">
 <polygon fill="white" stroke="#666666" points="272,-523.04 164.5,-523.04 164.5,-495.54 272,-495.54 272,-523.04"/>
 <text xml:space="preserve" text-anchor="start" x="172.5" y="-511.44" font-family="SourceSans" font-size="8.00">svg::add_visualization</text>
 <text xml:space="preserve" text-anchor="middle" x="218.25" y="-501.69" font-family="SourceSans" font-size="8.00">_accessibility</text>
@@ -329,7 +329,7 @@ var sectionId = 'dynsection-42';
 <!-- Node35 -->
 <g id="Node000035" class="node">
 <title>Node35</title>
-<g id="a_Node000035"><a xlink:href="namespacesvg.html#a1f7d3202fb81e08877157baf0ad6ccdf" target="_top" xlink:title="Text at.">
+<g id="a_Node000035"><a xlink:href="namespacesvg.html#a1f7d3202fb81e08877157baf0ad6ccdf" target="_top" xlink:title="Append text with an optional SVG transform.">
 <polygon fill="white" stroke="#666666" points="443.62,-397.16 363.88,-397.16 363.88,-379.41 443.62,-379.41 443.62,-397.16"/>
 <text xml:space="preserve" text-anchor="middle" x="403.75" y="-385.56" font-family="SourceSans" font-size="8.00">svg::styled_text</text>
 </a>
@@ -347,7 +347,7 @@ var sectionId = 'dynsection-42';
 <!-- Node45 -->
 <g id="Node000045" class="node">
 <title>Node45</title>
-<g id="a_Node000045"><a xlink:href="namespacesvg.html#ad3c5f59f86bb309de4efd1187e5c004b" target="_top" xlink:title="Text at.">
+<g id="a_Node000045"><a xlink:href="namespacesvg.html#ad3c5f59f86bb309de4efd1187e5c004b" target="_top" xlink:title="Append text rotated about its own anchor.">
 <polygon fill="white" stroke="#666666" points="261.5,-393.16 175,-393.16 175,-375.41 261.5,-375.41 261.5,-393.16"/>
 <text xml:space="preserve" text-anchor="middle" x="218.25" y="-381.56" font-family="SourceSans" font-size="8.00">svg::styled_text_r</text>
 </a>
@@ -801,7 +801,7 @@ var sectionId = 'dynsection-42';
 <!-- Node36 -->
 <g id="Node000036" class="node">
 <title>Node36</title>
-<g id="a_Node000036"><a xlink:href="namespacesvg.html#a74ca2344cea417d9107d56f4f53c5b0b" target="_top" xlink:title="Text element at.">
+<g id="a_Node000036"><a xlink:href="namespacesvg.html#a74ca2344cea417d9107d56f4f53c5b0b" target="_top" xlink:title="Return a finished text element that the caller can add to a drawing.">
 <polygon fill="white" stroke="#666666" points="596.88,-359.16 522.38,-359.16 522.38,-341.41 596.88,-341.41 596.88,-359.16"/>
 <text xml:space="preserve" text-anchor="middle" x="559.62" y="-347.56" font-family="SourceSans" font-size="8.00">svg::style_text</text>
 </a>
@@ -1024,7 +1024,7 @@ var sectionId = 'dynsection-42';
 <!-- Node46 -->
 <g id="Node000046" class="node">
 <title>Node46</title>
-<g id="a_Node000046"><a xlink:href="namespacesvg.html#a43b88f0c7e911161e757ccc5a5ccd607" target="_top" xlink:title="Text element at.">
+<g id="a_Node000046"><a xlink:href="namespacesvg.html#a43b88f0c7e911161e757ccc5a5ccd607" target="_top" xlink:title="Return rotated text with a central baseline.">
 <polygon fill="white" stroke="#666666" points="444.38,-359.16 363.12,-359.16 363.12,-341.41 444.38,-341.41 444.38,-359.16"/>
 <text xml:space="preserve" text-anchor="middle" x="403.75" y="-347.56" font-family="SourceSans" font-size="8.00">svg::style_text_r</text>
 </a>

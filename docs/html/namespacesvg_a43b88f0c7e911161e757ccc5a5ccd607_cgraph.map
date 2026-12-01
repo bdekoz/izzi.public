@@ -1,8 +1,8 @@
 <map id="svg::style_text_r" name="svg::style_text_r">
-<area shape="rect" id="Node000001" title="Text element at." alt="" coords="5,159,114,182"/>
+<area shape="rect" id="Node000001" title="Return rotated text with a central baseline." alt="" coords="5,159,114,182"/>
 <area shape="rect" id="Node000002" href="$structsvg_1_1transform.html#acf9836f4ba647f0dd2b53963a0f714d0" title=" " alt="" coords="162,135,303,158"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="113,160,149,157,144,160,115,165"/>
-<area shape="rect" id="Node000003" href="$namespacesvg.html#a74ca2344cea417d9107d56f4f53c5b0b" title="Text element at." alt="" coords="183,183,282,206"/>
+<area shape="rect" id="Node000003" href="$namespacesvg.html#a74ca2344cea417d9107d56f4f53c5b0b" title="Return a finished text element that the caller can add to a drawing." alt="" coords="183,183,282,206"/>
 <area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="114,175,170,184,165,187,115,181"/>
 <area shape="rect" id="Node000004" href="$group__elements.html#aad29e1daf75bdcd69a39575a6807fa0f" title="Either serialize immediately (as below), or create data structure that adds data to data_vec and then..." alt="" coords="351,115,477,152"/>
 <area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="269,180,346,156,341,158,271,185"/>

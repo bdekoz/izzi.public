@@ -1,5 +1,5 @@
 <map id="svg::paint_edges_with_char_index" name="svg::paint_edges_with_char_index">
-<area shape="rect" id="Node000001" title="Paint the edges of a physical page. Assumes page is square. /." alt="" coords="5,60,149,97"/>
+<area shape="rect" id="Node000001" title="Paint an index mark on each edge of a square page." alt="" coords="5,60,149,97"/>
 <area shape="rect" id="Node000002" href="$group__elements.html#ada0333b46b2547c6152f3f5811016a12" title=" " alt="" coords="199,5,332,42"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="142,57,188,46,183,48,144,62"/>
 <area shape="rect" id="Node000004" href="$namespacesvg.html#a09509ddd1e99609e1e4c06690328d919" title="Create rect_element at origin." alt="" coords="214,66,316,90"/>

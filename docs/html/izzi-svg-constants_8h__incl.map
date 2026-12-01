@@ -1,31 +1,31 @@
-<map id="/home/bkoz/src/izzi/src/izzi&#45;svg&#45;constants.h" name="/home/bkoz/src/izzi/src/izzi&#45;svg&#45;constants.h">
-<area shape="rect" id="Node000001" title=" " alt="" coords="226,5,381,42"/>
-<area shape="rect" id="Node000002" href="$izzi-svg-base-types_8h.html" title=" " alt="" coords="235,90,372,114"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="305,40,306,75,301,73,302,45"/>
-<area shape="rect" id="Node000003" href="$izzi-points_8h.html" title=" " alt="" coords="26,162,114,185"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="265,117,123,159,121,154,267,112"/>
-<area shape="rect" id="Node000005" href="$izzi-svg-color_8h.html" title=" " alt="" coords="198,162,302,185"/>
-<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="297,112,270,151,266,147,293,116"/>
-<area shape="rect" id="Node000006" title=" " alt="" coords="138,240,184,264"/>
-<area shape="poly" id="edge12_Node000002_Node000006" title=" " alt="" coords="260,115,224,135,205,148,188,163,172,193,165,226,161,223,167,192,184,160,201,143,221,130,265,113"/>
-<area shape="rect" id="Node000012" title=" " alt="" coords="326,162,391,185"/>
-<area shape="poly" id="edge13_Node000002_Node000012" title=" " alt="" coords="313,111,343,150,338,149,311,116"/>
-<area shape="rect" id="Node000013" title=" " alt="" coords="415,162,477,185"/>
-<area shape="poly" id="edge14_Node000002_Node000013" title=" " alt="" coords="327,112,412,154,407,155,326,117"/>
-<area shape="rect" id="Node000014" title=" " alt="" coords="501,162,559,185"/>
-<area shape="poly" id="edge15_Node000002_Node000014" title=" " alt="" coords="340,112,488,158,483,159,340,117"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="5,240,114,264"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="70,184,66,226,61,224,67,188"/>
-<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="223,188,102,236,100,231,221,184"/>
-<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="240,185,187,232,184,228,234,187"/>
-<area shape="rect" id="Node000007" title=" " alt="" coords="603,240,676,264"/>
-<area shape="poly" id="edge7_Node000005_Node000007" title=" " alt="" coords="303,181,591,231,598,235,593,235,590,236,302,186"/>
-<area shape="rect" id="Node000008" title=" " alt="" coords="208,240,271,264"/>
-<area shape="poly" id="edge8_Node000005_Node000008" title=" " alt="" coords="251,184,245,226,241,223,247,188"/>
-<area shape="rect" id="Node000009" title=" " alt="" coords="295,240,360,264"/>
-<area shape="poly" id="edge9_Node000005_Node000009" title=" " alt="" coords="263,184,308,229,303,229,261,188"/>
-<area shape="rect" id="Node000010" title=" " alt="" coords="384,240,439,264"/>
-<area shape="poly" id="edge10_Node000005_Node000010" title=" " alt="" coords="275,183,377,233,372,233,273,189"/>
-<area shape="rect" id="Node000011" title=" " alt="" coords="463,233,578,270"/>
-<area shape="poly" id="edge11_Node000005_Node000011" title=" " alt="" coords="290,183,451,229,446,231,290,189"/>
+<map id="src/izzi&#45;svg&#45;constants.h" name="src/izzi&#45;svg&#45;constants.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="228,5,379,29"/>
+<area shape="rect" id="Node000002" href="$izzi-svg-base-types_8h.html" title=" " alt="" coords="235,77,372,101"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="305,27,306,62,301,60,302,32"/>
+<area shape="rect" id="Node000003" href="$izzi-points_8h.html" title=" " alt="" coords="26,149,114,172"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="265,104,123,146,121,141,267,99"/>
+<area shape="rect" id="Node000005" href="$izzi-svg-color_8h.html" title=" " alt="" coords="198,149,302,172"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="297,99,270,138,266,134,293,103"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="138,227,184,250"/>
+<area shape="poly" id="edge12_Node000002_Node000006" title=" " alt="" coords="260,102,224,122,205,135,188,150,172,180,165,213,161,210,167,179,184,147,201,130,221,117,265,100"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="326,149,391,172"/>
+<area shape="poly" id="edge13_Node000002_Node000012" title=" " alt="" coords="313,98,343,137,338,136,311,103"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="415,149,477,172"/>
+<area shape="poly" id="edge14_Node000002_Node000013" title=" " alt="" coords="327,99,412,141,407,142,326,104"/>
+<area shape="rect" id="Node000014" title=" " alt="" coords="501,149,559,172"/>
+<area shape="poly" id="edge15_Node000002_Node000014" title=" " alt="" coords="340,99,488,145,483,146,340,104"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="5,227,114,250"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="70,171,66,213,61,211,67,175"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="223,175,102,223,100,218,221,171"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="240,172,187,219,184,215,234,174"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="603,227,676,250"/>
+<area shape="poly" id="edge7_Node000005_Node000007" title=" " alt="" coords="303,168,591,218,598,222,593,222,590,223,302,173"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="208,227,271,250"/>
+<area shape="poly" id="edge8_Node000005_Node000008" title=" " alt="" coords="251,171,245,213,241,210,247,175"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="295,227,360,250"/>
+<area shape="poly" id="edge9_Node000005_Node000009" title=" " alt="" coords="263,171,308,216,303,216,261,175"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="384,227,439,250"/>
+<area shape="poly" id="edge10_Node000005_Node000010" title=" " alt="" coords="275,170,377,220,372,220,273,176"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="463,220,578,257"/>
+<area shape="poly" id="edge11_Node000005_Node000011" title=" " alt="" coords="290,170,451,216,446,218,290,176"/>
 </map>

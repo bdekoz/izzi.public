@@ -1,5 +1,5 @@
 <map id="izzi::portrait::render_fragment" name="izzi::portrait::render_fragment">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,213,136,250"/>
+<area shape="rect" id="Node000001" title="Paint a group for placement in an existing SVG using the supplied units per millimetre." alt="" coords="5,213,136,250"/>
 <area shape="rect" id="Node000002" href="$namespaceizzi_1_1portrait_1_1svg__detail.html#ac9501aabfa246fbf0fac0e2a4583200f" title=" " alt="" coords="201,155,316,191"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="130,211,189,194,185,197,133,215"/>
 <area shape="rect" id="Node000015" href="$namespaceizzi_1_1portrait_1_1svg__detail.html#ac806689ec5711d73765abe89600e8099" title=" " alt="" coords="184,272,334,309"/>

@@ -601,7 +601,7 @@ Functions</h2></td></tr>
 <tr class="memitem:ae0c501ebca814954d640e6760e401c38" id="r_ae0c501ebca814954d640e6760e401c38"><td class="memItemLeft">sstrings&#160;</td><td class="memItemRight"><a class="el" href="#ae0c501ebca814954d640e6760e401c38">deserialize_file_to_strings</a> (string ifile)</td></tr>
 <tr class="memdesc:ae0c501ebca814954d640e6760e401c38"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert from input file name to an in-memory vector of strings representing identifiers/names to match against field names in a JSON file.  <br /></td></tr>
 <tr class="memitem:a640b3a96fa9ed2b9c3f4957a014c8d1d" id="r_a640b3a96fa9ed2b9c3f4957a014c8d1d"><td class="memItemLeft">strings&#160;</td><td class="memItemRight"><a class="el" href="#a640b3a96fa9ed2b9c3f4957a014c8d1d">deserialize_dsv_file_to_strings</a> (const string &amp;fin, const char delim=k::comma, const bool cssvp=false)</td></tr>
-<tr class="memdesc:a640b3a96fa9ed2b9c3f4957a014c8d1d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert a comma-space-separated list of strings to a vector of strings @delim is the delimiter used inbetween values @cssvp is if there is a space between delimiter and value.  <br /></td></tr>
+<tr class="memdesc:a640b3a96fa9ed2b9c3f4957a014c8d1d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Read a delimiter-separated file into an ordered vector of fields.  <br /></td></tr>
 <tr class="memitem:ac10e7d47d031b121174fc0e65232980f" id="r_ac10e7d47d031b121174fc0e65232980f"><td class="memItemLeft">string&#160;</td><td class="memItemRight"><a class="el" href="#ac10e7d47d031b121174fc0e65232980f">to_string</a> (<a class="el" href="#af074bb68ac49143551503d72f2bff83e">point_2t</a> p)</td></tr>
 <tr class="memdesc:ac10e7d47d031b121174fc0e65232980f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert <a class="el" href="#af074bb68ac49143551503d72f2bff83e" title="Point (x,y) in 2D space, space_type defaults to double.">point_2t</a> to string.  <br /></td></tr>
 <tr class="memitem:aeec2afef76e54c1100153635d0811b42" id="r_aeec2afef76e54c1100153635d0811b42"><td class="memItemLeft">string&#160;</td><td class="memItemRight"><a class="el" href="#aeec2afef76e54c1100153635d0811b42">to_string</a> (<a class="el" href="#add93427b731ff9a6dd6ae174d2b8774c">point_3t</a> p)</td></tr>
@@ -626,7 +626,7 @@ Functions</h2></td></tr>
 <tr class="memitem:a52054df8f2e44924b8a9fc0adfe600cb" id="r_a52054df8f2e44924b8a9fc0adfe600cb"><td class="memItemLeft"><a class="el" href="group__elements.html#structsvg_1_1polygon__element">polygon_element</a>&#160;</td><td class="memItemRight"><a class="el" href="#a52054df8f2e44924b8a9fc0adfe600cb">make_polygon</a> (const <a class="el" href="#a915848d2fa32c5a4443025d38f629f5d">vrange</a> &amp;points, const <a class="el" href="structsvg_1_1style.html">style</a> s)</td></tr>
 <tr class="memdesc:a52054df8f2e44924b8a9fc0adfe600cb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Make polygon element.  <br /></td></tr>
 <tr class="memitem:acf7eda46459c57e28e6259cda3821404" id="r_acf7eda46459c57e28e6259cda3821404"><td class="memItemLeft"><a class="el" href="group__elements.html#structsvg_1_1polygon__element">polygon_element</a>&#160;</td><td class="memItemRight"><a class="el" href="#acf7eda46459c57e28e6259cda3821404">make_polygon_marker</a> (const <a class="el" href="#a915848d2fa32c5a4443025d38f629f5d">vrange</a> &amp;points, const <a class="el" href="structsvg_1_1style.html">style</a> s, const string title, const string xttr=&quot;&quot;, const string imgid=&quot;&quot;)</td></tr>
-<tr class="memdesc:acf7eda46459c57e28e6259cda3821404"><td class="mdescLeft">&#160;</td><td class="mdescRight">Make polygon element.  <br /></td></tr>
+<tr class="memdesc:acf7eda46459c57e28e6259cda3821404"><td class="mdescLeft">&#160;</td><td class="mdescRight">Draw a polygon with an SVG title for use as a marker.  <br /></td></tr>
 <tr class="memitem:a36b1c48ad4601b205790e3772ad0a7b6" id="r_a36b1c48ad4601b205790e3772ad0a7b6"><td class="memItemLeft">const string&#160;</td><td class="memItemRight"><a class="el" href="#a36b1c48ad4601b205790e3772ad0a7b6">to_string</a> (const <a class="el" href="#a1210fd1e2d44bd05ccad2b95c9fdb887">unit</a> e)</td></tr>
 <tr class="memitem:a29b009029e415e28d3891b85e4f2d730" id="r_a29b009029e415e28d3891b85e4f2d730"><td class="memItemLeft">const string&#160;</td><td class="memItemRight"><a class="el" href="#a29b009029e415e28d3891b85e4f2d730">to_string</a> (const <a class="el" href="#a7c30513e0ec17ac816f135b43687f7ea">marker_shape</a> e)</td></tr>
 <tr class="memitem:a7363f3de9a003a4399e7ede9036299d4" id="r_a7363f3de9a003a4399e7ede9036299d4"><td class="memItemLeft">const string&#160;</td><td class="memItemRight"><a class="el" href="#a7363f3de9a003a4399e7ede9036299d4">to_string</a> (const <a class="el" href="structsvg_1_1style.html">style</a> &amp;s)</td></tr>
@@ -698,7 +698,7 @@ Functions</h2></td></tr>
 <tr class="memdesc:a9322abe8f334a17d316c8471faeee95e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Take input size and make a two channel (single-image) SVG form.  <br /></td></tr>
 <tr class="memitem:aaf82415c3bb9351b59968ab68ed742f9" id="r_aaf82415c3bb9351b59968ab68ed742f9"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aaf82415c3bb9351b59968ab68ed742f9">make_2_channel_insert</a> (<a class="el" href="group__elements.html#structsvg_1_1svg__element">svg_element</a> &amp;obj, string insert1, string insert2)</td></tr>
 <tr class="memitem:a4dbec2cd7026a834b7d99ab78a72ef81" id="r_a4dbec2cd7026a834b7d99ab78a72ef81"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a4dbec2cd7026a834b7d99ab78a72ef81">paint_edges_with_char_index</a> (<a class="el" href="group__elements.html#structsvg_1_1svg__element">svg_element</a> &amp;obj, const <a class="el" href="structsvg_1_1area.html">area</a>&lt;&gt; a, const char firstc, const <a class="el" href="#a0e622bba4eee0e6528a9261d6aa251d1">svg::color</a> klr=<a class="el" href="#a0e622bba4eee0e6528a9261d6aa251d1a3295898e1c14c08c341bb820cb373965">color::duboisgreen2</a>, const double rlen=24.0)</td></tr>
-<tr class="memdesc:a4dbec2cd7026a834b7d99ab78a72ef81"><td class="mdescLeft">&#160;</td><td class="mdescRight">Paint the edges of a physical page. Assumes page is square. /.  <br /></td></tr>
+<tr class="memdesc:a4dbec2cd7026a834b7d99ab78a72ef81"><td class="mdescLeft">&#160;</td><td class="mdescRight">Paint an index mark on each edge of a square page.  <br /></td></tr>
 <tr class="memitem:a8049c9c931294d04d25967268d85d226" id="r_a8049c9c931294d04d25967268d85d226"><td class="memItemLeft">string&#160;</td><td class="memItemRight"><a class="el" href="#a8049c9c931294d04d25967268d85d226">file_to_svg_insert</a> (const string ifile)</td></tr>
 <tr class="memdesc:a8049c9c931294d04d25967268d85d226"><td class="mdescLeft">&#160;</td><td class="mdescRight">Import svg file, convert it to <a class="el" href="group__elements.html#structsvg_1_1svg__element">svg_element</a> for insertion. ifile is a plain SVG file with a 1:1 aspect ratio.  <br /></td></tr>
 <tr class="memitem:aea9d90bd4cb07cf304ab566f4e525ad3" id="r_aea9d90bd4cb07cf304ab566f4e525ad3"><td class="memItemLeft">string&#160;</td><td class="memItemRight"><a class="el" href="#aea9d90bd4cb07cf304ab566f4e525ad3">element_to_svg_insert</a> (const string isvgpre)</td></tr>
@@ -706,9 +706,9 @@ Functions</h2></td></tr>
 <tr class="memitem:a0aae5e63973d0526fe0dbdda0b371ec8" id="r_a0aae5e63973d0526fe0dbdda0b371ec8"><td class="memItemLeft"><a class="el" href="group__elements.html#structsvg_1_1svg__element">svg_element</a>&#160;</td><td class="memItemRight"><a class="el" href="#a0aae5e63973d0526fe0dbdda0b371ec8">insert_svg_at</a> (<a class="el" href="group__elements.html#structsvg_1_1svg__element">svg_element</a> &amp;obj, const string isvg, const <a class="el" href="#af074bb68ac49143551503d72f2bff83e">point_2t</a> origin, const double origsize, const double isize, const double angled=0, const <a class="el" href="structsvg_1_1style.html">style</a> &amp;styl=k::no_style)</td></tr>
 <tr class="memdesc:a0aae5e63973d0526fe0dbdda0b371ec8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Embed svg in group element.  <br /></td></tr>
 <tr class="memitem:aa07a5304f7966198fab897e7b8ac98fb" id="r_aa07a5304f7966198fab897e7b8ac98fb"><td class="memItemLeft"><a class="el" href="group__elements.html#structsvg_1_1svg__element">svg_element</a>&#160;</td><td class="memItemRight"><a class="el" href="#aa07a5304f7966198fab897e7b8ac98fb">nest_inner_svg_element_centered</a> (const <a class="el" href="group__elements.html#structsvg_1_1svg__element">svg_element</a> &amp;obj, const <a class="el" href="#af074bb68ac49143551503d72f2bff83e">point_2t</a> &amp;p)</td></tr>
-<tr class="memdesc:aa07a5304f7966198fab897e7b8ac98fb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Take.  <br /></td></tr>
+<tr class="memdesc:aa07a5304f7966198fab897e7b8ac98fb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return a new nested SVG ready to append to an outer drawing.  <br /></td></tr>
 <tr class="memitem:a14179ddf3ee33f17012b21b473bcc827" id="r_a14179ddf3ee33f17012b21b473bcc827"><td class="memItemLeft"><a class="el" href="group__elements.html#structsvg_1_1svg__element">svg_element</a>&#160;</td><td class="memItemRight"><a class="el" href="#a14179ddf3ee33f17012b21b473bcc827">nest_inner_element</a> (const <a class="el" href="group__elements.html#structsvg_1_1element__base">element_base</a> &amp;eb, const <a class="el" href="#af074bb68ac49143551503d72f2bff83e">point_2t</a> &amp;p, const <a class="el" href="structsvg_1_1area.html">area</a>&lt;&gt; a, const string name, const bool centerp=true)</td></tr>
-<tr class="memdesc:a14179ddf3ee33f17012b21b473bcc827"><td class="mdescLeft">&#160;</td><td class="mdescRight">Take.  <br /></td></tr>
+<tr class="memdesc:a14179ddf3ee33f17012b21b473bcc827"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return a nested SVG containing a copy of the supplied element's markup.  <br /></td></tr>
 <tr class="memitem:a5b62cd0102843b46d6567fa161b305a3" id="r_a5b62cd0102843b46d6567fa161b305a3"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5b62cd0102843b46d6567fa161b305a3">composite_bleed_areas</a> (<a class="el" href="group__elements.html#structsvg_1_1svg__element">svg_element</a> &amp;obj, const <a class="el" href="#ac8061963317131e6bd4d517ed84880bc">svg::select</a> slxt, const double bleedin, const double bleedxoffset=0)</td></tr>
 <tr class="memdesc:a5b62cd0102843b46d6567fa161b305a3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Composite frame on bleed. For printed objects with a center gutter, some intra-page adjustments are necessary.  <br /></td></tr>
 <tr class="memitem:abc4e003ae532dd33d70b48faa2e4d0ff" id="r_abc4e003ae532dd33d70b48faa2e4d0ff"><td class="memItemLeft"><a class="el" href="#a572f0bc9622caab6ec69537dc6105c7c">point_3d</a>&#160;</td><td class="memItemRight"><a class="el" href="#abc4e003ae532dd33d70b48faa2e4d0ff">normalize</a> (<a class="el" href="#a572f0bc9622caab6ec69537dc6105c7c">point_3d</a> v)</td></tr>
@@ -770,7 +770,7 @@ Functions</h2></td></tr>
 <tr class="memitem:ab025866e7ce3764e91258efffa44be2c" id="r_ab025866e7ce3764e91258efffa44be2c"><td class="memItemLeft">string&#160;</td><td class="memItemRight"><a class="el" href="#ab025866e7ce3764e91258efffa44be2c">make_line_graph_markers</a> (const <a class="el" href="#a915848d2fa32c5a4443025d38f629f5d">vrange</a> &amp;points, const <a class="el" href="#a915848d2fa32c5a4443025d38f629f5d">vrange</a> &amp;cpoints, const <a class="el" href="structsvg_1_1graph__rstate.html">graph_rstate</a> &amp;gstate, const double radius, const string imgidbase=&quot;&quot;)</td></tr>
 <tr class="memdesc:ab025866e7ce3764e91258efffa44be2c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return set of paths of marker shapes with text tooltips. NB: For <a class="el" href="#a629cd6de1083f53fa0193c7a753db998" title="Polyline/line options.">graph_mode</a> &gt;= chart_line_style_2.  <br /></td></tr>
 <tr class="memitem:ac309f0103d1e70fc884d8e7ef529129c" id="r_ac309f0103d1e70fc884d8e7ef529129c"><td class="memItemLeft"><a class="el" href="group__elements.html#structsvg_1_1svg__element">svg_element</a>&#160;</td><td class="memItemRight"><a class="el" href="#ac309f0103d1e70fc884d8e7ef529129c">make_line_graph_annotations</a> (const <a class="el" href="#a915848d2fa32c5a4443025d38f629f5d">vrange</a> &amp;points, const <a class="el" href="structsvg_1_1graph__rstate.html">graph_rstate</a> &amp;gstate, const <a class="el" href="#af074bb68ac49143551503d72f2bff83e">point_2t</a> xrange, const <a class="el" href="#af074bb68ac49143551503d72f2bff83e">point_2t</a> yrange, const double xscale=1, const double yscale=1, const <a class="el" href="structsvg_1_1typography.html">typography</a> typo=k::default_typo, const uint x_tick_step=1)</td></tr>
-<tr class="memdesc:ac309f0103d1e70fc884d8e7ef529129c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Axis Labels Axis X/Y tick marks X line increments.  <br /></td></tr>
+<tr class="memdesc:ac309f0103d1e70fc884d8e7ef529129c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the axes, grid and labels selected in the graph state.  <br /></td></tr>
 <tr class="memitem:ace9576de8d9727b72bd54b8bfd7f1a3f" id="r_ace9576de8d9727b72bd54b8bfd7f1a3f"><td class="memItemLeft"><a class="el" href="group__elements.html#structsvg_1_1svg__element">svg_element</a>&#160;</td><td class="memItemRight"><a class="el" href="#ace9576de8d9727b72bd54b8bfd7f1a3f">make_line_graph</a> (const <a class="el" href="#a915848d2fa32c5a4443025d38f629f5d">vrange</a> &amp;points, const <a class="el" href="structsvg_1_1graph__rstate.html">graph_rstate</a> &amp;gstate, const <a class="el" href="#af074bb68ac49143551503d72f2bff83e">point_2t</a> xrange, const <a class="el" href="#af074bb68ac49143551503d72f2bff83e">point_2t</a> yrange, const double marker_radius=3.0)</td></tr>
 <tr class="memdesc:ace9576de8d9727b72bd54b8bfd7f1a3f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a <a class="el" href="group__elements.html#structsvg_1_1svg__element">svg_element</a> with the rendered line graph (char). Assumptions: vgrange x axis is monotonically increasing.  <br /></td></tr>
 <tr class="memitem:a4e675bc3cd8f3e8d2ab6df4eaed3fe90" id="r_a4e675bc3cd8f3e8d2ab6df4eaed3fe90"><td class="memItemLeft"><a class="el" href="group__elements.html#structsvg_1_1svg__element">svg_element</a>&#160;</td><td class="memItemRight"><a class="el" href="#a4e675bc3cd8f3e8d2ab6df4eaed3fe90">make_line_graph</a> (const <a class="el" href="#a915848d2fa32c5a4443025d38f629f5d">vrange</a> &amp;points, const <a class="el" href="#a915848d2fa32c5a4443025d38f629f5d">vrange</a> &amp;tpoints, <a class="el" href="structsvg_1_1graph__rstate.html">graph_rstate</a> &amp;gstate, const <a class="el" href="#af074bb68ac49143551503d72f2bff83e">point_2t</a> xrange, const <a class="el" href="#af074bb68ac49143551503d72f2bff83e">point_2t</a> yrange, const string metadata, <a class="el" href="group__elements.html#accffdf35060151dc31518047a06e13ec">script_element::scope</a> scontext)</td></tr>
@@ -845,7 +845,7 @@ Functions</h2></td></tr>
 <tr class="memdesc:a6b1624bb42af7e9269fc6088e6a26fd7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adjust angle above to CW/CCW orientation.  <br /></td></tr>
 <tr class="memitem:a3a981b6bbcf7466e6e90eacbe8cf126d" id="r_a3a981b6bbcf7466e6e90eacbe8cf126d"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a3a981b6bbcf7466e6e90eacbe8cf126d">adjust_angle_at_orbit_for_distance</a> (double r, double dist, const double minadjust=0.25)</td></tr>
 <tr class="memitem:a05f20ffd56f6e435d7088fb10826709b" id="r_a05f20ffd56f6e435d7088fb10826709b"><td class="memItemLeft">uint&#160;</td><td class="memItemRight"><a class="el" href="#a05f20ffd56f6e435d7088fb10826709b">significant_digits_in</a> (ssize_type maxval)</td></tr>
-<tr class="memdesc:a05f20ffd56f6e435d7088fb10826709b"><td class="mdescLeft">&#160;</td><td class="mdescRight">The number of significant digits in.  <br /></td></tr>
+<tr class="memdesc:a05f20ffd56f6e435d7088fb10826709b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Estimate the label width in digits by repeatedly dividing by ten.  <br /></td></tr>
 <tr class="memitem:a1a3bf270598169ec9826a0e19ea9e758" id="r_a1a3bf270598169ec9826a0e19ea9e758"><td class="memItemLeft">ssize_type &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a1a3bf270598169ec9826a0e19ea9e758">get_label_spaces</a> ()</td></tr>
 <tr class="memdesc:a1a3bf270598169ec9826a0e19ea9e758"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the label space. Value -&gt; Name, as a string where value has labelspaces of fill NB: Should be the number of significant digits in pmax plus separators. So, 10 == 2, 100 == 3, 10k == 5 + 1.  <br /></td></tr>
 <tr class="memitem:ae00e5173f96e324f799a8f2cf2fa861d" id="r_ae00e5173f96e324f799a8f2cf2fa861d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ae00e5173f96e324f799a8f2cf2fa861d">set_label_spaces</a> (ssize_type spaces)</td></tr>
@@ -880,7 +880,7 @@ Functions</h2></td></tr>
 <tr class="memitem:a4a39a130407d34d7a308106de88f92a3" id="r_a4a39a130407d34d7a308106de88f92a3"><td class="memItemLeft"><a class="el" href="#a915848d2fa32c5a4443025d38f629f5d">vrange</a>&#160;</td><td class="memItemRight"><a class="el" href="#a4a39a130407d34d7a308106de88f92a3">radiate_hexagon_honeycomb</a> (const <a class="el" href="#af074bb68ac49143551503d72f2bff83e">point_2t</a> origin, const double r, const uint n, const bool centerfilledp)</td></tr>
 <tr class="memdesc:a4a39a130407d34d7a308106de88f92a3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compute set of points for a radial fill of hexagons centered at p.  <br /></td></tr>
 <tr class="memitem:af7911ee05d0c72fe303f61cca49683ad" id="r_af7911ee05d0c72fe303f61cca49683ad"><td class="memItemLeft"><a class="el" href="#ad1570006d7042fe3750d9272e8e3a9cd">vspace</a>&#160;</td><td class="memItemRight"><a class="el" href="#af7911ee05d0c72fe303f61cca49683ad">get_honeycomb_angles</a> (const <a class="el" href="#af074bb68ac49143551503d72f2bff83e">point_2t</a> origin, const <a class="el" href="#a915848d2fa32c5a4443025d38f629f5d">vrange</a> &amp;hexagons, const bool degreesp=true)</td></tr>
-<tr class="memdesc:af7911ee05d0c72fe303f61cca49683ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compute set of angles, given points for a radial fill of hexagons centered at p.  <br /></td></tr>
+<tr class="memdesc:af7911ee05d0c72fe303f61cca49683ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return one angle per hexagon center, measured from the positive x axis.  <br /></td></tr>
 <tr class="memitem:acf3b42875f3a4e7bee10c21670c166cc" id="r_acf3b42875f3a4e7bee10c21670c166cc"><td class="memItemLeft">int &amp;&#160;</td><td class="memItemRight"><a class="el" href="#acf3b42875f3a4e7bee10c21670c166cc">get_min_ring_size</a> ()</td></tr>
 <tr class="memdesc:acf3b42875f3a4e7bee10c21670c166cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">The smallest (satellite) radius size allowed in a kusama orbit.  <br /></td></tr>
 <tr class="memitem:af0c7cb6a824333600e3f109df01d9322" id="r_af0c7cb6a824333600e3f109df01d9322"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#af0c7cb6a824333600e3f109df01d9322">set_min_ring_size</a> (const int sz)</td></tr>
@@ -911,17 +911,17 @@ Functions</h2></td></tr>
 <tr class="memitem:a012515d8223be19e49ae38f72f27247b" id="r_a012515d8223be19e49ae38f72f27247b"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a012515d8223be19e49ae38f72f27247b">scale_proportional_to_area</a> (double radius, double weight)</td></tr>
 <tr class="memitem:aeed2fa83b1f452de1fb409437e4e23af" id="r_aeed2fa83b1f452de1fb409437e4e23af"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#aeed2fa83b1f452de1fb409437e4e23af">scale_proportional_to_weight</a> (double radius, double weight)</td></tr>
 <tr class="memitem:a74ca2344cea417d9107d56f4f53c5b0b" id="r_a74ca2344cea417d9107d56f4f53c5b0b"><td class="memItemLeft"><a class="el" href="group__elements.html#structsvg_1_1text__element">text_element</a>&#160;</td><td class="memItemRight"><a class="el" href="#a74ca2344cea417d9107d56f4f53c5b0b">style_text</a> (const string text, const <a class="el" href="#af074bb68ac49143551503d72f2bff83e">point_2t</a> origin, const <a class="el" href="structsvg_1_1typography.html">typography</a> typo, const string xtransf=&quot;&quot;)</td></tr>
-<tr class="memdesc:a74ca2344cea417d9107d56f4f53c5b0b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Text element at.  <br /></td></tr>
+<tr class="memdesc:a74ca2344cea417d9107d56f4f53c5b0b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return a finished text element that the caller can add to a drawing.  <br /></td></tr>
 <tr class="memitem:a43b88f0c7e911161e757ccc5a5ccd607" id="r_a43b88f0c7e911161e757ccc5a5ccd607"><td class="memItemLeft"><a class="el" href="group__elements.html#structsvg_1_1text__element">text_element</a>&#160;</td><td class="memItemRight"><a class="el" href="#a43b88f0c7e911161e757ccc5a5ccd607">style_text_r</a> (const string text, const <a class="el" href="#af074bb68ac49143551503d72f2bff83e">point_2t</a> origin, const <a class="el" href="structsvg_1_1typography.html">typography</a> &amp;typo, const double deg, const <a class="el" href="#af074bb68ac49143551503d72f2bff83e">point_2t</a> rorigin, const k::rrotation rr=k::rrotation::none)</td></tr>
-<tr class="memdesc:a43b88f0c7e911161e757ccc5a5ccd607"><td class="mdescLeft">&#160;</td><td class="mdescRight">Text element at.  <br /></td></tr>
+<tr class="memdesc:a43b88f0c7e911161e757ccc5a5ccd607"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return rotated text with a central baseline.  <br /></td></tr>
 <tr class="memitem:a1f7d3202fb81e08877157baf0ad6ccdf" id="r_a1f7d3202fb81e08877157baf0ad6ccdf"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1f7d3202fb81e08877157baf0ad6ccdf">styled_text</a> (<a class="el" href="group__elements.html#structsvg_1_1element__base">element_base</a> &amp;obj, const string text, const <a class="el" href="#af074bb68ac49143551503d72f2bff83e">point_2t</a> origin, const <a class="el" href="structsvg_1_1typography.html">typography</a> typo, const string xform=&quot;&quot;)</td></tr>
-<tr class="memdesc:a1f7d3202fb81e08877157baf0ad6ccdf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Text at.  <br /></td></tr>
+<tr class="memdesc:a1f7d3202fb81e08877157baf0ad6ccdf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Append text with an optional SVG transform.  <br /></td></tr>
 <tr class="memitem:ad3c5f59f86bb309de4efd1187e5c004b" id="r_ad3c5f59f86bb309de4efd1187e5c004b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ad3c5f59f86bb309de4efd1187e5c004b">styled_text_r</a> (<a class="el" href="group__elements.html#structsvg_1_1element__base">element_base</a> &amp;obj, const string text, const <a class="el" href="#af074bb68ac49143551503d72f2bff83e">point_2t</a> origin, const <a class="el" href="structsvg_1_1typography.html">typography</a> typo, const double deg)</td></tr>
-<tr class="memdesc:ad3c5f59f86bb309de4efd1187e5c004b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Text at.  <br /></td></tr>
+<tr class="memdesc:ad3c5f59f86bb309de4efd1187e5c004b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Append text rotated about its own anchor.  <br /></td></tr>
 <tr class="memitem:a0ba564abd3f73d12da5b7967405c0a52" id="r_a0ba564abd3f73d12da5b7967405c0a52"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a0ba564abd3f73d12da5b7967405c0a52">styled_text_r</a> (<a class="el" href="group__elements.html#structsvg_1_1element__base">element_base</a> &amp;obj, const string text, const <a class="el" href="#af074bb68ac49143551503d72f2bff83e">point_2t</a> origin, const <a class="el" href="structsvg_1_1typography.html">typography</a> typo, const double deg, const <a class="el" href="#af074bb68ac49143551503d72f2bff83e">point_2t</a> rorigin)</td></tr>
-<tr class="memdesc:a0ba564abd3f73d12da5b7967405c0a52"><td class="mdescLeft">&#160;</td><td class="mdescRight">Text at.  <br /></td></tr>
+<tr class="memdesc:a0ba564abd3f73d12da5b7967405c0a52"><td class="mdescLeft">&#160;</td><td class="mdescRight">Append text rotated about a separate pivot.  <br /></td></tr>
 <tr class="memitem:a8ccdcddfa39a7958693ea522fe98528b" id="r_a8ccdcddfa39a7958693ea522fe98528b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a8ccdcddfa39a7958693ea522fe98528b">styled_text_link</a> (<a class="el" href="group__elements.html#structsvg_1_1element__base">element_base</a> &amp;obj, const string text, const <a class="el" href="#af074bb68ac49143551503d72f2bff83e">point_2t</a> origin, const <a class="el" href="structsvg_1_1typography.html">typography</a> typo, const string uri)</td></tr>
-<tr class="memdesc:a8ccdcddfa39a7958693ea522fe98528b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Text at.  <br /></td></tr>
+<tr class="memdesc:a8ccdcddfa39a7958693ea522fe98528b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Append a hyperlink containing the styled text.  <br /></td></tr>
 <tr class="memitem:aba9f46c82a468e5594eedb3b4ff14f9e" id="r_aba9f46c82a468e5594eedb3b4ff14f9e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aba9f46c82a468e5594eedb3b4ff14f9e">sized_text</a> (<a class="el" href="group__elements.html#structsvg_1_1element__base">element_base</a> &amp;obj, <a class="el" href="structsvg_1_1typography.html">svg::typography</a> typo, const int sz, const string text, const int tx, const int ty)</td></tr>
 <tr class="memdesc:aba9f46c82a468e5594eedb3b4ff14f9e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Text at size.  <br /></td></tr>
 <tr class="memitem:a1309ce987f4e87ad97a1f3638a7af541" id="r_a1309ce987f4e87ad97a1f3638a7af541"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1309ce987f4e87ad97a1f3638a7af541">sized_text_r</a> (<a class="el" href="group__elements.html#structsvg_1_1element__base">element_base</a> &amp;obj, <a class="el" href="structsvg_1_1typography.html">svg::typography</a> typo, const int sz, const string text, const int tx, const int ty, const double deg)</td></tr>
@@ -975,11 +975,11 @@ Functions</h2></td></tr>
 <tr class="memitem:a14d1296f069224df8ade8ed9e40b4ba7" id="r_a14d1296f069224df8ade8ed9e40b4ba7"><td class="memItemLeft"><a class="el" href="group__elements.html#structsvg_1_1path__element">path_element</a>&#160;</td><td class="memItemRight"><a class="el" href="#a14d1296f069224df8ade8ed9e40b4ba7">make_path_center_mark</a> (const <a class="el" href="#af074bb68ac49143551503d72f2bff83e">point_2t</a> &amp;origin, const <a class="el" href="structsvg_1_1style.html">style</a> styl, const int len, const int width, const string xform=&quot;&quot;, const string tipstr=&quot;&quot;)</td></tr>
 <tr class="memdesc:a14d1296f069224df8ade8ed9e40b4ba7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Plus or x tilt mark as closed path that can be filled.  <br /></td></tr>
 <tr class="memitem:a841700121809e584021d614e1b50f629" id="r_a841700121809e584021d614e1b50f629"><td class="memItemLeft"><a class="el" href="group__elements.html#structsvg_1_1path__element">path_element</a>&#160;</td><td class="memItemRight"><a class="el" href="#a841700121809e584021d614e1b50f629">make_path_ripple</a> (const <a class="el" href="#af074bb68ac49143551503d72f2bff83e">point_2t</a> origin, const <a class="el" href="structsvg_1_1style.html">style</a> s, const double length, const double amplitude, const double decay, const int cycles=3, const string tipstr=&quot;&quot;)</td></tr>
-<tr class="memdesc:a841700121809e584021d614e1b50f629"><td class="mdescLeft">&#160;</td><td class="mdescRight">Make waves.  <br /></td></tr>
+<tr class="memdesc:a841700121809e584021d614e1b50f629"><td class="mdescLeft">&#160;</td><td class="mdescRight">Construct a closed path along a damped sine wave.  <br /></td></tr>
 <tr class="memitem:a370aff08ab78f69dfb960b99122f92c6" id="r_a370aff08ab78f69dfb960b99122f92c6"><td class="memItemLeft"><a class="el" href="group__elements.html#structsvg_1_1group__element">group_element</a>&#160;</td><td class="memItemRight"><a class="el" href="#a370aff08ab78f69dfb960b99122f92c6">make_sunburst</a> (const <a class="el" href="#af074bb68ac49143551503d72f2bff83e">point_2t</a> origin, const <a class="el" href="structsvg_1_1style.html">style</a> s, const space_type r=4, const uint nrays=10, const string tipstr=&quot;&quot;)</td></tr>
 <tr class="memdesc:a370aff08ab78f69dfb960b99122f92c6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Rectangles of various sizes rotated from center point (x,y).  <br /></td></tr>
 <tr class="memitem:a9db6a5b4873d6c5bd09a9d1a1db9d5c2" id="r_a9db6a5b4873d6c5bd09a9d1a1db9d5c2"><td class="memItemLeft"><a class="el" href="group__elements.html#structsvg_1_1path__element">path_element</a>&#160;</td><td class="memItemRight"><a class="el" href="#a9db6a5b4873d6c5bd09a9d1a1db9d5c2">make_lauburu</a> (const <a class="el" href="#af074bb68ac49143551503d72f2bff83e">point_2t</a> origin, const <a class="el" href="structsvg_1_1style.html">style</a> s, const double size, double swirlFactor=0.5, int pointsPerSwirl=8, const string tipstr=&quot;&quot;)</td></tr>
-<tr class="memdesc:a9db6a5b4873d6c5bd09a9d1a1db9d5c2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Make lauburu.  <br /></td></tr>
+<tr class="memdesc:a9db6a5b4873d6c5bd09a9d1a1db9d5c2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Construct a closed four-armed lauburu.  <br /></td></tr>
 <tr class="memitem:a5cf48c6711ae288e6acffc99a708082d" id="r_a5cf48c6711ae288e6acffc99a708082d"><td class="memItemLeft"><a class="el" href="group__elements.html#structsvg_1_1group__element">group_element</a>&#160;</td><td class="memItemRight"><a class="el" href="#a5cf48c6711ae288e6acffc99a708082d">make_hexagon_honeycomb</a> (const <a class="el" href="#af074bb68ac49143551503d72f2bff83e">point_2t</a> origin, const double r, const uint hexn, const bool cfillp, const <a class="el" href="structsvg_1_1style.html">style</a> styl, const string xform=&quot;&quot;)</td></tr>
 <tr class="memdesc:a5cf48c6711ae288e6acffc99a708082d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Center rings of hexagons at this point.  <br /></td></tr>
 <tr class="memitem:a1236bc10b35d03f7253af7fc0ad37d63" id="r_a1236bc10b35d03f7253af7fc0ad37d63"><td class="memItemLeft"><a class="el" href="group__elements.html#structsvg_1_1group__element">group_element</a>&#160;</td><td class="memItemRight"><a class="el" href="#a1236bc10b35d03f7253af7fc0ad37d63">make_text_honeycomb</a> (const <a class="el" href="#af074bb68ac49143551503d72f2bff83e">point_2t</a> origin, const double r, const uint hexn, const bool cfillp, const string s, const <a class="el" href="structsvg_1_1typography.html">typography</a> typo, const string xform=&quot;&quot;)</td></tr>
@@ -991,7 +991,7 @@ Functions</h2></td></tr>
 <tr class="memitem:ad72755f0dd754c3f21db502b5a1aa626" id="r_ad72755f0dd754c3f21db502b5a1aa626"><td class="memItemLeft"><a class="el" href="group__elements.html#structsvg_1_1group__element">group_element</a>&#160;</td><td class="memItemRight"><a class="el" href="#ad72755f0dd754c3f21db502b5a1aa626">make_icosahedron</a> (const <a class="el" href="#af074bb68ac49143551503d72f2bff83e">point_2t</a> origin, const <a class="el" href="structsvg_1_1style.html">style</a> &amp;s, const double radius, const string tipstr=&quot;&quot;)</td></tr>
 <tr class="memdesc:ad72755f0dd754c3f21db502b5a1aa626"><td class="mdescLeft">&#160;</td><td class="mdescRight">Make icosahedron shape (20) in 2D simulated 3D.  <br /></td></tr>
 <tr class="memitem:affe19e9d1ff109225ad08fc11d1503ab" id="r_affe19e9d1ff109225ad08fc11d1503ab"><td class="memItemLeft"><a class="el" href="group__elements.html#structsvg_1_1svg__element">svg_element</a>&#160;</td><td class="memItemRight"><a class="el" href="#affe19e9d1ff109225ad08fc11d1503ab">display_color_qis</a> (const auto &amp;klrs, const <a class="el" href="structsvg_1_1area.html">area</a>&lt;&gt; a, const <a class="el" href="structsvg_1_1typography.html">typography</a> &amp;typobase=k::default_typo)</td></tr>
-<tr class="memdesc:affe19e9d1ff109225ad08fc11d1503ab"><td class="mdescLeft">&#160;</td><td class="mdescRight">Make grid palette for display. NB.  <br /></td></tr>
+<tr class="memdesc:affe19e9d1ff109225ad08fc11d1503ab"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return a palette drawing with a labeled swatch for each input color.  <br /></td></tr>
 <tr class="memitem:aa898693d71f12c23258b75f619edc045" id="r_aa898693d71f12c23258b75f619edc045"><td class="memItemLeft">constexpr <a class="el" href="#ac8061963317131e6bd4d517ed84880bc">select</a>&#160;</td><td class="memItemRight"><a class="el" href="#aa898693d71f12c23258b75f619edc045">operator&amp;</a> (<a class="el" href="#ac8061963317131e6bd4d517ed84880bc">select</a> __a, <a class="el" href="#ac8061963317131e6bd4d517ed84880bc">select</a> __b)</td></tr>
 <tr class="memitem:a410186a1548c816ae94f5cc207a9ffab" id="r_a410186a1548c816ae94f5cc207a9ffab"><td class="memItemLeft">constexpr <a class="el" href="#ac8061963317131e6bd4d517ed84880bc">select</a>&#160;</td><td class="memItemRight"><a class="el" href="#a410186a1548c816ae94f5cc207a9ffab">operator|</a> (<a class="el" href="#ac8061963317131e6bd4d517ed84880bc">select</a> __a, <a class="el" href="#ac8061963317131e6bd4d517ed84880bc">select</a> __b)</td></tr>
 <tr class="memitem:a8f57f52d4fea727529bf26ab015af0d9" id="r_a8f57f52d4fea727529bf26ab015af0d9"><td class="memItemLeft">constexpr <a class="el" href="#ac8061963317131e6bd4d517ed84880bc">select</a>&#160;</td><td class="memItemRight"><a class="el" href="#a8f57f52d4fea727529bf26ab015af0d9">operator^</a> (<a class="el" href="#ac8061963317131e6bd4d517ed84880bc">select</a> __a, <a class="el" href="#ac8061963317131e6bd4d517ed84880bc">select</a> __b)</td></tr>
@@ -1028,7 +1028,7 @@ Functions</h2></td></tr>
 <tr class="memitem:a049dfba72934c9f0dd7f6ac082f1f276" id="r_a049dfba72934c9f0dd7f6ac082f1f276"><td class="memItemLeft">strings&#160;</td><td class="memItemRight"><a class="el" href="#a049dfba72934c9f0dd7f6ac082f1f276">swipe_left_seq</a> (const <a class="el" href="group__elements.html#structsvg_1_1rect__element_1_1data">rect_element::data</a> &amp;drin, const string imgf, const <a class="el" href="#a0e622bba4eee0e6528a9261d6aa251d1">color</a> klr=<a class="el" href="#a0e622bba4eee0e6528a9261d6aa251d1ad508fe45cecaf653904a0e774084bb5c">color::white</a>, size_t fps=30, double sec=9)</td></tr>
 <tr class="memdesc:a049dfba72934c9f0dd7f6ac082f1f276"><td class="mdescLeft">&#160;</td><td class="mdescRight">1 channel start with image, background color is klr each "frame" == string in returned strings has an image and a background  <br /></td></tr>
 <tr class="memitem:a46f7ae9d1be6ae3eb6b89e65e1fee24b" id="r_a46f7ae9d1be6ae3eb6b89e65e1fee24b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a46f7ae9d1be6ae3eb6b89e65e1fee24b">add_visualization_accessibility</a> (<a class="el" href="group__elements.html#structsvg_1_1svg__element">svg_element</a> &amp;obj, const <a class="el" href="structsvg_1_1visualization__document.html">visualization_document</a> &amp;doc)</td></tr>
-<tr class="memdesc:a46f7ae9d1be6ae3eb6b89e65e1fee24b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Accessibility contract for every emitted visualization: &lt;title&gt;, &lt;desc&gt;, and role="img" (approved improvement 1).  <br /></td></tr>
+<tr class="memdesc:a46f7ae9d1be6ae3eb6b89e65e1fee24b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Append SVG <span class="tt">&lt;title&gt;</span> and <span class="tt">&lt;desc&gt;</span> elements to the visualization. Use the document title as the description when the description is empty.  <br /></td></tr>
 <tr class="memitem:a9f80703dddcb3ea35da882c8a5e790d1" id="r_a9f80703dddcb3ea35da882c8a5e790d1"><td class="memItemLeft"><a class="el" href="group__elements.html#structsvg_1_1svg__element">svg_element</a>&#160;</td><td class="memItemRight"><a class="el" href="#a9f80703dddcb3ea35da882c8a5e790d1">emit_line_graph</a> (const <a class="el" href="structsvg_1_1visualization__document.html">visualization_document</a> &amp;doc, const std::string ofile)</td></tr>
 <tr class="memdesc:a9f80703dddcb3ea35da882c8a5e790d1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Emit a line-graph visualization as a deterministic SVG with the accessibility contract (approved improvements 1 and 2), using the make_line_graph axis-and-label pipeline.  <br /></td></tr>
 <tr class="memitem:a117f5afcf6ab56dc9c2b5c335c895113" id="r_a117f5afcf6ab56dc9c2b5c335c895113"><td class="memItemLeft"><a class="el" href="group__elements.html#structsvg_1_1svg__element">svg_element</a>&#160;</td><td class="memItemRight"><a class="el" href="#a117f5afcf6ab56dc9c2b5c335c895113">emit_grid</a> (const <a class="el" href="structsvg_1_1visualization__document.html">visualization_document</a> &amp;doc, const std::string ofile)</td></tr>
@@ -2489,7 +2489,21 @@ template&lt;std::size_t N&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Convert a comma-space-separated list of strings to a vector of strings @delim is the delimiter used inbetween values @cssvp is if there is a space between delimiter and value. </p>
+<p>Read a delimiter-separated file into an ordered vector of fields. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">fin</td><td>Input file path. </td></tr>
+    <tr><td class="paramname">delim</td><td>Single-character field separator. </td></tr>
+    <tr><td class="paramname">cssvp</td><td>Skip one additional character after each separator for a delimiter-space format. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::runtime_error</td><td>if the file cannot be opened. </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -2964,11 +2978,14 @@ template&lt;std::size_t N&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>Make polygon element. </p>
+<p>Draw a polygon with an SVG title for use as a marker. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">points</td><td>vertices in polygon </td></tr>
-    <tr><td class="paramname">s</td><td>is the visual style </td></tr>
+    <tr><td class="paramname">points</td><td>Vertices in drawing order. </td></tr>
+    <tr><td class="paramname">s</td><td>Visual style applied to the polygon. </td></tr>
+    <tr><td class="paramname">title</td><td>Text placed in the title element. </td></tr>
+    <tr><td class="paramname">xttr</td><td>Reserved argument accepted for compatibility. </td></tr>
+    <tr><td class="paramname">imgid</td><td>Optional raw attributes appended to the opening tag. </td></tr>
   </table>
   </dd>
 </dl>
@@ -4376,10 +4393,14 @@ template&lt;typename _Spectrm&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>Paint the edges of a physical page. Assumes page is square. /. </p>
+<p>Paint an index mark on each edge of a square page. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">rlen</td><td>is height of painted rectangle from edge. NB: 0.125 is a common bleed == 12 pixels. First attempt was, common bleed plus 2 pixel "on page" -&gt; 14. Not enough. </td></tr>
+    <tr><td class="paramname">obj</td><td>Destination page. </td></tr>
+    <tr><td class="paramname">a</td><td>Page dimensions in SVG units. </td></tr>
+    <tr><td class="paramname">firstc</td><td>Initial lowercase letter for the index. Nonletters use the last slot. </td></tr>
+    <tr><td class="paramname">klr</td><td>Color of the four marks. </td></tr>
+    <tr><td class="paramname">rlen</td><td>Distance each rectangular mark extends inward in SVG units. </td></tr>
   </table>
   </dd>
 </dl>
@@ -4503,8 +4524,9 @@ template&lt;typename _Spectrm&gt; </div>
   <table class="params">
     <tr><td class="paramname">obj</td><td>is containing svg </td></tr>
     <tr><td class="paramname">origin</td><td>is where glyph placement is inside containing svg element. </td></tr>
-    <tr><td class="paramname">origsize</td><td>is original file width/height constant </td></tr>
-    <tr><td class="paramname">isize</td><td>is final width/height </td></tr>
+    <tr><td class="paramname">origsize</td><td>Original square side length in SVG units. Supply a positive value. </td></tr>
+    <tr><td class="paramname">isize</td><td>Displayed side length in the containing SVG. </td></tr>
+    <tr><td class="paramname">angled</td><td>Orientation in degrees. Zero leaves the inset unrotated. Other values rotate it by 90 minus this angle about the placement point. </td></tr>
     <tr><td class="paramname">isvg</td><td>is the raw svg string to insert, assumes _M_lifetime == false. </td></tr>
     <tr><td class="paramname">styl</td><td>is override style information: defaults to no_style.</td></tr>
   </table>
@@ -4548,11 +4570,17 @@ template&lt;typename _Spectrm&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>Take. </p>
+<p>Return a new nested SVG ready to append to an outer drawing. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">obj</td><td>as some kind of inner svg element, and embed it as a nested svg at a location centered at</td></tr>
-    <tr><td class="paramname">pos</td><td>on the outer svg. Returns a <a class="el" href="group__elements.html#structsvg_1_1svg__element">svg_element</a> that can then be add_element from outer svg. </td></tr>
+    <tr><td class="paramname">obj</td><td>Inner drawing whose content and dimensions are copied. </td></tr>
+    <tr><td class="paramname">p</td><td>Center in the outer drawing's user coordinates. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::runtime_error</td><td>if either top-left coordinate would be zero or negative. </td></tr>
   </table>
   </dd>
 </dl>
@@ -4607,11 +4635,20 @@ template&lt;typename _Spectrm&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>Take. </p>
+<p>Return a nested SVG containing a copy of the supplied element's markup. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">obj</td><td>as some kind of inner <a class="el" href="group__elements.html#structsvg_1_1element__base" title="Abstract base class for all SVG Elements.">element_base</a>, and embed it as a nested svg at a location centered at</td></tr>
-    <tr><td class="paramname">pos</td><td>on the outer svg. Returns a <a class="el" href="group__elements.html#structsvg_1_1svg__element">svg_element</a> that can then be add_element from outer svg. </td></tr>
+    <tr><td class="paramname">eb</td><td>Element to embed. </td></tr>
+    <tr><td class="paramname">p</td><td>Placement point in the outer drawing's user coordinates. </td></tr>
+    <tr><td class="paramname">a</td><td>Width and height of the nested viewport. </td></tr>
+    <tr><td class="paramname">name</td><td>Name used to identify the nested SVG. </td></tr>
+    <tr><td class="paramname">centerp</td><td>Use the placement point as the center. False uses the top left. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname">std::runtime_error</td><td>if centered placement gives a nonpositive top-left coordinate. </td></tr>
   </table>
   </dd>
 </dl>
@@ -4664,9 +4701,10 @@ template&lt;typename _Spectrm&gt; </div>
 <p>Composite frame on bleed. For printed objects with a center gutter, some intra-page adjustments are necessary. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
+    <tr><td class="paramname">obj</td><td>Destination page on which to start the bleed-adjusted viewport. </td></tr>
     <tr><td class="paramname">slxt</td><td>is odd/even (left/right) </td></tr>
     <tr><td class="paramname">bleedin</td><td>is bleed size for one edge in inches. (1/8) </td></tr>
-    <tr><td class="paramname">bleedxoffset</td><td>is distance from spine pushed outward. </td></tr>
+    <tr><td class="paramname">bleedxoffset</td><td>Distance from the spine in inches. </td></tr>
   </table>
   </dd>
 </dl>
@@ -5779,6 +5817,7 @@ template&lt;typename _Spectrm&gt; </div>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">points</td><td>already simplified change points </td></tr>
+    <tr><td class="paramname">onlypoints</td><td>Requested x values in output order. The first exact match is used. </td></tr>
   </table>
   </dd>
 </dl>
@@ -5817,7 +5856,10 @@ template&lt;typename _Spectrm&gt; </div>
 <p>Map data points to Cartesian points on graph area. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">data</td><td>points </td></tr>
+    <tr><td class="paramname">points</td><td>Input x and y values in data coordinates. </td></tr>
+    <tr><td class="paramname">gstate</td><td>Drawing area and margins in SVG units. </td></tr>
+    <tr><td class="paramname">xrange</td><td>Minimum and maximum x values for the plot. </td></tr>
+    <tr><td class="paramname">yrange</td><td>Minimum and maximum y values for the plot. </td></tr>
   </table>
   </dd>
 </dl>
@@ -5861,7 +5903,11 @@ template&lt;typename _Spectrm&gt; </div>
 <p>Return set of images for image tooltips, one for each point. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">aimg</td><td>is size of image embedded inside svg element. @pathprefix is the path to the directory with the store of images @idimgbase is the root name for what will be document level unique names of sequentially numbered images (say fximage-, for fximage-101 et al) Expected, zero filled imageid. 2025-06-26-android-15-ptablet-talkback-4usted-firefox_13188.webp </td></tr>
+    <tr><td class="paramname">points</td><td>Each x value supplies an unsigned frame number, padded to at least five digits. </td></tr>
+    <tr><td class="paramname">gstate</td><td>Supplies the group title, tooltip ID prefix and image dimensions. </td></tr>
+    <tr><td class="paramname">imgprefix</td><td>Filename prefix before the frame number. </td></tr>
+    <tr><td class="paramname">imgpath</td><td>Image directory URL, including its trailing slash. </td></tr>
+    <tr><td class="paramname">imgext</td><td>Filename extension including the dot. </td></tr>
   </table>
   </dd>
 </dl>
@@ -6016,15 +6062,17 @@ template&lt;typename _Spectrm&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Axis Labels Axis X/Y tick marks X line increments. </p>
+<p>Return the axes, grid and labels selected in the graph state. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">aplate</td><td>= total size of graph area </td></tr>
-    <tr><td class="paramname">points</td><td>= vector of {x,y} points to graph </td></tr>
-    <tr><td class="paramname">gstate</td><td>= graph render state </td></tr>
-    <tr><td class="paramname">xscale</td><td>= scale x axis by this amount (1000 if converting ms to s) </td></tr>
-    <tr><td class="paramname">yscale</td><td>= scale y axis by this amount </td></tr>
-    <tr><td class="paramname">typo</td><td>= typography to use for labels </td></tr>
+    <tr><td class="paramname">points</td><td>Samples supplying candidate x-axis labels in data coordinates. </td></tr>
+    <tr><td class="paramname">gstate</td><td>Plot area, margins, visible layers, units and label precision. </td></tr>
+    <tr><td class="paramname">xrange</td><td>Minimum and maximum x values, with positive extent. </td></tr>
+    <tr><td class="paramname">yrange</td><td>Minimum and maximum y values, with positive extent. </td></tr>
+    <tr><td class="paramname">xscale</td><td>Nonzero divisor for x labels, such as 1000 for milliseconds to seconds. </td></tr>
+    <tr><td class="paramname">yscale</td><td>Reserved for compatibility. Y labels use the supplied y domain directly. </td></tr>
+    <tr><td class="paramname">typo</td><td>Base font for the labels. </td></tr>
+    <tr><td class="paramname">x_tick_step</td><td>Stride between candidate x labels. Zero uses a stride of one. </td></tr>
   </table>
   </dd>
 </dl>
@@ -6075,12 +6123,11 @@ template&lt;typename _Spectrm&gt; </div>
 <p>NB1: Axes and labels drawn in a separate pass (make_line_graph_annotations). NB2: Output file of x-axis point values for image tooltips if strategy = 3.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">aplate</td><td>= total size of graph area </td></tr>
     <tr><td class="paramname">points</td><td>= vector of {x,y} points to graph </td></tr>
     <tr><td class="paramname">gstate</td><td>= graph render state </td></tr>
     <tr><td class="paramname">xrange</td><td>= unified x-axis range for all graphs if multiplot </td></tr>
     <tr><td class="paramname">yrange</td><td>= unified y-axis range for all graphs if multiplot </td></tr>
-    <tr><td class="paramname">metadata</td><td>= image filename prefix for tooltips if present </td></tr>
+    <tr><td class="paramname">marker_radius</td><td>Base marker radius in SVG units. </td></tr>
   </table>
   </dd>
 </dl>
@@ -6449,10 +6496,12 @@ template&lt;typename _Spectrm&gt; </div>
 <p>For positioning a linear list of glyphs along a horizontal line. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">n</td><td>is number of matrix cells, greater than one. </td></tr>
-    <tr><td class="paramname">i</td><td>is from find_id_index with tag, so is an offset starting at zero. </td></tr>
+    <tr><td class="paramname">a</td><td>Drawing area whose width contains the row. </td></tr>
+    <tr><td class="paramname">n</td><td>Positive number of equal-width cells. </td></tr>
+    <tr><td class="paramname">i</td><td>Zero-based cell index. </td></tr>
+    <tr><td class="paramname">margin</td><td>Inset from each horizontal edge in SVG units. </td></tr>
     <tr><td class="paramname">centeredp</td><td>adjusts to the center of the cell, default is left aligned. </td></tr>
-    <tr><td class="paramname">y</td><td>is what y axis to use. </td></tr>
+    <tr><td class="paramname">y</td><td>Vertical coordinate shared by every cell. </td></tr>
   </table>
   </dd>
 </dl>
@@ -7663,19 +7712,15 @@ template&lt;typename _Spectrm&gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Angle adjustment such that two points on the circumference path of radius</p><dl class="params"><dt>Parameters</dt><dd>
+<p>Find an angular step whose chord reaches the requested spacing. </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">r</td><td>from origin are a minimum of</td></tr>
-    <tr><td class="paramname">dist</td><td>apart.</td></tr>
+    <tr><td class="paramname">r</td><td>Positive orbit radius in drawing units. </td></tr>
+    <tr><td class="paramname">dist</td><td>Desired chord length in the same units. Keep it below the diameter so that a range of angles can reach it. </td></tr>
+    <tr><td class="paramname">minadjust</td><td>Positive increment in degrees used to refine the angle. </td></tr>
   </table>
   </dd>
 </dl>
-<p>NB: If it cannot be computed directly, returns</p><dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">minadjust,a</td><td>minimum adjustment angle that defaults to 0.25 degrees. </td></tr>
-  </table>
-  </dd>
-</dl>
+<dl class="section return"><dt>Returns</dt><dd>Angular separation in degrees. </dd></dl>
 <div id="dynsection-74" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-74-summary" class="dynsummary" style="display:block;">
 </div>
@@ -7700,10 +7745,10 @@ template&lt;typename _Spectrm&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>The number of significant digits in. </p>
+<p>Estimate the label width in digits by repeatedly dividing by ten. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">maxval.</td><td></td></tr>
+    <tr><td class="paramname">maxval</td><td>Integer value used to size the label. </td></tr>
   </table>
   </dd>
 </dl>
@@ -8479,10 +8524,12 @@ template&lt;typename _Spectrm&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>Compute set of angles, given points for a radial fill of hexagons centered at p. </p>
+<p>Return one angle per hexagon center, measured from the positive x axis. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">degreesp</td><td>return results in degrees, not radians (default). </td></tr>
+    <tr><td class="paramname">origin</td><td>Center of the radial fill. </td></tr>
+    <tr><td class="paramname">hexagons</td><td>Ordered center positions in the same coordinate system. </td></tr>
+    <tr><td class="paramname">degreesp</td><td>True returns degrees. False returns radians. </td></tr>
   </table>
   </dd>
 </dl>
@@ -8739,14 +8786,18 @@ template&lt;typename _Spectrm&gt; </div>
 <p>Draw glyph and id on ray from origin as part of kusama. skip (origin to rstart) + rspace + glyph of radius + rspace + id</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">origin</td><td>is center of the primary/base circle for kusama renderings. </td></tr>
-    <tr><td class="paramname">kr</td><td>is of the kusama satellite circle on the ray. </td></tr>
+    <tr><td class="paramname">obj</td><td>Drawing to receive the glyph and label. </td></tr>
+    <tr><td class="paramname">origin</td><td>Center of the primary circle. </td></tr>
+    <tr><td class="paramname">angled</td><td>Ray direction in degrees. </td></tr>
+    <tr><td class="paramname">kr</td><td>Radius of the satellite glyph in drawing units. </td></tr>
     <tr><td class="paramname">rspace</td><td>is the distance between text/vector/glyph elements </td></tr>
     <tr><td class="paramname">rstart</td><td>is the length from origin along the ray to begin rendering</td></tr>
+    <tr><td class="paramname">id</td><td>Label text and key used to look up rendering options. </td></tr>
+    <tr><td class="paramname">typo</td><td>Typography used to draw the label and estimate its length. </td></tr>
   </table>
   </dd>
 </dl>
-<p>Returns the length along the arc of the generated glyph. </p>
+<dl class="section return"><dt>Returns</dt><dd>Estimated length occupied along the ray in drawing units. </dd></dl>
 <div id="dynsection-91" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-91-summary" class="dynsummary" style="display:block;">
 </div>
@@ -8888,15 +8939,24 @@ template&lt;typename _Spectrm&gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Draw these ids around a kusama low orbit circle on arcs from the origin circle.</p>
-<p>Simplest version, make satellite circle on circumference and splay or append id's around it.</p>
-<dl class="params"><dt>Parameters</dt><dd>
+<p>Draw a value on a radial line and distribute its IDs along an outer orbit. </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">radius</td><td>Length of line on a ray from origin to value.</td></tr>
-    <tr><td class="paramname">satdistance</td><td>Multiple used to compute distance between two satellite values. Useful defaults: 3.3 for 12pt, 2 for 7pt. </td></tr>
+    <tr><td class="paramname">obj</td><td>Drawing to receive the value, glyphs and labels. </td></tr>
+    <tr><td class="paramname">origin</td><td>Center of the orbit in SVG user coordinates. </td></tr>
+    <tr><td class="paramname">ids</td><td>Labels associated with the value, in display order. </td></tr>
+    <tr><td class="paramname">v</td><td>Value locating the ray on the orbit. </td></tr>
+    <tr><td class="paramname">value_max</td><td>Positive upper bound used to map the value to a direction. </td></tr>
+    <tr><td class="paramname">radius</td><td>Satellite radius at the maximum value when weighting by value. </td></tr>
+    <tr><td class="paramname">rspace</td><td>Spacing between elements along the ray in drawing units. </td></tr>
+    <tr><td class="paramname">rstart</td><td>Distance from the origin at which drawing starts. </td></tr>
+    <tr><td class="paramname">linelen</td><td>Length of the radial line before its value label. </td></tr>
+    <tr><td class="paramname">typo</td><td>Font and style of the labels. </td></tr>
+    <tr><td class="paramname">wbyvaluep</td><td>Scale the satellite radius by the value. False uses the minimum ring size. </td></tr>
+    <tr><td class="paramname">satellitep</td><td>Draw an additional leading glyph before the outer orbit. </td></tr>
   </table>
   </dd>
 </dl>
+<dl class="section return"><dt>Returns</dt><dd>Estimated radial extent occupied beyond the start. </dd></dl>
 <div id="dynsection-93" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-93-summary" class="dynsummary" style="display:block;">
 </div>
@@ -9149,11 +9209,22 @@ template&lt;typename _Spectrm&gt; </div>
 <li>save the second value and continue</li>
 </ul>
 <p>A point cluster is a circle whose radius is proportionate to the number of duplicate ids at that point. Duplicate ids splay, stack, or append/concatenate at, after, or around that point cluster.</p>
-<p>NB: invariant that @vuvalues &gt; 1</p>
-<p>Threshold is the range such that a value is considered adjacent for collisions. If v &gt; previous value + threshold, then the points are not considered neighbors.</p>
-<p>startlen is the point at which high-orbit is drawn after transform. </p><dl class="params"><dt>Parameters</dt><dd>
+<dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">rstart</td><td>is the multiple of radius that is startlen. </td></tr>
+    <tr><td class="paramdir"></td><td class="paramname">obj</td><td>Drawing to receive the displaced clusters. </td></tr>
+    <tr><td class="paramdir"></td><td class="paramname">origin</td><td>Center of the orbit. </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">vuvalues</td><td>Sorted values around the orbit. On return these are the values still to draw on the near orbit. </td></tr>
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">vids</td><td>ID groups, one per value in the same order. Entries stay paired with their values when displaced clusters are removed. </td></tr>
+    <tr><td class="paramdir"></td><td class="paramname">value_max</td><td>Positive upper limit used for angles and wraparound. </td></tr>
+    <tr><td class="paramdir"></td><td class="paramname">radius</td><td>Base radius in drawing units. </td></tr>
+    <tr><td class="paramdir"></td><td class="paramname">rspace</td><td>Spacing between radial elements in drawing units. </td></tr>
+    <tr><td class="paramdir"></td><td class="paramname">rstart</td><td>Starting distance from the origin before displacement. </td></tr>
+    <tr><td class="paramdir"></td><td class="paramname">typo</td><td>Font and style for value and ID labels. </td></tr>
+    <tr><td class="paramdir"></td><td class="paramname">weighbyvaluep</td><td>Scale satellite glyphs according to their values. </td></tr>
+    <tr><td class="paramdir"></td><td class="paramname">threshold</td><td>Maximum difference for two values to count as adjacent. </td></tr>
+    <tr><td class="paramdir"></td><td class="paramname">startlenm</td><td>Multiplier of the base radius for high-orbit displacement. </td></tr>
+    <tr><td class="paramdir"></td><td class="paramname">centerlinep</td><td>Draw a centerline to the displaced cluster. </td></tr>
+    <tr><td class="paramdir"></td><td class="paramname">centerline_width</td><td>Centerline stroke width in drawing units. </td></tr>
   </table>
   </dd>
 </dl>
@@ -9554,10 +9625,13 @@ template&lt;typename _Spectrm&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>Text element at. </p>
+<p>Return a finished text element that the caller can add to a drawing. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">origin,with</td><td>style and optional transform. </td></tr>
+    <tr><td class="paramname">text</td><td>Content of the SVG text node. </td></tr>
+    <tr><td class="paramname">origin</td><td>Text anchor in SVG user coordinates. </td></tr>
+    <tr><td class="paramname">typo</td><td>Font, alignment and paint. </td></tr>
+    <tr><td class="paramname">xtransf</td><td>Optional SVG transform list. </td></tr>
   </table>
   </dd>
 </dl>
@@ -9617,14 +9691,15 @@ template&lt;typename _Spectrm&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>Text element at. </p>
+<p>Return rotated text with a central baseline. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">origin,rotated</td><td>with</td></tr>
-    <tr><td class="paramname">deg</td><td>centered at </td></tr>
-    <tr><td class="paramname">rorigin</td><td>in a</td></tr>
-    <tr><td class="paramname">rr</td><td>direction. With typograph and style via</td></tr>
-    <tr><td class="paramname">typo.</td><td></td></tr>
+    <tr><td class="paramname">text</td><td>Content of the SVG text node. </td></tr>
+    <tr><td class="paramname">origin</td><td>Text anchor in SVG user coordinates. </td></tr>
+    <tr><td class="paramname">typo</td><td>Base typography, copied before adjusting the alignment. </td></tr>
+    <tr><td class="paramname">deg</td><td>SVG rotation angle in degrees. </td></tr>
+    <tr><td class="paramname">rorigin</td><td>Pivot in the same coordinate system as the anchor. </td></tr>
+    <tr><td class="paramname">rr</td><td>Clockwise selects a start anchor, counterclockwise an end anchor, and none keeps the supplied anchor. </td></tr>
   </table>
   </dd>
 </dl>
@@ -9679,10 +9754,14 @@ template&lt;typename _Spectrm&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>Text at. </p>
+<p>Append text with an optional SVG transform. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">origin,with</td><td>style and transform </td></tr>
+    <tr><td class="paramname">obj</td><td>Destination element. </td></tr>
+    <tr><td class="paramname">text</td><td>Content of the text node. </td></tr>
+    <tr><td class="paramname">origin</td><td>Text anchor in SVG user coordinates. </td></tr>
+    <tr><td class="paramname">typo</td><td>Font, alignment and paint. </td></tr>
+    <tr><td class="paramname">xform</td><td>Optional SVG transform list. </td></tr>
   </table>
   </dd>
 </dl>
@@ -9737,11 +9816,14 @@ template&lt;typename _Spectrm&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>Text at. </p>
+<p>Append text rotated about its own anchor. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">origin,with</td><td>style and ... a transformation=rotation of</td></tr>
-    <tr><td class="paramname">deg</td><td>about origin. </td></tr>
+    <tr><td class="paramname">obj</td><td>Destination element. </td></tr>
+    <tr><td class="paramname">text</td><td>Content of the text node. </td></tr>
+    <tr><td class="paramname">origin</td><td>Text anchor and pivot in SVG user coordinates. </td></tr>
+    <tr><td class="paramname">typo</td><td>Base typography for the central-baseline text. </td></tr>
+    <tr><td class="paramname">deg</td><td>SVG rotation angle in degrees. </td></tr>
   </table>
   </dd>
 </dl>
@@ -9801,12 +9883,15 @@ template&lt;typename _Spectrm&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>Text at. </p>
+<p>Append text rotated about a separate pivot. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">origin,with</td><td>style and ... a transformation=rotation of</td></tr>
-    <tr><td class="paramname">deg</td><td>about</td></tr>
-    <tr><td class="paramname">rorigin.</td><td></td></tr>
+    <tr><td class="paramname">obj</td><td>Destination element. </td></tr>
+    <tr><td class="paramname">text</td><td>Content of the text node. </td></tr>
+    <tr><td class="paramname">origin</td><td>Text anchor in SVG user coordinates. </td></tr>
+    <tr><td class="paramname">typo</td><td>Base typography for the central-baseline text. </td></tr>
+    <tr><td class="paramname">deg</td><td>SVG rotation angle in degrees. </td></tr>
+    <tr><td class="paramname">rorigin</td><td>Pivot in the same coordinate system as the anchor. </td></tr>
   </table>
   </dd>
 </dl>
@@ -9861,10 +9946,14 @@ template&lt;typename _Spectrm&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>Text at. </p>
+<p>Append a hyperlink containing the styled text. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">origin,with</td><td>style and link. </td></tr>
+    <tr><td class="paramname">obj</td><td>Destination element. </td></tr>
+    <tr><td class="paramname">text</td><td>Visible link text. </td></tr>
+    <tr><td class="paramname">origin</td><td>Text anchor in SVG user coordinates. </td></tr>
+    <tr><td class="paramname">typo</td><td>Font, alignment and paint. </td></tr>
+    <tr><td class="paramname">uri</td><td>Link destination. </td></tr>
   </table>
   </dd>
 </dl>
@@ -10374,7 +10463,7 @@ template&lt;typename _Spectrm&gt; </div>
     <tr><td class="paramname">s</td><td>is the visual style </td></tr>
     <tr><td class="paramname">r</td><td>is the circle radius </td></tr>
     <tr><td class="paramname">title</td><td>is the text to be displayed as a title tooltip </td></tr>
-    <tr><td class="paramname">img</td><td>is a link to be displayed as a hover tooltip </td></tr>
+    <tr><td class="paramname">imgid</td><td>Optional raw SVG attributes appended to the opening circle tag. </td></tr>
     <tr><td class="paramname">xform</td><td>is the transform, if any. </td></tr>
   </table>
   </dd>
@@ -10581,7 +10670,7 @@ template&lt;typename _Spectrm&gt; </div>
   <table class="params">
     <tr><td class="paramname">points</td><td>the points in the polyline </td></tr>
     <tr><td class="paramname">s</td><td>style for the polyline </td></tr>
-    <tr><td class="paramname">s</td><td><a class="el" href="structsvg_1_1stroke__style.html" title="Additional path/line/polyline stroke styles. NB: https://yuanchuan.dev/fun-with-stroke-dasharray.">stroke_style</a> for the polyline </td></tr>
+    <tr><td class="paramname">sstyle</td><td>Stroke attributes such as dash array and marker references. </td></tr>
   </table>
   </dd>
 </dl>
@@ -11262,12 +11351,16 @@ template&lt;typename _Spectrm&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>Make waves. </p>
+<p>Construct a closed path along a damped sine wave. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">points</td><td>the points in the polyline </td></tr>
-    <tr><td class="paramname">s</td><td>style for the polyline </td></tr>
-    <tr><td class="paramname">s</td><td><a class="el" href="structsvg_1_1stroke__style.html" title="Additional path/line/polyline stroke styles. NB: https://yuanchuan.dev/fun-with-stroke-dasharray.">stroke_style</a> for the polyline </td></tr>
+    <tr><td class="paramname">origin</td><td>Starting point in SVG user coordinates. </td></tr>
+    <tr><td class="paramname">s</td><td>Fill and stroke for the returned path. </td></tr>
+    <tr><td class="paramname">length</td><td>Horizontal extent in SVG units. </td></tr>
+    <tr><td class="paramname">amplitude</td><td>Initial peak displacement in SVG units. </td></tr>
+    <tr><td class="paramname">decay</td><td>Exponential decay over the full length. Zero keeps a constant amplitude. </td></tr>
+    <tr><td class="paramname">cycles</td><td>Number of complete oscillations. Supply a positive count. </td></tr>
+    <tr><td class="paramname">tipstr</td><td>Optional SVG title for the path. </td></tr>
   </table>
   </dd>
 </dl>
@@ -11379,12 +11472,15 @@ template&lt;typename _Spectrm&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>Make lauburu. </p>
+<p>Construct a closed four-armed lauburu. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">origin</td><td>center of the shape. </td></tr>
-    <tr><td class="paramname">s</td><td>style for the polyline </td></tr>
-    <tr><td class="paramname">size</td><td>radius of mark </td></tr>
+    <tr><td class="paramname">origin</td><td>Center in SVG user coordinates. </td></tr>
+    <tr><td class="paramname">s</td><td>Fill and stroke for the returned path. </td></tr>
+    <tr><td class="paramname">size</td><td>Outer radius in SVG units. </td></tr>
+    <tr><td class="paramname">swirlFactor</td><td>Fraction of the starting radius lost over each arm. </td></tr>
+    <tr><td class="paramname">pointsPerSwirl</td><td>Number of sampling intervals per arm. Supply a positive count. </td></tr>
+    <tr><td class="paramname">tipstr</td><td>Optional SVG title for the path. </td></tr>
   </table>
   </dd>
 </dl>
@@ -11713,10 +11809,12 @@ template&lt;typename _Spectrm&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Make grid palette for display. NB. </p>
+<p>Return a palette drawing with a labeled swatch for each input color. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">klrs</td><td>can be <a class="el" href="#a437287c508ad0dbdfe56362eb43d3c0a" title="Types for Color iteration and combinatorics.">color_qis</a> or array/palette. </td></tr>
+    <tr><td class="paramname">klrs</td><td>Ordered collection of colors, such as a palette or <a class="el" href="#a437287c508ad0dbdfe56362eb43d3c0a" title="Types for Color iteration and combinatorics.">color_qis</a>. </td></tr>
+    <tr><td class="paramname">a</td><td>Canvas dimensions in SVG units. The width determines the wrapping. </td></tr>
+    <tr><td class="paramname">typobase</td><td>Base font for the rotated color labels. </td></tr>
   </table>
   </dd>
 </dl>
@@ -12722,7 +12820,7 @@ at the lab." Kyle Westphal, Andy Warhol's Magic Trick</p>
 </table>
 </div><div class="memdoc">
 
-<p>Accessibility contract for every emitted visualization: &lt;title&gt;, &lt;desc&gt;, and role="img" (approved improvement 1). </p>
+<p>Append SVG <span class="tt">&lt;title&gt;</span> and <span class="tt">&lt;desc&gt;</span> elements to the visualization. Use the document title as the description when the description is empty. </p>
 <div id="dynsection-145" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-145-summary" class="dynsummary" style="display:block;">
 </div>
@@ -13709,9 +13807,7 @@ at the lab." Kyle Westphal, Andy Warhol's Magic Trick</p>
 </div><div class="memdoc">
 
 <p>Serialize row of media object information. </p>
-<p>media_object btihasz downloaders* uploaders* #weeks sample_dates</p><ul>
-<li>= total, per btiha </li>
-</ul>
+<p>Write the media object, week count, sample dates and BTIH count, followed by total and per-BTIH downloaders and uploaders. Supply a nonzero BTIH count. </p>
 
 </div>
 </div>

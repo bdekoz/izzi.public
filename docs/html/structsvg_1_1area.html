@@ -102,7 +102,7 @@ Public Types</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:ad9472feaab4b03259f2b6c73b4c86d50" id="r_ad9472feaab4b03259f2b6c73b4c86d50"><td class="memItemLeft">constexpr double&#160;</td><td class="memItemRight"><a class="el" href="#ad9472feaab4b03259f2b6c73b4c86d50">max_segment_size_n</a> (const uint rdenom=2) const</td></tr>
-<tr class="memdesc:ad9472feaab4b03259f2b6c73b4c86d50"><td class="mdescLeft">&#160;</td><td class="mdescRight">Given.  <br /></td></tr>
+<tr class="memdesc:ad9472feaab4b03259f2b6c73b4c86d50"><td class="mdescLeft">&#160;</td><td class="mdescRight">Divide the shorter side into equal segments, in this area's units.  <br /></td></tr>
 <tr class="memitem:a284dc446b795241feb2b5bdc5594af36" id="r_a284dc446b795241feb2b5bdc5594af36"><td class="memItemLeft">constexpr <a class="el" href="namespacesvg.html#af074bb68ac49143551503d72f2bff83e">point_2t</a>&#160;</td><td class="memItemRight"><a class="el" href="#a284dc446b795241feb2b5bdc5594af36">center_point</a> () const</td></tr>
 <tr class="memdesc:a284dc446b795241feb2b5bdc5594af36"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convenience function for finding center.  <br /></td></tr>
 <tr class="memitem:ab55883886ebd22bffe47cfe14fb777f5" id="r_ab55883886ebd22bffe47cfe14fb777f5"><td class="memItemLeft"><a class="el" href="structsvg_1_1area.html">area</a>&#160;</td><td class="memItemRight"><a class="el" href="#ab55883886ebd22bffe47cfe14fb777f5">to_landscape</a> () const</td></tr>
@@ -181,10 +181,10 @@ template&lt;typename T1 = svg::space_type&gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p>Given. </p>
+<p>Divide the shorter side into equal segments, in this area's units. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">rdenom</td><td>scaling factor and SVG canvas area by @obj, compute max effective segment size given number of segments @rdenom. NB: if rdenom is two then this is a max radius value centered on the page/frame. </td></tr>
+    <tr><td class="paramname">rdenom</td><td>Positive number of segments. Two gives the largest radius of a circle centered inside the frame. </td></tr>
   </table>
   </dd>
 </dl>
@@ -312,7 +312,7 @@ template&lt;typename T1 = svg::space_type&gt; </div>
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>/home/bkoz/src/izzi/src/<a class="el" href="izzi-svg-base-types_8h.html">izzi-svg-base-types.h</a></li>
+<li>src/<a class="el" href="izzi-svg-base-types_8h.html">izzi-svg-base-types.h</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

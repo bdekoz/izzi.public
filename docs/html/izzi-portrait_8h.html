@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.16.1"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>izzi: /home/bkoz/src/izzi/src/izzi-portrait.h File Reference</title>
+<title>izzi: src/izzi-portrait.h File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -86,6 +86,9 @@ $(function() {
   <div class="headertitle"><div class="title">izzi-portrait.h File Reference</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Prepare decoded image planes and resolve a portrait into physical engraving marks.
+<a href="#details">More...</a></p>
 <div class="textblock"><code>#include &quot;<a class="el" href="izzi-burin_8h.html">izzi-burin.h</a>&quot;</code><br />
 <code>#include &lt;algorithm&gt;</code><br />
 <code>#include &lt;array&gt;</code><br />
@@ -112,7 +115,7 @@ $(function() {
 <div id="dynsection-0-summary" class="dynsummary" style="display:block;">
 </div>
 <div id="dynsection-0-content" class="dyncontent" style="display:none;">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="izzi-portrait_8h__incl.svg" width="100%" height="443"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="izzi-portrait_8h__incl.svg" width="100%" height="433"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
@@ -130,12 +133,14 @@ Classes</h2></td></tr>
 <tr class="memitem:izzi_3A_3Aportrait_3A_3Aresource_5Fbudget" id="r_izzi_3A_3Aportrait_3A_3Aresource_5Fbudget"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1portrait_1_1resource__budget.html">izzi::portrait::resource_budget</a></td></tr>
 <tr class="memitem:izzi_3A_3Aportrait_3A_3Aresource_5Ferror" id="r_izzi_3A_3Aportrait_3A_3Aresource_5Ferror"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classizzi_1_1portrait_1_1resource__error.html">izzi::portrait::resource_error</a></td></tr>
 <tr class="memitem:izzi_3A_3Aportrait_3A_3Aprepared_5Fportrait" id="r_izzi_3A_3Aportrait_3A_3Aprepared_5Fportrait"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1portrait_1_1prepared__portrait.html">izzi::portrait::prepared_portrait</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Owned tone, support and direction fields that can be reused for multiple engravings.  <a href="structizzi_1_1portrait_1_1prepared__portrait.html#details">More...</a><br /></td></tr>
 <tr class="memitem:izzi_3A_3Aportrait_3A_3Astipple_5Fspec" id="r_izzi_3A_3Aportrait_3A_3Astipple_5Fspec"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1portrait_1_1stipple__spec.html">izzi::portrait::stipple_spec</a></td></tr>
 <tr class="memitem:izzi_3A_3Aportrait_3A_3Ahatch_5Fspec" id="r_izzi_3A_3Aportrait_3A_3Ahatch_5Fspec"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1portrait_1_1hatch__spec.html">izzi::portrait::hatch_spec</a></td></tr>
 <tr class="memitem:izzi_3A_3Aportrait_3A_3Acontour_5Fspec" id="r_izzi_3A_3Aportrait_3A_3Acontour_5Fspec"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1portrait_1_1contour__spec.html">izzi::portrait::contour_spec</a></td></tr>
 <tr class="memitem:izzi_3A_3Aportrait_3A_3Aprint_5Fspec" id="r_izzi_3A_3Aportrait_3A_3Aprint_5Fspec"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1portrait_1_1print__spec.html">izzi::portrait::print_spec</a></td></tr>
 <tr class="memitem:izzi_3A_3Aportrait_3A_3Ahedcut_5Fspec" id="r_izzi_3A_3Aportrait_3A_3Ahedcut_5Fspec"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1portrait_1_1hedcut__spec.html">izzi::portrait::hedcut_spec</a></td></tr>
 <tr class="memitem:izzi_3A_3Aportrait_3A_3Abanknote_5Fspec" id="r_izzi_3A_3Aportrait_3A_3Abanknote_5Fspec"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1portrait_1_1banknote__spec.html">izzi::portrait::banknote_spec</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tone allocation, contour, flow and maximum-width controls for the banknote/1 engine.  <a href="structizzi_1_1portrait_1_1banknote__spec.html#details">More...</a><br /></td></tr>
 <tr class="memitem:izzi_3A_3Aportrait_3A_3Aengraving_5Fspec" id="r_izzi_3A_3Aportrait_3A_3Aengraving_5Fspec"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1portrait_1_1engraving__spec.html">izzi::portrait::engraving_spec</a></td></tr>
 <tr class="memitem:izzi_3A_3Aportrait_3A_3Apoint_5Fmm" id="r_izzi_3A_3Aportrait_3A_3Apoint_5Fmm"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1portrait_1_1point__mm.html">izzi::portrait::point_mm</a></td></tr>
 <tr class="memitem:izzi_3A_3Aportrait_3A_3Adot_5Fmark" id="r_izzi_3A_3Aportrait_3A_3Adot_5Fmark"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1portrait_1_1dot__mark.html">izzi::portrait::dot_mark</a></td></tr>
@@ -156,6 +161,7 @@ Classes</h2></td></tr>
 Namespaces</h2></td></tr>
 <tr class="memitem:izzi" id="r_izzi"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi.html">izzi</a></td></tr>
 <tr class="memitem:izzi_3A_3Aportrait" id="r_izzi_3A_3Aportrait"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi_1_1portrait.html">izzi::portrait</a></td></tr>
+<tr class="memdesc:namespaceizzi_1_1portrait"><td class="mdescLeft">&#160;</td><td class="mdescRight">Image preparation, physical mark geometry and SVG output for engraved portraits. <br /></td></tr>
 <tr class="memitem:izzi_3A_3Aportrait_3A_3Adetail" id="r_izzi_3A_3Aportrait_3A_3Adetail"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi_1_1portrait_1_1detail.html">izzi::portrait::detail</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
@@ -170,7 +176,9 @@ Functions</h2></td></tr>
 <tr class="memitem:a816ca6c90f5e1088e9159039e5cc3914" id="r_a816ca6c90f5e1088e9159039e5cc3914"><td class="memItemLeft">std::vector&lt; <a class="el" href="structizzi_1_1portrait_1_1diagnostic.html">diagnostic</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi_1_1portrait.html#a816ca6c90f5e1088e9159039e5cc3914">izzi::portrait::validate</a> (const <a class="el" href="structizzi_1_1portrait_1_1source__view.html">source_view</a> &amp;, const <a class="el" href="structizzi_1_1portrait_1_1prepare__spec.html">prepare_spec</a> &amp;, const <a class="el" href="structizzi_1_1portrait_1_1resource__budget.html">resource_budget</a> &amp;={})</td></tr>
 <tr class="memitem:a6d46e4a01efba6c36b21395ed8266bf6" id="r_a6d46e4a01efba6c36b21395ed8266bf6"><td class="memItemLeft">std::vector&lt; <a class="el" href="structizzi_1_1portrait_1_1diagnostic.html">diagnostic</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi_1_1portrait.html#a6d46e4a01efba6c36b21395ed8266bf6">izzi::portrait::validate</a> (const <a class="el" href="structizzi_1_1portrait_1_1prepared__portrait.html">prepared_portrait</a> &amp;, const <a class="el" href="structizzi_1_1portrait_1_1engraving__spec.html">engraving_spec</a> &amp;, const <a class="el" href="structizzi_1_1portrait_1_1resource__budget.html">resource_budget</a> &amp;={})</td></tr>
 <tr class="memitem:a75cd3042a5fb59c469ed4c422d4e6971" id="r_a75cd3042a5fb59c469ed4c422d4e6971"><td class="memItemLeft"><a class="el" href="structizzi_1_1portrait_1_1prepared__portrait.html">prepared_portrait</a>&#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi_1_1portrait.html#a75cd3042a5fb59c469ed4c422d4e6971">izzi::portrait::prepare</a> (const <a class="el" href="structizzi_1_1portrait_1_1source__view.html">source_view</a> &amp;, const <a class="el" href="structizzi_1_1portrait_1_1prepare__spec.html">prepare_spec</a> &amp;, const <a class="el" href="structizzi_1_1portrait_1_1resource__budget.html">resource_budget</a> &amp;={})</td></tr>
+<tr class="memdesc:a75cd3042a5fb59c469ed4c422d4e6971"><td class="mdescLeft">&#160;</td><td class="mdescRight">Prepare the source crop, tone, support and direction fields for later resolution.  <br /></td></tr>
 <tr class="memitem:a5b9d2f1f65a997d9153afb84b950a129" id="r_a5b9d2f1f65a997d9153afb84b950a129"><td class="memItemLeft"><a class="el" href="structizzi_1_1portrait_1_1resolved__portrait.html">resolved_portrait</a>&#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi_1_1portrait.html#a5b9d2f1f65a997d9153afb84b950a129">izzi::portrait::resolve</a> (const <a class="el" href="structizzi_1_1portrait_1_1prepared__portrait.html">prepared_portrait</a> &amp;, const <a class="el" href="structizzi_1_1portrait_1_1engraving__spec.html">engraving_spec</a> &amp;, const <a class="el" href="structizzi_1_1portrait_1_1resource__budget.html">resource_budget</a> &amp;={})</td></tr>
+<tr class="memdesc:a5b9d2f1f65a997d9153afb84b950a129"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generate bounded mark geometry at the requested physical width in millimetres.  <br /></td></tr>
 <tr class="memitem:aade2b13715c3a6dc1bfae3972ccef1f0" id="r_aade2b13715c3a6dc1bfae3972ccef1f0"><td class="memItemLeft"><a class="el" href="structizzi_1_1portrait_1_1engraving__spec.html">engraving_spec</a>&#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi_1_1portrait.html#aade2b13715c3a6dc1bfae3972ccef1f0">izzi::portrait::currency_engraving_v1</a> ()</td></tr>
 <tr class="memitem:a40b07d3eddaabf22114d83d32689dc51" id="r_a40b07d3eddaabf22114d83d32689dc51"><td class="memItemLeft"><a class="el" href="structizzi_1_1portrait_1_1engraving__spec.html">engraving_spec</a>&#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi_1_1portrait.html#a40b07d3eddaabf22114d83d32689dc51">izzi::portrait::hedcut_v1</a> ()</td></tr>
 <tr class="memitem:a7abd3e6b788722eef8403e835ab0f09d" id="r_a7abd3e6b788722eef8403e835ab0f09d"><td class="memItemLeft"><a class="el" href="structizzi_1_1portrait_1_1engraving__spec.html">engraving_spec</a>&#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi_1_1portrait.html#a7abd3e6b788722eef8403e835ab0f09d">izzi::portrait::hedcut_v2</a> ()</td></tr>
@@ -208,7 +216,9 @@ Variables</h2></td></tr>
 <tr class="memitem:a68fa39cd1345cda5af42df8f60a7b685" id="r_a68fa39cd1345cda5af42df8f60a7b685"><td class="memItemLeft">constexpr std::string_view&#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi_1_1portrait.html#a68fa39cd1345cda5af42df8f60a7b685">izzi::portrait::api_version</a> = &quot;izzi-<a class="el" href="namespaceizzi_1_1portrait.html">portrait</a>-1&quot;</td></tr>
 <tr class="memitem:ae594aacb5df8fd2f95978ca11a921e37" id="r_ae594aacb5df8fd2f95978ca11a921e37"><td class="memItemLeft">constexpr double&#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi_1_1portrait_1_1detail.html#ae594aacb5df8fd2f95978ca11a921e37">izzi::portrait::detail::pi</a> = std::numbers::pi_v&lt;double&gt;</td></tr>
 </table>
-</div><!-- contents -->
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>Prepare decoded image planes and resolve a portrait into physical engraving marks. </p>
+</div></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
 Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.16.1

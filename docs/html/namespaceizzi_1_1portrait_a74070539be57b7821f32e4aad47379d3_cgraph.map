@@ -1,5 +1,5 @@
 <map id="izzi::portrait::render_svg" name="izzi::portrait::render_svg">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,251,160,275"/>
+<area shape="rect" id="Node000001" title="Paint an SVG document with the physical dimensions of the resolved portrait." alt="" coords="5,251,160,275"/>
 <area shape="rect" id="Node000002" href="$namespaceizzi_1_1portrait_1_1svg__detail.html#ac9501aabfa246fbf0fac0e2a4583200f" title=" " alt="" coords="225,245,340,281"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="160,260,212,262,207,264,161,265"/>
 <area shape="rect" id="Node000013" href="$namespaceizzi_1_1portrait_1_1svg__detail.html#a1f03867190f365c2e4706003e61678f3" title=" " alt="" coords="412,337,526,373"/>

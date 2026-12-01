@@ -5,6 +5,15 @@ renderers, and tooling.  New dependencies are appended here when a round
 introduces them; render-notes.json files record the exact versions observed
 at render time.
 
+## Geometry, guilloche and signage
+
+| Task | Dependencies used |
+| --- | --- |
+| Construct meshes, duals and nets | A C++20 compiler and the installed headers. To publish the illustrated atlas, add Python 3 and ReportLab. [Geometry targets](building.md#polyhedra-and-geometry-forms) |
+| Render the expanded guilloche examples | C++20 and RapidJSON for the JSON scene executable. The full comparison sheet uses Python, lxml, fontTools and the Inkscape exporter. [Render a sheet or a single example](generative_patterns/guilloche-expanded-field.md#render-a-sheet-or-a-single-example) |
+| Build or check shadow fonts | Python with `venv` and pip, the pinned fontTools, Pillow and skia-pathops packages, and HarfBuzz’s `hb-shape`. The Make recipes prepare the Python environment. [Build and verify all three editions](visual_workflow/tool_shadow_type.md#rebuild-and-verify) |
+| Documentation release checks and API reference | GNU Make, CMake, Python 3 and a C++20 compiler for the guide examples. The published references use Doxygen 1.16.1 and Graphviz. The small noon specimens can be viewed in a browser and regenerated with fontTools and the three shipped 13:00 OTFs. [Release checks and API generation](building.md#documentation-checks-and-api-generation) · [Noon specimens](visual_workflow/tool_shadow_type.md#compare-the-noon-shadows) |
+
 ## Portrait and print adapters (November 2026)
 
 The installed [portrait core](portrait.md) is standard-library C++20. The

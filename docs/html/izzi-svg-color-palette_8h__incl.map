@@ -1,21 +1,21 @@
-<map id="/home/bkoz/src/izzi/src/izzi&#45;svg&#45;color&#45;palette.h" name="/home/bkoz/src/izzi/src/izzi&#45;svg&#45;color&#45;palette.h">
-<area shape="rect" id="Node000001" title=" " alt="" coords="350,5,478,55"/>
-<area shape="rect" id="Node000002" href="$izzi-svg-color_8h.html" title=" " alt="" coords="285,103,388,127"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="394,54,359,94,356,89,389,57"/>
-<area shape="rect" id="Node000010" title=" " alt="" coords="412,103,574,127"/>
-<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="438,53,474,92,469,91,437,58"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="5,181,114,205"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="297,130,116,179,114,174,295,125"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="138,181,184,205"/>
-<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="311,127,197,177,196,172,306,128"/>
-<area shape="rect" id="Node000005" title=" " alt="" coords="208,181,282,205"/>
-<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="326,126,271,174,268,169,321,128"/>
-<area shape="rect" id="Node000006" title=" " alt="" coords="305,181,368,205"/>
-<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="339,125,339,168,335,164,335,129"/>
-<area shape="rect" id="Node000007" title=" " alt="" coords="392,181,458,205"/>
-<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="351,125,404,172,398,171,349,130"/>
-<area shape="rect" id="Node000008" title=" " alt="" coords="481,181,536,205"/>
-<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="362,125,473,174,467,175,361,130"/>
-<area shape="rect" id="Node000009" title=" " alt="" coords="560,175,676,211"/>
-<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="379,125,548,172,543,173,378,130"/>
+<map id="src/izzi&#45;svg&#45;color&#45;palette.h" name="src/izzi&#45;svg&#45;color&#45;palette.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="358,5,471,42"/>
+<area shape="rect" id="Node000002" href="$izzi-svg-color_8h.html" title=" " alt="" coords="285,90,388,114"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="399,41,360,81,357,77,394,44"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="412,90,574,114"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="433,40,473,79,468,78,432,45"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,168,114,192"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="297,117,116,166,114,161,295,112"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="138,168,184,192"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="311,114,197,164,196,159,306,115"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="208,168,282,192"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="326,113,271,161,268,156,321,115"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="305,168,368,192"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="339,112,339,155,335,151,335,116"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="392,168,458,192"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="351,112,404,159,398,158,349,117"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="481,168,536,192"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="362,112,473,161,467,162,361,117"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="560,162,676,198"/>
+<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="379,112,548,159,543,160,378,117"/>
 </map>

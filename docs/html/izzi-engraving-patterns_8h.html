@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.16.1"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>izzi: /home/bkoz/src/izzi/src/izzi-engraving-patterns.h File Reference</title>
+<title>izzi: src/izzi-engraving-patterns.h File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -86,6 +86,9 @@ $(function() {
   <div class="headertitle"><div class="title">izzi-engraving-patterns.h File Reference</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Resolve nineteen engraving constructions into paths for a caller to clip and paint.
+<a href="#details">More...</a></p>
 <div class="textblock"><code>#include &quot;<a class="el" href="izzi-engraving-braid_8h.html">izzi-engraving-braid.h</a>&quot;</code><br />
 <code>#include &lt;algorithm&gt;</code><br />
 <code>#include &lt;cmath&gt;</code><br />
@@ -100,7 +103,7 @@ $(function() {
 <div id="dynsection-0-summary" class="dynsummary" style="display:block;">
 </div>
 <div id="dynsection-0-content" class="dyncontent" style="display:none;">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="izzi-engraving-patterns_8h__incl.svg" width="100%" height="453"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="izzi-engraving-patterns_8h__incl.svg" width="100%" height="443"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
@@ -108,12 +111,14 @@ Classes</h2></td></tr>
 <tr class="memitem:izzi_3A_3Aengraving_3A_3Apoint" id="r_izzi_3A_3Aengraving_3A_3Apoint"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1engraving_1_1point.html">izzi::engraving::point</a></td></tr>
 <tr class="memitem:izzi_3A_3Aengraving_3A_3Apath" id="r_izzi_3A_3Aengraving_3A_3Apath"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1engraving_1_1path.html">izzi::engraving::path</a></td></tr>
 <tr class="memitem:izzi_3A_3Aengraving_3A_3Apattern_5Fspec" id="r_izzi_3A_3Aengraving_3A_3Apattern_5Fspec"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1engraving_1_1pattern__spec.html">izzi::engraving::pattern_spec</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Extent, repetition pitch, phase, seed and strand count for one pattern.  <a href="structizzi_1_1engraving_1_1pattern__spec.html#details">More...</a><br /></td></tr>
 <tr class="memitem:izzi_3A_3Aengraving_3A_3Aresource_5Fbudget" id="r_izzi_3A_3Aengraving_3A_3Aresource_5Fbudget"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1engraving_1_1resource__budget.html">izzi::engraving::resource_budget</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
 <tr class="memitem:izzi" id="r_izzi"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi.html">izzi</a></td></tr>
 <tr class="memitem:izzi_3A_3Aengraving" id="r_izzi_3A_3Aengraving"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi_1_1engraving.html">izzi::engraving</a></td></tr>
+<tr class="memdesc:namespaceizzi_1_1engraving"><td class="mdescLeft">&#160;</td><td class="mdescRight">Engraving paths, routed braids and variable-width burin outlines. <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
 Enumerations</h2></td></tr>
@@ -141,17 +146,21 @@ Enumerations</h2></td></tr>
 , <a class="el" href="namespaceizzi_1_1engraving.html#a575be10c7959844407014feb7e96d169a30715491621f78e3ec48c4bddd488ed5">izzi::engraving::orbit_net</a>
 <br />
  }</td></tr>
+<tr class="memdesc:a575be10c7959844407014feb7e96d169"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pattern selected by a <a class="el" href="structizzi_1_1engraving_1_1pattern__spec.html" title="Extent, repetition pitch, phase, seed and strand count for one pattern.">pattern_spec</a>, in the same order as the entries in names.  <a href="namespaceizzi_1_1engraving.html#a575be10c7959844407014feb7e96d169">More...</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:ae9dcd73338969c4820359a3df5bac95a" id="r_ae9dcd73338969c4820359a3df5bac95a"><td class="memItemLeft">std::vector&lt; <a class="el" href="structizzi_1_1engraving_1_1path.html">path</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi_1_1engraving.html#ae9dcd73338969c4820359a3df5bac95a">izzi::engraving::resolve</a> (const <a class="el" href="structizzi_1_1engraving_1_1pattern__spec.html">pattern_spec</a> &amp;s, const <a class="el" href="structizzi_1_1engraving_1_1resource__budget.html">resource_budget</a> &amp;budget={})</td></tr>
+<tr class="memdesc:ae9dcd73338969c4820359a3df5bac95a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generate paths in drawing units. Invalid dimensions raise std::invalid_argument. Exceeding the repetition, path or point limit raises std::length_error.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
 <tr class="memitem:a4ffb458a7a40f4348669dd6c2a00e589" id="r_a4ffb458a7a40f4348669dd6c2a00e589"><td class="memItemLeft">constexpr std::string_view&#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi_1_1engraving.html#a4ffb458a7a40f4348669dd6c2a00e589">izzi::engraving::api_version</a> =&quot;izzi-<a class="el" href="namespaceizzi_1_1engraving.html">engraving</a>-patterns-1&quot;</td></tr>
 <tr class="memitem:a21369438f8840680150eeed1b7d513dd" id="r_a21369438f8840680150eeed1b7d513dd"><td class="memItemLeft">constexpr std::string_view&#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi_1_1engraving.html#a21369438f8840680150eeed1b7d513dd">izzi::engraving::names</a> [] ={&quot;pen-scroll&quot;,&quot;over-under-braid&quot;,&quot;diamond-repeat&quot;,&quot;hexagonal-lattice&quot;,&quot;triangular-lattice&quot;,&quot;segmented-annulus&quot;,&quot;stepped-fan&quot;,&quot;folded-star&quot;,&quot;repeated-terminals&quot;,&quot;orthogonal-meander&quot;,&quot;spiral-comb&quot;,&quot;ribbon-knot&quot;,&quot;chevron-field&quot;,&quot;radial-checkerboard&quot;,&quot;circle-packing&quot;,&quot;phyllotaxis&quot;,&quot;pinwheel&quot;,&quot;truchet-tile&quot;,&quot;orbit-net&quot;}</td></tr>
 </table>
-</div><!-- contents -->
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>Resolve nineteen engraving constructions into paths for a caller to clip and paint. </p>
+</div></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
 Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.16.1

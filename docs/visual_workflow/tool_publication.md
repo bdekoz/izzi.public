@@ -28,6 +28,12 @@ is documented in [dependencies](../dependencies.md#publication-production-novemb
 The [implementation record](../development/sessions/20261114.publication_production.md)
 describes tests, migration and the two Cartofreako integrations.
 
+To compare the three page designs with the supplied artwork, choose
+`make examples-publication` for portrait pages, `make examples-publication-landscape`
+for facing artwork and legends, or `make examples-publication-spread` for
+full-bleed portrait spreads. Pass `EPUBCHECK_JAR` to each. The portrait
+target also makes the mobile PDF. [Build targets, output directories and checks](../building.md#engraving-shadow-type-and-publication)
+
 1. Freeze the selected source order and hashes. Keep original text; do not OCR
    a mobile PDF when source text exists.
 2. Run `build-publication.py build` with an explicit manifest, destination and

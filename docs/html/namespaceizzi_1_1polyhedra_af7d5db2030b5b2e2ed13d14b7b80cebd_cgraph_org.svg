@@ -20,7 +20,7 @@
 <!-- Node2 -->
 <g id="Node000002" class="node">
 <title>Node2</title>
-<g id="a_Node000002"><a xlink:href="namespaceizzi_1_1polyhedra.html#aa770576bcb83222a90d631342923a1fe" target="_top" xlink:title=" ">
+<g id="a_Node000002"><a xlink:href="namespaceizzi_1_1polyhedra.html#aa770576bcb83222a90d631342923a1fe" target="_top" xlink:title="Construct an independently owned mesh for a convex catalog entry.">
 <polygon fill="white" stroke="#666666" points="315.5,-87.75 178,-87.75 178,-70 315.5,-70 315.5,-87.75"/>
 <text xml:space="preserve" text-anchor="middle" x="246.75" y="-76.15" font-family="SourceSans" font-size="8.00">izzi::polyhedra::convex_mesh</text>
 </a>
@@ -38,7 +38,7 @@
 <!-- Node11 -->
 <g id="Node000011" class="node">
 <title>Node11</title>
-<g id="a_Node000011"><a xlink:href="namespaceizzi_1_1polyhedra.html#a7c1e6a33957feacea4860870416ee42f" target="_top" xlink:title=" ">
+<g id="a_Node000011"><a xlink:href="namespaceizzi_1_1polyhedra.html#a7c1e6a33957feacea4860870416ee42f" target="_top" xlink:title="Look up a Johnson catalog ID by its conventional number, from 1 through 92.">
 <polygon fill="white" stroke="#666666" points="310.25,-51.75 183.25,-51.75 183.25,-34 310.25,-34 310.25,-51.75"/>
 <text xml:space="preserve" text-anchor="middle" x="246.75" y="-40.15" font-family="SourceSans" font-size="8.00">izzi::polyhedra::johnson_id</text>
 </a>

@@ -1,5 +1,5 @@
 <map id="izzi::portrait::resolve" name="izzi::portrait::resolve">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,876,140,900"/>
+<area shape="rect" id="Node000001" title="Generate bounded mark geometry at the requested physical width in millimetres." alt="" coords="5,876,140,900"/>
 <area shape="rect" id="Node000002" href="$structizzi_1_1portrait_1_1detail_1_1coverage__grid.html#a8a442e56bdaad3db0661a2bbe629d92f" title=" " alt="" coords="405,1083,550,1119"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="86,898,131,934,189,972,235,990,273,997,312,1004,358,1023,383,1041,407,1062,426,1074,421,1076,403,1066,380,1046,356,1027,310,1009,272,1002,233,995,186,977,128,939,88,903"/>
 <area shape="rect" id="Node000003" href="$namespaceizzi_1_1portrait_1_1detail.html#a3a278d8afb149febace508d9560f70ca" title=" " alt="" coords="616,869,742,906"/>

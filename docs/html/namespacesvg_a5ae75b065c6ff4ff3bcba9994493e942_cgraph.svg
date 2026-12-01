@@ -510,7 +510,7 @@ var sectionId = 'dynsection-81';
 <!-- Node22 -->
 <g id="Node000022" class="node">
 <title>Node22</title>
-<g id="a_Node000022"><a xlink:href="namespacesvg.html#ad3c5f59f86bb309de4efd1187e5c004b" target="_top" xlink:title="Text at.">
+<g id="a_Node000022"><a xlink:href="namespacesvg.html#ad3c5f59f86bb309de4efd1187e5c004b" target="_top" xlink:title="Append text rotated about its own anchor.">
 <polygon fill="white" stroke="#666666" points="539.12,-181.62 452.62,-181.62 452.62,-163.88 539.12,-163.88 539.12,-181.62"/>
 <text xml:space="preserve" text-anchor="middle" x="495.88" y="-170.03" font-family="SourceSans" font-size="8.00">svg::styled_text_r</text>
 </a>
@@ -537,7 +537,7 @@ var sectionId = 'dynsection-81';
 <!-- Node23 -->
 <g id="Node000023" class="node">
 <title>Node23</title>
-<g id="a_Node000023"><a xlink:href="namespacesvg.html#a43b88f0c7e911161e757ccc5a5ccd607" target="_top" xlink:title="Text element at.">
+<g id="a_Node000023"><a xlink:href="namespacesvg.html#a43b88f0c7e911161e757ccc5a5ccd607" target="_top" xlink:title="Return rotated text with a central baseline.">
 <polygon fill="white" stroke="#666666" points="678.12,-181.62 596.88,-181.62 596.88,-163.88 678.12,-163.88 678.12,-181.62"/>
 <text xml:space="preserve" text-anchor="middle" x="637.5" y="-170.03" font-family="SourceSans" font-size="8.00">svg::style_text_r</text>
 </a>
@@ -573,7 +573,7 @@ var sectionId = 'dynsection-81';
 <!-- Node25 -->
 <g id="Node000025" class="node">
 <title>Node25</title>
-<g id="a_Node000025"><a xlink:href="namespacesvg.html#a74ca2344cea417d9107d56f4f53c5b0b" target="_top" xlink:title="Text element at.">
+<g id="a_Node000025"><a xlink:href="namespacesvg.html#a74ca2344cea417d9107d56f4f53c5b0b" target="_top" xlink:title="Return a finished text element that the caller can add to a drawing.">
 <polygon fill="white" stroke="#666666" points="816,-191.62 741.5,-191.62 741.5,-173.88 816,-173.88 816,-191.62"/>
 <text xml:space="preserve" text-anchor="middle" x="778.75" y="-180.03" font-family="SourceSans" font-size="8.00">svg::style_text</text>
 </a>

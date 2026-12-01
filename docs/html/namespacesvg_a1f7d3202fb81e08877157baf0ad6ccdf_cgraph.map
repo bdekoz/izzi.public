@@ -1,8 +1,8 @@
 <map id="svg::styled_text" name="svg::styled_text">
-<area shape="rect" id="Node000001" title="Text at." alt="" coords="5,125,112,149"/>
+<area shape="rect" id="Node000001" title="Append text with an optional SVG transform." alt="" coords="5,125,112,149"/>
 <area shape="rect" id="Node000002" href="$group__elements.html#ada0333b46b2547c6152f3f5811016a12" title=" " alt="" coords="160,76,293,113"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="107,122,147,114,143,117,109,127"/>
-<area shape="rect" id="Node000004" href="$namespacesvg.html#a74ca2344cea417d9107d56f4f53c5b0b" title="Text element at." alt="" coords="177,152,276,176"/>
+<area shape="rect" id="Node000004" href="$namespacesvg.html#a74ca2344cea417d9107d56f4f53c5b0b" title="Return a finished text element that the caller can add to a drawing." alt="" coords="177,152,276,176"/>
 <area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="112,143,164,152,159,155,113,148"/>
 <area shape="rect" id="Node000003" href="$group__elements.html#ad893ef9c13a15464c96d8a85c08af30f" title=" " alt="" coords="341,67,488,90"/>
 <area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="293,86,328,85,323,87,294,91"/>

@@ -58,7 +58,7 @@ var sectionId = 'dynsection-8';
 <!-- Node1 -->
 <g id="Node000001" class="node">
 <title>Node1</title>
-<g id="a_Node000001"><a xlink:title="Make polygon element.">
+<g id="a_Node000001"><a xlink:title="Draw a polygon with an SVG title for use as a marker.">
 <polygon fill="#999999" stroke="#666666" points="126.25,-134.62 0,-134.62 0,-116.88 126.25,-116.88 126.25,-134.62"/>
 <text xml:space="preserve" text-anchor="middle" x="63.12" y="-123.03" font-family="SourceSans" font-size="8.00">svg::make_polygon_marker</text>
 </a>

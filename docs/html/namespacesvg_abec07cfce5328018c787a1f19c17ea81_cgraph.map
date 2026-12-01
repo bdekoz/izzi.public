@@ -42,10 +42,10 @@
 <area shape="poly" id="edge17_Node000015_Node000016" title=" " alt="" coords="1534,103,1631,130,1625,130,1534,108"/>
 <area shape="rect" id="Node000018" href="$namespacesvg.html#ac10e7d47d031b121174fc0e65232980f" title="Convert point_2t to string." alt="" coords="1228,168,1323,192"/>
 <area shape="poly" id="edge19_Node000017_Node000018" title=" " alt="" coords="1113,265,1236,200,1241,198,1115,270"/>
-<area shape="rect" id="Node000022" href="$namespacesvg.html#a1f7d3202fb81e08877157baf0ad6ccdf" title="Text at." alt="" coords="464,144,571,168"/>
+<area shape="rect" id="Node000022" href="$namespacesvg.html#a1f7d3202fb81e08877157baf0ad6ccdf" title="Append text with an optional SVG transform." alt="" coords="464,144,571,168"/>
 <area shape="poly" id="edge23_Node000021_Node000022" title=" " alt="" coords="343,153,451,155,447,157,345,158"/>
 <area shape="poly" id="edge24_Node000022_Node000005" title=" " alt="" coords="546,166,585,184,648,216,643,216,583,189,546,171"/>
-<area shape="rect" id="Node000023" href="$namespacesvg.html#a74ca2344cea417d9107d56f4f53c5b0b" title="Text element at." alt="" coords="649,144,749,168"/>
+<area shape="rect" id="Node000023" href="$namespacesvg.html#a74ca2344cea417d9107d56f4f53c5b0b" title="Return a finished text element that the caller can add to a drawing." alt="" coords="649,144,749,168"/>
 <area shape="poly" id="edge25_Node000022_Node000023" title=" " alt="" coords="570,153,636,155,631,157,572,159"/>
 <area shape="rect" id="Node000024" href="$group__elements.html#aad29e1daf75bdcd69a39575a6807fa0f" title="Either serialize immediately (as below), or create data structure that adds data to data_vec and then..." alt="" coords="824,76,950,113"/>
 <area shape="poly" id="edge26_Node000023_Node000024" title=" " alt="" coords="737,141,817,117,812,120,739,146"/>

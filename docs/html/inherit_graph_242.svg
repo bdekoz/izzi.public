@@ -11,7 +11,7 @@
 <!-- Node0 -->
 <g id="Node000000" class="node">
 <title>Node0</title>
-<g id="a_Node000000"><a xlink:href="structizzi_1_1portrait_1_1prepared__portrait.html" target="_top" xlink:title=" ">
+<g id="a_Node000000"><a xlink:href="structizzi_1_1portrait_1_1prepared__portrait.html" target="_top" xlink:title="Owned tone, support and direction fields that can be reused for multiple engravings.">
 <polygon fill="white" stroke="#666666" points="107.5,-27.5 0,-27.5 0,0 107.5,0 107.5,-27.5"/>
 <text xml:space="preserve" text-anchor="start" x="8" y="-15.9" font-family="SourceSans" font-size="8.00">izzi::portrait::prepared</text>
 <text xml:space="preserve" text-anchor="middle" x="53.75" y="-6.15" font-family="SourceSans" font-size="8.00">_portrait</text>

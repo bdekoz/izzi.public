@@ -1,5 +1,5 @@
 <map id="izzi::portrait::prepare" name="izzi::portrait::prepare">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,287,142,310"/>
+<area shape="rect" id="Node000001" title="Prepare the source crop, tone, support and direction fields for later resolution." alt="" coords="5,287,142,310"/>
 <area shape="rect" id="Node000002" href="$namespaceizzi_1_1portrait_1_1detail.html#a2d96d2b5f04585f8c10d99f6f3ab1627" title=" " alt="" coords="377,54,503,90"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="75,286,86,247,108,194,141,140,163,115,188,95,230,75,275,64,320,59,364,61,360,64,320,65,275,69,231,80,191,100,167,119,146,143,113,197,91,249,80,287"/>
 <area shape="rect" id="Node000003" href="$namespaceizzi_1_1portrait_1_1detail.html#abf69b699aa86a9a713543ba14c5df57e" title=" " alt="" coords="551,116,706,140"/>

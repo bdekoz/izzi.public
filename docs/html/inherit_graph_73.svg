@@ -11,7 +11,7 @@
 <!-- Node0 -->
 <g id="Node000000" class="node">
 <title>Node0</title>
-<g id="a_Node000000"><a xlink:href="structizzi_1_1guilloche_1_1eccentric__stage.html" target="_top" xlink:title=" ">
+<g id="a_Node000000"><a xlink:href="structizzi_1_1guilloche_1_1eccentric__stage.html" target="_top" xlink:title="One rotating radius with a signed rational speed and an initial phase in radians.">
 <polygon fill="white" stroke="#666666" points="116.5,-27.5 0,-27.5 0,0 116.5,0 116.5,-27.5"/>
 <text xml:space="preserve" text-anchor="start" x="8" y="-15.9" font-family="SourceSans" font-size="8.00">izzi::guilloche::eccentric</text>
 <text xml:space="preserve" text-anchor="middle" x="58.25" y="-6.15" font-family="SourceSans" font-size="8.00">_stage</text>

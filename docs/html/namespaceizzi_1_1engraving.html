@@ -86,6 +86,9 @@ $(function() {
   <div class="headertitle"><div class="title">izzi::engraving Namespace Reference</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Engraving paths, routed braids and variable-width burin outlines.
+<a href="#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
@@ -94,11 +97,14 @@ Namespaces</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:routed_5Fbraid_5Fspec" id="r_routed_5Fbraid_5Fspec"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1engraving_1_1routed__braid__spec.html">routed_braid_spec</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dimensions, crossing sequence and sampling for one multi-filament braid.  <a href="structizzi_1_1engraving_1_1routed__braid__spec.html#details">More...</a><br /></td></tr>
 <tr class="memitem:braid_5Fpoint" id="r_braid_5Fpoint"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1engraving_1_1braid__point.html">braid_point</a></td></tr>
 <tr class="memitem:braid_5Frun" id="r_braid_5Frun"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1engraving_1_1braid__run.html">braid_run</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">One visible polyline, with the cord and filament indices retained across gaps.  <a href="structizzi_1_1engraving_1_1braid__run.html#details">More...</a><br /></td></tr>
 <tr class="memitem:point" id="r_point"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1engraving_1_1point.html">point</a></td></tr>
 <tr class="memitem:path" id="r_path"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1engraving_1_1path.html">path</a></td></tr>
 <tr class="memitem:pattern_5Fspec" id="r_pattern_5Fspec"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1engraving_1_1pattern__spec.html">pattern_spec</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Extent, repetition pitch, phase, seed and strand count for one pattern.  <a href="structizzi_1_1engraving_1_1pattern__spec.html#details">More...</a><br /></td></tr>
 <tr class="memitem:resource_5Fbudget" id="r_resource_5Fbudget"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1engraving_1_1resource__budget.html">resource_budget</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
@@ -131,20 +137,26 @@ Enumerations</h2></td></tr>
 , <a class="el" href="#a575be10c7959844407014feb7e96d169a30715491621f78e3ec48c4bddd488ed5">orbit_net</a>
 <br />
  }</td></tr>
+<tr class="memdesc:a575be10c7959844407014feb7e96d169"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pattern selected by a <a class="el" href="structizzi_1_1engraving_1_1pattern__spec.html" title="Extent, repetition pitch, phase, seed and strand count for one pattern.">pattern_spec</a>, in the same order as the entries in names.  <a href="#a575be10c7959844407014feb7e96d169">More...</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:a8e4fd4924879c2470949f9f4784a3c1e" id="r_a8e4fd4924879c2470949f9f4784a3c1e"><td class="memTemplParams" colspan="2">template&lt;typename Error, typename <a class="el" href="structPoint.html">Point</a>&gt; </td></tr>
 <tr class="memitem:a8e4fd4924879c2470949f9f4784a3c1e template"><td class="memItemLeft">std::vector&lt; <a class="el" href="structPoint.html">Point</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a8e4fd4924879c2470949f9f4784a3c1e">burin_outline</a> (const std::vector&lt; <a class="el" href="structPoint.html">Point</a> &gt; &amp;points, const std::vector&lt; double &gt; &amp;widths, double minimum, double taper, double tolerance, bool closed=false)</td></tr>
+<tr class="memdesc:a8e4fd4924879c2470949f9f4784a3c1e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the outline of a variable-width cut in the centerline's coordinate units. Supply one width per point. Open ends taper towards <span class="tt">minimum</span> and have round caps sampled to <span class="tt">tolerance</span>. A closed centerline repeats its first point.  <br /></td></tr>
 <tr class="memitem:a2b34403ad3abd371fc612fc2b914a366" id="r_a2b34403ad3abd371fc612fc2b914a366"><td class="memItemLeft">std::vector&lt; <a class="el" href="structizzi_1_1engraving_1_1braid__run.html">braid_run</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a2b34403ad3abd371fc612fc2b914a366">routed_braid</a> (const <a class="el" href="structizzi_1_1engraving_1_1routed__braid__spec.html">routed_braid_spec</a> &amp;s, double stroke_width=0.6, std::size_t maximum_paths=20 '000, std::size_t maximum_points=2 '000 '000)</td></tr>
+<tr class="memdesc:a2b34403ad3abd371fc612fc2b914a366"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return visible runs in local drawing units. Underpass gaps account for the stroke, the full filament bundle and the requested clearance.  <br /></td></tr>
 <tr class="memitem:ae9dcd73338969c4820359a3df5bac95a" id="r_ae9dcd73338969c4820359a3df5bac95a"><td class="memItemLeft">std::vector&lt; <a class="el" href="structizzi_1_1engraving_1_1path.html">path</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ae9dcd73338969c4820359a3df5bac95a">resolve</a> (const <a class="el" href="structizzi_1_1engraving_1_1pattern__spec.html">pattern_spec</a> &amp;s, const <a class="el" href="structizzi_1_1engraving_1_1resource__budget.html">resource_budget</a> &amp;budget={})</td></tr>
+<tr class="memdesc:ae9dcd73338969c4820359a3df5bac95a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generate paths in drawing units. Invalid dimensions raise std::invalid_argument. Exceeding the repetition, path or point limit raises std::length_error.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
 <tr class="memitem:a4ffb458a7a40f4348669dd6c2a00e589" id="r_a4ffb458a7a40f4348669dd6c2a00e589"><td class="memItemLeft">constexpr std::string_view&#160;</td><td class="memItemRight"><a class="el" href="#a4ffb458a7a40f4348669dd6c2a00e589">api_version</a> =&quot;izzi-<a class="el" href="namespaceizzi_1_1engraving.html">engraving</a>-patterns-1&quot;</td></tr>
 <tr class="memitem:a21369438f8840680150eeed1b7d513dd" id="r_a21369438f8840680150eeed1b7d513dd"><td class="memItemLeft">constexpr std::string_view&#160;</td><td class="memItemRight"><a class="el" href="#a21369438f8840680150eeed1b7d513dd">names</a> [] ={&quot;pen-scroll&quot;,&quot;over-under-braid&quot;,&quot;diamond-repeat&quot;,&quot;hexagonal-lattice&quot;,&quot;triangular-lattice&quot;,&quot;segmented-annulus&quot;,&quot;stepped-fan&quot;,&quot;folded-star&quot;,&quot;repeated-terminals&quot;,&quot;orthogonal-meander&quot;,&quot;spiral-comb&quot;,&quot;ribbon-knot&quot;,&quot;chevron-field&quot;,&quot;radial-checkerboard&quot;,&quot;circle-packing&quot;,&quot;phyllotaxis&quot;,&quot;pinwheel&quot;,&quot;truchet-tile&quot;,&quot;orbit-net&quot;}</td></tr>
 </table>
-<a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Enumeration Type Documentation</h2>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>Engraving paths, routed braids and variable-width burin outlines. </p>
+</div><a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Enumeration Type Documentation</h2>
 <a id="ac8b16ffdb8bc0d44b789fa144570c8bd" name="ac8b16ffdb8bc0d44b789fa144570c8bd"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ac8b16ffdb8bc0d44b789fa144570c8bd">&#9670;&#160;</a></span>braid_course</h2>
 
@@ -191,6 +203,8 @@ Variables</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Pattern selected by a <a class="el" href="structizzi_1_1engraving_1_1pattern__spec.html" title="Extent, repetition pitch, phase, seed and strand count for one pattern.">pattern_spec</a>, in the same order as the entries in names. </p>
 <table class="fieldtable">
 <tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a575be10c7959844407014feb7e96d169a987296184ac5025dee995e29bb666c53" name="a575be10c7959844407014feb7e96d169a987296184ac5025dee995e29bb666c53"></a>pen_scroll&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a575be10c7959844407014feb7e96d169a24604976b6d9f7d6c80bfa73dc7c0bd7" name="a575be10c7959844407014feb7e96d169a24604976b6d9f7d6c80bfa73dc7c0bd7"></a>over_under_braid&#160;</td><td class="fielddoc"></td></tr>
@@ -265,6 +279,8 @@ template&lt;typename Error, typename <a class="el" href="structPoint.html">Point
 </table>
 </div><div class="memdoc">
 
+<p>Return the outline of a variable-width cut in the centerline's coordinate units. Supply one width per point. Open ends taper towards <span class="tt">minimum</span> and have round caps sampled to <span class="tt">tolerance</span>. A closed centerline repeats its first point. </p>
+
 </div>
 </div>
 <a id="a2b34403ad3abd371fc612fc2b914a366" name="a2b34403ad3abd371fc612fc2b914a366"></a>
@@ -304,6 +320,8 @@ template&lt;typename Error, typename <a class="el" href="structPoint.html">Point
 </table>
 </div><div class="memdoc">
 
+<p>Return visible runs in local drawing units. Underpass gaps account for the stroke, the full filament bundle and the requested clearance. </p>
+
 </div>
 </div>
 <a id="ae9dcd73338969c4820359a3df5bac95a" name="ae9dcd73338969c4820359a3df5bac95a"></a>
@@ -332,6 +350,8 @@ template&lt;typename Error, typename <a class="el" href="structPoint.html">Point
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Generate paths in drawing units. Invalid dimensions raise std::invalid_argument. Exceeding the repetition, path or point limit raises std::length_error. </p>
 
 </div>
 </div>

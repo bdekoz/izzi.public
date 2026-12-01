@@ -19,6 +19,8 @@ status and evidence.
 | Native form studies | [Examples workflows](development/examples-workflows.md): parameter comparisons, controls and study-book exports |
 | Authored compositions | [Examples workflows](development/examples-workflows.md#what-each-workflow-checks): wild scenes, crossovers and composition-book exports |
 | Typed graph boundary | [Graph data, layout and resolved scenes](graph.md), [Kusama and chord rendering](generative_visualization/kusama-and-chord.md) |
+| Geometry and polyhedra | [C++ mesh construction, planar nets and the illustrated atlas](development/20261129.non_platonic_geometry.md) |
+| Guilloche engraving fields | [Indexed cuts, eccentric lace, routed braids, relief ruling and plate paint](generative_patterns/guilloche-expanded-field.md) |
 | Portrait engraving | [Native photograph-to-vector API](portrait.md), [banknote controls](development/20261114_banknote_portrait_api.md) |
 
 ### Motion and video
@@ -26,6 +28,7 @@ status and evidence.
 | Route | Detailed documentation |
 | --- | --- |
 | MOSS appearance and local animation | [Pinned appearance history, saved-asset CPU replay and full-episode review](visual_workflow/tool_moss_local.md) |
+| Duotone 111 museum cut | [Portrait episode, locked sound and captions, and decoded-picture verification](development/sessions/20261125.moebius_style_transfer_stage_4.md#november-26-fourth-review) |
 | Seedance image-to-video | [Provider adapter and delivery contract](visual_workflow/tool_seedance.md) |
 | Guilloche reels and title cards | [Native field animation and compact film delivery](visual_workflow/tool_guilloche.md) |
 | Screen media glitch | [Ordered native composition](generative_movement/screen-glitch.md), [film decay](generative_movement/film-decay.md), [video glitch](generative_movement/video-glitch.md) |
@@ -36,7 +39,7 @@ status and evidence.
 
 | Route | Detailed documentation |
 | --- | --- |
-| Shadow type for signage | [Choose, print and rebuild the five AtkinsonNextEL Outside fonts](visual_workflow/tool_shadow_type.md) |
+| Shadow type for signage | [Choose the raised or recessed mounting, select a solar hour and print at the modeled scale](visual_workflow/tool_shadow_type.md) |
 | Portrait and print editions | [DLH engraving, holiday/anniversary editions, print exports and checks](visual_workflow/tool_portrait_print.md) |
 | Print books, mobile PDFs and EPUB | [Publication workflow](visual_workflow/tool_publication.md), [manifest and CLI reference](publication.md), [standalone example](../examples/publication/README.md) |
 

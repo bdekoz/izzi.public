@@ -97,7 +97,7 @@
 <!-- Node22 -->
 <g id="Node000022" class="node">
 <title>Node22</title>
-<g id="a_Node000022"><a xlink:href="namespaceizzi_1_1guilloche.html#a9aa6236cc70f8eab254b5b3c97a0a350" target="_top" xlink:title=" ">
+<g id="a_Node000022"><a xlink:href="namespaceizzi_1_1guilloche.html#a9aa6236cc70f8eab254b5b3c97a0a350" target="_top" xlink:title="Read an authored scene into a document with diagnostics for invalid inputs.">
 <polygon fill="white" stroke="#666666" points="251.75,-1501.31 145,-1501.31 145,-1473.81 251.75,-1473.81 251.75,-1501.31"/>
 <text xml:space="preserve" text-anchor="start" x="153" y="-1489.71" font-family="SourceSans" font-size="8.00">izzi::guilloche::parse</text>
 <text xml:space="preserve" text-anchor="middle" x="198.38" y="-1479.96" font-family="SourceSans" font-size="8.00">_guilloche_scene_json</text>

@@ -1,8 +1,11 @@
 # Portrait and print workflow
 
 Use the [portrait API](../portrait.md) for native marks and the edition scripts
-for composition and delivery. The November 14 editions are digitally complete;
-physical print proofing and final design selection remain separate steps.
+for composition and delivery. For the current Anniversary 24 print pair, use
+the Stage 7 v7.0 Normal-blend front and v7.1 wild guilloche sheet. Each
+has twelve editable cells and a 600 dpi proof for a 22 × 17 inch sheet.
+The print record leaves nozzle condition and physical density open.
+[Current proof files and printer diagnosis](../development/sessions/20261122.guilloche_anniversary_24_stage_7.md#current-proof-set)
 
 For multi-page books and ebooks, use the [publication workflow](tool_publication.md). It is separate from portrait mark geometry and physical mark constraints.
 
@@ -36,6 +39,9 @@ flowchart TD
 | [Holiday v2](../development/sessions/20261114.dk_2026_holiday_v2.md) | Selected visual trials | Superseded by the complete v3 set; no full-batch task remains |
 | [Holiday v3](../development/sessions/20261114.dk_2026_holiday_v3.md) | 5 photos × 10 variations | Vibrant 6 × 4 inch landscape cards, asymmetric layouts and notan |
 | [Anniversary stage 4](../development/sessions/20261114.guilloche_anniversary_24_stage_4.md) | 20 pairs / 40 faces | Holiday-v3 portrait settings inside unchanged stage-3 nonportrait artwork |
+| [Anniversary stage 5](../development/sessions/20261121.guilloche_anniversary_24_stage_5_photo.md) | Four paired photographs, three vignette treatments each | Compare line engraving, stippling and hybrid portraits on the same trim canvas. |
+| [Anniversary stage 6](../development/sessions/20261121.guilloche_anniversary_24_stage_6_photo.md) | Four hybrid sources integrated into Stage 4 slots | Follow the portrait crops into the v6.2 sheet and the v7.0 Inkscape edit. |
+| [Anniversary stage 7](../development/sessions/20261122.guilloche_anniversary_24_stage_7.md) | Two layered sheets, with print PDFs and 13,200 × 10,200 PNGs | Use the v7.0 front and v7.1 companion for the current print comparison. |
 | [Holiday v4 / fall-crazy-pants](../development/sessions/20261114.dk_2026_holiday_v4.md) | 5 photos × 10 variations | Holiday portraiture with anniversary fields and currency typography |
 
 Holiday v4 is the session-document name. Its code, recipes and output directory

@@ -12,17 +12,17 @@
 <area shape="poly" id="edge27_Node000001_Node000024" title=" " alt="" coords="78,158,118,188,168,217,185,226,180,226,165,222,115,192,77,163"/>
 <area shape="rect" id="Node000003" href="$namespacesvg.html#aef05ac63d88a6102981d3faf37275297" title="Angle in radians." alt="" coords="382,27,530,64"/>
 <area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="324,43,369,44,364,46,326,48"/>
-<area shape="rect" id="Node000005" href="$namespacesvg.html#ad3c5f59f86bb309de4efd1187e5c004b" title="Text at." alt="" coords="398,112,514,136"/>
+<area shape="rect" id="Node000005" href="$namespacesvg.html#ad3c5f59f86bb309de4efd1187e5c004b" title="Append text rotated about its own anchor." alt="" coords="398,112,514,136"/>
 <area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="316,105,386,115,380,116,316,110"/>
 <area shape="rect" id="Node000006" href="$group__elements.html#ada0333b46b2547c6152f3f5811016a12" title=" " alt="" coords="578,78,712,114"/>
 <area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="514,113,566,107,561,109,515,118"/>
-<area shape="rect" id="Node000008" href="$namespacesvg.html#a43b88f0c7e911161e757ccc5a5ccd607" title="Text element at." alt="" coords="591,139,699,162"/>
+<area shape="rect" id="Node000008" href="$namespacesvg.html#a43b88f0c7e911161e757ccc5a5ccd607" title="Return rotated text with a central baseline." alt="" coords="591,139,699,162"/>
 <area shape="poly" id="edge7_Node000005_Node000008" title=" " alt="" coords="514,129,578,140,573,141,514,135"/>
 <area shape="rect" id="Node000007" href="$group__elements.html#ad893ef9c13a15464c96d8a85c08af30f" title=" " alt="" coords="760,84,907,108"/>
 <area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="712,93,747,95,742,96,713,98"/>
 <area shape="rect" id="Node000009" href="$structsvg_1_1transform.html#acf9836f4ba647f0dd2b53963a0f714d0" title=" " alt="" coords="763,135,904,158"/>
 <area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="699,147,750,148,744,149,700,152"/>
-<area shape="rect" id="Node000010" href="$namespacesvg.html#a74ca2344cea417d9107d56f4f53c5b0b" title="Text element at." alt="" coords="784,183,883,206"/>
+<area shape="rect" id="Node000010" href="$namespacesvg.html#a74ca2344cea417d9107d56f4f53c5b0b" title="Return a finished text element that the caller can add to a drawing." alt="" coords="784,183,883,206"/>
 <area shape="poly" id="edge9_Node000008_Node000010" title=" " alt="" coords="699,160,772,180,766,180,699,166"/>
 <area shape="rect" id="Node000011" href="$group__elements.html#aad29e1daf75bdcd69a39575a6807fa0f" title="Either serialize immediately (as below), or create data structure that adds data to data_vec and then..." alt="" coords="955,115,1081,152"/>
 <area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="872,179,906,168,945,157,950,156,908,173,873,185"/>

@@ -1,5 +1,5 @@
 <map id="izzi::polyhedra::convex_mesh" name="izzi::polyhedra::convex_mesh">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,166,189,190"/>
+<area shape="rect" id="Node000001" title="Construct an independently owned mesh for a convex catalog entry." alt="" coords="5,166,189,190"/>
 <area shape="rect" id="Node000002" href="$namespaceizzi_1_1polyhedra.html#a9872049e018285d6492c2fdefca46083" title="Unit&#45;radius polar about the origin, which must lie inside the maximal face planes." alt="" coords="237,138,406,162"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="188,164,224,162,219,164,190,169"/>
 <area shape="rect" id="Node000009" href="$namespaceizzi_1_1polyhedra_1_1detail.html#a1a0a38730759b46df17ae30d29d017ac" title=" " alt="" coords="251,187,392,223"/>

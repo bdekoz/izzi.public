@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.16.1"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>izzi: /home/bkoz/src/izzi/src/izzi-svg-portrait.h File Reference</title>
+<title>izzi: src/izzi-svg-portrait.h File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -84,13 +84,16 @@ $(function() {
   <div class="headertitle"><div class="title">izzi-svg-portrait.h File Reference</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Paint resolved portrait marks and serialize a complete SVG or an embeddable group.
+<a href="#details">More...</a></p>
 <div class="textblock"><code>#include &quot;<a class="el" href="izzi-portrait_8h.html">izzi-portrait.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="izzi-svg-color_8h.html">izzi-svg-color.h</a>&quot;</code><br />
 </div><div class="textblock"><div id="dynsection-0" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Include dependency graph for izzi-svg-portrait.h:</div>
 <div id="dynsection-0-summary" class="dynsummary" style="display:block;">
 </div>
 <div id="dynsection-0-content" class="dyncontent" style="display:none;">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="izzi-svg-portrait_8h__incl.svg" width="100%" height="507"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="izzi-svg-portrait_8h__incl.svg" width="100%" height="497"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
@@ -104,12 +107,15 @@ Classes</h2></td></tr>
 Namespaces</h2></td></tr>
 <tr class="memitem:izzi" id="r_izzi"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi.html">izzi</a></td></tr>
 <tr class="memitem:izzi_3A_3Aportrait" id="r_izzi_3A_3Aportrait"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi_1_1portrait.html">izzi::portrait</a></td></tr>
+<tr class="memdesc:namespaceizzi_1_1portrait"><td class="mdescLeft">&#160;</td><td class="mdescRight">Image preparation, physical mark geometry and SVG output for engraved portraits. <br /></td></tr>
 <tr class="memitem:izzi_3A_3Aportrait_3A_3Asvg_5Fdetail" id="r_izzi_3A_3Aportrait_3A_3Asvg_5Fdetail"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi_1_1portrait_1_1svg__detail.html">izzi::portrait::svg_detail</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:a74070539be57b7821f32e4aad47379d3" id="r_a74070539be57b7821f32e4aad47379d3"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi_1_1portrait.html#a74070539be57b7821f32e4aad47379d3">izzi::portrait::render_svg</a> (const <a class="el" href="structizzi_1_1portrait_1_1resolved__portrait.html">resolved_portrait</a> &amp;, const <a class="el" href="structizzi_1_1portrait_1_1paint__spec.html">paint_spec</a> &amp;, const <a class="el" href="structizzi_1_1portrait_1_1svg__options.html">svg_options</a> &amp;={}, const <a class="el" href="structizzi_1_1portrait_1_1resource__budget.html">resource_budget</a> &amp;={})</td></tr>
+<tr class="memdesc:a74070539be57b7821f32e4aad47379d3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Paint an SVG document with the physical dimensions of the resolved portrait.  <br /></td></tr>
 <tr class="memitem:a836660d2f9e3bdd0f2fa260e7576645e" id="r_a836660d2f9e3bdd0f2fa260e7576645e"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi_1_1portrait.html#a836660d2f9e3bdd0f2fa260e7576645e">izzi::portrait::render_fragment</a> (const <a class="el" href="structizzi_1_1portrait_1_1resolved__portrait.html">resolved_portrait</a> &amp;, const <a class="el" href="structizzi_1_1portrait_1_1paint__spec.html">paint_spec</a> &amp;, const <a class="el" href="structizzi_1_1portrait_1_1svg__options.html">svg_options</a> &amp;={}, const <a class="el" href="structizzi_1_1portrait_1_1resource__budget.html">resource_budget</a> &amp;={})</td></tr>
+<tr class="memdesc:a836660d2f9e3bdd0f2fa260e7576645e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Paint a group for placement in an existing SVG using the supplied units per millimetre.  <br /></td></tr>
 <tr class="memitem:a1f03867190f365c2e4706003e61678f3" id="r_a1f03867190f365c2e4706003e61678f3"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi_1_1portrait_1_1svg__detail.html#a1f03867190f365c2e4706003e61678f3">izzi::portrait::svg_detail::number</a> (double x)</td></tr>
 <tr class="memitem:a6912071e243a3a9c1e329a51ef1ffa38" id="r_a6912071e243a3a9c1e329a51ef1ffa38"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi_1_1portrait_1_1svg__detail.html#a6912071e243a3a9c1e329a51ef1ffa38">izzi::portrait::svg_detail::xml</a> (std::string_view s)</td></tr>
 <tr class="memitem:a20d6ee6007773e1fc07e6a21f0409f98" id="r_a20d6ee6007773e1fc07e6a21f0409f98"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi_1_1portrait_1_1svg__detail.html#a20d6ee6007773e1fc07e6a21f0409f98">izzi::portrait::svg_detail::identifier</a> (std::string_view s)</td></tr>
@@ -117,7 +123,9 @@ Functions</h2></td></tr>
 <tr class="memitem:ac806689ec5711d73765abe89600e8099" id="r_ac806689ec5711d73765abe89600e8099"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi_1_1portrait_1_1svg__detail.html#ac806689ec5711d73765abe89600e8099">izzi::portrait::svg_detail::validate_output</a> (const <a class="el" href="structizzi_1_1portrait_1_1resolved__portrait.html">resolved_portrait</a> &amp;p, const <a class="el" href="structizzi_1_1portrait_1_1paint__spec.html">paint_spec</a> &amp;paint, const <a class="el" href="structizzi_1_1portrait_1_1svg__options.html">svg_options</a> &amp;o, const <a class="el" href="structizzi_1_1portrait_1_1resource__budget.html">resource_budget</a> &amp;budget)</td></tr>
 <tr class="memitem:ac9501aabfa246fbf0fac0e2a4583200f" id="r_ac9501aabfa246fbf0fac0e2a4583200f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi_1_1portrait_1_1svg__detail.html#ac9501aabfa246fbf0fac0e2a4583200f">izzi::portrait::svg_detail::fragment</a> (<a class="el" href="structizzi_1_1portrait_1_1svg__detail_1_1writer.html">writer</a> &amp;w, const <a class="el" href="structizzi_1_1portrait_1_1resolved__portrait.html">resolved_portrait</a> &amp;p, const <a class="el" href="structizzi_1_1portrait_1_1paint__spec.html">paint_spec</a> &amp;paint, const <a class="el" href="structizzi_1_1portrait_1_1svg__options.html">svg_options</a> &amp;o)</td></tr>
 </table>
-</div><!-- contents -->
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>Paint resolved portrait marks and serialize a complete SVG or an embeddable group. </p>
+</div></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
 Generated by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.16.1

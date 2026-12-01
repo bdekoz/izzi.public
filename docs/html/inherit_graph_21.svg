@@ -11,7 +11,7 @@
 <!-- Node0 -->
 <g id="Node000000" class="node">
 <title>Node0</title>
-<g id="a_Node000000"><a xlink:href="structizzi_1_1engraving_1_1braid__run.html" target="_top" xlink:title=" ">
+<g id="a_Node000000"><a xlink:href="structizzi_1_1engraving_1_1braid__run.html" target="_top" xlink:title="One visible polyline, with the cord and filament indices retained across gaps.">
 <polygon fill="white" stroke="#666666" points="121,-17.75 0,-17.75 0,0 121,0 121,-17.75"/>
 <text xml:space="preserve" text-anchor="middle" x="60.5" y="-6.15" font-family="SourceSans" font-size="8.00">izzi::engraving::braid_run</text>
 </a>

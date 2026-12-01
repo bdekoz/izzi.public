@@ -58,7 +58,7 @@ var sectionId = 'dynsection-34';
 <!-- Node1 -->
 <g id="Node000001" class="node">
 <title>Node1</title>
-<g id="a_Node000001"><a xlink:title="Take.">
+<g id="a_Node000001"><a xlink:title="Return a nested SVG containing a copy of the supplied element&#39;s markup.">
 <polygon fill="#999999" stroke="#666666" points="116.5,-175.62 0,-175.62 0,-157.88 116.5,-157.88 116.5,-175.62"/>
 <text xml:space="preserve" text-anchor="middle" x="58.25" y="-164.03" font-family="SourceSans" font-size="8.00">svg::nest_inner_element</text>
 </a>

@@ -1,8 +1,8 @@
 <map id="izzi::polyhedra::johnson_mesh" name="izzi::polyhedra::johnson_mesh">
 <area shape="rect" id="Node000001" title=" " alt="" coords="5,189,195,213"/>
-<area shape="rect" id="Node000002" href="$namespaceizzi_1_1polyhedra.html#aa770576bcb83222a90d631342923a1fe" title=" " alt="" coords="243,165,426,189"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi_1_1polyhedra.html#aa770576bcb83222a90d631342923a1fe" title="Construct an independently owned mesh for a convex catalog entry." alt="" coords="243,165,426,189"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="195,189,230,187,225,189,196,194"/>
-<area shape="rect" id="Node000011" href="$namespaceizzi_1_1polyhedra.html#a7c1e6a33957feacea4860870416ee42f" title=" " alt="" coords="250,213,419,237"/>
+<area shape="rect" id="Node000011" href="$namespaceizzi_1_1polyhedra.html#a7c1e6a33957feacea4860870416ee42f" title="Look up a Johnson catalog ID by its conventional number, from 1 through 92." alt="" coords="250,213,419,237"/>
 <area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="195,208,237,214,231,215,195,213"/>
 <area shape="rect" id="Node000003" href="$namespaceizzi_1_1polyhedra.html#a9872049e018285d6492c2fdefca46083" title="Unit&#45;radius polar about the origin, which must lie inside the maximal face planes." alt="" coords="474,138,643,162"/>
 <area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="426,163,461,162,456,163,427,169"/>

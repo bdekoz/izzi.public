@@ -58,7 +58,7 @@ var sectionId = 'dynsection-105';
 <!-- Node1 -->
 <g id="Node000001" class="node">
 <title>Node1</title>
-<g id="a_Node000001"><a xlink:title="Text at.">
+<g id="a_Node000001"><a xlink:title="Append text rotated about a separate pivot.">
 <polygon fill="#999999" stroke="#666666" points="86.5,-121.62 0,-121.62 0,-103.88 86.5,-103.88 86.5,-121.62"/>
 <text xml:space="preserve" text-anchor="middle" x="43.25" y="-110.03" font-family="SourceSans" font-size="8.00">svg::styled_text_r</text>
 </a>
@@ -86,7 +86,7 @@ var sectionId = 'dynsection-105';
 <!-- Node4 -->
 <g id="Node000004" class="node">
 <title>Node4</title>
-<g id="a_Node000004"><a xlink:href="namespacesvg.html#a43b88f0c7e911161e757ccc5a5ccd607" target="_top" xlink:title="Text element at.">
+<g id="a_Node000004"><a xlink:href="namespacesvg.html#a43b88f0c7e911161e757ccc5a5ccd607" target="_top" xlink:title="Return rotated text with a central baseline.">
 <polygon fill="white" stroke="#666666" points="213.12,-101.62 131.88,-101.62 131.88,-83.88 213.12,-83.88 213.12,-101.62"/>
 <text xml:space="preserve" text-anchor="middle" x="172.5" y="-90.03" font-family="SourceSans" font-size="8.00">svg::style_text_r</text>
 </a>
@@ -140,7 +140,7 @@ var sectionId = 'dynsection-105';
 <!-- Node6 -->
 <g id="Node000006" class="node">
 <title>Node6</title>
-<g id="a_Node000006"><a xlink:href="namespacesvg.html#a74ca2344cea417d9107d56f4f53c5b0b" target="_top" xlink:title="Text element at.">
+<g id="a_Node000006"><a xlink:href="namespacesvg.html#a74ca2344cea417d9107d56f4f53c5b0b" target="_top" xlink:title="Return a finished text element that the caller can add to a drawing.">
 <polygon fill="white" stroke="#666666" points="351,-68.62 276.5,-68.62 276.5,-50.88 351,-50.88 351,-68.62"/>
 <text xml:space="preserve" text-anchor="middle" x="313.75" y="-57.02" font-family="SourceSans" font-size="8.00">svg::style_text</text>
 </a>
