@@ -166,7 +166,8 @@ ordinary `make check` suite and under each compiler in `make check-compilers`.
   [Geometry example](development/20261129.non_platonic_geometry.md#header-names-and-call-sites) · [Engraving examples](generative_patterns/guilloche-expanded-field.md#native-geometry)
 
 `make docs-api` generates the main and Screen Glitch references in a temporary
-build directory. Both warning logs must be empty before installation. It
+build directory. It checks the generator output for startup diagnostics and
+requires both source-warning logs to be empty before installation. It
 checks the geometry, engraving, guilloche, portrait and Screen Glitch entry
 points, follows the rotated-text overloads and SVG image element to their
 anchors, and audits HTML links before replacing `docs/html`. The receipt,
