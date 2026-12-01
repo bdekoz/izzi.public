@@ -27,9 +27,8 @@ records tested source hashes and results.
 The saved delivery covers all eighty selected study plates and the full
 376-form examples-study build. Both PDFs, 1,291 PNG hashes, and their source
 bundles passed the 2026-10-26 integrity audit. The
-study PDF contains the eighty parameter
-plates, and the baseline gallery
-shows the sixteen constructions.
+study PDF contains the eighty parameter plates, and the baseline gallery
+shows the sixteen constructions. [Build the PDF and gallery](#study-and-build-commands)
 
 The user accepted the baseline contact sheet on 2026-10-26: “review contact
 sheet looks good.” The
@@ -43,9 +42,9 @@ actions for the next session.
 | Review artifact | Contents | Review status |
 | --- | --- | --- |
 | [Archived contact sheet](../development/sessions/20261025.tension_revisited/baseline-contact-approved-20261026.png) | Sixteen baseline drawings; tracked copy of the reviewed image | Accepted on 2026-10-26 |
-| Study PDF | Eighty parameter plates, plus cover and contents; 82 pages total | Parameter-grid review pending |
-| HTML study book | The same G1/G2/D/C/P comparisons with controls and evidence | Parameter-grid review pending |
-| Baseline gallery | Individual baseline drawings | Contact-sheet acceptance covers their displayed baseline overview |
+| Local study PDF · rebuild with `make edge-tension-study` | Eighty parameter plates, plus cover and contents (82 pages) | Parameter-grid review pending |
+| Same build · `build/edge-tension-study/index.html` | The same G1/G2/D/C/P comparisons with controls and evidence | Parameter-grid review pending |
+| Rebuild with `make edge-tension-plates` · `build/edge-tension-study/gallery/index.html` | Individual baseline drawings | Contact-sheet acceptance covers their displayed baseline overview |
 
 The archived contact sheet is available from a checkout. The PDF, HTML book,
 and gallery are generated local outputs; use the build commands below when

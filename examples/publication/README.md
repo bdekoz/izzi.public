@@ -100,8 +100,17 @@ The same small artwork occupies two portrait A4 pages, followed by exactly
 two pages of keys and notes. Output includes `izzi-visual-sampler.a4-portrait-spread.pdf`,
 reflowable EPUB, ebook cover, receipts and trimmed map/legend spread previews.
 The complete artwork is preserved, with its border background extended to
-fill the spread. The exercised sampler has 14 pages. Physical pages have 3 mm bleed; matching
-fold pixels and reconstructed full-map hashes are checked. See the [production reference](../../docs/publication.md#full-bleed-portrait-spreads).
+fill the spread. In the 14-page sampler, compare artwork pages 6–7 and
+10–11 with legend pages 8–9 and 12–13. The review checks 3 mm bleed,
+matching fold pixels and reconstructed full-map hashes.
+[Production reference](../../docs/publication.md#full-bleed-portrait-spreads)
+
+**Rebuild from the bundled sampler.** Open the PDF and EPUB in the output
+directory. The joined pairs are in `validation/izzi-visual-sampler.pages/`
+and their measured results are in `validation/izzi-visual-sampler.review.json`.
+The guide includes a bundled Okular screenshot, Firefox text-size comparisons
+and the observations still needed on paper and a target ebook device.
+[December 1 proof](../../docs/visual_workflow/tool_publication.md#spread-sampler-proof)
 
 To repeat structural and pixel validation separately, use the spread profile
 with `build-publication.py validate`, then run `review-publication.py` against

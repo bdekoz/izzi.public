@@ -156,14 +156,19 @@ ordinary `make check` suite and under each compiler in `make check-compilers`.
   goal needs a command here. A rename reports both the missing command and the
   obsolete name. Put each invocation in an inline code span or a shell block.
   The inventory works in a source archive without Git history.
-- **Installed C++ examples.** The check installs the Development component in a
+- **Installed C++ examples.** The check runs the installation guide's shell
+  walkthrough and verifies that its cube program found the documented prefix.
+  It also installs the Development component in a
   temporary prefix, moves it and builds a separate CMake consumer linked to
   `izzi::izzi`. It compiles and runs every C++ listing in the geometry and
   expanded-field guides. Each listing supplies its own `main`. For a proposed
   interface, place `<!-- docs-example: proposal -->` directly above its fence.
   A compiler diagnostic identifies the guide and line. Use `BUILD_DIR` and
   `CXX` to repeat the check with a second compiler.
-  [Geometry example](development/20261129.non_platonic_geometry.md#header-names-and-call-sites) · [Engraving examples](generative_patterns/guilloche-expanded-field.md#native-geometry)
+  [Installation walkthrough](installing.md) · [Geometry example](development/20261129.non_platonic_geometry.md#header-names-and-call-sites) · [Engraving examples](generative_patterns/guilloche-expanded-field.md#native-geometry)
+- **Public examples.** The mirror check requires a drawing and its C++
+  source on every gallery row. It parses the SVG to check local image, poster
+  and video references in the published tree. [Rendered examples](examples_detail.md#as-rendered-svg)
 
 `make docs-api` generates the main and Screen Glitch references in a temporary
 build directory. It checks the generator output for startup diagnostics and

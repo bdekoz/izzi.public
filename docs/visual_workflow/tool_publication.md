@@ -99,3 +99,35 @@ then two pages of live legend/source text. The map is preserved with its
 background extended; fold bleed contains matching adjacent pixels.
 The independent review reconstructs the complete map from the final PDF.
 See [the layout and bleed contract](../publication.md#full-bleed-portrait-spreads).
+
+## Spread sampler proof
+
+The sampler artwork, fonts, preparer and spread profile are bundled in the
+source checkout. With the optional production tools installed, run
+`make examples-publication-spread EPUBCHECK_JAR="$EPUBCHECK_JAR"` from its
+root. The PDF, EPUB, validation receipts and contact sheets appear under
+`outputs/publication-spread-example/`. [Example and filenames](../../examples/publication/README.md#full-bleed-portrait-spread-example) · [Dependencies](../dependencies.md#publication-production-november-2026)
+
+| Surface checked on December 1, 2026 | Observation |
+| --- | --- |
+| Print PDF, 14 pages | The white wave and diagonal hatching continue through the fold on pages 6–7 and 10–11. The legends follow on 8–9 and 12–13. The long second heading wraps above its notes. Poppler renders and the pixel check agree on both joins. The trim is A4 with 3 mm bleed on each edge. |
+| Okular 26.08.3 on Linux, Fit Width | The EPUB opens as 12 reader pages. On page 5 the complete illustration, its one-line caption and the reading instructions appear in order. An earlier build rendered the caption across pages 5–6 and split “Transparency” mid-word. Writing the CSS size as `0.9em` restored it in the same reader. |
+| Firefox 161.0, extracted first chapter | At 390 × 844 the heading wraps and the illustration fits the width. At 24 px in the dark view, the reading instructions wrap to more lines below it. At 768 × 1024 the title fits on one line and the key is visible below the picture. EPUBCheck 5.4.0 reported zero errors and warnings for the packaged book. |
+
+![Okular at Fit Width showing the complete artwork, caption and reading instructions on reader page 5 of 12](specimens/spread-sampler-okular.png)
+
+The reviewed EPUB has SHA-256
+`cbb9919470f84ec5e264b9a8008ecc2f4aac98fa2c02f14e5706699c78596bc3`.
+To repeat the reader checks, open `izzi-visual-sampler.epub` in Okular,
+then run the following command from the checkout for the three browser views.
+
+```sh
+book=outputs/publication-spread-example
+python3 scripts/review-epub-reader.py "$book/izzi-visual-sampler.epub" \
+  --chapter EPUB/chapter-layers.xhtml --output "$book/validation/readers"
+```
+
+**Physical checks still open.** On a bound copy, record the paper, measured
+trim, and any loss of the wave or fine hatching in the gutter. On the target
+ebook device, record its model, software version, text size and theme. Check
+chapter navigation, caption placement, the long heading and the enlarged detail.

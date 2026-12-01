@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Fixed oversized EPUB captions in Okular. The spread-sampler proof records
+  both print folds and shows the corrected reader page. The examples gallery
+  pairs fourteen SVGs with their C++ sources. [Sampler proof](docs/visual_workflow/tool_publication.md#spread-sampler-proof) · [SVG examples](docs/examples_detail.md#as-rendered-svg)
+
 - Added `izzi-geometry.h` for C++ drawings and `izzi-polyhedra.h` for native meshes, duals, and nets. The atlas illustrates 123 convex solids, four regular star polyhedra, and twelve star-prism parameter pairs. [Geometry guide](docs/development/20261129.non_platonic_geometry.md) · [Print atlas](outputs/polyhedral-atlas/polyhedral-atlas.pdf)
 - Added fifteen AtkinsonNextEL signage fonts. Outside models a raised face, Incised shades an upright recessed face, and Incised-CCW90 shades the quarter-turned mounting. Each family spans five solar hours. [Fonts, specimens and build instructions](docs/visual_workflow/tool_shadow_type.md)
 - Added indexed cuts, compound eccentric curves, routed braids and relief ruling to the guilloche scene API. Plate paint now supports paper reserves and spatial ink transitions. Eight editable scenes demonstrate the controls on a layered 22 × 17 inch comparison sheet. [Authoring guide and examples](docs/generative_patterns/guilloche-expanded-field.md)

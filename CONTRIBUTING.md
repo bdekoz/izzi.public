@@ -43,8 +43,8 @@ make docs-release-check
 ```
 
 Run the full suite under GCC and Clang for a release. Each run checks the
-Make commands in the build guide and builds the geometry and engraving
-listings as consumers of the relocated installation. Run the documentation
+Make commands in the build guide, runs the installation walkthrough and
+builds the geometry and engraving listings as consumers of the relocated installation. Run the documentation
 checks on their own with the last command above. The August migration inventory
 records the original 23 failing header and ODR checks. The November release
 passed the full suite under both compilers.
