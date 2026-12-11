@@ -1,0 +1,5 @@
+<map id="izzi::polyhedra::detail::overlaps_net" name="izzi::polyhedra::detail::overlaps_net">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,147,42"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi_1_1polyhedra.html#a3c40a6f24e305b77236c86de4903a33c" title="Convex separating&#45;axis test. A shared boundary has zero interior overlap." alt="" coords="195,5,344,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="147,21,182,23,177,24,147,26"/>
+</map>

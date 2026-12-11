@@ -1,0 +1,9 @@
+<map id="izzi::tiling::detail::inside_convex" name="izzi::tiling::detail::inside_convex">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,67,119,103"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi_1_1tiling_1_1detail.html#ab341a4a24ec4e30dd8e2d015a170a274" title=" " alt="" coords="181,5,294,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="115,64,171,46,166,49,118,69"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi_1_1tiling_1_1detail.html#a1ff950ea64b2c1217cb914207e808f93" title=" " alt="" coords="181,67,294,103"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="119,82,168,84,163,86,119,88"/>
+<area shape="rect" id="Node000004" href="$namespaceizzi_1_1tiling_1_1detail.html#a5c37500ec6777af256ace4c202c13750" title=" " alt="" coords="167,128,308,152"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="119,100,185,122,180,124,119,105"/>
+</map>

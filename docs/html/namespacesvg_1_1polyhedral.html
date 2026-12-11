@@ -87,6 +87,8 @@ $(function() {
 Functions</h2></td></tr>
 <tr class="memitem:a772cca64154ea997b19ef33627832598" id="r_a772cca64154ea997b19ef33627832598"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#a772cca64154ea997b19ef33627832598">view</a> (const mesh &amp;m, const std::string &amp;title, camera c={})</td></tr>
 <tr class="memitem:a078742088e383f9b70552737ff8301e7" id="r_a078742088e383f9b70552737ff8301e7"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#a078742088e383f9b70552737ff8301e7">net</a> (const mesh &amp;m, const std::string &amp;title, const std::vector&lt; std::optional&lt; long double &gt; &gt; &amp;values={})</td></tr>
+<tr class="memitem:a2d2b0d61de21de9a1c151e5038f94eed" id="r_a2d2b0d61de21de9a1c151e5038f94eed"><td class="memItemLeft">std::array&lt; std::array&lt; vec2, 3 &gt;, 4 &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a2d2b0d61de21de9a1c151e5038f94eed">midpoint_triangles</a> (vec2 a, vec2 b, vec2 c)</td></tr>
+<tr class="memdesc:a2d2b0d61de21de9a1c151e5038f94eed"><td class="mdescLeft">&#160;</td><td class="mdescRight">Four child triangles ordered by the parent's corners, then its center.  <br /></td></tr>
 <tr class="memitem:ab713d4c0797c8cdd481e573e8a52a5db" id="r_ab713d4c0797c8cdd481e573e8a52a5db"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#ab713d4c0797c8cdd481e573e8a52a5db">recursive_slots</a> (bool triangles, unsigned depth, const std::vector&lt; std::optional&lt; long double &gt; &gt; &amp;values)</td></tr>
 <tr class="memdesc:ab713d4c0797c8cdd481e573e8a52a5db"><td class="mdescLeft">&#160;</td><td class="mdescRight">Recursive fixed-area containers, not a pie/area partition of overlapping shares.  <br /></td></tr>
 </table>
@@ -159,6 +161,42 @@ Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="a2d2b0d61de21de9a1c151e5038f94eed" name="a2d2b0d61de21de9a1c151e5038f94eed"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2d2b0d61de21de9a1c151e5038f94eed">&#9670;&#160;</a></span>midpoint_triangles()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::array&lt; std::array&lt; vec2, 3 &gt;, 4 &gt; svg::polyhedral::midpoint_triangles </td>
+          <td>(</td>
+          <td class="paramtype">vec2</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">vec2</td>          <td class="paramname"><span class="paramname"><em>b</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">vec2</td>          <td class="paramname"><span class="paramname"><em>c</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Four child triangles ordered by the parent's corners, then its center. </p>
+
+</div>
+</div>
 <a id="ab713d4c0797c8cdd481e573e8a52a5db" name="ab713d4c0797c8cdd481e573e8a52a5db"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ab713d4c0797c8cdd481e573e8a52a5db">&#9670;&#160;</a></span>recursive_slots()</h2>
 
@@ -192,6 +230,12 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Recursive fixed-area containers, not a pie/area partition of overlapping shares. </p>
+<div id="dynsection-0" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-0-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-0-content" class="dyncontent" style="display:none;">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespacesvg_1_1polyhedral_ab713d4c0797c8cdd481e573e8a52a5db_cgraph.svg" width="384" height="110"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
 
 </div>
 </div>

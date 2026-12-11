@@ -13,7 +13,9 @@ var searchData=
   ['svg_3a_3aroulette_5fdetail_10',['roulette_detail',['../namespacesvg_1_1roulette__detail.html',1,'svg']]],
   ['svg_3a_3ascreen_5fglitch_11',['screen_glitch',['../namespacesvg_1_1screen__glitch.html',1,'svg']]],
   ['svg_3a_3ascreen_5fglitch_3a_3ajson_12',['json',['../namespacesvg_1_1screen__glitch_1_1json.html',1,'svg::screen_glitch']]],
-  ['svg_3a_3avideo_5fglitch_13',['video_glitch',['../namespacesvg_1_1video__glitch.html',1,'svg']]],
-  ['svg_3a_3avideo_5fglitch_3a_3afilm_14',['film',['../namespacesvg_1_1video__glitch_1_1film.html',1,'svg::video_glitch']]],
-  ['svg_3a_3avideo_5fglitch_3a_3afilm_3a_3ajson_5fdetail_15',['json_detail',['../namespacesvg_1_1video__glitch_1_1film_1_1json__detail.html',1,'svg::video_glitch::film']]]
+  ['svg_3a_3atriangle_5ffills_13',['triangle_fills',['../namespacesvg_1_1triangle__fills.html',1,'svg']]],
+  ['svg_3a_3atriangle_5ffills_3a_3adetail_14',['detail',['../namespacesvg_1_1triangle__fills_1_1detail.html',1,'svg::triangle_fills']]],
+  ['svg_3a_3avideo_5fglitch_15',['video_glitch',['../namespacesvg_1_1video__glitch.html',1,'svg']]],
+  ['svg_3a_3avideo_5fglitch_3a_3afilm_16',['film',['../namespacesvg_1_1video__glitch_1_1film.html',1,'svg::video_glitch']]],
+  ['svg_3a_3avideo_5fglitch_3a_3afilm_3a_3ajson_5fdetail_17',['json_detail',['../namespacesvg_1_1video__glitch_1_1film_1_1json__detail.html',1,'svg::video_glitch::film']]]
 ];

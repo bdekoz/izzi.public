@@ -92,7 +92,7 @@ Classes</h2></td></tr>
 <tr class="memitem:bounds" id="r_bounds"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1portrait_1_1detail_1_1bounds.html">bounds</a></td></tr>
 <tr class="memitem:support_5Fquery" id="r_support_5Fquery"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1portrait_1_1detail_1_1support__query.html">support_query</a></td></tr>
 <tr class="memitem:coverage_5Fgrid" id="r_coverage_5Fgrid"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1portrait_1_1detail_1_1coverage__grid.html">coverage_grid</a></td></tr>
-<tr class="memitem:hedcut_5Findex" id="r_hedcut_5Findex"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1portrait_1_1detail_1_1hedcut__index.html">hedcut_index</a></td></tr>
+<tr class="memitem:capsule_5Findex" id="r_capsule_5Findex"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1portrait_1_1detail_1_1capsule__index.html">capsule_index</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
@@ -118,11 +118,11 @@ Functions</h2></td></tr>
 <tr class="memitem:a6727a04babb087168b30dc0bd8841b35" id="r_a6727a04babb087168b30dc0bd8841b35"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a6727a04babb087168b30dc0bd8841b35">inside</a> (const <a class="el" href="structizzi_1_1portrait_1_1filled__path.html">filled_path</a> &amp;p, double x, double y)</td></tr>
 <tr class="memitem:ae8172fe2ae8e9508f4fca4d8253ba5a5" id="r_ae8172fe2ae8e9508f4fca4d8253ba5a5"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ae8172fe2ae8e9508f4fca4d8253ba5a5">inside</a> (const <a class="el" href="structizzi_1_1portrait_1_1mark.html">mark</a> &amp;m, double x, double y)</td></tr>
 <tr class="memitem:a8bacaf676e27b4043a6cc1c22e9756e5" id="r_a8bacaf676e27b4043a6cc1c22e9756e5"><td class="memItemLeft"><a class="el" href="structizzi_1_1portrait_1_1filled__path.html">filled_path</a>&#160;</td><td class="memItemRight"><a class="el" href="#a8bacaf676e27b4043a6cc1c22e9756e5">stroke</a> (const std::vector&lt; <a class="el" href="structizzi_1_1portrait_1_1point__mm.html">point_mm</a> &gt; &amp;points, double width, double tolerance)</td></tr>
-<tr class="memitem:abb64cba48f70eacddc4e004e5252badf" id="r_abb64cba48f70eacddc4e004e5252badf"><td class="memItemLeft"><a class="el" href="structizzi_1_1portrait_1_1resolved__portrait.html">resolved_portrait</a>&#160;</td><td class="memItemRight"><a class="el" href="#abb64cba48f70eacddc4e004e5252badf">resolve_hedcut</a> (const <a class="el" href="structizzi_1_1portrait_1_1prepared__portrait.html">prepared_portrait</a> &amp;p, const <a class="el" href="structizzi_1_1portrait_1_1engraving__spec.html">engraving_spec</a> &amp;s, const <a class="el" href="structizzi_1_1portrait_1_1resource__budget.html">resource_budget</a> &amp;budget)</td></tr>
+<tr class="memitem:a10191a7a78b18f92e7719d402445d582" id="r_a10191a7a78b18f92e7719d402445d582"><td class="memItemLeft"><a class="el" href="structizzi_1_1portrait_1_1resolved__portrait.html">resolved_portrait</a>&#160;</td><td class="memItemRight"><a class="el" href="#a10191a7a78b18f92e7719d402445d582">resolve_contour_rows</a> (const <a class="el" href="structizzi_1_1portrait_1_1prepared__portrait.html">prepared_portrait</a> &amp;p, const <a class="el" href="structizzi_1_1portrait_1_1engraving__spec.html">engraving_spec</a> &amp;s, const <a class="el" href="structizzi_1_1portrait_1_1resource__budget.html">resource_budget</a> &amp;budget)</td></tr>
 <tr class="memitem:ad38b5eda74d68d82cdf047a9b86b6b4b" id="r_ad38b5eda74d68d82cdf047a9b86b6b4b"><td class="memItemLeft"><a class="el" href="structizzi_1_1portrait_1_1filled__path.html">filled_path</a>&#160;</td><td class="memItemRight"><a class="el" href="#ad38b5eda74d68d82cdf047a9b86b6b4b">burin_outline</a> (const std::vector&lt; <a class="el" href="structizzi_1_1portrait_1_1point__mm.html">point_mm</a> &gt; &amp;points, const std::vector&lt; double &gt; &amp;widths, double minimum, double taper, double tolerance)</td></tr>
-<tr class="memitem:a0fc0e88fc8f6396acae48036bdeff308" id="r_a0fc0e88fc8f6396acae48036bdeff308"><td class="memTemplParams" colspan="2">template&lt;class Emit&gt; </td></tr>
-<tr class="memitem:a0fc0e88fc8f6396acae48036bdeff308 template"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a0fc0e88fc8f6396acae48036bdeff308">banknote_edges</a> (const <a class="el" href="structizzi_1_1portrait_1_1prepared__portrait.html">prepared_portrait</a> &amp;p, const <a class="el" href="structizzi_1_1portrait_1_1engraving__spec.html">engraving_spec</a> &amp;s, double width, double height, <a class="el" href="structizzi_1_1portrait_1_1detail_1_1meter.html">meter</a> &amp;m, Emit emit)</td></tr>
-<tr class="memitem:a71c67f9eaefc2f1a9b3b81c67568a0ab" id="r_a71c67f9eaefc2f1a9b3b81c67568a0ab"><td class="memItemLeft"><a class="el" href="structizzi_1_1portrait_1_1resolved__portrait.html">resolved_portrait</a>&#160;</td><td class="memItemRight"><a class="el" href="#a71c67f9eaefc2f1a9b3b81c67568a0ab">resolve_banknote</a> (const <a class="el" href="structizzi_1_1portrait_1_1prepared__portrait.html">prepared_portrait</a> &amp;p, const <a class="el" href="structizzi_1_1portrait_1_1engraving__spec.html">engraving_spec</a> &amp;s, const <a class="el" href="structizzi_1_1portrait_1_1resource__budget.html">resource_budget</a> &amp;budget)</td></tr>
+<tr class="memitem:ada3c511515c1684bb7554380e8ddf8dd" id="r_ada3c511515c1684bb7554380e8ddf8dd"><td class="memTemplParams" colspan="2">template&lt;class Emit&gt; </td></tr>
+<tr class="memitem:ada3c511515c1684bb7554380e8ddf8dd template"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ada3c511515c1684bb7554380e8ddf8dd">feature_edges</a> (const <a class="el" href="structizzi_1_1portrait_1_1prepared__portrait.html">prepared_portrait</a> &amp;p, const <a class="el" href="structizzi_1_1portrait_1_1engraving__spec.html">engraving_spec</a> &amp;s, double width, double height, <a class="el" href="structizzi_1_1portrait_1_1detail_1_1meter.html">meter</a> &amp;m, Emit emit)</td></tr>
+<tr class="memitem:ac48027129545591f9430c77336615e6b" id="r_ac48027129545591f9430c77336615e6b"><td class="memItemLeft"><a class="el" href="structizzi_1_1portrait_1_1resolved__portrait.html">resolved_portrait</a>&#160;</td><td class="memItemRight"><a class="el" href="#ac48027129545591f9430c77336615e6b">resolve_tapered_cuts</a> (const <a class="el" href="structizzi_1_1portrait_1_1prepared__portrait.html">prepared_portrait</a> &amp;p, const <a class="el" href="structizzi_1_1portrait_1_1engraving__spec.html">engraving_spec</a> &amp;s, const <a class="el" href="structizzi_1_1portrait_1_1resource__budget.html">resource_budget</a> &amp;budget)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
@@ -360,7 +360,7 @@ Variables</h2></td></tr>
 <div id="dynsection-3-summary" class="dynsummary" style="display:block;">
 </div>
 <div id="dynsection-3-content" class="dyncontent" style="display:none;">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceizzi_1_1portrait_1_1detail_a08ea8a94b0c9193aa39be007c200a354_cgraph.svg" width="100%" height="395"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceizzi_1_1portrait_1_1detail_a08ea8a94b0c9193aa39be007c200a354_cgraph.svg" width="100%" height="403"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -395,7 +395,7 @@ Variables</h2></td></tr>
 <div id="dynsection-4-summary" class="dynsummary" style="display:block;">
 </div>
 <div id="dynsection-4-content" class="dyncontent" style="display:none;">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceizzi_1_1portrait_1_1detail_a4ddc968d74abc482cf57a280aa9165bc_cgraph.svg" width="100%" height="395"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceizzi_1_1portrait_1_1detail_a4ddc968d74abc482cf57a280aa9165bc_cgraph.svg" width="100%" height="528"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -426,7 +426,7 @@ Variables</h2></td></tr>
 <div id="dynsection-5-summary" class="dynsummary" style="display:block;">
 </div>
 <div id="dynsection-5-content" class="dyncontent" style="display:none;">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceizzi_1_1portrait_1_1detail_ab37b8bf53219d20010b1991ef3fe854f_cgraph.svg" width="100%" height="546"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceizzi_1_1portrait_1_1detail_ab37b8bf53219d20010b1991ef3fe854f_cgraph.svg" width="100%" height="560"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -457,7 +457,7 @@ Variables</h2></td></tr>
 <div id="dynsection-6-summary" class="dynsummary" style="display:block;">
 </div>
 <div id="dynsection-6-content" class="dyncontent" style="display:none;">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceizzi_1_1portrait_1_1detail_a62dbe8badb9a3e29b48b4fa730efd1b8_cgraph.svg" width="100%" height="445"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceizzi_1_1portrait_1_1detail_a62dbe8badb9a3e29b48b4fa730efd1b8_cgraph.svg" width="100%" height="456"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -838,8 +838,8 @@ Variables</h2></td></tr>
 
 </div>
 </div>
-<a id="abb64cba48f70eacddc4e004e5252badf" name="abb64cba48f70eacddc4e004e5252badf"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#abb64cba48f70eacddc4e004e5252badf">&#9670;&#160;</a></span>resolve_hedcut()</h2>
+<a id="a10191a7a78b18f92e7719d402445d582" name="a10191a7a78b18f92e7719d402445d582"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a10191a7a78b18f92e7719d402445d582">&#9670;&#160;</a></span>resolve_contour_rows()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -848,7 +848,7 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="structizzi_1_1portrait_1_1resolved__portrait.html">resolved_portrait</a> izzi::portrait::detail::resolve_hedcut </td>
+          <td class="memname"><a class="el" href="structizzi_1_1portrait_1_1resolved__portrait.html">resolved_portrait</a> izzi::portrait::detail::resolve_contour_rows </td>
           <td>(</td>
           <td class="paramtype">const <a class="el" href="structizzi_1_1portrait_1_1prepared__portrait.html">prepared_portrait</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>p</em></span>, </td>
         </tr>
@@ -873,7 +873,7 @@ Variables</h2></td></tr>
 <div id="dynsection-12-summary" class="dynsummary" style="display:block;">
 </div>
 <div id="dynsection-12-content" class="dyncontent" style="display:none;">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceizzi_1_1portrait_1_1detail_abb64cba48f70eacddc4e004e5252badf_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceizzi_1_1portrait_1_1detail_a10191a7a78b18f92e7719d402445d582_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -922,8 +922,8 @@ Variables</h2></td></tr>
 
 </div>
 </div>
-<a id="a0fc0e88fc8f6396acae48036bdeff308" name="a0fc0e88fc8f6396acae48036bdeff308"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0fc0e88fc8f6396acae48036bdeff308">&#9670;&#160;</a></span>banknote_edges()</h2>
+<a id="ada3c511515c1684bb7554380e8ddf8dd" name="ada3c511515c1684bb7554380e8ddf8dd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ada3c511515c1684bb7554380e8ddf8dd">&#9670;&#160;</a></span>feature_edges()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -934,7 +934,7 @@ template&lt;class Emit&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void izzi::portrait::detail::banknote_edges </td>
+          <td class="memname">void izzi::portrait::detail::feature_edges </td>
           <td>(</td>
           <td class="paramtype">const <a class="el" href="structizzi_1_1portrait_1_1prepared__portrait.html">prepared_portrait</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>p</em></span>, </td>
         </tr>
@@ -973,8 +973,8 @@ template&lt;class Emit&gt; </div>
 
 </div>
 </div>
-<a id="a71c67f9eaefc2f1a9b3b81c67568a0ab" name="a71c67f9eaefc2f1a9b3b81c67568a0ab"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a71c67f9eaefc2f1a9b3b81c67568a0ab">&#9670;&#160;</a></span>resolve_banknote()</h2>
+<a id="ac48027129545591f9430c77336615e6b" name="ac48027129545591f9430c77336615e6b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac48027129545591f9430c77336615e6b">&#9670;&#160;</a></span>resolve_tapered_cuts()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -983,7 +983,7 @@ template&lt;class Emit&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="structizzi_1_1portrait_1_1resolved__portrait.html">resolved_portrait</a> izzi::portrait::detail::resolve_banknote </td>
+          <td class="memname"><a class="el" href="structizzi_1_1portrait_1_1resolved__portrait.html">resolved_portrait</a> izzi::portrait::detail::resolve_tapered_cuts </td>
           <td>(</td>
           <td class="paramtype">const <a class="el" href="structizzi_1_1portrait_1_1prepared__portrait.html">prepared_portrait</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>p</em></span>, </td>
         </tr>

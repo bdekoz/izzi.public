@@ -6,7 +6,7 @@ var indexSectionsWithContent =
   3: "ir",
   4: "abcdefghijklmnoprstuvwxz~",
   5: "_abcdefghijklmnoprstuvwxyz",
-  6: "acdefijlnprsuv",
+  6: "abcdefhijlnprstuv",
   7: "abcdefgilmoprstuvwx",
   8: "_abcdefghijklmnoprstuvwxy",
   9: "o",

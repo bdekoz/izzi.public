@@ -1,0 +1,19 @@
+<map id="izzi::tiling::detail::convex_clip" name="izzi::tiling::detail::convex_clip">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,132,119,169"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi_1_1tiling_1_1detail.html#a5b25ce0174ff24fed33b963f1a28a66f" title=" " alt="" coords="167,132,280,169"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="118,148,153,149,148,152,120,153"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi_1_1tiling_1_1detail.html#a9531e48065aae7c129b14adb0b28732e" title=" " alt="" coords="328,5,470,29"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="238,130,276,89,326,46,351,34,347,37,330,50,279,92,242,134"/>
+<area shape="rect" id="Node000004" href="$namespaceizzi_1_1tiling_1_1detail.html#aa99e9760d2210120a16c93d844e1a3e2" title=" " alt="" coords="342,104,456,141"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="280,139,330,133,325,135,281,144"/>
+<area shape="rect" id="Node000005" href="$namespaceizzi_1_1tiling_1_1detail.html#ab341a4a24ec4e30dd8e2d015a170a274" title=" " alt="" coords="532,78,646,114"/>
+<area shape="poly" id="edge6_Node000002_Node000005" title=" " alt="" coords="248,129,284,107,327,89,376,80,426,77,519,84,514,85,426,82,377,86,329,94,286,112,251,134"/>
+<area shape="rect" id="Node000006" href="$namespaceizzi_1_1tiling_1_1detail.html#a5c37500ec6777af256ace4c202c13750" title=" " alt="" coords="518,139,660,162"/>
+<area shape="poly" id="edge9_Node000002_Node000006" title=" " alt="" coords="280,150,328,151,470,151,505,152,500,153,470,156,328,156,281,155"/>
+<area shape="rect" id="Node000007" href="$namespaceizzi_1_1tiling_1_1detail.html#a1ff950ea64b2c1217cb914207e808f93" title=" " alt="" coords="342,216,456,253"/>
+<area shape="poly" id="edge7_Node000002_Node000007" title=" " alt="" coords="264,167,348,209,343,210,263,172"/>
+<area shape="rect" id="Node000008" href="$namespaceizzi_1_1tiling_1_1detail.html#a7ae73289a0db18acc58157a11e5114f1" title=" " alt="" coords="328,277,470,301"/>
+<area shape="poly" id="edge8_Node000002_Node000008" title=" " alt="" coords="238,167,276,215,301,241,330,263,340,271,334,270,326,267,298,245,272,219,236,172"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="456,112,519,105,514,107,457,117"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="456,128,506,137,500,138,456,133"/>
+</map>

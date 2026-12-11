@@ -1,0 +1,10 @@
+<map id="izzi::tiling::estimate_patch" name="izzi::tiling::estimate_patch">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,36,136,73"/>
+<area shape="poly" id="edge2_Node000001_Node000001" title=" " alt="" coords="39,36,36,27,41,17,53,11,71,9,90,12,102,20,97,21,88,17,70,15,54,17,45,21,41,27,44,36"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi_1_1tiling_1_1detail.html#aba0a3f8d0cf4dd82eb733669550f9a18" title=" " alt="" coords="184,5,297,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="135,40,171,36,166,38,137,45"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi_1_1tiling_1_1detail.html#ac53c636ea48e4e4ac32dd45cedad9ff7" title=" " alt="" coords="184,67,297,103"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="136,63,171,72,166,72,136,69"/>
+<area shape="rect" id="Node000004" href="$namespaceizzi_1_1tiling.html#ababcf247578df9b6531616bd83ceee0d" title=" " alt="" coords="345,73,474,97"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="298,82,332,85,327,85,298,88"/>
+</map>

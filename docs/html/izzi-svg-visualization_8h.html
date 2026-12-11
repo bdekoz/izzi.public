@@ -87,8 +87,12 @@ $(function() {
 <div class="contents">
 <div class="textblock"><code>#include &quot;<a class="el" href="izzi-svg_8h.html">izzi-svg.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="izzi-svg-graphs-line_8h.html">izzi-svg-graphs-line.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="izzi-json-basics_8h.html">izzi-json-basics.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="izzi-svg-radial-kusama_8h.html">izzi-svg-radial-kusama.h</a>&quot;</code><br />
+<code>#include &lt;cstdint&gt;</code><br />
 <code>#include &lt;sstream&gt;</code><br />
+<code>#include &lt;stdexcept&gt;</code><br />
+<code>#include &lt;string_view&gt;</code><br />
 <code>#include &lt;string&gt;</code><br />
 <code>#include &lt;vector&gt;</code><br />
 </div><div class="textblock"><div id="dynsection-0" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Include dependency graph for izzi-svg-visualization.h:</div>
@@ -141,8 +145,10 @@ Functions</h2></td></tr>
 <tr class="memdesc:a508cfde65d2df0ace50e4e51cc5a50a7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Emit a kusama visualization: ids on a radial orbit, values by angle (izzi kusama_ids_orbit_low; pure and deterministic).  <br /></td></tr>
 <tr class="memitem:a3d73a0b4e7f4a3285aa5395384ff32cc" id="r_a3d73a0b4e7f4a3285aa5395384ff32cc"><td class="memItemLeft"><a class="el" href="group__elements.html#structsvg_1_1svg__element">svg_element</a>&#160;</td><td class="memItemRight"><a class="el" href="namespacesvg.html#a3d73a0b4e7f4a3285aa5395384ff32cc">svg::emit_chord_graph</a> (const <a class="el" href="structsvg_1_1visualization__document.html">visualization_document</a> &amp;doc, const std::string ofile)</td></tr>
 <tr class="memdesc:a3d73a0b4e7f4a3285aa5395384ff32cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Emit a chord visualization: nodes on a circle with weighted chords between them (pure deterministic layout; rows are source/target[/weight] and headers are additional node labels). Wiring the alpha60-domain h_chord_graph over vumids stays outside the pure izzi surface.  <br /></td></tr>
+<tr class="memitem:a7d141047216e28b5a28444e19b333480" id="r_a7d141047216e28b5a28444e19b333480"><td class="memItemLeft"><a class="el" href="structsvg_1_1visualization__document.html">visualization_document</a>&#160;</td><td class="memItemRight"><a class="el" href="namespacesvg.html#a7d141047216e28b5a28444e19b333480">svg::visualization_from_json</a> (const rj::Value &amp;json)</td></tr>
+<tr class="memdesc:a7d141047216e28b5a28444e19b333480"><td class="mdescLeft">&#160;</td><td class="mdescRight">Read an izzi.visualization/1 object. Omitted fields keep the document defaults, including automatic grid sizing and a primary-only line graph.  <br /></td></tr>
 <tr class="memitem:ae520a9aee6dcf19c4d186d6b7f5b849e" id="r_ae520a9aee6dcf19c4d186d6b7f5b849e"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="namespacesvg.html#ae520a9aee6dcf19c4d186d6b7f5b849e">svg::emit_visualization_json</a> (const <a class="el" href="structsvg_1_1visualization__document.html">visualization_document</a> &amp;doc)</td></tr>
-<tr class="memdesc:ae520a9aee6dcf19c4d186d6b7f5b849e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Emit the visualization document as compact JSON (schema "izzi.visualization/1"; approved improvement 2 - pure serialization).  <br /></td></tr>
+<tr class="memdesc:ae520a9aee6dcf19c4d186d6b7f5b849e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Serialize every modeled field as compact izzi.visualization/1 JSON. String lengths, numeric precision and the order of series and rows are preserved.  <br /></td></tr>
 </table>
 </div><!-- contents -->
 <!-- start footer part -->

@@ -6,6 +6,19 @@ The [guilloché enrichment guide](#native-guilloche-patterns) is part of this
 page: contours, weaving, engraving, foliage, reef forms, Islamic geometry,
 graphic water, optical treatments and lenticular export.
 
+## Pattern API references
+
+| Pattern family | C++ reference |
+| --- | --- |
+| Hamonshū water motifs | [Hamonshū API](https://bdekoz.github.io/izzi.public/docs/html/izzi-svg-curves-hamonshu_8h.html) |
+| Guilloche and engraving | [Guilloche API](https://bdekoz.github.io/izzi.public/docs/html/izzi-svg-guilloche_8h.html) · [Engraving API](https://bdekoz.github.io/izzi.public/docs/html/namespaceizzi_1_1engraving.html) |
+| Islamic geometric fields and bounded tilings | [Arabesque and patch authoring](https://bdekoz.github.io/izzi.public/docs/html/izzi-svg-guilloche_8h.html) · [Tiling API](https://bdekoz.github.io/izzi.public/docs/html/namespaceizzi_1_1tiling.html) |
+| Muqarnas | [Muqarnas API](https://bdekoz.github.io/izzi.public/docs/html/namespaceizzi_1_1guilloche_1_1muqarnas.html) |
+| Radial and triangular geometry | [Triangle-fill API](https://bdekoz.github.io/izzi.public/docs/html/namespacesvg_1_1triangle__fills.html) |
+| Lenticular export | [Lenticular API](https://bdekoz.github.io/izzi.public/docs/html/izzi-svg-lenticular_8h.html) |
+
+Browse all namespaces and files in the [Core API reference](https://bdekoz.github.io/izzi.public/docs/html/index.html).
+
 ## docs/generative_patterns index
 
 | File | Content |

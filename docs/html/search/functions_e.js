@@ -34,10 +34,12 @@ var searchData=
   ['organic_5fhilbert_31',['organic_hilbert',['../namespaceizzi_1_1guilloche_1_1detail.html#ac5a242cdb92bc5b4522a00d1cebd5179',1,'izzi::guilloche::detail']]],
   ['organic_5fidentity_32',['organic_identity',['../namespaceizzi_1_1guilloche_1_1detail.html#ae3150a5cd5fa90c7677f6c3eb8a4d9a6',1,'izzi::guilloche::detail']]],
   ['organic_5fpolar_33',['organic_polar',['../namespaceizzi_1_1guilloche_1_1detail.html#a0bed3a330055f55dbde4bce8fbde4b52',1,'izzi::guilloche::detail']]],
-  ['organic_5ftapered_5fstem_34',['organic_tapered_stem',['../namespaceizzi_1_1guilloche_1_1detail.html#ad6a1871102fe1d80b8d4e47102b045de',1,'izzi::guilloche::detail']]],
-  ['organic_5fvisible_5fcurve_35',['organic_visible_curve',['../namespaceizzi_1_1guilloche_1_1detail.html#a4b6fe9ad0c59defe3e92c59ed10763f8',1,'izzi::guilloche::detail']]],
-  ['ornament_36',['ornament',['../namespaceizzi_1_1guilloche_1_1muqarnas.html#ad4ed1e22db147d3de2181610a58a9f1b',1,'izzi::guilloche::muqarnas']]],
-  ['ornament_5fcell_5fseed_37',['ornament_cell_seed',['../namespaceizzi_1_1guilloche_1_1detail.html#aeaaf4a8f01c8e7e0a6302ccd7554d80a',1,'izzi::guilloche::detail']]],
-  ['ornament_5fgroup_5fcount_38',['ornament_group_count',['../namespaceizzi_1_1guilloche_1_1detail.html#a3e921a98e3f9ac25b0e251831acb5ba6',1,'izzi::guilloche::detail']]],
-  ['outline_39',['outline',['../structizzi_1_1guilloche_1_1muqarnas_1_1writer.html#a70b4a4f8da5e6d9f6183ab8880991ffd',1,'izzi::guilloche::muqarnas::writer']]]
+  ['organic_5fsaguaro_5fgrowth_34',['organic_saguaro_growth',['../namespaceizzi_1_1guilloche_1_1detail.html#a0cc600a6b22bcb6eedd319ca5283eb3f',1,'izzi::guilloche::detail']]],
+  ['organic_5ftapered_5fstem_35',['organic_tapered_stem',['../namespaceizzi_1_1guilloche_1_1detail.html#ad6a1871102fe1d80b8d4e47102b045de',1,'izzi::guilloche::detail']]],
+  ['organic_5fvisible_5fcurve_36',['organic_visible_curve',['../namespaceizzi_1_1guilloche_1_1detail.html#a4b6fe9ad0c59defe3e92c59ed10763f8',1,'izzi::guilloche::detail']]],
+  ['ornament_37',['ornament',['../namespaceizzi_1_1guilloche_1_1muqarnas.html#ad4ed1e22db147d3de2181610a58a9f1b',1,'izzi::guilloche::muqarnas']]],
+  ['ornament_5fcell_5fseed_38',['ornament_cell_seed',['../namespaceizzi_1_1guilloche_1_1detail.html#aeaaf4a8f01c8e7e0a6302ccd7554d80a',1,'izzi::guilloche::detail']]],
+  ['ornament_5fgroup_5fcount_39',['ornament_group_count',['../namespaceizzi_1_1guilloche_1_1detail.html#a3e921a98e3f9ac25b0e251831acb5ba6',1,'izzi::guilloche::detail']]],
+  ['outline_40',['outline',['../structizzi_1_1guilloche_1_1muqarnas_1_1writer.html#a70b4a4f8da5e6d9f6183ab8880991ffd',1,'izzi::guilloche::muqarnas::writer']]],
+  ['overlaps_5fnet_41',['overlaps_net',['../namespaceizzi_1_1polyhedra_1_1detail.html#a87f6d330f994fee7a103402bc58b0deb',1,'izzi::polyhedra::detail']]]
 ];

@@ -307,6 +307,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:a3c40a6f24e305b77236c86de4903a33c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convex separating-axis test. A shared boundary has zero interior overlap.  <br /></td></tr>
 <tr class="memitem:ae1211f5bf5220a498258a268305259e8" id="r_ae1211f5bf5220a498258a268305259e8"><td class="memItemLeft"><a class="el" href="structizzi_1_1polyhedra_1_1net__layout.html">net_layout</a>&#160;</td><td class="memItemRight"><a class="el" href="#ae1211f5bf5220a498258a268305259e8">unfold_with_hinges</a> (const <a class="el" href="structizzi_1_1polyhedra_1_1mesh.html">mesh</a> &amp;m)</td></tr>
 <tr class="memdesc:ae1211f5bf5220a498258a268305259e8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Isometric face placement and the spanning tree of edges that stay joined.  <br /></td></tr>
+<tr class="memitem:ab6c4313415657a73b3b99240edeb2ffd" id="r_ab6c4313415657a73b3b99240edeb2ffd"><td class="memItemLeft"><a class="el" href="structizzi_1_1polyhedra_1_1net__layout.html">net_layout</a>&#160;</td><td class="memItemRight"><a class="el" href="#ab6c4313415657a73b3b99240edeb2ffd">unfold_with_hinges</a> (const <a class="el" href="structizzi_1_1polyhedra_1_1mesh.html">mesh</a> &amp;m, std::span&lt; const <a class="el" href="structizzi_1_1polyhedra_1_1hinge.html">hinge</a> &gt; hinges)</td></tr>
+<tr class="memdesc:ab6c4313415657a73b3b99240edeb2ffd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unfold exactly these hinges in parent-before-child order. The first parent is the root. Each hinge must be a common polygon perimeter edge.  <br /></td></tr>
 <tr class="memitem:a6a83d2b34e8feb8be8b09f67961c4194" id="r_a6a83d2b34e8feb8be8b09f67961c4194"><td class="memItemLeft">std::vector&lt; <a class="el" href="#a8960f4993e82c7335ad4a3f2a0b9dda4">flat_face</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a6a83d2b34e8feb8be8b09f67961c4194">unfold</a> (const <a class="el" href="structizzi_1_1polyhedra_1_1mesh.html">mesh</a> &amp;m)</td></tr>
 <tr class="memdesc:a6a83d2b34e8feb8be8b09f67961c4194"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the planar faces in mesh order. Use <a class="el" href="#ae1211f5bf5220a498258a268305259e8" title="Isometric face placement and the spanning tree of edges that stay joined.">unfold_with_hinges()</a> for fold adjacency.  <br /></td></tr>
 <tr class="memitem:a36d10eb03c47079d96630c1614548d72" id="r_a36d10eb03c47079d96630c1614548d72"><td class="memItemLeft"><a class="el" href="#afa0ae2dfd27b044646481a2a654bdbb8">vec3</a>&#160;</td><td class="memItemRight"><a class="el" href="#a36d10eb03c47079d96630c1614548d72">sub</a> (<a class="el" href="#afa0ae2dfd27b044646481a2a654bdbb8">vec3</a> a, <a class="el" href="#afa0ae2dfd27b044646481a2a654bdbb8">vec3</a> b)</td></tr>
@@ -1142,7 +1144,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="ae1211f5bf5220a498258a268305259e8" name="ae1211f5bf5220a498258a268305259e8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae1211f5bf5220a498258a268305259e8">&#9670;&#160;</a></span>unfold_with_hinges()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ae1211f5bf5220a498258a268305259e8">&#9670;&#160;</a></span>unfold_with_hinges() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1169,7 +1171,44 @@ Functions</h2></td></tr>
 <div id="dynsection-9-summary" class="dynsummary" style="display:block;">
 </div>
 <div id="dynsection-9-content" class="dyncontent" style="display:none;">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceizzi_1_1polyhedra_ae1211f5bf5220a498258a268305259e8_cgraph.svg" width="346" height="48"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceizzi_1_1polyhedra_ae1211f5bf5220a498258a268305259e8_cgraph.svg" width="543" height="322"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ab6c4313415657a73b3b99240edeb2ffd" name="ab6c4313415657a73b3b99240edeb2ffd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab6c4313415657a73b3b99240edeb2ffd">&#9670;&#160;</a></span>unfold_with_hinges() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structizzi_1_1polyhedra_1_1net__layout.html">net_layout</a> izzi::polyhedra::unfold_with_hinges </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structizzi_1_1polyhedra_1_1mesh.html">mesh</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>m</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::span&lt; const <a class="el" href="structizzi_1_1polyhedra_1_1hinge.html">hinge</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>hinges</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Unfold exactly these hinges in parent-before-child order. The first parent is the root. Each hinge must be a common polygon perimeter edge. </p>
+<div id="dynsection-10" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-10-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-10-content" class="dyncontent" style="display:none;">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceizzi_1_1polyhedra_ab6c4313415657a73b3b99240edeb2ffd_cgraph.svg" width="543" height="322"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
@@ -1198,11 +1237,11 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Return the planar faces in mesh order. Use <a class="el" href="#ae1211f5bf5220a498258a268305259e8" title="Isometric face placement and the spanning tree of edges that stay joined.">unfold_with_hinges()</a> for fold adjacency. </p>
-<div id="dynsection-10" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-10-summary" class="dynsummary" style="display:block;">
+<div id="dynsection-11" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-11-summary" class="dynsummary" style="display:block;">
 </div>
-<div id="dynsection-10-content" class="dyncontent" style="display:none;">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceizzi_1_1polyhedra_a6a83d2b34e8feb8be8b09f67961c4194_cgraph.svg" width="539" height="48"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div id="dynsection-11-content" class="dyncontent" style="display:none;">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceizzi_1_1polyhedra_a6a83d2b34e8feb8be8b09f67961c4194_cgraph.svg" width="100%" height="541"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>

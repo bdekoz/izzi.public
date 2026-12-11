@@ -1,29 +1,33 @@
 <map id="izzi::graph::detail::make_guilloche_composite" name="izzi::graph::detail::make_guilloche_composite">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,373,181,410"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,404,181,441"/>
 <area shape="rect" id="Node000002" href="$namespaceizzi_1_1guilloche.html#a87482cab57e3e17bc25f1687ec82cae7" title=" " alt="" coords="231,5,366,42"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="94,372,105,313,129,228,146,182,168,136,195,92,227,53,233,49,230,54,231,56,199,95,173,138,151,184,134,230,111,314,99,373"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="93,403,103,339,125,246,143,195,165,144,193,96,227,53,232,50,230,54,231,56,197,99,170,147,148,197,130,247,108,340,99,404"/>
 <area shape="rect" id="Node000003" href="$namespaceizzi_1_1guilloche.html#aebdecc3fee386db1963398d688079336" title=" " alt="" coords="231,67,366,103"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="96,372,111,322,136,254,175,180,199,145,227,114,234,110,231,115,231,118,203,148,179,183,141,256,116,324,101,374"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="95,403,108,348,133,271,171,188,197,149,227,114,233,111,230,115,231,118,201,152,176,191,137,273,113,349,100,404"/>
 <area shape="rect" id="Node000004" href="$namespaceizzi_1_1guilloche.html#ac9b48ab9eee813f0732da7b1ad2c33c6" title="Build the closed centerline traced by the eccentric stages." alt="" coords="229,128,368,165"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="99,372,117,332,144,280,181,225,227,175,235,171,232,176,230,179,185,228,149,283,122,334,104,374"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="97,403,114,357,140,297,178,233,201,202,227,175,234,172,231,176,231,179,205,206,182,236,145,300,119,359,103,404"/>
 <area shape="rect" id="Node000005" href="$namespaceizzi_1_1guilloche.html#a74a79d72780fc89dfefe221465dab9d9" title=" " alt="" coords="231,189,366,226"/>
-<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="104,372,154,307,188,270,227,236,237,232,233,236,230,240,192,273,158,310,109,374"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="101,403,149,324,185,278,227,236,236,232,232,236,230,240,189,281,153,327,106,405"/>
 <area shape="rect" id="Node000006" href="$namespaceizzi_1_1guilloche.html#acaa980d21b2cb49e1e379f7e3781672d" title=" " alt="" coords="231,251,366,287"/>
-<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="117,371,167,335,227,297,240,293,236,296,230,302,170,340,121,375"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="109,402,159,352,227,297,238,293,235,297,230,302,163,356,113,405"/>
 <area shape="rect" id="Node000007" href="$namespaceizzi_1_1guilloche.html#a5f12b342769d6dab8db6e5bb931d417c" title="Build a multi&#45;pass cam cut centered at the supplied origin." alt="" coords="231,312,366,349"/>
-<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="155,371,222,352,218,356,158,375"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="134,401,228,359,243,354,239,357,230,363,137,405"/>
 <area shape="rect" id="Node000008" href="$namespaceizzi_1_1guilloche.html#a61ac5c69b9198f14c703f1fcb3332c8c" title=" " alt="" coords="231,373,366,410"/>
-<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="180,389,218,390,213,393,182,394"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="179,407,218,402,214,406,182,411"/>
 <area shape="rect" id="Node000009" href="$namespaceizzi_1_1guilloche.html#ad77e15d6cf7146c5f0925ecffa0dcce0" title=" " alt="" coords="231,435,366,471"/>
-<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="156,408,222,428,218,431,158,413"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="180,433,218,439,214,442,182,438"/>
 <area shape="rect" id="Node000010" href="$namespaceizzi_1_1guilloche.html#a8c65e6f32c0dd49e38e84ed9d96f8df7" title=" " alt="" coords="231,496,366,533"/>
-<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="118,408,170,444,230,481,241,488,236,489,227,486,167,448,119,413"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="135,439,230,481,243,488,238,490,228,486,136,444"/>
 <area shape="rect" id="Node000011" href="$namespaceizzi_1_1guilloche.html#a8c96b6a9947cdba62cbf721491aa2cac" title="Build parallel rulings displaced by the selected relief inside its aperture." alt="" coords="231,557,366,594"/>
-<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="107,408,158,473,192,510,230,543,238,549,232,550,227,547,188,514,154,477,107,413"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="111,438,163,489,230,543,239,549,234,550,227,547,159,493,111,444"/>
 <area shape="rect" id="Node000012" href="$namespaceizzi_1_1guilloche.html#ab4bc6286d6f1a899867611af53f91322" title="Build a braid with signed over&#45;under crossings and gaps in the lower cords." alt="" coords="231,619,366,655"/>
-<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="102,408,122,449,149,501,185,556,230,604,236,610,230,610,227,608,181,559,144,503,117,451,102,413"/>
-<area shape="rect" id="Node000013" href="$namespaceizzi_1_1guilloche.html#a50e719ebc42661706510f75ece1b1ce8" title=" " alt="" coords="231,680,366,717"/>
-<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="99,408,116,460,141,528,179,601,203,635,231,666,235,671,230,671,227,670,199,638,175,603,136,530,111,461,98,413"/>
-<area shape="rect" id="Node000014" href="$namespaceizzi_1_1guilloche_1_1detail.html#aa2e3cb80bde026ce4a045068023f69c2" title=" " alt="" coords="230,741,366,778"/>
-<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="97,408,111,470,134,554,151,600,173,645,199,688,231,727,234,733,229,731,227,731,195,692,168,648,146,602,129,555,105,471,96,413"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="104,438,153,518,189,563,230,604,237,610,231,611,227,608,185,567,149,521,103,444"/>
+<area shape="rect" id="Node000013" href="$namespaceizzi_1_1guilloche.html#a79a8f38f49096ad68961f9796ba57a0c" title="Compose a bounded patch in model coordinates relative to origin. Place a bounded tiling at a plate or..." alt="" coords="231,680,366,717"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="100,439,119,485,145,545,182,609,205,639,231,666,235,671,230,671,227,670,201,642,178,612,140,548,114,487,100,444"/>
+<area shape="rect" id="Node000015" href="$namespaceizzi_1_1guilloche.html#a50e719ebc42661706510f75ece1b1ce8" title=" " alt="" coords="231,741,366,778"/>
+<area shape="poly" id="edge14_Node000001_Node000015" title=" " alt="" coords="98,439,113,495,137,572,176,654,201,692,231,727,234,732,229,732,227,731,197,696,171,656,133,573,108,497,97,444"/>
+<area shape="rect" id="Node000016" href="$namespaceizzi_1_1guilloche_1_1detail.html#aa2e3cb80bde026ce4a045068023f69c2" title=" " alt="" coords="230,803,366,839"/>
+<area shape="poly" id="edge15_Node000001_Node000016" title=" " alt="" coords="96,438,108,505,130,597,148,648,170,698,197,746,231,789,234,794,229,792,227,792,193,749,165,701,143,650,125,599,103,506,96,444"/>
+<area shape="rect" id="Node000014" href="$namespaceizzi_1_1tiling.html#a3f3c8a900ec3ca1b433f0c14a8cf3b0e" title=" " alt="" coords="416,686,555,710"/>
+<area shape="poly" id="edge13_Node000013_Node000014" title=" " alt="" coords="365,696,403,698,398,699,366,701"/>
 </map>

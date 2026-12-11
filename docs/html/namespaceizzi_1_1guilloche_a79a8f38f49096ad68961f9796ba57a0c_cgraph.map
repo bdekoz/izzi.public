@@ -1,0 +1,5 @@
+<map id="izzi::guilloche::make_tiling_patch" name="izzi::guilloche::make_tiling_patch">
+<area shape="rect" id="Node000001" title="Compose a bounded patch in model coordinates relative to origin. Place a bounded tiling at a plate or..." alt="" coords="5,5,140,42"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi_1_1tiling.html#a3f3c8a900ec3ca1b433f0c14a8cf3b0e" title=" " alt="" coords="188,12,327,36"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="140,21,175,23,169,24,140,26"/>
+</map>

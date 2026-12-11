@@ -35,5 +35,7 @@ var searchData=
   ['izzi_3a_3asurface_5ftension_32',['surface_tension',['../namespaceizzi_1_1surface__tension.html',1,'izzi']]],
   ['izzi_3a_3asurface_5ftension_3a_3adetail_33',['detail',['../namespaceizzi_1_1surface__tension_1_1detail.html',1,'izzi::surface_tension']]],
   ['izzi_3a_3atext_5foverlay_34',['text_overlay',['../namespaceizzi_1_1text__overlay.html',1,'izzi']]],
-  ['izzi_3a_3atranscription_5fenrichment_35',['transcription_enrichment',['../namespaceizzi_1_1transcription__enrichment.html',1,'izzi']]]
+  ['izzi_3a_3atiling_35',['tiling',['../namespaceizzi_1_1tiling.html',1,'izzi']]],
+  ['izzi_3a_3atiling_3a_3adetail_36',['detail',['../namespaceizzi_1_1tiling_1_1detail.html',1,'izzi::tiling']]],
+  ['izzi_3a_3atranscription_5fenrichment_37',['transcription_enrichment',['../namespaceizzi_1_1transcription__enrichment.html',1,'izzi']]]
 ];

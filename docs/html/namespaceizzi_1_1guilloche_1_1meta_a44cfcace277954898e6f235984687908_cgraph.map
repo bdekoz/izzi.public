@@ -1,0 +1,16 @@
+<map id="izzi::guilloche::meta::saguaro_crest" name="izzi::guilloche::meta::saguaro_crest">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,33,139,70"/>
+<area shape="rect" id="Node000002" href="$structizzi_1_1guilloche_1_1meta_1_1drawing.html#ae32ea417028bf9d6d32f32caea12030b" title=" " alt="" coords="368,5,501,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="139,44,353,27,352,33,139,49"/>
+<area shape="rect" id="Node000005" href="$structizzi_1_1guilloche_1_1meta_1_1drawing.html#a38fba9384e5f45ae1c49d575b82ea874" title=" " alt="" coords="187,61,320,98"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="139,59,174,67,169,67,139,65"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi_1_1guilloche_1_1meta.html#a313c5749e9728fdfd0a5c5eb146c8554" title=" " alt="" coords="551,5,684,42"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="501,21,538,23,533,24,502,26"/>
+<area shape="rect" id="Node000004" href="$namespacesvg.html#ac10e7d47d031b121174fc0e65232980f" title="Convert point_2t to string." alt="" coords="734,12,829,36"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="684,21,721,24,715,24,685,26"/>
+<area shape="poly" id="edge5_Node000005_Node000002" title=" " alt="" coords="315,58,356,48,361,47,316,63"/>
+<area shape="rect" id="Node000006" href="$namespaceizzi_1_1guilloche_1_1meta.html#aa687f1c7e73f4cd44cff36b05b0bdfea" title=" " alt="" coords="368,67,501,103"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="320,79,355,83,350,83,320,84"/>
+<area shape="rect" id="Node000007" href="$namespaceizzi_1_1guilloche_1_1detail.html#a12df44d23df642a525d8f781094d148d" title=" " alt="" coords="549,67,686,103"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="502,82,537,85,531,85,502,88"/>
+</map>

@@ -1,0 +1,21 @@
+<map id="svg::triangle_fills::detail::lattice_sectors" name="svg::triangle_fills::detail::lattice_sectors">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,111,153,148"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi_1_1polyhedra.html#a664045046efb6ffd67abde9fb7365260" title=" " alt="" coords="201,5,339,29"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="104,108,148,78,199,46,226,34,222,38,202,50,151,82,107,112"/>
+<area shape="rect" id="Node000003" href="$structsvg_1_1triangle__fills_1_1detail_1_1projector.html#a2cba85e3a3073a329b9796e4c9430d53" title=" " alt="" coords="212,104,328,154"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="152,127,199,128,194,130,154,132"/>
+<area shape="rect" id="Node000005" href="$namespaceizzi_1_1polyhedra.html#a7b90262788d1c9342df5b8228b93f45e" title=" " alt="" coords="566,105,709,129"/>
+<area shape="poly" id="edge9_Node000001_Node000005" title=" " alt="" coords="128,108,200,89,295,81,391,82,480,90,557,102,552,103,479,95,391,88,295,86,201,94,130,113"/>
+<area shape="rect" id="Node000008" href="$namespacesvg_1_1triangle__fills_1_1detail.html#acf316854e74db8f13d28e193f2a9268b" title=" " alt="" coords="213,178,327,214"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="134,145,203,171,198,173,134,151"/>
+<area shape="rect" id="Node000009" href="$namespaceizzi_1_1polyhedra.html#a36d10eb03c47079d96630c1614548d72" title=" " alt="" coords="205,239,335,262"/>
+<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="100,145,145,185,202,224,215,233,210,232,199,229,142,189,99,151"/>
+<area shape="rect" id="Node000004" href="$structsvg_1_1triangle__fills_1_1detail_1_1projector.html#a4d9119c1ab3c5e27afd4e337b4098310" title=" " alt="" coords="394,155,511,205"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="328,143,382,159,377,160,328,148"/>
+<area shape="poly" id="edge6_Node000003_Node000005" title=" " alt="" coords="328,125,553,119,549,121,329,130"/>
+<area shape="rect" id="Node000007" href="$namespaceizzi_1_1polyhedra.html#a620ed77808534edd89ab2c82b7ec9d7c" title=" " alt="" coords="387,229,518,253"/>
+<area shape="poly" id="edge7_Node000003_Node000007" title=" " alt="" coords="324,152,341,163,355,177,365,190,374,203,389,215,398,223,393,222,385,219,370,206,360,193,351,181,337,167,323,157"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="510,158,583,135,588,134,512,163"/>
+<area shape="rect" id="Node000006" href="$structsvg_1_1triangle__fills_1_1detail_1_1projector.html#a076cc494b3a5ca1d77edd99fc0e63191" title=" " alt="" coords="579,155,696,205"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="511,177,567,180,561,180,511,182"/>
+</map>

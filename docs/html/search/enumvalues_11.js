@@ -37,12 +37,13 @@ var searchData=
   ['roller_34',['roller',['../namespaceizzi_1_1guilloche.html#aa65a78da4a17b52269a436a1dadf2855a55132608a2fb68816bcd3d1caeafc933',1,'izzi::guilloche']]],
   ['rolling_5fslice_35',['rolling_slice',['../namespacesvg_1_1screen__glitch.html#aeb0f15b952158b820865e75c88f322d7a66f806bd5888b361ddd8bf14de093187',1,'svg::screen_glitch']]],
   ['rosette_36',['rosette',['../namespaceizzi_1_1guilloche.html#a3da839b4953fb9615a23332b85f858bfa9551ea1bf14aa978c3f9df1eb443b8d0',1,'izzi::guilloche::rosette'],['../namespaceizzi_1_1guilloche.html#a553985e613c78dd2c1716d2fea5b62c0a9551ea1bf14aa978c3f9df1eb443b8d0',1,'izzi::guilloche::rosette']]],
-  ['rotary_37',['rotary',['../namespaceizzi_1_1guilloche.html#a9742f279947f5a495671b38e8f182be9aedab8a0a5d3656f84a04573cdb14e04d',1,'izzi::guilloche']]],
-  ['rotated_5fline_5fgrid_38',['rotated_line_grid',['../namespaceizzi_1_1moire.html#a67c49399b049f3992965b077f9f7624ba656b212b13caf28bd28c88a61cb0faa3',1,'izzi::moire']]],
-  ['rounded_39',['rounded',['../namespaceizzi_1_1guilloche.html#a69ed6ad72125b24d4ec7e28237af05d5a990fcd0ba3c5c9e322c930c83a93be48',1,'izzi::guilloche']]],
-  ['routed_5fbraid_40',['routed_braid',['../namespaceizzi_1_1guilloche.html#a3da839b4953fb9615a23332b85f858bfa82647c5de52e8243d752000ea503e3fd',1,'izzi::guilloche::routed_braid'],['../namespaceizzi_1_1guilloche.html#a553985e613c78dd2c1716d2fea5b62c0a82647c5de52e8243d752000ea503e3fd',1,'izzi::guilloche::routed_braid']]],
-  ['royalblue_41',['royalblue',['../namespacesvg.html#a0e622bba4eee0e6528a9261d6aa251d1a231f2b387a5d04315a8c8aff6e042ee7',1,'svg']]],
-  ['running_5fvine_42',['running_vine',['../namespaceizzi_1_1guilloche.html#a094bcb02852bf8a6bfe223a35ed60a5cab3992969db983cf6b02d0c5ca95073cc',1,'izzi::guilloche']]],
-  ['ruriiro_43',['ruriiro',['../namespacesvg.html#a0e622bba4eee0e6528a9261d6aa251d1ae42b64f7834ad8d8a694495c67698bfa',1,'svg']]],
-  ['rurikon_44',['rurikon',['../namespacesvg.html#a0e622bba4eee0e6528a9261d6aa251d1a779846124c805daa03e1fdbe887f5288',1,'svg']]]
+  ['rosette16_37',['rosette16',['../namespaceizzi_1_1guilloche.html#ab383e9fe8426a61934abf37b31964e80ae01f75a63dbf8dbc298a0d5a65fe072c',1,'izzi::guilloche']]],
+  ['rotary_38',['rotary',['../namespaceizzi_1_1guilloche.html#a9742f279947f5a495671b38e8f182be9aedab8a0a5d3656f84a04573cdb14e04d',1,'izzi::guilloche']]],
+  ['rotated_5fline_5fgrid_39',['rotated_line_grid',['../namespaceizzi_1_1moire.html#a67c49399b049f3992965b077f9f7624ba656b212b13caf28bd28c88a61cb0faa3',1,'izzi::moire']]],
+  ['rounded_40',['rounded',['../namespaceizzi_1_1guilloche.html#a69ed6ad72125b24d4ec7e28237af05d5a990fcd0ba3c5c9e322c930c83a93be48',1,'izzi::guilloche']]],
+  ['routed_5fbraid_41',['routed_braid',['../namespaceizzi_1_1guilloche.html#a3da839b4953fb9615a23332b85f858bfa82647c5de52e8243d752000ea503e3fd',1,'izzi::guilloche::routed_braid'],['../namespaceizzi_1_1guilloche.html#a553985e613c78dd2c1716d2fea5b62c0a82647c5de52e8243d752000ea503e3fd',1,'izzi::guilloche::routed_braid']]],
+  ['royalblue_42',['royalblue',['../namespacesvg.html#a0e622bba4eee0e6528a9261d6aa251d1a231f2b387a5d04315a8c8aff6e042ee7',1,'svg']]],
+  ['running_5fvine_43',['running_vine',['../namespaceizzi_1_1guilloche.html#a094bcb02852bf8a6bfe223a35ed60a5cab3992969db983cf6b02d0c5ca95073cc',1,'izzi::guilloche']]],
+  ['ruriiro_44',['ruriiro',['../namespacesvg.html#a0e622bba4eee0e6528a9261d6aa251d1ae42b64f7834ad8d8a694495c67698bfa',1,'svg']]],
+  ['rurikon_45',['rurikon',['../namespacesvg.html#a0e622bba4eee0e6528a9261d6aa251d1a779846124c805daa03e1fdbe887f5288',1,'svg']]]
 ];

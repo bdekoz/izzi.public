@@ -1,7 +1,9 @@
 <map id="izzi::guilloche::meta::drawing::drawing" name="izzi::guilloche::meta::drawing::drawing">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,139,42"/>
-<area shape="rect" id="Node000002" href="$namespaceizzi_1_1guilloche_1_1meta.html#a313c5749e9728fdfd0a5c5eb146c8554" title=" " alt="" coords="187,5,320,42"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="139,21,174,23,169,24,139,26"/>
-<area shape="rect" id="Node000003" href="$namespacesvg.html#ac10e7d47d031b121174fc0e65232980f" title="Convert point_2t to string." alt="" coords="368,12,463,36"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="320,21,355,24,350,24,321,26"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,36,139,73"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi_1_1guilloche_1_1meta.html#a313c5749e9728fdfd0a5c5eb146c8554" title=" " alt="" coords="202,5,336,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="138,41,189,35,184,37,140,47"/>
+<area shape="rect" id="Node000004" href="$namespaceizzi_1_1guilloche_1_1detail.html#ac21290c34a8f8df7969504808f1f03b7" title=" " alt="" coords="187,67,351,103"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="139,62,174,69,169,70,139,67"/>
+<area shape="rect" id="Node000003" href="$namespacesvg.html#ac10e7d47d031b121174fc0e65232980f" title="Convert point_2t to string." alt="" coords="399,12,494,36"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="336,21,386,23,381,24,336,26"/>
 </map>

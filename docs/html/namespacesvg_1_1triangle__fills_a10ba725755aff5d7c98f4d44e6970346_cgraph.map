@@ -1,0 +1,21 @@
+<map id="svg::triangle_fills::render" name="svg::triangle_fills::render">
+<area shape="rect" id="Node000001" title="Uniform ink for all faces." alt="" coords="5,67,120,103"/>
+<area shape="rect" id="Node000002" href="$namespacesvg_1_1triangle__fills.html#a245b19b42c65260aad6263616b298277" title="Paint ordered faces into a composable SVG group. The painter can call path.add_style(ink) or path...." alt="" coords="168,67,282,103"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="120,82,154,84,149,86,121,88"/>
+<area shape="rect" id="Node000003" href="$group__elements.html#ada0333b46b2547c6152f3f5811016a12" title=" " alt="" coords="330,5,463,42"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="277,64,326,49,331,47,279,69"/>
+<area shape="rect" id="Node000005" href="$group__elements.html#gaab139e518fe9d07003dbcc1fdfdad955" title=" " alt="" coords="332,67,461,103"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="282,82,319,85,314,85,283,88"/>
+<area shape="rect" id="Node000007" href="$group__elements.html#a5c8c4f93df6e84523f788aa7f98bcab8" title="For groups of elements that have the same name." alt="" coords="332,128,461,165"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="279,101,331,122,326,122,278,107"/>
+<area shape="rect" id="Node000004" href="$group__elements.html#ad893ef9c13a15464c96d8a85c08af30f" title=" " alt="" coords="511,12,659,36"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="464,21,499,23,493,24,464,26"/>
+<area shape="rect" id="Node000006" href="$group__elements.html#a71cf2eb89a562527f14c4ca4c027c2b9" title=" " alt="" coords="520,67,650,103"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="462,82,508,85,502,85,462,88"/>
+<area shape="rect" id="Node000008" href="$group__elements.html#ab84e1bc08d2d2a71ab05521af65d7585" title=" " alt="" coords="520,128,650,165"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="462,144,508,146,502,146,462,149"/>
+<area shape="rect" id="Node000009" href="$namespacesvg.html#ac91e1a80dd6b2df85fd06a07320bc6ce" title="Escape unescaped data for a double&#45;quoted XML attribute value." alt="" coords="707,134,871,158"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="650,144,694,146,688,146,650,149"/>
+<area shape="rect" id="Node000010" href="$namespacesvg_1_1detail.html#a0dabd749799988c1aae4474d923c6fd1" title="Escape unescaped character data at its XML serialization boundary. Existing entity spellings are data..." alt="" coords="919,134,1070,158"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="872,144,906,146,901,146,872,149"/>
+</map>

@@ -97,6 +97,9 @@ Functions</h2></td></tr>
 <tr class="memitem:a99ee74943fb32367fd7d076149f59d40" id="r_a99ee74943fb32367fd7d076149f59d40"><td class="memItemLeft">std::set&lt; <a class="el" href="namespaceizzi_1_1polyhedra.html#a477244869df3d97199a97686f452099d">edge</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a99ee74943fb32367fd7d076149f59d40">convex_edges</a> (const std::vector&lt; <a class="el" href="namespaceizzi_1_1polyhedra.html#afa0ae2dfd27b044646481a2a654bdbb8">vec3</a> &gt; &amp;points, const std::vector&lt; std::vector&lt; std::size_t &gt; &gt; &amp;faces)</td></tr>
 <tr class="memitem:ae41c2595fd92fcffe0b23c74af6da298" id="r_ae41c2595fd92fcffe0b23c74af6da298"><td class="memItemLeft"><a class="el" href="structizzi_1_1polyhedra_1_1detail_1_1vertex__frame.html">vertex_frame</a>&#160;</td><td class="memItemRight"><a class="el" href="#ae41c2595fd92fcffe0b23c74af6da298">checked_frame</a> (const <a class="el" href="structizzi_1_1polyhedra_1_1mesh.html">mesh</a> &amp;m)</td></tr>
 <tr class="memitem:a8040062808622c27c759f120fb8fbe19" id="r_a8040062808622c27c759f120fb8fbe19"><td class="memItemLeft"><a class="el" href="namespaceizzi_1_1polyhedra.html#a8960f4993e82c7335ad4a3f2a0b9dda4">flat_face</a>&#160;</td><td class="memItemRight"><a class="el" href="#a8040062808622c27c759f120fb8fbe19">across_hinge</a> (const std::vector&lt; <a class="el" href="namespaceizzi_1_1polyhedra.html#afa0ae2dfd27b044646481a2a654bdbb8">vec3</a> &gt; &amp;points, const std::vector&lt; std::size_t &gt; &amp;face, const <a class="el" href="namespaceizzi_1_1polyhedra.html#a8960f4993e82c7335ad4a3f2a0b9dda4">flat_face</a> &amp;parent, std::size_t ia, std::size_t ib)</td></tr>
+<tr class="memitem:a94980f6e1b663993953f0b7135a5d668" id="r_a94980f6e1b663993953f0b7135a5d668"><td class="memItemLeft"><a class="el" href="structizzi_1_1polyhedra_1_1net__layout.html">net_layout</a>&#160;</td><td class="memItemRight"><a class="el" href="#a94980f6e1b663993953f0b7135a5d668">start_net</a> (const <a class="el" href="structizzi_1_1polyhedra_1_1mesh.html">mesh</a> &amp;m, const <a class="el" href="structizzi_1_1polyhedra_1_1detail_1_1vertex__frame.html">vertex_frame</a> &amp;frame, std::size_t root)</td></tr>
+<tr class="memitem:a87f6d330f994fee7a103402bc58b0deb" id="r_a87f6d330f994fee7a103402bc58b0deb"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a87f6d330f994fee7a103402bc58b0deb">overlaps_net</a> (const <a class="el" href="structizzi_1_1polyhedra_1_1net__layout.html">net_layout</a> &amp;layout, const <a class="el" href="structizzi_1_1polyhedra_1_1mesh.html">mesh</a> &amp;m, std::size_t child, const <a class="el" href="namespaceizzi_1_1polyhedra.html#a8960f4993e82c7335ad4a3f2a0b9dda4">flat_face</a> &amp;candidate)</td></tr>
+<tr class="memitem:ace271656445971d587be522c2309a17d" id="r_ace271656445971d587be522c2309a17d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ace271656445971d587be522c2309a17d">restore_net_scale</a> (<a class="el" href="structizzi_1_1polyhedra_1_1net__layout.html">net_layout</a> &amp;layout, double extent)</td></tr>
 <tr class="memitem:add652559a2fc2895c5d1108d76a1af81" id="r_add652559a2fc2895c5d1108d76a1af81"><td class="memItemLeft">std::vector&lt; <a class="el" href="namespaceizzi_1_1polyhedra.html#afa0ae2dfd27b044646481a2a654bdbb8">vec3</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#add652559a2fc2895c5d1108d76a1af81">camera_vertices</a> (const <a class="el" href="structizzi_1_1polyhedra_1_1mesh.html">mesh</a> &amp;m, <a class="el" href="structizzi_1_1polyhedra_1_1camera.html">camera</a> c)</td></tr>
 <tr class="memitem:a667145a1410e8154dd54d89d32472c98" id="r_a667145a1410e8154dd54d89d32472c98"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a667145a1410e8154dd54d89d32472c98">front_facing</a> (const std::vector&lt; <a class="el" href="namespaceizzi_1_1polyhedra.html#afa0ae2dfd27b044646481a2a654bdbb8">vec3</a> &gt; &amp;<a class="el" href="#a3a74931b0791d3db0d0257e522c040fb">vertices</a>, const std::vector&lt; std::size_t &gt; &amp;face)</td></tr>
 <tr class="memitem:a3b6fd6b1b71d245e9749b1019d968c29" id="r_a3b6fd6b1b71d245e9749b1019d968c29"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a3b6fd6b1b71d245e9749b1019d968c29">add_edges</a> (std::set&lt; <a class="el" href="namespaceizzi_1_1polyhedra.html#a477244869df3d97199a97686f452099d">edge</a> &gt; &amp;edges, const std::vector&lt; std::size_t &gt; &amp;face)</td></tr>
@@ -265,6 +268,120 @@ Variables</h2></td></tr>
 
 </div>
 </div>
+<a id="a94980f6e1b663993953f0b7135a5d668" name="a94980f6e1b663993953f0b7135a5d668"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a94980f6e1b663993953f0b7135a5d668">&#9670;&#160;</a></span>start_net()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structizzi_1_1polyhedra_1_1net__layout.html">net_layout</a> izzi::polyhedra::detail::start_net </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structizzi_1_1polyhedra_1_1mesh.html">mesh</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>m</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structizzi_1_1polyhedra_1_1detail_1_1vertex__frame.html">vertex_frame</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>frame</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::size_t</td>          <td class="paramname"><span class="paramname"><em>root</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div id="dynsection-1" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-1-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-1-content" class="dyncontent" style="display:none;">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceizzi_1_1polyhedra_1_1detail_a94980f6e1b663993953f0b7135a5d668_cgraph.svg" width="339" height="131"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a87f6d330f994fee7a103402bc58b0deb" name="a87f6d330f994fee7a103402bc58b0deb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a87f6d330f994fee7a103402bc58b0deb">&#9670;&#160;</a></span>overlaps_net()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool izzi::polyhedra::detail::overlaps_net </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structizzi_1_1polyhedra_1_1net__layout.html">net_layout</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>layout</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structizzi_1_1polyhedra_1_1mesh.html">mesh</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>m</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::size_t</td>          <td class="paramname"><span class="paramname"><em>child</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespaceizzi_1_1polyhedra.html#a8960f4993e82c7335ad4a3f2a0b9dda4">flat_face</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>candidate</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div id="dynsection-2" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-2-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-2-content" class="dyncontent" style="display:none;">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceizzi_1_1polyhedra_1_1detail_a87f6d330f994fee7a103402bc58b0deb_cgraph.svg" width="350" height="48"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ace271656445971d587be522c2309a17d" name="ace271656445971d587be522c2309a17d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ace271656445971d587be522c2309a17d">&#9670;&#160;</a></span>restore_net_scale()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void izzi::polyhedra::detail::restore_net_scale </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structizzi_1_1polyhedra_1_1net__layout.html">net_layout</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>layout</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>extent</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="add652559a2fc2895c5d1108d76a1af81" name="add652559a2fc2895c5d1108d76a1af81"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#add652559a2fc2895c5d1108d76a1af81">&#9670;&#160;</a></span>camera_vertices()</h2>
 
@@ -291,10 +408,10 @@ Variables</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div id="dynsection-1" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-1-summary" class="dynsummary" style="display:block;">
+<div id="dynsection-3" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-3-summary" class="dynsummary" style="display:block;">
 </div>
-<div id="dynsection-1-content" class="dyncontent" style="display:none;">
+<div id="dynsection-3-content" class="dyncontent" style="display:none;">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceizzi_1_1polyhedra_1_1detail_add652559a2fc2895c5d1108d76a1af81_cgraph.svg" width="343" height="48"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
@@ -326,10 +443,10 @@ Variables</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div id="dynsection-2" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-2-summary" class="dynsummary" style="display:block;">
+<div id="dynsection-4" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-4-summary" class="dynsummary" style="display:block;">
 </div>
-<div id="dynsection-2-content" class="dyncontent" style="display:none;">
+<div id="dynsection-4-content" class="dyncontent" style="display:none;">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceizzi_1_1polyhedra_1_1detail_a667145a1410e8154dd54d89d32472c98_cgraph.svg" width="339" height="83"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 

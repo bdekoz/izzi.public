@@ -47,7 +47,7 @@
   </g>
 </defs>
 <script type="application/ecmascript">
-var viewWidth = 868;
+var viewWidth = 864;
 var viewHeight = 404;
 var sectionId = 'dynsection-63';
 </script>
@@ -59,19 +59,19 @@ var sectionId = 'dynsection-63';
 <g id="Node000001" class="node">
 <title>Node1</title>
 <g id="a_Node000001"><a xlink:title="Generate the path&#39;s sample points in path space (origin = segment start). Roulette,...">
-<polygon fill="#999999" stroke="#666666" points="96.25,-252.5 0,-252.5 0,-225 96.25,-225 96.25,-252.5"/>
-<text xml:space="preserve" text-anchor="start" x="8" y="-240.9" font-family="SourceSans" font-size="8.00">svg::generate_path</text>
-<text xml:space="preserve" text-anchor="middle" x="48.12" y="-231.15" font-family="SourceSans" font-size="8.00">_points</text>
+<polygon fill="#999999" stroke="#666666" points="96.25,-231.5 0,-231.5 0,-204 96.25,-204 96.25,-231.5"/>
+<text xml:space="preserve" text-anchor="start" x="8" y="-219.9" font-family="SourceSans" font-size="8.00">svg::generate_path</text>
+<text xml:space="preserve" text-anchor="middle" x="48.12" y="-210.15" font-family="SourceSans" font-size="8.00">_points</text>
 </a>
 </g>
 </g>
 <!-- Node2 -->
 <g id="Node000002" class="node">
 <title>Node2</title>
-<g id="a_Node000002"><a xlink:href="structsvg_1_1hamonshu_1_1pattern__box.html#aabeea0c0823e1f8e3335235002758990" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="248,-339.5 132.25,-339.5 132.25,-312 248,-312 248,-339.5"/>
-<text xml:space="preserve" text-anchor="start" x="140.25" y="-327.9" font-family="SourceSans" font-size="8.00">svg::hamonshu::pattern</text>
-<text xml:space="preserve" text-anchor="middle" x="190.12" y="-318.15" font-family="SourceSans" font-size="8.00">_box::include</text>
+<g id="a_Node000002"><a xlink:href="namespacesvg_1_1hamonshu.html#a9195121a6c079b4b6f7c890519e652e2" target="_top" xlink:title="Generate one source&#45;indexed Hamonshu motif with explicit form parameters.">
+<polygon fill="white" stroke="#666666" points="241.62,-293.5 134.12,-293.5 134.12,-266 241.62,-266 241.62,-293.5"/>
+<text xml:space="preserve" text-anchor="start" x="142.12" y="-281.9" font-family="SourceSans" font-size="8.00">svg::hamonshu::make</text>
+<text xml:space="preserve" text-anchor="middle" x="187.88" y="-272.15" font-family="SourceSans" font-size="8.00">_motif_path</text>
 </a>
 </g>
 </g>
@@ -79,18 +79,17 @@ var sectionId = 'dynsection-63';
 <g id="edge1_Node000001_Node000002" class="edge">
 <title>Node1&#45;&gt;Node2</title>
 <g id="a_edge1_Node000001_Node000002"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M64.76,-252.89C80.81,-266.89 106.96,-288.26 132.25,-302.75 134.59,-304.09 137.02,-305.39 139.51,-306.64"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="138,-309.8 148.54,-310.89 140.98,-303.47 138,-309.8"/>
+<path fill="none" stroke="#63b8ff" d="M78.62,-231.94C94.45,-239.47 114.34,-248.78 132.25,-256.75 135.54,-258.21 138.95,-259.71 142.39,-261.2"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="140.73,-264.29 151.3,-265.01 143.48,-257.86 140.73,-264.29"/>
 </a>
 </g>
 </g>
 <!-- Node3 -->
 <g id="Node000003" class="node">
 <title>Node3</title>
-<g id="a_Node000003"><a xlink:href="namespacesvg_1_1hamonshu.html#a9195121a6c079b4b6f7c890519e652e2" target="_top" xlink:title="Generate one source&#45;indexed Hamonshu motif with explicit form parameters.">
-<polygon fill="white" stroke="#666666" points="243.88,-293.5 136.38,-293.5 136.38,-266 243.88,-266 243.88,-293.5"/>
-<text xml:space="preserve" text-anchor="start" x="144.38" y="-281.9" font-family="SourceSans" font-size="8.00">svg::hamonshu::make</text>
-<text xml:space="preserve" text-anchor="middle" x="190.12" y="-272.15" font-family="SourceSans" font-size="8.00">_motif_path</text>
+<g id="a_Node000003"><a xlink:href="namespacesvg.html#ab942e119658d206db925e549f48e9331" target="_top" xlink:title="Parse polyline path data (&quot;M x y L x y ...&quot;) into sample points.">
+<polygon fill="white" stroke="#666666" points="243.5,-247.62 132.25,-247.62 132.25,-229.88 243.5,-229.88 243.5,-247.62"/>
+<text xml:space="preserve" text-anchor="middle" x="187.88" y="-236.03" font-family="SourceSans" font-size="8.00">svg::parse_path_points</text>
 </a>
 </g>
 </g>
@@ -98,17 +97,18 @@ var sectionId = 'dynsection-63';
 <g id="edge2_Node000001_Node000003" class="edge">
 <title>Node1&#45;&gt;Node3</title>
 <g id="a_edge2_Node000001_Node000003"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M96.52,-252.63C107.23,-255.77 118.73,-259.13 129.86,-262.39"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="128.79,-265.73 139.37,-265.18 130.76,-259.01 128.79,-265.73"/>
+<path fill="none" stroke="#63b8ff" d="M96.53,-224.98C104.25,-226.15 112.38,-227.39 120.45,-228.62"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="119.89,-232.08 130.3,-230.13 120.94,-225.16 119.89,-232.08"/>
 </a>
 </g>
 </g>
 <!-- Node4 -->
 <g id="Node000004" class="node">
 <title>Node4</title>
-<g id="a_Node000004"><a xlink:href="namespacesvg.html#ab942e119658d206db925e549f48e9331" target="_top" xlink:title="Parse polyline path data (&quot;M x y L x y ...&quot;) into sample points.">
-<polygon fill="white" stroke="#666666" points="245.75,-247.62 134.5,-247.62 134.5,-229.88 245.75,-229.88 245.75,-247.62"/>
-<text xml:space="preserve" text-anchor="middle" x="190.12" y="-236.03" font-family="SourceSans" font-size="8.00">svg::parse_path_points</text>
+<g id="a_Node000004"><a xlink:href="namespaceizzi_1_1surface__tension.html#add0ac505b7f77c4c95992e641b2be1be" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="238.25,-211.5 137.5,-211.5 137.5,-184 238.25,-184 238.25,-211.5"/>
+<text xml:space="preserve" text-anchor="start" x="145.5" y="-199.9" font-family="SourceSans" font-size="8.00">izzi::surface_tension</text>
+<text xml:space="preserve" text-anchor="middle" x="187.88" y="-190.15" font-family="SourceSans" font-size="8.00">::resolve</text>
 </a>
 </g>
 </g>
@@ -116,226 +116,235 @@ var sectionId = 'dynsection-63';
 <g id="edge3_Node000001_Node000004" class="edge">
 <title>Node1&#45;&gt;Node4</title>
 <g id="a_edge3_Node000001_Node000004"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M96.52,-238.75C104.91,-238.75 113.77,-238.75 122.57,-238.75"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="122.53,-242.25 132.53,-238.75 122.53,-235.25 122.53,-242.25"/>
-</a>
-</g>
-</g>
-<!-- Node5 -->
-<g id="Node000005" class="node">
-<title>Node5</title>
-<g id="a_Node000005"><a xlink:href="namespaceizzi_1_1surface__tension.html#add0ac505b7f77c4c95992e641b2be1be" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="240.5,-211.5 139.75,-211.5 139.75,-184 240.5,-184 240.5,-211.5"/>
-<text xml:space="preserve" text-anchor="start" x="147.75" y="-199.9" font-family="SourceSans" font-size="8.00">izzi::surface_tension</text>
-<text xml:space="preserve" text-anchor="middle" x="190.12" y="-190.15" font-family="SourceSans" font-size="8.00">::resolve</text>
-</a>
-</g>
-</g>
-<!-- Node1&#45;&gt;Node5 -->
-<g id="edge4_Node000001_Node000005" class="edge">
-<title>Node1&#45;&gt;Node5</title>
-<g id="a_edge4_Node000001_Node000005"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M96.52,-224.87C107.23,-221.73 118.73,-218.37 129.86,-215.11"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="130.76,-218.49 139.37,-212.32 128.79,-211.77 130.76,-218.49"/>
-</a>
-</g>
-</g>
-<!-- Node18 -->
-<g id="Node000018" class="node">
-<title>Node18</title>
-<g id="a_Node000018"><a xlink:href="namespacesvg.html#a63a04b67b3afe59728b9ba5336f7a7db" target="_top" xlink:title="Sample a trochoid from a circle rolling along a straight line.">
-<polygon fill="white" stroke="#666666" points="241.62,-165.62 138.62,-165.62 138.62,-147.88 241.62,-147.88 241.62,-165.62"/>
-<text xml:space="preserve" text-anchor="middle" x="190.12" y="-154.03" font-family="SourceSans" font-size="8.00">svg::sample_trochoid</text>
-</a>
-</g>
-</g>
-<!-- Node1&#45;&gt;Node18 -->
-<g id="edge18_Node000001_Node000018" class="edge">
-<title>Node1&#45;&gt;Node18</title>
-<g id="a_edge18_Node000001_Node000018"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M63.94,-224.73C79.76,-210.41 106.1,-188.41 132.25,-174.75 135.51,-173.05 138.96,-171.47 142.48,-170.02"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="143.6,-173.34 151.74,-166.56 141.15,-166.78 143.6,-173.34"/>
-</a>
-</g>
-</g>
-<!-- Node6 -->
-<g id="Node000006" class="node">
-<title>Node6</title>
-<g id="a_Node000006"><a xlink:href="namespaceizzi_1_1surface__tension_1_1detail.html#a27fd6ec09034da71a30d8c3e552fc7ca" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="396.75,-395.5 292.25,-395.5 292.25,-368 396.75,-368 396.75,-395.5"/>
-<text xml:space="preserve" text-anchor="start" x="300.25" y="-383.9" font-family="SourceSans" font-size="8.00">izzi::surface_tension</text>
-<text xml:space="preserve" text-anchor="middle" x="344.5" y="-374.15" font-family="SourceSans" font-size="8.00">::detail::checked_add</text>
-</a>
-</g>
-</g>
-<!-- Node5&#45;&gt;Node6 -->
-<g id="edge5_Node000005_Node000006" class="edge">
-<title>Node5&#45;&gt;Node6</title>
-<g id="a_edge5_Node000005_Node000006"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M237.45,-211.88C241.37,-214.38 244.98,-217.31 248,-220.75 289.84,-268.37 241.8,-311.46 284,-358.75 284.58,-359.4 285.18,-360.03 285.8,-360.65"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="283.55,-363.33 293.58,-366.75 287.87,-357.82 283.55,-363.33"/>
-</a>
-</g>
-</g>
-<!-- Node7 -->
-<g id="Node000007" class="node">
-<title>Node7</title>
-<g id="a_Node000007"><a xlink:href="namespaceizzi_1_1surface__tension_1_1detail.html#ab201d9b8428148b89b1989951186061c" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="405,-349.5 284,-349.5 284,-322 405,-322 405,-349.5"/>
-<text xml:space="preserve" text-anchor="start" x="292" y="-337.9" font-family="SourceSans" font-size="8.00">izzi::surface_tension</text>
-<text xml:space="preserve" text-anchor="middle" x="344.5" y="-328.15" font-family="SourceSans" font-size="8.00">::detail::checked_multiply</text>
-</a>
-</g>
-</g>
-<!-- Node5&#45;&gt;Node7 -->
-<g id="edge6_Node000005_Node000007" class="edge">
-<title>Node5&#45;&gt;Node7</title>
-<g id="a_edge6_Node000005_Node000007"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M236.48,-211.92C240.69,-214.42 244.63,-217.34 248,-220.75 278.87,-251.97 252.89,-281.77 284,-312.75 284.86,-313.61 285.76,-314.44 286.69,-315.24"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="284.34,-317.86 294.53,-320.76 288.37,-312.14 284.34,-317.86"/>
-</a>
-</g>
-</g>
-<!-- Node8 -->
-<g id="Node000008" class="node">
-<title>Node8</title>
-<g id="a_Node000008"><a xlink:href="namespaceizzi_1_1surface__tension_1_1detail.html#add1a59c73d79fee5099786726987df90" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="394.88,-303.5 294.12,-303.5 294.12,-276 394.88,-276 394.88,-303.5"/>
-<text xml:space="preserve" text-anchor="start" x="302.12" y="-291.9" font-family="SourceSans" font-size="8.00">izzi::surface_tension</text>
-<text xml:space="preserve" text-anchor="middle" x="344.5" y="-282.15" font-family="SourceSans" font-size="8.00">::detail::finite</text>
-</a>
-</g>
-</g>
-<!-- Node5&#45;&gt;Node8 -->
-<g id="edge7_Node000005_Node000008" class="edge">
-<title>Node5&#45;&gt;Node8</title>
-<g id="a_edge7_Node000005_Node000008"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M233.49,-211.94C238.6,-214.49 243.58,-217.42 248,-220.75 268.74,-236.37 263.14,-251.29 284,-266.75 285.56,-267.91 287.19,-269.01 288.86,-270.07"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="287.1,-273.1 297.55,-274.86 290.48,-266.97 287.1,-273.1"/>
-</a>
-</g>
-</g>
-<!-- Node9 -->
-<g id="Node000009" class="node">
-<title>Node9</title>
-<g id="a_Node000009"><a xlink:href="namespaceizzi_1_1surface__tension_1_1detail.html#acb63f5883ec4788a578a98c0656fad72" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="401.25,-257.5 287.75,-257.5 287.75,-230 401.25,-230 401.25,-257.5"/>
-<text xml:space="preserve" text-anchor="start" x="295.75" y="-245.9" font-family="SourceSans" font-size="8.00">izzi::surface_tension</text>
-<text xml:space="preserve" text-anchor="middle" x="344.5" y="-236.15" font-family="SourceSans" font-size="8.00">::detail::format_number</text>
-</a>
-</g>
-</g>
-<!-- Node5&#45;&gt;Node9 -->
-<g id="edge8_Node000005_Node000009" class="edge">
-<title>Node5&#45;&gt;Node9</title>
-<g id="a_edge8_Node000005_Node000009"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M238.09,-211.93C253.15,-216.47 270.01,-221.56 285.75,-226.32"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="284.4,-229.56 294.98,-229.1 286.42,-222.86 284.4,-229.56"/>
-</a>
-</g>
-</g>
-<!-- Node10 -->
-<g id="Node000010" class="node">
-<title>Node10</title>
-<g id="a_Node000010"><a xlink:href="namespaceizzi_1_1surface__tension_1_1detail.html#a21a4c7e7417651aab6d154d4f809c8ca" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="394.88,-211.5 294.12,-211.5 294.12,-184 394.88,-184 394.88,-211.5"/>
-<text xml:space="preserve" text-anchor="start" x="302.12" y="-199.9" font-family="SourceSans" font-size="8.00">izzi::surface_tension</text>
-<text xml:space="preserve" text-anchor="middle" x="344.5" y="-190.15" font-family="SourceSans" font-size="8.00">::detail::march_cell</text>
-</a>
-</g>
-</g>
-<!-- Node5&#45;&gt;Node10 -->
-<g id="edge9_Node000005_Node000010" class="edge">
-<title>Node5&#45;&gt;Node10</title>
-<g id="a_edge9_Node000005_Node000010"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M240.6,-197.75C253.9,-197.75 268.45,-197.75 282.32,-197.75"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="282.24,-201.25 292.24,-197.75 282.24,-194.25 282.24,-201.25"/>
-</a>
-</g>
-</g>
-<!-- Node11 -->
-<g id="Node000011" class="node">
-<title>Node11</title>
-<g id="a_Node000011"><a xlink:href="namespaceizzi_1_1surface__tension_1_1detail.html#af599dc2234ea5906fb0e675d3b1b7d6d" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="394.88,-165.5 294.12,-165.5 294.12,-138 394.88,-138 394.88,-165.5"/>
-<text xml:space="preserve" text-anchor="start" x="302.12" y="-153.9" font-family="SourceSans" font-size="8.00">izzi::surface_tension</text>
-<text xml:space="preserve" text-anchor="middle" x="344.5" y="-144.15" font-family="SourceSans" font-size="8.00">::detail::require</text>
-</a>
-</g>
-</g>
-<!-- Node5&#45;&gt;Node11 -->
-<g id="edge10_Node000005_Node000011" class="edge">
-<title>Node5&#45;&gt;Node11</title>
-<g id="a_edge10_Node000005_Node000011"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M238.09,-183.57C253.15,-179.03 270.01,-173.94 285.75,-169.18"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="286.42,-172.64 294.98,-166.4 284.4,-165.94 286.42,-172.64"/>
-</a>
-</g>
-</g>
-<!-- Node12 -->
-<g id="Node000012" class="node">
-<title>Node12</title>
-<g id="a_Node000012"><a xlink:href="namespaceizzi_1_1surface__tension_1_1detail.html#a8b3191a339d3b4b170e62da585742dbf" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="396,-119.5 293,-119.5 293,-92 396,-92 396,-119.5"/>
-<text xml:space="preserve" text-anchor="start" x="301" y="-107.9" font-family="SourceSans" font-size="8.00">izzi::surface_tension</text>
-<text xml:space="preserve" text-anchor="middle" x="344.5" y="-98.15" font-family="SourceSans" font-size="8.00">::detail::sample_field</text>
-</a>
-</g>
-</g>
-<!-- Node5&#45;&gt;Node12 -->
-<g id="edge11_Node000005_Node000012" class="edge">
-<title>Node5&#45;&gt;Node12</title>
-<g id="a_edge11_Node000005_Node000012"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M233.49,-183.56C238.6,-181.01 243.58,-178.08 248,-174.75 268.74,-159.13 263.14,-144.21 284,-128.75 285.56,-127.59 287.19,-126.49 288.86,-125.43"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="290.48,-128.53 297.55,-120.64 287.1,-122.4 290.48,-128.53"/>
-</a>
-</g>
-</g>
-<!-- Node16 -->
-<g id="Node000016" class="node">
-<title>Node16</title>
-<g id="a_Node000016"><a xlink:href="namespaceizzi_1_1surface__tension_1_1detail.html#a341a7449526947ca2835653bb46b5933" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="394.88,-73.5 294.12,-73.5 294.12,-46 394.88,-46 394.88,-73.5"/>
-<text xml:space="preserve" text-anchor="start" x="302.12" y="-61.9" font-family="SourceSans" font-size="8.00">izzi::surface_tension</text>
-<text xml:space="preserve" text-anchor="middle" x="344.5" y="-52.15" font-family="SourceSans" font-size="8.00">::detail::valid_color</text>
-</a>
-</g>
-</g>
-<!-- Node5&#45;&gt;Node16 -->
-<g id="edge16_Node000005_Node000016" class="edge">
-<title>Node5&#45;&gt;Node16</title>
-<g id="a_edge16_Node000005_Node000016"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M236.48,-183.58C240.69,-181.08 244.63,-178.16 248,-174.75 278.87,-143.53 252.89,-113.73 284,-82.75 284.86,-81.89 285.76,-81.06 286.69,-80.26"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="288.37,-83.36 294.53,-74.74 284.34,-77.64 288.37,-83.36"/>
+<path fill="none" stroke="#63b8ff" d="M96.53,-210.87C105.93,-209.5 115.92,-208.05 125.7,-206.63"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="126.14,-210.1 135.54,-205.2 125.14,-203.18 126.14,-210.1"/>
 </a>
 </g>
 </g>
 <!-- Node17 -->
 <g id="Node000017" class="node">
 <title>Node17</title>
-<g id="a_Node000017"><a xlink:href="namespaceizzi_1_1surface__tension_1_1detail.html#a26c7ead170a6a971a0ddf361ddab1239" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="394.88,-27.5 294.12,-27.5 294.12,0 394.88,0 394.88,-27.5"/>
-<text xml:space="preserve" text-anchor="start" x="302.12" y="-15.9" font-family="SourceSans" font-size="8.00">izzi::surface_tension</text>
-<text xml:space="preserve" text-anchor="middle" x="344.5" y="-6.15" font-family="SourceSans" font-size="8.00">::detail::valid_id</text>
+<g id="a_Node000017"><a xlink:href="namespacesvg.html#a63a04b67b3afe59728b9ba5336f7a7db" target="_top" xlink:title="Sample a trochoid from a circle rolling along a straight line.">
+<polygon fill="white" stroke="#666666" points="239.38,-165.62 136.38,-165.62 136.38,-147.88 239.38,-147.88 239.38,-165.62"/>
+<text xml:space="preserve" text-anchor="middle" x="187.88" y="-154.03" font-family="SourceSans" font-size="8.00">svg::sample_trochoid</text>
 </a>
 </g>
 </g>
-<!-- Node5&#45;&gt;Node17 -->
-<g id="edge17_Node000005_Node000017" class="edge">
-<title>Node5&#45;&gt;Node17</title>
-<g id="a_edge17_Node000005_Node000017"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M237.45,-183.62C241.37,-181.12 244.98,-178.19 248,-174.75 289.84,-127.13 241.8,-84.04 284,-36.75 284.58,-36.1 285.18,-35.47 285.8,-34.85"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="287.87,-37.68 293.58,-28.75 283.55,-32.17 287.87,-37.68"/>
+<!-- Node1&#45;&gt;Node17 -->
+<g id="edge17_Node000001_Node000017" class="edge">
+<title>Node1&#45;&gt;Node17</title>
+<g id="a_edge17_Node000001_Node000017"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M74.09,-203.51C90.34,-194.57 112.18,-183.19 132.25,-174.75 136.33,-173.04 140.63,-171.38 144.96,-169.8"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="145.92,-173.17 154.22,-166.59 143.62,-166.56 145.92,-173.17"/>
+</a>
+</g>
+</g>
+<!-- Node5 -->
+<g id="Node000005" class="node">
+<title>Node5</title>
+<g id="a_Node000005"><a xlink:href="namespaceizzi_1_1surface__tension_1_1detail.html#a27fd6ec09034da71a30d8c3e552fc7ca" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="392.25,-395.5 287.75,-395.5 287.75,-368 392.25,-368 392.25,-395.5"/>
+<text xml:space="preserve" text-anchor="start" x="295.75" y="-383.9" font-family="SourceSans" font-size="8.00">izzi::surface_tension</text>
+<text xml:space="preserve" text-anchor="middle" x="340" y="-374.15" font-family="SourceSans" font-size="8.00">::detail::checked_add</text>
+</a>
+</g>
+</g>
+<!-- Node4&#45;&gt;Node5 -->
+<g id="edge4_Node000004_Node000005" class="edge">
+<title>Node4&#45;&gt;Node5</title>
+<g id="a_edge4_Node000004_Node000005"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M233.12,-211.9C236.98,-214.4 240.54,-217.33 243.5,-220.75 285,-268.67 237.3,-311.46 279.5,-358.75 280.08,-359.4 280.68,-360.03 281.3,-360.65"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="279.05,-363.33 289.08,-366.75 283.37,-357.82 279.05,-363.33"/>
+</a>
+</g>
+</g>
+<!-- Node6 -->
+<g id="Node000006" class="node">
+<title>Node6</title>
+<g id="a_Node000006"><a xlink:href="namespaceizzi_1_1surface__tension_1_1detail.html#ab201d9b8428148b89b1989951186061c" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="400.5,-349.5 279.5,-349.5 279.5,-322 400.5,-322 400.5,-349.5"/>
+<text xml:space="preserve" text-anchor="start" x="287.5" y="-337.9" font-family="SourceSans" font-size="8.00">izzi::surface_tension</text>
+<text xml:space="preserve" text-anchor="middle" x="340" y="-328.15" font-family="SourceSans" font-size="8.00">::detail::checked_multiply</text>
+</a>
+</g>
+</g>
+<!-- Node4&#45;&gt;Node6 -->
+<g id="edge5_Node000004_Node000006" class="edge">
+<title>Node4&#45;&gt;Node6</title>
+<g id="a_edge5_Node000004_Node000006"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M232.17,-211.95C236.32,-214.45 240.2,-217.36 243.5,-220.75 274.15,-252.19 248.39,-281.77 279.5,-312.75 280.36,-313.61 281.26,-314.44 282.19,-315.24"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="279.84,-317.86 290.03,-320.76 283.87,-312.14 279.84,-317.86"/>
+</a>
+</g>
+</g>
+<!-- Node7 -->
+<g id="Node000007" class="node">
+<title>Node7</title>
+<g id="a_Node000007"><a xlink:href="namespaceizzi_1_1surface__tension_1_1detail.html#add1a59c73d79fee5099786726987df90" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="390.38,-303.5 289.62,-303.5 289.62,-276 390.38,-276 390.38,-303.5"/>
+<text xml:space="preserve" text-anchor="start" x="297.62" y="-291.9" font-family="SourceSans" font-size="8.00">izzi::surface_tension</text>
+<text xml:space="preserve" text-anchor="middle" x="340" y="-282.15" font-family="SourceSans" font-size="8.00">::detail::finite</text>
+</a>
+</g>
+</g>
+<!-- Node4&#45;&gt;Node7 -->
+<g id="edge6_Node000004_Node000007" class="edge">
+<title>Node4&#45;&gt;Node7</title>
+<g id="a_edge6_Node000004_Node000007"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M229.27,-211.95C234.29,-214.51 239.17,-217.44 243.5,-220.75 264.13,-236.52 258.64,-251.29 279.5,-266.75 281.06,-267.91 282.69,-269.01 284.36,-270.07"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="282.6,-273.1 293.05,-274.86 285.98,-266.97 282.6,-273.1"/>
+</a>
+</g>
+</g>
+<!-- Node8 -->
+<g id="Node000008" class="node">
+<title>Node8</title>
+<g id="a_Node000008"><a xlink:href="namespaceizzi_1_1surface__tension_1_1detail.html#acb63f5883ec4788a578a98c0656fad72" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="396.75,-257.5 283.25,-257.5 283.25,-230 396.75,-230 396.75,-257.5"/>
+<text xml:space="preserve" text-anchor="start" x="291.25" y="-245.9" font-family="SourceSans" font-size="8.00">izzi::surface_tension</text>
+<text xml:space="preserve" text-anchor="middle" x="340" y="-236.15" font-family="SourceSans" font-size="8.00">::detail::format_number</text>
+</a>
+</g>
+</g>
+<!-- Node4&#45;&gt;Node8 -->
+<g id="edge7_Node000004_Node000008" class="edge">
+<title>Node4&#45;&gt;Node8</title>
+<g id="a_edge7_Node000004_Node000008"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M235.14,-211.93C249.84,-216.43 266.27,-221.47 281.65,-226.18"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="280.59,-229.51 291.18,-229.1 282.64,-222.82 280.59,-229.51"/>
+</a>
+</g>
+</g>
+<!-- Node9 -->
+<g id="Node000009" class="node">
+<title>Node9</title>
+<g id="a_Node000009"><a xlink:href="namespaceizzi_1_1surface__tension_1_1detail.html#a21a4c7e7417651aab6d154d4f809c8ca" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="390.38,-211.5 289.62,-211.5 289.62,-184 390.38,-184 390.38,-211.5"/>
+<text xml:space="preserve" text-anchor="start" x="297.62" y="-199.9" font-family="SourceSans" font-size="8.00">izzi::surface_tension</text>
+<text xml:space="preserve" text-anchor="middle" x="340" y="-190.15" font-family="SourceSans" font-size="8.00">::detail::march_cell</text>
+</a>
+</g>
+</g>
+<!-- Node4&#45;&gt;Node9 -->
+<g id="edge8_Node000004_Node000009" class="edge">
+<title>Node4&#45;&gt;Node9</title>
+<g id="a_edge8_Node000004_Node000009"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M238.45,-197.75C251.06,-197.75 264.77,-197.75 277.89,-197.75"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="277.71,-201.25 287.71,-197.75 277.71,-194.25 277.71,-201.25"/>
+</a>
+</g>
+</g>
+<!-- Node10 -->
+<g id="Node000010" class="node">
+<title>Node10</title>
+<g id="a_Node000010"><a xlink:href="namespaceizzi_1_1surface__tension_1_1detail.html#af599dc2234ea5906fb0e675d3b1b7d6d" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="390.38,-165.5 289.62,-165.5 289.62,-138 390.38,-138 390.38,-165.5"/>
+<text xml:space="preserve" text-anchor="start" x="297.62" y="-153.9" font-family="SourceSans" font-size="8.00">izzi::surface_tension</text>
+<text xml:space="preserve" text-anchor="middle" x="340" y="-144.15" font-family="SourceSans" font-size="8.00">::detail::require</text>
+</a>
+</g>
+</g>
+<!-- Node4&#45;&gt;Node10 -->
+<g id="edge9_Node000004_Node000010" class="edge">
+<title>Node4&#45;&gt;Node10</title>
+<g id="a_edge9_Node000004_Node000010"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M235.14,-183.57C249.84,-179.07 266.27,-174.03 281.65,-169.32"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="282.64,-172.68 291.18,-166.4 280.59,-165.99 282.64,-172.68"/>
+</a>
+</g>
+</g>
+<!-- Node11 -->
+<g id="Node000011" class="node">
+<title>Node11</title>
+<g id="a_Node000011"><a xlink:href="namespaceizzi_1_1surface__tension_1_1detail.html#a8b3191a339d3b4b170e62da585742dbf" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="391.5,-119.5 288.5,-119.5 288.5,-92 391.5,-92 391.5,-119.5"/>
+<text xml:space="preserve" text-anchor="start" x="296.5" y="-107.9" font-family="SourceSans" font-size="8.00">izzi::surface_tension</text>
+<text xml:space="preserve" text-anchor="middle" x="340" y="-98.15" font-family="SourceSans" font-size="8.00">::detail::sample_field</text>
+</a>
+</g>
+</g>
+<!-- Node4&#45;&gt;Node11 -->
+<g id="edge10_Node000004_Node000011" class="edge">
+<title>Node4&#45;&gt;Node11</title>
+<g id="a_edge10_Node000004_Node000011"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M229.27,-183.55C234.29,-180.99 239.17,-178.06 243.5,-174.75 264.13,-158.98 258.64,-144.21 279.5,-128.75 281.06,-127.59 282.69,-126.49 284.36,-125.43"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="285.98,-128.53 293.05,-120.64 282.6,-122.4 285.98,-128.53"/>
+</a>
+</g>
+</g>
+<!-- Node15 -->
+<g id="Node000015" class="node">
+<title>Node15</title>
+<g id="a_Node000015"><a xlink:href="namespaceizzi_1_1surface__tension_1_1detail.html#a341a7449526947ca2835653bb46b5933" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="390.38,-73.5 289.62,-73.5 289.62,-46 390.38,-46 390.38,-73.5"/>
+<text xml:space="preserve" text-anchor="start" x="297.62" y="-61.9" font-family="SourceSans" font-size="8.00">izzi::surface_tension</text>
+<text xml:space="preserve" text-anchor="middle" x="340" y="-52.15" font-family="SourceSans" font-size="8.00">::detail::valid_color</text>
+</a>
+</g>
+</g>
+<!-- Node4&#45;&gt;Node15 -->
+<g id="edge15_Node000004_Node000015" class="edge">
+<title>Node4&#45;&gt;Node15</title>
+<g id="a_edge15_Node000004_Node000015"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M232.17,-183.55C236.32,-181.05 240.2,-178.14 243.5,-174.75 274.15,-143.31 248.39,-113.73 279.5,-82.75 280.36,-81.89 281.26,-81.06 282.19,-80.26"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="283.87,-83.36 290.03,-74.74 279.84,-77.64 283.87,-83.36"/>
+</a>
+</g>
+</g>
+<!-- Node16 -->
+<g id="Node000016" class="node">
+<title>Node16</title>
+<g id="a_Node000016"><a xlink:href="namespaceizzi_1_1surface__tension_1_1detail.html#a26c7ead170a6a971a0ddf361ddab1239" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="390.38,-27.5 289.62,-27.5 289.62,0 390.38,0 390.38,-27.5"/>
+<text xml:space="preserve" text-anchor="start" x="297.62" y="-15.9" font-family="SourceSans" font-size="8.00">izzi::surface_tension</text>
+<text xml:space="preserve" text-anchor="middle" x="340" y="-6.15" font-family="SourceSans" font-size="8.00">::detail::valid_id</text>
+</a>
+</g>
+</g>
+<!-- Node4&#45;&gt;Node16 -->
+<g id="edge16_Node000004_Node000016" class="edge">
+<title>Node4&#45;&gt;Node16</title>
+<g id="a_edge16_Node000004_Node000016"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M233.12,-183.6C236.98,-181.1 240.54,-178.17 243.5,-174.75 285,-126.83 237.3,-84.04 279.5,-36.75 280.08,-36.1 280.68,-35.47 281.3,-34.85"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="283.37,-37.68 289.08,-28.75 279.05,-32.17 283.37,-37.68"/>
+</a>
+</g>
+</g>
+<!-- Node12 -->
+<g id="Node000012" class="node">
+<title>Node12</title>
+<g id="a_Node000012"><a xlink:href="namespaceizzi_1_1surface__tension_1_1detail.html#a516defa50d0c2899ed23295079e6f473" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="554.5,-140.5 436.5,-140.5 436.5,-113 554.5,-113 554.5,-140.5"/>
+<text xml:space="preserve" text-anchor="start" x="444.5" y="-128.9" font-family="SourceSans" font-size="8.00">izzi::surface_tension</text>
+<text xml:space="preserve" text-anchor="middle" x="495.5" y="-119.15" font-family="SourceSans" font-size="8.00">::detail::sample_position</text>
+</a>
+</g>
+</g>
+<!-- Node11&#45;&gt;Node12 -->
+<g id="edge11_Node000011_Node000012" class="edge">
+<title>Node11&#45;&gt;Node12</title>
+<g id="a_edge11_Node000011_Node000012"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M391.69,-112.68C402.36,-114.14 413.8,-115.71 425.03,-117.25"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="424.27,-120.67 434.65,-118.56 425.22,-113.74 424.27,-120.67"/>
 </a>
 </g>
 </g>
 <!-- Node13 -->
 <g id="Node000013" class="node">
 <title>Node13</title>
-<g id="a_Node000013"><a xlink:href="namespaceizzi_1_1surface__tension_1_1detail.html#a516defa50d0c2899ed23295079e6f473" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="559,-140.5 441,-140.5 441,-113 559,-113 559,-140.5"/>
-<text xml:space="preserve" text-anchor="start" x="449" y="-128.9" font-family="SourceSans" font-size="8.00">izzi::surface_tension</text>
-<text xml:space="preserve" text-anchor="middle" x="500" y="-119.15" font-family="SourceSans" font-size="8.00">::detail::sample_position</text>
+<g id="a_Node000013"><a xlink:href="namespaceizzi_1_1surface__tension_1_1detail.html#abd72cb7f2bb7dcf99d62fa965dbe57f8" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="719,-119.5 590.5,-119.5 590.5,-92 719,-92 719,-119.5"/>
+<text xml:space="preserve" text-anchor="start" x="598.5" y="-107.9" font-family="SourceSans" font-size="8.00">izzi::surface_tension</text>
+<text xml:space="preserve" text-anchor="middle" x="654.75" y="-98.15" font-family="SourceSans" font-size="8.00">::detail::symmetric_random</text>
+</a>
+</g>
+</g>
+<!-- Node11&#45;&gt;Node13 -->
+<g id="edge14_Node000011_Node000013" class="edge">
+<title>Node11&#45;&gt;Node13</title>
+<g id="a_edge14_Node000011_Node000013"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M391.55,-104.49C406.06,-104.19 421.91,-103.9 436.5,-103.75 488.94,-103.2 502.06,-103.22 554.5,-103.75 562.35,-103.83 570.54,-103.94 578.72,-104.08"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="578.64,-107.58 588.7,-104.25 578.77,-100.58 578.64,-107.58"/>
 </a>
 </g>
 </g>
@@ -343,27 +352,18 @@ var sectionId = 'dynsection-63';
 <g id="edge12_Node000012_Node000013" class="edge">
 <title>Node12&#45;&gt;Node13</title>
 <g id="a_edge12_Node000012_Node000013"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M396.19,-112.68C406.86,-114.14 418.3,-115.71 429.53,-117.25"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="428.77,-120.67 439.15,-118.56 429.72,-113.74 428.77,-120.67"/>
+<path fill="none" stroke="#63b8ff" d="M554.61,-118.99C562.46,-117.94 570.6,-116.85 578.69,-115.77"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="579.11,-119.25 588.56,-114.46 578.19,-112.31 579.11,-119.25"/>
 </a>
 </g>
 </g>
 <!-- Node14 -->
 <g id="Node000014" class="node">
 <title>Node14</title>
-<g id="a_Node000014"><a xlink:href="namespaceizzi_1_1surface__tension_1_1detail.html#abd72cb7f2bb7dcf99d62fa965dbe57f8" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="723.5,-119.5 595,-119.5 595,-92 723.5,-92 723.5,-119.5"/>
-<text xml:space="preserve" text-anchor="start" x="603" y="-107.9" font-family="SourceSans" font-size="8.00">izzi::surface_tension</text>
-<text xml:space="preserve" text-anchor="middle" x="659.25" y="-98.15" font-family="SourceSans" font-size="8.00">::detail::symmetric_random</text>
-</a>
-</g>
-</g>
-<!-- Node12&#45;&gt;Node14 -->
-<g id="edge15_Node000012_Node000014" class="edge">
-<title>Node12&#45;&gt;Node14</title>
-<g id="a_edge15_Node000012_Node000014"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M396.05,-104.49C410.56,-104.19 426.41,-103.9 441,-103.75 493.44,-103.2 506.56,-103.22 559,-103.75 566.85,-103.83 575.04,-103.94 583.22,-104.08"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="583.14,-107.58 593.2,-104.25 583.27,-100.58 583.14,-107.58"/>
+<g id="a_Node000014"><a xlink:href="namespaceizzi_1_1surface__tension_1_1detail.html#a0c0ae19671736598b9c08a52d86d541b" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="855.75,-119.5 755,-119.5 755,-92 855.75,-92 855.75,-119.5"/>
+<text xml:space="preserve" text-anchor="start" x="763" y="-107.9" font-family="SourceSans" font-size="8.00">izzi::surface_tension</text>
+<text xml:space="preserve" text-anchor="middle" x="805.38" y="-98.15" font-family="SourceSans" font-size="8.00">::detail::mix</text>
 </a>
 </g>
 </g>
@@ -371,27 +371,8 @@ var sectionId = 'dynsection-63';
 <g id="edge13_Node000013_Node000014" class="edge">
 <title>Node13&#45;&gt;Node14</title>
 <g id="a_edge13_Node000013_Node000014"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M559.11,-118.99C566.96,-117.94 575.1,-116.85 583.19,-115.77"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="583.61,-119.25 593.06,-114.46 582.69,-112.31 583.61,-119.25"/>
-</a>
-</g>
-</g>
-<!-- Node15 -->
-<g id="Node000015" class="node">
-<title>Node15</title>
-<g id="a_Node000015"><a xlink:href="namespaceizzi_1_1surface__tension_1_1detail.html#a0c0ae19671736598b9c08a52d86d541b" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="860.25,-119.5 759.5,-119.5 759.5,-92 860.25,-92 860.25,-119.5"/>
-<text xml:space="preserve" text-anchor="start" x="767.5" y="-107.9" font-family="SourceSans" font-size="8.00">izzi::surface_tension</text>
-<text xml:space="preserve" text-anchor="middle" x="809.88" y="-98.15" font-family="SourceSans" font-size="8.00">::detail::mix</text>
-</a>
-</g>
-</g>
-<!-- Node14&#45;&gt;Node15 -->
-<g id="edge14_Node000014_Node000015" class="edge">
-<title>Node14&#45;&gt;Node15</title>
-<g id="a_edge14_Node000014_Node000015"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M723.71,-105.75C731.66,-105.75 739.78,-105.75 747.7,-105.75"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="747.59,-109.25 757.59,-105.75 747.59,-102.25 747.59,-109.25"/>
+<path fill="none" stroke="#63b8ff" d="M719.21,-105.75C727.16,-105.75 735.28,-105.75 743.2,-105.75"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="743.09,-109.25 753.09,-105.75 743.09,-102.25 743.09,-109.25"/>
 </a>
 </g>
 </g>

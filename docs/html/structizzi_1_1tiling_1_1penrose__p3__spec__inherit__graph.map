@@ -1,0 +1,5 @@
+<map id="izzi::tiling::penrose_p3_spec" name="izzi::tiling::penrose_p3_spec">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,90,132,127"/>
+<area shape="rect" id="Node000002" href="$structizzi_1_1tiling_1_1patch__options.html" title="Set the edge length, visible window, ink selection and generation limits." alt="" coords="12,5,125,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="70,56,71,90,66,89,67,59"/>
+</map>

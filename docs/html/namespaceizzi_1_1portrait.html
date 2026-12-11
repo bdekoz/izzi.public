@@ -80,6 +80,7 @@ $(function() {
   <div class="summary">
 <a href="#namespaces">Namespaces</a> &#124;
 <a href="#nested-classes">Classes</a> &#124;
+<a href="#typedef-members">Typedefs</a> &#124;
 <a href="#enum-members">Enumerations</a> &#124;
 <a href="#func-members">Functions</a> &#124;
 <a href="#var-members">Variables</a>  </div>
@@ -115,9 +116,9 @@ Classes</h2></td></tr>
 <tr class="memitem:hatch_5Fspec" id="r_hatch_5Fspec"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1portrait_1_1hatch__spec.html">hatch_spec</a></td></tr>
 <tr class="memitem:contour_5Fspec" id="r_contour_5Fspec"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1portrait_1_1contour__spec.html">contour_spec</a></td></tr>
 <tr class="memitem:print_5Fspec" id="r_print_5Fspec"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1portrait_1_1print__spec.html">print_spec</a></td></tr>
-<tr class="memitem:hedcut_5Fspec" id="r_hedcut_5Fspec"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1portrait_1_1hedcut__spec.html">hedcut_spec</a></td></tr>
-<tr class="memitem:banknote_5Fspec" id="r_banknote_5Fspec"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1portrait_1_1banknote__spec.html">banknote_spec</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tone allocation, contour, flow and maximum-width controls for the banknote/1 engine.  <a href="structizzi_1_1portrait_1_1banknote__spec.html#details">More...</a><br /></td></tr>
+<tr class="memitem:contour_5Frows_5Fspec" id="r_contour_5Frows_5Fspec"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1portrait_1_1contour__rows__spec.html">contour_rows_spec</a></td></tr>
+<tr class="memitem:tapered_5Fcuts_5Fspec" id="r_tapered_5Fcuts_5Fspec"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1portrait_1_1tapered__cuts__spec.html">tapered_cuts_spec</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tone allocation, contour, flow and maximum-width controls for engraving-stipple-hatch/3.  <a href="structizzi_1_1portrait_1_1tapered__cuts__spec.html#details">More...</a><br /></td></tr>
 <tr class="memitem:engraving_5Fspec" id="r_engraving_5Fspec"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1portrait_1_1engraving__spec.html">engraving_spec</a></td></tr>
 <tr class="memitem:point_5Fmm" id="r_point_5Fmm"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1portrait_1_1point__mm.html">point_mm</a></td></tr>
 <tr class="memitem:dot_5Fmark" id="r_dot_5Fmark"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1portrait_1_1dot__mark.html">dot_mark</a></td></tr>
@@ -129,6 +130,11 @@ Classes</h2></td></tr>
 <tr class="memitem:layer_5Fink" id="r_layer_5Fink"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1portrait_1_1layer__ink.html">layer_ink</a></td></tr>
 <tr class="memitem:paint_5Fspec" id="r_paint_5Fspec"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1portrait_1_1paint__spec.html">paint_spec</a></td></tr>
 <tr class="memitem:svg_5Foptions" id="r_svg_5Foptions"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1portrait_1_1svg__options.html">svg_options</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
+Typedefs</h2></td></tr>
+<tr class="memitem:acc84fde9e78cdef60bbe868010ac01e2" id="r_acc84fde9e78cdef60bbe868010ac01e2"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#acc84fde9e78cdef60bbe868010ac01e2">hedcut_spec</a> = <a class="el" href="structizzi_1_1portrait_1_1contour__rows__spec.html">contour_rows_spec</a></td></tr>
+<tr class="memitem:ad90d19d6dea8d17f94f120bb2bf8bf44" id="r_ad90d19d6dea8d17f94f120bb2bf8bf44"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#ad90d19d6dea8d17f94f120bb2bf8bf44">banknote_spec</a> = <a class="el" href="structizzi_1_1portrait_1_1tapered__cuts__spec.html">tapered_cuts_spec</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
 Enumerations</h2></td></tr>
@@ -145,6 +151,14 @@ Functions</h2></td></tr>
 <tr class="memdesc:a75cd3042a5fb59c469ed4c422d4e6971"><td class="mdescLeft">&#160;</td><td class="mdescRight">Prepare the source crop, tone, support and direction fields for later resolution.  <br /></td></tr>
 <tr class="memitem:a5b9d2f1f65a997d9153afb84b950a129" id="r_a5b9d2f1f65a997d9153afb84b950a129"><td class="memItemLeft"><a class="el" href="structizzi_1_1portrait_1_1resolved__portrait.html">resolved_portrait</a>&#160;</td><td class="memItemRight"><a class="el" href="#a5b9d2f1f65a997d9153afb84b950a129">resolve</a> (const <a class="el" href="structizzi_1_1portrait_1_1prepared__portrait.html">prepared_portrait</a> &amp;, const <a class="el" href="structizzi_1_1portrait_1_1engraving__spec.html">engraving_spec</a> &amp;, const <a class="el" href="structizzi_1_1portrait_1_1resource__budget.html">resource_budget</a> &amp;={})</td></tr>
 <tr class="memdesc:a5b9d2f1f65a997d9153afb84b950a129"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generate bounded mark geometry at the requested physical width in millimetres.  <br /></td></tr>
+<tr class="memitem:a760302db295ad4b076a1a1b1b5369276" id="r_a760302db295ad4b076a1a1b1b5369276"><td class="memItemLeft"><a class="el" href="structizzi_1_1portrait_1_1engraving__spec.html">engraving_spec</a>&#160;</td><td class="memItemRight"><a class="el" href="#a760302db295ad4b076a1a1b1b5369276">engraving_stipple_hatch_v1</a> ()</td></tr>
+<tr class="memdesc:a760302db295ad4b076a1a1b1b5369276"><td class="mdescLeft">&#160;</td><td class="mdescRight">Combine flowing hatches, shadow crosshatching and stippled transitions.  <br /></td></tr>
+<tr class="memitem:aa0f8c16a4485a53e0e54b63c05d681fa" id="r_aa0f8c16a4485a53e0e54b63c05d681fa"><td class="memItemLeft"><a class="el" href="structizzi_1_1portrait_1_1engraving__spec.html">engraving_spec</a>&#160;</td><td class="memItemRight"><a class="el" href="#aa0f8c16a4485a53e0e54b63c05d681fa">stipple_dominant_v1</a> ()</td></tr>
+<tr class="memdesc:aa0f8c16a4485a53e0e54b63c05d681fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Use the first revision with more stippling and shorter hatches.  <br /></td></tr>
+<tr class="memitem:a65b74c1ba5549495eccf7ae3259b682a" id="r_a65b74c1ba5549495eccf7ae3259b682a"><td class="memItemLeft"><a class="el" href="structizzi_1_1portrait_1_1engraving__spec.html">engraving_spec</a>&#160;</td><td class="memItemRight"><a class="el" href="#a65b74c1ba5549495eccf7ae3259b682a">engraving_stipple_hatch_v2</a> ()</td></tr>
+<tr class="memdesc:a65b74c1ba5549495eccf7ae3259b682a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Place contour-following dot rows and curved shadow dashes using tone-flow/2.  <br /></td></tr>
+<tr class="memitem:a8b2e22b0978fe0fe89601de69bdb6f89" id="r_a8b2e22b0978fe0fe89601de69bdb6f89"><td class="memItemLeft"><a class="el" href="structizzi_1_1portrait_1_1engraving__spec.html">engraving_spec</a>&#160;</td><td class="memItemRight"><a class="el" href="#a8b2e22b0978fe0fe89601de69bdb6f89">engraving_stipple_hatch_v3</a> ()</td></tr>
+<tr class="memdesc:a8b2e22b0978fe0fe89601de69bdb6f89"><td class="mdescLeft">&#160;</td><td class="mdescRight">Resolve tapered cuts, dot rows and shadow crosshatching using tensor-flow/1.  <br /></td></tr>
 <tr class="memitem:aade2b13715c3a6dc1bfae3972ccef1f0" id="r_aade2b13715c3a6dc1bfae3972ccef1f0"><td class="memItemLeft"><a class="el" href="structizzi_1_1portrait_1_1engraving__spec.html">engraving_spec</a>&#160;</td><td class="memItemRight"><a class="el" href="#aade2b13715c3a6dc1bfae3972ccef1f0">currency_engraving_v1</a> ()</td></tr>
 <tr class="memitem:a40b07d3eddaabf22114d83d32689dc51" id="r_a40b07d3eddaabf22114d83d32689dc51"><td class="memItemLeft"><a class="el" href="structizzi_1_1portrait_1_1engraving__spec.html">engraving_spec</a>&#160;</td><td class="memItemRight"><a class="el" href="#a40b07d3eddaabf22114d83d32689dc51">hedcut_v1</a> ()</td></tr>
 <tr class="memitem:a7abd3e6b788722eef8403e835ab0f09d" id="r_a7abd3e6b788722eef8403e835ab0f09d"><td class="memItemLeft"><a class="el" href="structizzi_1_1portrait_1_1engraving__spec.html">engraving_spec</a>&#160;</td><td class="memItemRight"><a class="el" href="#a7abd3e6b788722eef8403e835ab0f09d">hedcut_v2</a> ()</td></tr>
@@ -160,7 +174,36 @@ Variables</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Image preparation, physical mark geometry and SVG output for engraved portraits. </p>
-</div><a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Enumeration Type Documentation</h2>
+</div><a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Typedef Documentation</h2>
+<a id="acc84fde9e78cdef60bbe868010ac01e2" name="acc84fde9e78cdef60bbe868010ac01e2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acc84fde9e78cdef60bbe868010ac01e2">&#9670;&#160;</a></span>hedcut_spec</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#acc84fde9e78cdef60bbe868010ac01e2">izzi::portrait::hedcut_spec</a> = <a class="el" href="structizzi_1_1portrait_1_1contour__rows__spec.html">contour_rows_spec</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad90d19d6dea8d17f94f120bb2bf8bf44" name="ad90d19d6dea8d17f94f120bb2bf8bf44"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad90d19d6dea8d17f94f120bb2bf8bf44">&#9670;&#160;</a></span>banknote_spec</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#ad90d19d6dea8d17f94f120bb2bf8bf44">izzi::portrait::banknote_spec</a> = <a class="el" href="structizzi_1_1portrait_1_1tapered__cuts__spec.html">tapered_cuts_spec</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Enumeration Type Documentation</h2>
 <a id="acd64dccf4ccd2cb2a0eaf291d6f43022" name="acd64dccf4ccd2cb2a0eaf291d6f43022"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#acd64dccf4ccd2cb2a0eaf291d6f43022">&#9670;&#160;</a></span>severity</h2>
 
@@ -353,6 +396,114 @@ Variables</h2></td></tr>
 
 </div>
 </div>
+<a id="a760302db295ad4b076a1a1b1b5369276" name="a760302db295ad4b076a1a1b1b5369276"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a760302db295ad4b076a1a1b1b5369276">&#9670;&#160;</a></span>engraving_stipple_hatch_v1()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structizzi_1_1portrait_1_1engraving__spec.html">engraving_spec</a> izzi::portrait::engraving_stipple_hatch_v1 </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Combine flowing hatches, shadow crosshatching and stippled transitions. </p>
+
+</div>
+</div>
+<a id="aa0f8c16a4485a53e0e54b63c05d681fa" name="aa0f8c16a4485a53e0e54b63c05d681fa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa0f8c16a4485a53e0e54b63c05d681fa">&#9670;&#160;</a></span>stipple_dominant_v1()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structizzi_1_1portrait_1_1engraving__spec.html">engraving_spec</a> izzi::portrait::stipple_dominant_v1 </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Use the first revision with more stippling and shorter hatches. </p>
+
+</div>
+</div>
+<a id="a65b74c1ba5549495eccf7ae3259b682a" name="a65b74c1ba5549495eccf7ae3259b682a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a65b74c1ba5549495eccf7ae3259b682a">&#9670;&#160;</a></span>engraving_stipple_hatch_v2()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structizzi_1_1portrait_1_1engraving__spec.html">engraving_spec</a> izzi::portrait::engraving_stipple_hatch_v2 </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Place contour-following dot rows and curved shadow dashes using tone-flow/2. </p>
+
+</div>
+</div>
+<a id="a8b2e22b0978fe0fe89601de69bdb6f89" name="a8b2e22b0978fe0fe89601de69bdb6f89"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8b2e22b0978fe0fe89601de69bdb6f89">&#9670;&#160;</a></span>engraving_stipple_hatch_v3()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structizzi_1_1portrait_1_1engraving__spec.html">engraving_spec</a> izzi::portrait::engraving_stipple_hatch_v3 </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Resolve tapered cuts, dot rows and shadow crosshatching using tensor-flow/1. </p>
+
+</div>
+</div>
 <a id="aade2b13715c3a6dc1bfae3972ccef1f0" name="aade2b13715c3a6dc1bfae3972ccef1f0"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aade2b13715c3a6dc1bfae3972ccef1f0">&#9670;&#160;</a></span>currency_engraving_v1()</h2>
 
@@ -375,6 +526,12 @@ Variables</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+<div id="dynsection-4" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-4-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-4-content" class="dyncontent" style="display:none;">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceizzi_1_1portrait_aade2b13715c3a6dc1bfae3972ccef1f0_cgraph.svg" width="328" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
 
 </div>
 </div>
@@ -400,6 +557,12 @@ Variables</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+<div id="dynsection-5" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-5-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-5-content" class="dyncontent" style="display:none;">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceizzi_1_1portrait_a40b07d3eddaabf22114d83d32689dc51_cgraph.svg" width="320" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
 
 </div>
 </div>
@@ -425,6 +588,12 @@ Variables</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+<div id="dynsection-6" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-6-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-6-content" class="dyncontent" style="display:none;">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceizzi_1_1portrait_a7abd3e6b788722eef8403e835ab0f09d_cgraph.svg" width="338" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
 
 </div>
 </div>
@@ -450,6 +619,12 @@ Variables</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+<div id="dynsection-7" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-7-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-7-content" class="dyncontent" style="display:none;">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceizzi_1_1portrait_af324950e854e8c0aaae848c7335201d3_cgraph.svg" width="335" height="54"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
 
 </div>
 </div>
@@ -491,11 +666,11 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Paint an SVG document with the physical dimensions of the resolved portrait. </p>
-<div id="dynsection-4" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-4-summary" class="dynsummary" style="display:block;">
+<div id="dynsection-8" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-8-summary" class="dynsummary" style="display:block;">
 </div>
-<div id="dynsection-4-content" class="dyncontent" style="display:none;">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceizzi_1_1portrait_a74070539be57b7821f32e4aad47379d3_cgraph.svg" width="100%" height="584"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div id="dynsection-8-content" class="dyncontent" style="display:none;">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceizzi_1_1portrait_a74070539be57b7821f32e4aad47379d3_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -538,10 +713,10 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Paint a group for placement in an existing SVG using the supplied units per millimetre. </p>
-<div id="dynsection-5" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
-<div id="dynsection-5-summary" class="dynsummary" style="display:block;">
+<div id="dynsection-9" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-9-summary" class="dynsummary" style="display:block;">
 </div>
-<div id="dynsection-5-content" class="dyncontent" style="display:none;">
+<div id="dynsection-9-content" class="dyncontent" style="display:none;">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceizzi_1_1portrait_a836660d2f9e3bdd0f2fa260e7576645e_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 

@@ -1,0 +1,9 @@
+<map id="izzi::tiling::clip_to_net" name="izzi::tiling::clip_to_net">
+<area shape="rect" id="Node000001" title="Intersect the visible patch with each triangle. A partial window leaves uncovered intervals on its ph..." alt="" coords="5,47,107,84"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi_1_1tiling.html#a24a30fa1116642bfa03b1c1c46330e03" title="Return the axis&#45;aligned bounding rectangle of the unfolded faces." alt="" coords="162,5,286,29"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="106,48,167,32,163,35,108,53"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi_1_1polyhedra.html#a664045046efb6ffd67abde9fb7365260" title=" " alt="" coords="155,53,293,77"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="106,63,141,64,136,66,107,68"/>
+<area shape="rect" id="Node000004" href="$namespaceizzi_1_1polyhedra.html#a36d10eb03c47079d96630c1614548d72" title=" " alt="" coords="159,101,289,125"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="107,77,168,96,162,97,107,82"/>
+</map>

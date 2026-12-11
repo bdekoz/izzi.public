@@ -2,112 +2,110 @@
 <area shape="rect" id="Node000001" title="Convenience function for above." alt="" coords="5,180,128,217"/>
 <area shape="rect" id="Node000002" href="$namespacesvg.html#a255802f8d9a51515cb44905c4216feaf" title="Transform a value on a range to an angle on the radial range." alt="" coords="186,138,288,162"/>
 <area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="126,179,180,165,176,169,130,183"/>
-<area shape="rect" id="Node000004" href="$namespacesvg.html#a1f180d83d7e19dc673dc44192839cafe" title=" " alt="" coords="176,207,298,243"/>
+<area shape="rect" id="Node000004" href="$namespacesvg.html#a71f5bee6523b470b177102b0623d6e76" title=" " alt="" coords="176,207,298,243"/>
 <area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="127,206,162,211,158,215,129,210"/>
 <area shape="rect" id="Node000003" href="$namespacesvg.html#a37b1e7c40b54ff3cdd4e2929cb6b7ba2" title=" " alt="" coords="346,117,485,141"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="287,142,333,137,329,141,290,146"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="287,142,333,138,328,141,290,146"/>
 <area shape="rect" id="Node000005" href="$namespacesvg.html#af8550758c7d56d550efe4ea83fe21f5b" title="Given identifier/name/id, get corresponding id_rstate from cache." alt="" coords="356,165,475,189"/>
 <area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="297,206,356,192,352,195,300,211"/>
-<area shape="rect" id="Node000007" href="$structsvg_1_1render__state__base.html#aa16790fbf40ef61f416151c89c267ef3" title=" " alt="" coords="542,669,690,706"/>
-<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="243,241,280,349,310,418,348,484,391,541,430,582,474,616,535,655,545,662,540,662,532,659,471,620,426,585,387,544,344,486,305,420,275,351,242,246"/>
+<area shape="rect" id="Node000007" href="$structsvg_1_1render__state__base.html#aa16790fbf40ef61f416151c89c267ef3" title=" " alt="" coords="542,629,690,666"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="244,241,281,340,311,401,348,459,392,512,431,549,475,579,535,615,546,623,541,622,532,619,472,584,428,553,388,516,344,463,306,404,277,342,243,246"/>
 <area shape="rect" id="Node000008" href="$namespacesvg.html#a0a0dce44cf8a75daa516cdf9fade5a85" title=" " alt="" coords="359,213,472,237"/>
-<area shape="poly" id="edge7_Node000004_Node000008" title=" " alt="" coords="297,223,346,224,341,226,300,227"/>
-<area shape="rect" id="Node000032" href="$namespacesvg.html#a91699dd1391d7fe0f91ba98fde5b97a5" title=" " alt="" coords="354,449,477,473"/>
-<area shape="poly" id="edge35_Node000004_Node000032" title=" " alt="" coords="253,241,399,436,393,437,251,246"/>
+<area shape="poly" id="edge7_Node000004_Node000008" title=" " alt="" coords="297,223,346,224,341,226,299,227"/>
+<area shape="rect" id="Node000032" href="$namespacesvg.html#aa54a78fbab18e941c8562a5388cfb4f4" title=" " alt="" coords="354,425,477,449"/>
+<area shape="poly" id="edge35_Node000004_Node000032" title=" " alt="" coords="255,241,397,412,392,414,253,246"/>
 <area shape="rect" id="Node000006" href="$namespacesvg.html#a96dce340dcdb9eed5deb3164b8bb5585" title=" " alt="" coords="557,5,675,42"/>
-<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="466,163,484,151,501,127,507,103,513,78,531,52,545,45,541,49,535,56,518,80,512,104,506,130,487,155,469,166"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="466,162,484,151,501,127,507,103,513,78,531,52,545,45,541,49,535,56,518,80,512,104,506,130,487,155,469,167"/>
 <area shape="rect" id="Node000009" href="$namespacesvg.html#ab44508c4aeca591141ebec50145b75cd" title="Angle in degrees." alt="" coords="542,312,690,349"/>
 <area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="437,235,535,291,560,305,555,305,532,295,437,240"/>
 <area shape="rect" id="Node000011" href="$namespacesvg.html#ae7eab6d9ce1f55bcbcc997cd24c5abcf" title="Text with typography, arranged ccw around points (x,y) on a circle." alt="" coords="551,114,681,138"/>
-<area shape="poly" id="edge10_Node000008_Node000011" title=" " alt="" coords="459,210,484,199,498,188,507,177,517,166,532,155,561,142,557,146,535,159,521,170,511,181,502,192,487,203,462,215"/>
+<area shape="poly" id="edge10_Node000008_Node000011" title=" " alt="" coords="459,210,484,199,498,188,507,177,517,166,532,155,561,143,557,146,535,159,521,170,511,181,502,192,487,203,462,215"/>
 <area shape="rect" id="Node000029" href="$namespacesvg.html#a27b1041d0851178e4835e1f623a46161" title="Text with typography, arranged cw around points (x,y) on a circle." alt="" coords="554,66,678,90"/>
-<area shape="poly" id="edge31_Node000008_Node000029" title=" " alt="" coords="466,211,484,199,494,187,500,175,506,151,513,125,520,113,532,100,542,96,538,99,535,104,524,116,518,127,512,152,505,177,499,190,487,203,469,215"/>
-<area shape="rect" id="Node000030" href="$namespacesvg.html#a010fea242a289d173d521b501140cd72" title="Zero degrees is top, going clockwise (cw)." alt="" coords="747,256,914,280"/>
-<area shape="poly" id="edge33_Node000008_Node000030" title=" " alt="" coords="469,235,534,246,636,257,734,264,729,266,635,262,533,252,470,240"/>
-<area shape="rect" id="Node000031" href="$namespacesvg.html#a46164d75fd5109e4ed8879abbacd5c11" title="Zero degrees is top, going clockwise (cw)." alt="" coords="750,201,911,225"/>
-<area shape="poly" id="edge34_Node000008_Node000031" title=" " alt="" coords="465,210,533,198,637,195,736,201,732,203,637,200,534,204,467,215"/>
+<area shape="poly" id="edge31_Node000008_Node000029" title=" " alt="" coords="466,210,484,199,494,187,500,175,506,151,513,125,520,113,532,100,542,96,538,99,535,104,524,116,518,127,512,152,505,177,499,190,487,203,469,215"/>
+<area shape="rect" id="Node000030" href="$namespacesvg.html#a010fea242a289d173d521b501140cd72" title="Zero degrees is top, going clockwise (cw)." alt="" coords="747,250,914,274"/>
+<area shape="poly" id="edge33_Node000008_Node000030" title=" " alt="" coords="468,235,534,246,636,255,734,261,729,263,635,261,533,252,469,240"/>
+<area shape="rect" id="Node000031" href="$namespacesvg.html#a46164d75fd5109e4ed8879abbacd5c11" title="Zero degrees is top, going clockwise (cw)." alt="" coords="750,189,911,213"/>
+<area shape="poly" id="edge34_Node000008_Node000031" title=" " alt="" coords="465,210,533,198,637,193,736,195,731,197,637,198,534,204,467,215"/>
 <area shape="rect" id="Node000010" href="$namespacesvg.html#aef05ac63d88a6102981d3faf37275297" title="Angle in radians." alt="" coords="756,312,904,349"/>
 <area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="690,328,743,330,738,331,691,333"/>
-<area shape="rect" id="Node000012" href="$namespacesvg.html#ad3c5f59f86bb309de4efd1187e5c004b" title="Append text rotated about its own anchor." alt="" coords="773,128,888,152"/>
-<area shape="poly" id="edge11_Node000011_Node000012" title=" " alt="" coords="681,128,760,134,755,136,682,133"/>
-<area shape="rect" id="Node000013" href="$group__elements.html#ada0333b46b2547c6152f3f5811016a12" title=" " alt="" coords="974,363,1108,399"/>
-<area shape="poly" id="edge12_Node000012_Node000013" title=" " alt="" coords="860,149,889,166,916,187,933,210,943,230,951,251,964,276,1018,351,1013,350,960,278,946,253,938,232,929,212,912,191,886,170,860,155"/>
-<area shape="rect" id="Node000015" href="$namespacesvg.html#a43b88f0c7e911161e757ccc5a5ccd607" title="Return rotated text with a central baseline." alt="" coords="987,241,1095,265"/>
-<area shape="poly" id="edge14_Node000012_Node000015" title=" " alt="" coords="854,149,1006,233,1001,234,854,155"/>
-<area shape="rect" id="Node000014" href="$group__elements.html#ad893ef9c13a15464c96d8a85c08af30f" title=" " alt="" coords="1168,369,1316,393"/>
-<area shape="poly" id="edge13_Node000013_Node000014" title=" " alt="" coords="1108,378,1155,381,1150,381,1109,384"/>
-<area shape="rect" id="Node000016" href="$structsvg_1_1transform.html#acf9836f4ba647f0dd2b53963a0f714d0" title=" " alt="" coords="1171,474,1313,498"/>
-<area shape="poly" id="edge15_Node000015_Node000016" title=" " alt="" coords="1055,263,1088,301,1123,349,1137,381,1143,409,1151,434,1170,459,1178,467,1173,466,1166,463,1146,436,1137,410,1131,383,1118,352,1084,304,1054,268"/>
-<area shape="rect" id="Node000017" href="$namespacesvg.html#a74ca2344cea417d9107d56f4f53c5b0b" title="Return a finished text element that the caller can add to a drawing." alt="" coords="1192,241,1292,265"/>
-<area shape="poly" id="edge16_Node000015_Node000017" title=" " alt="" coords="1095,250,1179,252,1174,254,1096,256"/>
-<area shape="rect" id="Node000018" href="$group__elements.html#aad29e1daf75bdcd69a39575a6807fa0f" title="Either serialize immediately (as below), or create data structure that adds data to data_vec and then..." alt="" coords="1364,347,1490,383"/>
-<area shape="poly" id="edge17_Node000017_Node000018" title=" " alt="" coords="1264,263,1385,339,1380,338,1263,268"/>
-<area shape="rect" id="Node000027" href="$group__elements.html#ga13c46848317034d16c62a7d2061ba3d6" title=" " alt="" coords="1364,235,1490,271"/>
-<area shape="poly" id="edge29_Node000017_Node000027" title=" " alt="" coords="1292,250,1351,252,1346,254,1293,256"/>
-<area shape="rect" id="Node000028" href="$group__elements.html#ae45bec611a6ec17ea46aab6d680ae042" title=" " alt="" coords="1364,173,1490,210"/>
-<area shape="poly" id="edge30_Node000017_Node000028" title=" " alt="" coords="1279,238,1358,214,1353,216,1281,243"/>
-<area shape="rect" id="Node000019" href="$structsvg_1_1typography.html#adbc62f74f1fed3f7c77567250f084f83" title=" " alt="" coords="1539,351,1677,387"/>
-<area shape="poly" id="edge18_Node000018_Node000019" title=" " alt="" coords="1491,364,1526,367,1521,367,1491,369"/>
-<area shape="rect" id="Node000020" href="$namespacesvg.html#ac10e7d47d031b121174fc0e65232980f" title="Convert point_2t to string." alt="" coords="1758,301,1853,325"/>
-<area shape="poly" id="edge28_Node000018_Node000020" title=" " alt="" coords="1490,346,1539,336,1646,322,1745,316,1740,317,1647,327,1539,341,1491,351"/>
-<area shape="rect" id="Node000022" href="$group__elements.html#a53d72a7ff728ad1d4d027254530bcf3d" title=" " alt="" coords="1542,513,1675,550"/>
-<area shape="poly" id="edge21_Node000018_Node000022" title=" " alt="" coords="1476,381,1493,394,1511,420,1518,444,1525,468,1541,493,1553,505,1548,504,1537,496,1520,470,1513,445,1506,422,1489,397,1475,387"/>
-<area shape="rect" id="Node000024" href="$namespacesvg.html#ac91e1a80dd6b2df85fd06a07320bc6ce" title="Escape unescaped data for a double&#45;quoted XML attribute value." alt="" coords="1934,492,2098,516"/>
-<area shape="poly" id="edge25_Node000018_Node000024" title=" " alt="" coords="1469,381,1492,393,1516,409,1540,423,1638,453,1740,474,1836,488,1921,498,1916,499,1835,493,1739,479,1637,458,1538,427,1513,414,1490,398,1468,387"/>
-<area shape="rect" id="Node000026" href="$namespacesvg.html#a26bf6966511ae3c348843c1881b190d8" title="Escape unescaped data for an XML text node." alt="" coords="1947,429,2084,453"/>
-<area shape="poly" id="edge26_Node000018_Node000026" title=" " alt="" coords="1481,381,1540,397,1644,414,1750,426,1934,439,1929,439,1750,431,1644,419,1538,402,1481,387"/>
-<area shape="poly" id="edge19_Node000019_Node000020" title=" " alt="" coords="1675,347,1744,330,1749,329,1676,353"/>
-<area shape="rect" id="Node000021" href="$structsvg_1_1typography.html#a174c1ffb4e56214d71523ffe7e422561" title=" " alt="" coords="1741,351,1870,387"/>
-<area shape="poly" id="edge20_Node000019_Node000021" title=" " alt="" coords="1677,366,1729,369,1723,369,1678,372"/>
-<area shape="rect" id="Node000023" href="$group__elements.html#ae50258851ebbaf08c7eebc3fbdbf1ac8" title="Common transforms include rotate(180)." alt="" coords="1725,513,1886,550"/>
-<area shape="poly" id="edge22_Node000022_Node000023" title=" " alt="" coords="1675,529,1712,531,1707,532,1676,534"/>
-<area shape="poly" id="edge23_Node000023_Node000024" title=" " alt="" coords="1886,518,1921,516,1915,517,1886,524"/>
-<area shape="rect" id="Node000025" href="$namespacesvg_1_1detail.html#a0dabd749799988c1aae4474d923c6fd1" title="Escape unescaped character data at its XML serialization boundary. Existing entity spellings are data..." alt="" coords="2146,468,2297,492"/>
-<area shape="poly" id="edge24_Node000024_Node000025" title=" " alt="" coords="2098,491,2133,490,2128,491,2099,497"/>
-<area shape="poly" id="edge27_Node000026_Node000025" title=" " alt="" coords="2083,451,2142,464,2137,464,2083,456"/>
-<area shape="poly" id="edge32_Node000029_Node000012" title=" " alt="" coords="660,88,774,122,769,124,661,93"/>
-<area shape="poly" id="edge55_Node000032_Node000007" title=" " alt="" coords="424,471,475,568,507,621,535,655,541,662,536,661,531,659,503,624,471,571,422,476"/>
-<area shape="poly" id="edge41_Node000032_Node000009" title=" " alt="" coords="428,447,473,408,532,365,557,354,553,357,535,370,476,412,432,451"/>
-<area shape="poly" id="edge36_Node000032_Node000013" title=" " alt="" coords="443,446,485,430,533,416,648,396,764,385,871,379,962,379,956,381,871,384,764,390,648,402,534,421,486,435,445,451"/>
+<area shape="rect" id="Node000012" href="$namespacesvg.html#ad3c5f59f86bb309de4efd1187e5c004b" title="Append text rotated about its own anchor." alt="" coords="773,108,888,132"/>
+<area shape="poly" id="edge11_Node000011_Node000012" title=" " alt="" coords="681,122,760,121,755,123,682,127"/>
+<area shape="rect" id="Node000013" href="$group__elements.html#ada0333b46b2547c6152f3f5811016a12" title=" " alt="" coords="974,152,1108,189"/>
+<area shape="poly" id="edge12_Node000012_Node000013" title=" " alt="" coords="882,129,962,150,957,151,883,135"/>
+<area shape="rect" id="Node000015" href="$namespacesvg.html#a43b88f0c7e911161e757ccc5a5ccd607" title="Return rotated text with a central baseline." alt="" coords="987,104,1095,128"/>
+<area shape="poly" id="edge14_Node000012_Node000015" title=" " alt="" coords="888,116,974,116,969,118,889,121"/>
+<area shape="rect" id="Node000014" href="$group__elements.html#ad893ef9c13a15464c96d8a85c08af30f" title=" " alt="" coords="1168,208,1316,232"/>
+<area shape="poly" id="edge13_Node000013_Node000014" title=" " alt="" coords="1108,184,1179,203,1173,204,1109,189"/>
+<area shape="rect" id="Node000016" href="$structsvg_1_1transform.html#acf9836f4ba647f0dd2b53963a0f714d0" title=" " alt="" coords="1171,160,1313,184"/>
+<area shape="poly" id="edge15_Node000015_Node000016" title=" " alt="" coords="1086,125,1185,155,1179,155,1087,131"/>
+<area shape="rect" id="Node000017" href="$namespacesvg.html#a74ca2344cea417d9107d56f4f53c5b0b" title="Return a finished text element that the caller can add to a drawing." alt="" coords="1192,112,1292,136"/>
+<area shape="poly" id="edge16_Node000015_Node000017" title=" " alt="" coords="1095,115,1179,120,1174,122,1096,120"/>
+<area shape="rect" id="Node000018" href="$group__elements.html#aad29e1daf75bdcd69a39575a6807fa0f" title="Either serialize immediately (as below), or create data structure that adds data to data_vec and then..." alt="" coords="1364,180,1490,217"/>
+<area shape="poly" id="edge17_Node000017_Node000018" title=" " alt="" coords="1283,133,1317,145,1377,173,1372,173,1315,150,1283,139"/>
+<area shape="rect" id="Node000027" href="$group__elements.html#ga13c46848317034d16c62a7d2061ba3d6" title=" " alt="" coords="1364,105,1490,142"/>
+<area shape="poly" id="edge29_Node000017_Node000027" title=" " alt="" coords="1292,121,1351,123,1346,124,1293,126"/>
+<area shape="rect" id="Node000028" href="$group__elements.html#ae45bec611a6ec17ea46aab6d680ae042" title=" " alt="" coords="1364,241,1490,278"/>
+<area shape="poly" id="edge30_Node000017_Node000028" title=" " alt="" coords="1292,132,1317,146,1335,166,1343,187,1350,207,1366,227,1370,233,1365,232,1362,231,1345,209,1338,188,1330,169,1314,150,1292,137"/>
+<area shape="rect" id="Node000019" href="$structsvg_1_1typography.html#adbc62f74f1fed3f7c77567250f084f83" title=" " alt="" coords="1539,236,1677,273"/>
+<area shape="poly" id="edge18_Node000018_Node000019" title=" " alt="" coords="1489,215,1535,231,1530,231,1489,220"/>
+<area shape="rect" id="Node000020" href="$namespacesvg.html#ac10e7d47d031b121174fc0e65232980f" title="Convert point_2t to string." alt="" coords="1758,298,1853,322"/>
+<area shape="poly" id="edge28_Node000018_Node000020" title=" " alt="" coords="1473,215,1493,227,1507,243,1516,257,1525,271,1540,283,1590,302,1644,312,1696,315,1745,317,1740,317,1696,321,1643,317,1589,307,1538,287,1521,275,1512,260,1503,246,1489,231,1473,220"/>
+<area shape="rect" id="Node000022" href="$group__elements.html#a53d72a7ff728ad1d4d027254530bcf3d" title=" " alt="" coords="1542,409,1675,446"/>
+<area shape="poly" id="edge21_Node000018_Node000022" title=" " alt="" coords="1478,214,1493,227,1508,250,1515,272,1517,313,1520,354,1527,374,1541,395,1543,400,1538,398,1537,399,1522,377,1514,355,1512,313,1510,273,1503,252,1489,231,1477,220"/>
+<area shape="rect" id="Node000024" href="$namespacesvg.html#ac91e1a80dd6b2df85fd06a07320bc6ce" title="Escape unescaped data for a double&#45;quoted XML attribute value." alt="" coords="1934,272,2098,296"/>
+<area shape="poly" id="edge25_Node000018_Node000024" title=" " alt="" coords="1491,192,1571,190,1670,192,1779,201,1886,221,1938,239,1984,264,1979,264,1936,244,1885,226,1778,207,1670,197,1571,195,1492,197"/>
+<area shape="rect" id="Node000026" href="$namespacesvg.html#a26bf6966511ae3c348843c1881b190d8" title="Escape unescaped data for an XML text node." alt="" coords="1947,165,2084,189"/>
+<area shape="poly" id="edge26_Node000018_Node000026" title=" " alt="" coords="1490,183,1539,177,1645,171,1751,168,1934,173,1929,174,1751,174,1645,176,1539,182,1491,189"/>
+<area shape="poly" id="edge19_Node000019_Node000020" title=" " alt="" coords="1676,271,1749,294,1744,294,1675,276"/>
+<area shape="rect" id="Node000021" href="$structsvg_1_1typography.html#a174c1ffb4e56214d71523ffe7e422561" title=" " alt="" coords="1741,236,1870,273"/>
+<area shape="poly" id="edge20_Node000019_Node000021" title=" " alt="" coords="1677,252,1729,254,1723,255,1678,257"/>
+<area shape="rect" id="Node000023" href="$group__elements.html#ae50258851ebbaf08c7eebc3fbdbf1ac8" title="Common transforms include rotate(180)." alt="" coords="1725,380,1886,417"/>
+<area shape="poly" id="edge22_Node000022_Node000023" title=" " alt="" coords="1675,415,1712,412,1707,413,1676,420"/>
+<area shape="poly" id="edge23_Node000023_Node000024" title=" " alt="" coords="1840,377,1977,304,1982,302,1842,382"/>
+<area shape="rect" id="Node000025" href="$namespacesvg_1_1detail.html#a0dabd749799988c1aae4474d923c6fd1" title="Escape unescaped character data at its XML serialization boundary. Existing entity spellings are data..." alt="" coords="2146,248,2297,272"/>
+<area shape="poly" id="edge24_Node000024_Node000025" title=" " alt="" coords="2098,271,2133,270,2128,271,2099,277"/>
+<area shape="poly" id="edge27_Node000026_Node000025" title=" " alt="" coords="2048,187,2178,242,2173,241,2047,192"/>
+<area shape="poly" id="edge32_Node000029_Node000012" title=" " alt="" coords="678,88,760,105,755,106,679,93"/>
+<area shape="poly" id="edge54_Node000032_Node000007" title=" " alt="" coords="426,447,535,615,541,622,536,620,531,619,423,451"/>
+<area shape="poly" id="edge41_Node000032_Node000009" title=" " alt="" coords="435,422,532,365,560,354,555,357,535,370,438,427"/>
+<area shape="poly" id="edge36_Node000032_Node000013" title=" " alt="" coords="477,425,533,416,619,409,731,403,787,397,838,389,881,376,912,359,927,342,935,325,938,289,940,250,947,229,960,209,974,199,978,196,964,212,952,231,945,251,944,289,940,326,932,345,916,363,883,381,840,394,788,403,731,408,619,414,534,421,478,430"/>
 <area shape="rect" id="Node000033" href="$namespacesvg.html#a6b1624bb42af7e9269fc6088e6a26fd7" title="Adjust angle above to CW/CCW orientation." alt="" coords="533,213,699,237"/>
-<area shape="poly" id="edge37_Node000032_Node000033" title=" " alt="" coords="423,447,466,381,531,298,586,249,590,245,535,301,471,385,427,450"/>
+<area shape="poly" id="edge37_Node000032_Node000033" title=" " alt="" coords="425,423,469,368,531,298,587,249,591,245,535,302,473,371,428,427"/>
 <area shape="rect" id="Node000034" href="$namespacesvg.html#a8049c9c931294d04d25967268d85d226" title="Import svg file, convert it to svg_element for insertion. ifile is a plain SVG file with a 1:1 aspect..." alt="" coords="545,474,687,498"/>
-<area shape="poly" id="edge40_Node000032_Node000034" title=" " alt="" coords="477,466,533,475,528,476,478,471"/>
-<area shape="rect" id="Node000035" href="$namespacesvg.html#a1a3bf270598169ec9826a0e19ea9e758" title="Get the label space. Value &#45;&gt; Name, as a string where value has labelspaces of fill NB: Should be the..." alt="" coords="545,522,687,546"/>
-<area shape="poly" id="edge42_Node000032_Node000035" title=" " alt="" coords="444,471,534,508,557,517,552,518,532,513,444,476"/>
-<area shape="rect" id="Node000036" href="$namespacesvg.html#acf3b42875f3a4e7bee10c21670c166cc" title="The smallest (satellite) radius size allowed in a kusama orbit." alt="" coords="544,621,688,645"/>
-<area shape="poly" id="edge43_Node000032_Node000036" title=" " alt="" coords="425,471,468,533,499,569,535,600,558,615,553,615,532,605,495,572,463,536,423,476"/>
-<area shape="rect" id="Node000037" href="$namespacesvg.html#a0aae5e63973d0526fe0dbdda0b371ec8" title="Embed svg in group element." alt="" coords="771,582,890,606"/>
-<area shape="poly" id="edge44_Node000032_Node000037" title=" " alt="" coords="428,471,472,515,502,538,534,556,590,575,648,586,705,592,758,596,753,597,704,598,647,592,589,580,532,561,499,542,468,519,427,476"/>
-<area shape="rect" id="Node000045" href="$namespacesvg.html#a3b4b07213c6b39323069da0ee61cd4f0" title="Make circle element." alt="" coords="1186,425,1298,449"/>
-<area shape="poly" id="edge56_Node000032_Node000045" title=" " alt="" coords="477,457,1172,437,1170,441,477,462"/>
-<area shape="poly" id="edge38_Node000033_Node000030" title=" " alt="" coords="679,235,755,251,750,253,680,240"/>
-<area shape="poly" id="edge39_Node000033_Node000031" title=" " alt="" coords="698,218,736,217,732,219,700,223"/>
-<area shape="poly" id="edge45_Node000037_Node000013" title=" " alt="" coords="842,580,1009,412,1013,409,845,584"/>
-<area shape="poly" id="edge49_Node000037_Node000016" title=" " alt="" coords="845,580,894,544,926,525,961,510,1010,497,1061,489,1158,484,1153,485,1062,494,1011,502,963,516,929,530,897,549,847,584"/>
-<area shape="rect" id="Node000038" href="$group__elements.html#acafbdd950c6c2639c9d376c3eab696e5" title=" " alt="" coords="974,525,1108,562"/>
-<area shape="poly" id="edge46_Node000037_Node000038" title=" " alt="" coords="882,579,957,564,962,563,883,585"/>
-<area shape="rect" id="Node000039" href="$group__elements.html#gaab139e518fe9d07003dbcc1fdfdad955" title=" " alt="" coords="976,648,1106,685"/>
-<area shape="poly" id="edge47_Node000037_Node000039" title=" " alt="" coords="868,604,973,642,968,642,867,609"/>
-<area shape="rect" id="Node000041" href="$structsvg_1_1transform.html#a9053c6d65a0bf6f82e4c85a71cc42079" title=" " alt="" coords="972,757,1110,781"/>
-<area shape="poly" id="edge50_Node000037_Node000041" title=" " alt="" coords="840,604,887,670,922,709,964,743,975,751,969,750,960,747,919,713,883,674,838,609"/>
-<area shape="rect" id="Node000042" href="$group__elements.html#a5c8c4f93df6e84523f788aa7f98bcab8" title="For groups of elements that have the same name." alt="" coords="976,587,1106,623"/>
-<area shape="poly" id="edge51_Node000037_Node000042" title=" " alt="" coords="890,595,963,601,958,601,890,600"/>
-<area shape="rect" id="Node000044" href="$structsvg_1_1transform.html#a0c20aee54dbd3136799b17e12d3cb718" title=" " alt="" coords="962,709,1120,733"/>
-<area shape="poly" id="edge54_Node000037_Node000044" title=" " alt="" coords="845,604,895,648,928,673,963,695,978,704,973,703,961,699,925,677,891,652,843,609"/>
-<area shape="rect" id="Node000040" href="$group__elements.html#a71cf2eb89a562527f14c4ca4c027c2b9" title=" " alt="" coords="1177,648,1307,685"/>
-<area shape="poly" id="edge48_Node000039_Node000040" title=" " alt="" coords="1106,664,1164,666,1159,666,1106,669"/>
-<area shape="rect" id="Node000043" href="$group__elements.html#ab84e1bc08d2d2a71ab05521af65d7585" title=" " alt="" coords="1544,579,1673,615"/>
-<area shape="poly" id="edge52_Node000042_Node000043" title=" " alt="" coords="1106,601,1530,598,1525,598,1106,607"/>
-<area shape="poly" id="edge53_Node000043_Node000024" title=" " alt="" coords="1673,592,1774,582,1830,573,1885,560,1935,542,1977,524,1982,522,1937,547,1886,565,1831,578,1774,587,1673,597"/>
-<area shape="rect" id="Node000046" href="$group__elements.html#a519382631540ecedee961bfb53e9ae87" title=" " alt="" coords="1364,531,1491,567"/>
-<area shape="poly" id="edge57_Node000045_Node000046" title=" " alt="" coords="1291,447,1317,460,1333,474,1342,488,1351,502,1365,516,1372,523,1366,522,1362,520,1347,505,1338,491,1329,478,1314,465,1290,452"/>
-<area shape="rect" id="Node000047" href="$group__elements.html#a238b38ca99a1cf6c2baf80c8e4338d99" title=" " alt="" coords="1542,239,1675,275"/>
-<area shape="poly" id="edge59_Node000045_Node000047" title=" " alt="" coords="1281,422,1314,403,1329,385,1337,368,1345,350,1362,332,1391,317,1432,301,1529,276,1524,277,1433,306,1393,322,1365,336,1350,353,1342,370,1333,388,1317,407,1283,427"/>
-<area shape="rect" id="Node000048" href="$group__elements.html#ga98a1538c46e39122d8199c12b3a57b5d" title=" " alt="" coords="1364,469,1491,506"/>
-<area shape="poly" id="edge61_Node000045_Node000048" title=" " alt="" coords="1288,447,1351,466,1346,466,1288,452"/>
-<area shape="rect" id="Node000049" href="$group__elements.html#a793cb6b40b2aea335b11f14fd327cde8" title=" " alt="" coords="1364,408,1491,445"/>
-<area shape="poly" id="edge62_Node000045_Node000049" title=" " alt="" coords="1298,431,1351,430,1346,431,1299,436"/>
-<area shape="poly" id="edge58_Node000046_Node000022" title=" " alt="" coords="1491,540,1529,539,1523,540,1492,546"/>
-<area shape="poly" id="edge60_Node000047_Node000020" title=" " alt="" coords="1675,273,1749,296,1744,297,1675,279"/>
+<area shape="poly" id="edge40_Node000032_Node000034" title=" " alt="" coords="467,447,553,470,548,471,467,452"/>
+<area shape="rect" id="Node000035" href="$namespacesvg.html#acf3b42875f3a4e7bee10c21670c166cc" title="The smallest (satellite) radius size allowed in a kusama orbit." alt="" coords="544,581,688,605"/>
+<area shape="poly" id="edge42_Node000032_Node000035" title=" " alt="" coords="426,447,470,501,500,533,535,560,560,575,554,575,532,565,497,537,466,505,425,452"/>
+<area shape="rect" id="Node000036" href="$namespacesvg.html#a0aae5e63973d0526fe0dbdda0b371ec8" title="Embed svg in group element." alt="" coords="771,424,890,448"/>
+<area shape="poly" id="edge43_Node000032_Node000036" title=" " alt="" coords="477,434,757,435,753,437,478,439"/>
+<area shape="rect" id="Node000044" href="$namespacesvg.html#a3b4b07213c6b39323069da0ee61cd4f0" title="Make circle element." alt="" coords="1186,545,1298,569"/>
+<area shape="poly" id="edge55_Node000032_Node000044" title=" " alt="" coords="432,447,476,479,504,495,534,508,620,531,710,548,799,559,888,565,1048,567,1173,563,1168,564,1048,572,887,570,799,564,709,553,619,536,532,513,502,500,473,484,431,452"/>
+<area shape="poly" id="edge38_Node000033_Node000030" title=" " alt="" coords="687,235,746,247,741,248,688,240"/>
+<area shape="poly" id="edge39_Node000033_Node000031" title=" " alt="" coords="698,213,736,211,732,213,700,218"/>
+<area shape="poly" id="edge44_Node000036_Node000013" title=" " alt="" coords="886,421,912,403,929,379,936,355,938,331,937,307,936,258,944,232,960,206,970,199,974,196,964,209,949,235,942,259,942,307,943,331,941,356,933,381,916,407,889,426"/>
+<area shape="poly" id="edge48_Node000036_Node000016" title=" " alt="" coords="885,421,912,403,926,384,932,366,935,327,937,289,945,269,960,249,1043,222,1181,187,1176,189,1044,227,964,254,950,272,942,290,940,328,938,367,930,387,916,407,888,426"/>
+<area shape="rect" id="Node000037" href="$group__elements.html#acafbdd950c6c2639c9d376c3eab696e5" title=" " alt="" coords="974,360,1108,397"/>
+<area shape="poly" id="edge45_Node000036_Node000037" title=" " alt="" coords="876,421,962,400,957,401,878,426"/>
+<area shape="rect" id="Node000038" href="$group__elements.html#gaab139e518fe9d07003dbcc1fdfdad955" title=" " alt="" coords="976,421,1106,458"/>
+<area shape="poly" id="edge46_Node000036_Node000038" title=" " alt="" coords="890,434,963,438,958,439,890,439"/>
+<area shape="rect" id="Node000040" href="$structsvg_1_1transform.html#a9053c6d65a0bf6f82e4c85a71cc42079" title=" " alt="" coords="972,264,1110,288"/>
+<area shape="poly" id="edge49_Node000036_Node000040" title=" " alt="" coords="883,421,912,403,923,390,929,378,935,351,941,325,948,311,960,298,965,297,970,294,964,302,953,314,946,326,940,352,934,379,928,393,916,407,885,426"/>
+<area shape="rect" id="Node000041" href="$group__elements.html#a5c8c4f93df6e84523f788aa7f98bcab8" title="For groups of elements that have the same name." alt="" coords="976,483,1106,519"/>
+<area shape="poly" id="edge50_Node000036_Node000041" title=" " alt="" coords="871,445,968,478,963,478,871,451"/>
+<area shape="rect" id="Node000043" href="$structsvg_1_1transform.html#a0c20aee54dbd3136799b17e12d3cb718" title=" " alt="" coords="962,312,1120,336"/>
+<area shape="poly" id="edge53_Node000036_Node000043" title=" " alt="" coords="877,421,912,403,927,389,936,375,945,360,960,346,969,343,974,341,964,350,949,363,940,377,931,392,916,407,879,426"/>
+<area shape="rect" id="Node000039" href="$group__elements.html#a71cf2eb89a562527f14c4ca4c027c2b9" title=" " alt="" coords="1177,415,1307,451"/>
+<area shape="poly" id="edge47_Node000038_Node000039" title=" " alt="" coords="1106,435,1164,435,1159,436,1107,440"/>
+<area shape="rect" id="Node000042" href="$group__elements.html#ab84e1bc08d2d2a71ab05521af65d7585" title=" " alt="" coords="1544,471,1673,507"/>
+<area shape="poly" id="edge51_Node000041_Node000042" title=" " alt="" coords="1106,497,1530,490,1525,491,1106,502"/>
+<area shape="poly" id="edge52_Node000042_Node000024" title=" " alt="" coords="1673,484,1722,478,1776,468,1832,451,1884,427,1920,400,1952,368,1997,310,2002,307,1956,372,1924,404,1887,431,1834,456,1777,473,1722,483,1674,489"/>
+<area shape="rect" id="Node000045" href="$group__elements.html#a519382631540ecedee961bfb53e9ae87" title=" " alt="" coords="1364,527,1491,563"/>
+<area shape="poly" id="edge56_Node000044_Node000045" title=" " alt="" coords="1298,551,1351,550,1346,550,1298,556"/>
+<area shape="rect" id="Node000046" href="$group__elements.html#a238b38ca99a1cf6c2baf80c8e4338d99" title=" " alt="" coords="1542,348,1675,385"/>
+<area shape="poly" id="edge58_Node000044_Node000046" title=" " alt="" coords="1264,542,1380,478,1538,395,1548,392,1553,391,1540,399,1382,482,1266,547"/>
+<area shape="rect" id="Node000047" href="$group__elements.html#ga98a1538c46e39122d8199c12b3a57b5d" title=" " alt="" coords="1364,588,1491,625"/>
+<area shape="poly" id="edge60_Node000044_Node000047" title=" " alt="" coords="1290,567,1351,586,1346,585,1289,572"/>
+<area shape="rect" id="Node000048" href="$group__elements.html#a793cb6b40b2aea335b11f14fd327cde8" title=" " alt="" coords="1364,649,1491,686"/>
+<area shape="poly" id="edge61_Node000044_Node000048" title=" " alt="" coords="1261,567,1365,635,1375,643,1370,641,1362,639,1260,572"/>
+<area shape="poly" id="edge57_Node000045_Node000022" title=" " alt="" coords="1448,524,1488,491,1538,456,1545,454,1550,453,1540,461,1491,495,1451,529"/>
+<area shape="poly" id="edge59_Node000046_Node000020" title=" " alt="" coords="1675,345,1744,327,1749,326,1676,350"/>
 </map>
