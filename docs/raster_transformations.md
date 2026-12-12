@@ -55,9 +55,11 @@ c++ -std=c++20 -Isrc raster_transformations.cc -o raster_transformations
 ./raster_transformations > raster_transformations.svg
 ```
 
-Inspect the change in the marks from light to dark. Now set `width_mm` to
-`50` and run again. Resolving a wider drawing gives the engine more room
-for marks at the specified print widths and gaps. Enlarging the first SVG
-would enlarge every dot and gap along with it. For a change of ink alone,
-reuse the resolved drawing with another paint specification.
+Inspect the change in the marks from light to dark. Save the first SVG,
+change `recipe.width_mm = 25` to `recipe.width_mm = 12.5` and rebuild.
+Compare both drawings at the same physical scale. At half the width,
+the renderer fits fewer marks to preserve the specified print widths and
+gaps. Shrinking the original SVG would halve the diameter of every dot.
+For a change of ink alone, reuse the resolved drawing with another paint
+specification.
 [Preparation, resolution and paint](portrait.md#boundaries)
