@@ -1,0 +1,15 @@
+{
+  "schema": "izzi.movement/1",
+  "viewport": [900, 360],
+  "duration": 6,
+  "camera": {
+    "id": "trace-swash-limit",
+    "path": {
+      "family": "wave-beach", "kind": "swash-marks",
+      "params": {"stroke": 2, "span": 500, "grain_mm": 0.35, "force": 0.8, "duration_s": 90},
+      "samples": 48, "reverse": false
+    },
+    "start": [80, 220], "end": [820, 220], "duration": 6, "easing": "ease-in-out"
+  },
+  "layers": []
+}

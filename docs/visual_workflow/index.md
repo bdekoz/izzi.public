@@ -8,11 +8,9 @@ production routes and review. Its task groups are mirrored below.
 
 ## Graphics
 
-- SVG authoring: [examples](../../examples), [patterns](../generative_patterns.md),
-  [colors](../generative_colors.md), [movement](../generative_movement.md),
-  [visualization](../generative_visualization.md)
+- [Family guides](../../index.md#documentation) · [Rendered SVG examples](../examples_detail.md#as-rendered-svg)
 - [Native form studies](../development/examples-workflows.md)
-- [Authored compositions](../development/examples-workflows.md#what-each-workflow-checks)
+- [Combinatorics & Composition](../composition.md) · [Authored compositions](../development/examples-workflows.md#what-each-workflow-checks)
 - [Typed graph boundary](../graph.md)
 - [Geometry headers, polyhedral net and 3D atlas](../development/20261129.non_platonic_geometry.md)
 - [Guilloche field geometry and plate paint](../generative_patterns/guilloche-expanded-field.md)
@@ -20,11 +18,12 @@ production routes and review. Its task groups are mirrored below.
 
 ## Motion and video
 
+- [1080p video production, from shot proof to master and screening copy](../visual_workflow.md#1080p-video-production)
 - [MOSS appearance and local animation](tool_moss_local.md)
 - [Duotone 111 museum cut and frame verification](../development/sessions/20261125.moebius_style_transfer_stage_4.md#november-26-fourth-review)
 - [Seedance image-to-video](tool_seedance.md)
 - [Guilloche reels and title cards](tool_guilloche.md)
-- [Screen media glitch](../generative_movement/screen-glitch.md)
+- [Camera paths and layer timing](../generative_movement.md) · [Film and signal effects](../generative_movement/screen-glitch.md)
 - [Supercut usage](../supercut.md)
 - [DOCX word title videos](tool_docx_word_titles.md)
 

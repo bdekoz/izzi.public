@@ -10,6 +10,11 @@ Start with the [runnable example](../../examples/screen-glitch/main.cc), the
 [complete JSON recipe](../../examples/screen-glitch/recipe.json), or the
 [generated API reference](../html/screen-glitch/index.html).
 
+Use [Movement](../generative_movement.md) to set the camera path and layer
+timing. Choose the film or signal effects here, then follow the
+[visual workflow](../visual_workflow.md#1080p-video-production) to encode and
+check the finished edit.
+
 The facade owns ordered stages, stable stage identities, seeds, clocks,
 resource limits and receipts. It delegates film material work to the film
 engine, analog transfer work to the video engine, and receiver/display work to
@@ -443,6 +448,9 @@ versioned documents. The engine guides above document their individual
 controls and rendering interfaces.
 
 ## Review and delivery
+
+Run `make video-glitch-check` for the film and signal tests. For a
+comparison with other families, build the example books and their reels.
 
 ```sh
 make examples-forms-pilot

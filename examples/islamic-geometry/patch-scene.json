@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/izzi.guilloche-scene-1.schema.json",
+  "schema_version": "izzi.guilloche-scene/1",
+  "scene_id": "two-penrose-windows",
+  "canvas": {"width": 520, "height": 220, "background": "#FAF6EC"},
+  "content": {"kind": "none", "accessible_label": "The same Penrose field in two overlapping windows"},
+  "treatment": {"kind": "floral-cycloid", "seed": 1, "floral_group_range": [1, 1],
+                "petal_range": [5, 5], "cycloid_amplitude": 0, "density": "standard"},
+  "layout": {
+    "kind": "radial", "symmetry_order": 2, "center": [260, 110], "radius": 80,
+    "include_radial_field": false,
+    "geometries": [
+      {"id": "first-window", "kind": "tiling_patch", "rule": "penrose_p3", "origin": [130, 110],
+       "pitch": 28, "window": [-112, -84, 112, 84], "ink": "construction"},
+      {"id": "shifted-window", "kind": "tiling_patch", "rule": "penrose_p3", "origin": [362, 110],
+       "pitch": 28, "window": [-84, -84, 140, 84], "ink": "combined"}
+    ]
+  },
+  "palette": {"colors": ["#21353A"], "stroke_width": 1, "opacity": 1, "blend": "normal"},
+  "review": {"profile": "experimental", "human_acceptance": "PENDING"}
+}

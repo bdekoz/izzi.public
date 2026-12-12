@@ -1,80 +1,32 @@
-# Family: movement (paths, camera, serialization)
+# Camera and layer paths
 
-For distortion of native artwork, see [video glitch](video-glitch.md): seven
-signal/artifact families, process parameters, and the `izzi.video-glitch/1`
-contract. Its event ramps are self-contained, so the geometry API does not
-inherit the movement header's media/JSON dependencies.
+A movement document describes a camera and any layers that move over it. The native API samples positions in viewport coordinates. The same camera document can be written by an author or estimated from footage. [Movement API](../html/izzi-svg-movement_8h.html) · [Other movement and signal effects](../generative_movement.md)
 
-Header: `src/izzi-svg-movement.h`.
+## Author a movement document
 
-## Terminology
+| Type | What it controls |
+| --- | --- |
+| `movement_document` | A viewport, total duration in seconds, one camera segment and zero or more layer segments. |
+| `movement_segment` | A named path with start and end coordinates, its own duration and one of four easing curves. `sample_segment` takes elapsed seconds. |
+| `movement_path` | A family and kind, numeric parameters, sample count and optional reversal. `sample_path` takes normalized progress. |
 
-- **Movement document** — one animation: viewport, total duration, a camera
-  segment, and layered segments (ripple/raindrop/wave).
-- **One-path** — an element or camera follows a generated SVG path from a
-  start location to an end location over a duration.
-- **Multi-path** — a camera track plus layered paths composed over it.
-- **Path reference** — family + kind + numeric params; the path is generated
-  by a `generation_pattern` family (roulette, surface tension, hamonshu, ...)
-  and sampled 0..1 over the segment.
+The path generator supports roulette trochoids, named Hamonshū motifs, surface-tension contours and individual Beach Features strokes. A line is enough for a simple pan. The Asama example uses a trochoid camera track and three layers over 194.733 seconds. It writes an `izzi.movement/1` document and draws its camera path with start and end markers. [Path generation and sampling](../html/izzi-svg-movement_8h.html) · [Asama example](../../examples/movement-asama-loops.cc)
 
-## API surface
+With family `wave-beach`, choose a feature by its ID and a connected line by its zero-based `stroke`. The example follows the third swash limit between two points at the same height. Set the endpoints equal to trace a closed dome rim in place. [Parameters and geometry](../generative_patterns/wave-beach-features.md#follow-a-mark) · [Editable movement document](../../examples/wave-beach.movement.json)
 
-- `enum class easing { linear, ease_in, ease_out, ease_in_out }` and
-  `apply_easing(t01, ease)`.
-- `struct movement_path` — family, kind, params, samples, reverse;
-  `param(name, fallback)`.
-- `struct movement_segment` — id, path, start, end, duration, easing.
-- `struct movement_document` — viewport, duration, camera, layers.
-- `generate_path_points(path, origin)` — deterministic sample points
-  (roulette trochoid, hamonshu catalogue motifs via `make_motif_path`, and
-  surface-tension field contours via `resolve(scene_spec)` wired; unknown
-  kinds fall back to a straight line).
-- `sample_path(path, start, end, t01)` / `sample_segment(segment, t)` —
-  point at time, mapped onto the segment's start/end (endpoints exact).
-- `emit_movement_json(doc)` — compact serialization (schema
-  `izzi.movement/1`); parsing is staged.
+Use `emit_movement_json` to serialize the document and `movement_from_json` to read it into C++. The native preview reads the camera segment and writes the sampled path to SVG. [Camera preview program](../../examples/movement-camera-preview.cc)
 
-## Config
+## Estimate a pan from a clip
 
-Path family/kind/params, start/end locations, duration in seconds, easing,
-sample count, viewport. Determinism: all sampling is pure; stochastic paths
-use seeded generation.
+From the repository root, replace `clip.mp4` with the footage to sample. FFmpeg and ffprobe are required. The review target also uses Inkscape to rasterize the SVGs. Frame sampler · Review generator
 
-## Tests and examples
+```sh
+python3 scripts/extract-movement.py --input clip.mp4 --out build/camera.movement.json
+make movement-review MOVEMENT_CAMERA_JSON=build/camera.movement.json
+```
 
-- `examples/movement-asama-loops.cc` — re-creates the
-  `resources.rizal/asama-loops/asama-01-roji-1.0-5px.mkv` alley pan: camera along
-  a roulette trochoid (194.733 s) plus ripple/raindrop/wave layers; emits
-  `movement-asama-01-roji.json` and a deterministic SVG path preview.
-  Registered as `movement.asama-loops.demo` (CTest) and `make
-  movement-check`.
-- Header self-containment covers `izzi-svg-movement.h`.
+By default the extractor samples two 160 × 90 grayscale frames per second. Between frames it records the shift of the brightness centroid and the mean absolute pixel difference in `motion_trace`. It maps the cumulative shift to a straight pan in a 1920 × 1080 viewport. The preview draws this start-to-end pan. Inspect the per-sample trace in the original JSON for changes during the clip.
 
-## Usage
+## Examples and checks
 
-- Camera tracking descriptions for here-lies-trouble and the time-to-die
-  seed corpus (planned `scripts/extract-movement.py`).
-- Layered ripple/raindrop/wave movement for future izzi animations.
-
-## Assessment
-
-Status: `ASSESSED-FIRST-PASS`.
-
-Open items (2026-08-14 movement proposal):
-
-- ~~Wire surface-tension and hamonshu point generators~~ — **done**
-  (2026-08-15): hamonshu kinds sample the real catalogue motif geometry
-  (e.g., `nested-current-scrolls` → 808 points); surface-tension kinds run
-  the deterministic field/contour extraction (minimal single-source scene,
-  level 0.3). Per-kind scene presets (matching the plate examples) remain a
-  follow-up.
-- `movement_from_json` parser and SRT/subtitle timing integration.
-- `scripts/extract-movement.py` for video-to-camera-movement extraction.
-- Portal `generation-movement-20260814` index (gated on portal
-  authorization).
-
-## Links
-
-- Proposal: `docs/development/sessions/20260814.movement.md`
-- Pattern families: `docs/generative_patterns/`; color: `docs/generative_colors/`
+Run `make movement-check` for the Asama output and the native reference-motion test. To animate the artwork itself, the reference-motion API applies orbit, ripple, stroke, lattice, handoff and phase changes to native geometry. Use the keyframe guide for seeded still compositions and the production workflow for timing, sound and encoded delivery. [Reference-motion API](../html/izzi-svg-reference-motion_8h.html) · [Keyframe guide](../generative_patterns/keyframes.md) · [1080p production workflow](../visual_workflow.md#1080p-video-production)

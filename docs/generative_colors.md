@@ -1,50 +1,35 @@
 # Generative color families
 
-First-pass index for the generative color and palette surface implemented in
-`izzi/src/`. This is a pointer index only; the family entries hold the
-content. The section mirrors the structure of
-[generative pattern families](generative_patterns.md) as a parallel tree.
+Izzi supplies named palettes for SVG artwork, seeded color bands for variations within a hue, and RGB/HSV conversions and tints. Choose a palette when order matters across several figures. Use a band when a composition needs related variations. [Color API guide](generative_colors/color.md) · [Palette reference](html/izzi-svg-color-palette_8h.html)
 
-## docs/generative_colors index
+## Choose a palette
 
-| File | Content |
+`svg::spectrum<svg::palette_kind::izzi>()` selects the Izzi palette. Each tag selects a compile-time table. The counts below include repeated entries and stop before the trailing `color::none` sentinel. The example passes the entire table to the swatch renderer, so its SVG also has a position for the sentinel. Palette definitions · [Swatch example](../examples/color-palette-kind.cc)
+
+| Palette | Selection tag | Entries before the sentinel |
+| --- | --- | ---: |
+| Izzi | `izzi` | 153 |
+| Izzi by hue | `izzi_hue` | 132 |
+| Traditional colors of Japan | `jp` | 117 |
+| ColorBrewer, six 3-step sequential ramps | `colorbrewer2s3s` | 18 |
+| ColorBrewer, six 7-step sequential ramps | `colorbrewer2s7s` | 42 |
+| ColorBrewer, six 9-step sequential ramps | `colorbrewer2s9s` | 54 |
+| CIECAM02 | `ciecam02` | 72 |
+| CIECAM16 | `ciecam16` | 60 |
+| CIECAM16 with J fixed at 70 | `ciecam16j70` | 88 |
+| ESRI bathymetry, small | `esri_s_bathymetry` | 7 |
+| ESRI bathymetry, medium | `esri_m_bathymetry` | 11 |
+
+`make docs-release-check` compares each count with `spectrum<K>().size() - 1` and reports the tag and expected count when a table changes. [Release checks](building.md#documentation-checks-and-api-generation)
+
+## Bands, tints and swatches
+
+| Task | API or example |
 | --- | --- |
-| `index.md` | Directory entry page mirroring this index |
-| `color.md` | Family entry: color (palettes, bands, RGB/HSV quantization, perceptual tint helpers) |
-| `assessment_plan.md` | Assessment plan and per-family entry template |
-| `images/` | Rendered previews from the parameter-space visual testers (gallery below; regenerated per the 2026-08-14 color proposal) |
+| Generate a band from a named hue | `make_color_band` accepts an RGB or HSV model and a seed. The RGB path mixes in linear-light sRGB. The HSV path varies saturation and value. [Band reference](html/izzi-svg-color-band_8h.html) · [Four-band example](../examples/color-band-expand-to-larger.cc) |
+| Reproduce a selection | Pass a seeded engine to `random_color`, keep a `color_cursor` for sequence position, or retain a `color_band_cache` for repeated draws. [Palette accessors](html/izzi-svg-color-palette_8h.html) · [Band cache](html/izzi-svg-color-band_8h.html) |
+| Compare color coordinates or lighten a color | `color_qi` holds RGB channels from 0 to 255. `color_qf` uses hue in degrees and saturation/value from 0 to 1. It provides stepwise and percentage tint methods. [Color reference](html/izzi-svg-color_8h.html) · [RGB/HSV comparison](../examples/color-rgb-hsv-2.cc) · [Tint study](../examples/color-tint-perceptual-1.cc) |
 
-## Family index (izzi/src)
+## Examples and checks
 
-| Family | Headers | Docs / notes |
-| --- | --- | --- |
-| color | `src/izzi-svg-color.h`, `src/izzi-svg-color-palette.h`, `src/izzi-svg-color-band.h` (grid renderer `display_color_qis` in `src/izzi-svg-render-basics.h`) | `docs/generative_colors/color.md`; proposal `docs/development/sessions/20260814.color.md` |
-
-## Visual-tester gallery
-
-Each palette object behind the `palette_kind` selection tag in
-`src/izzi-svg-color-palette.h` has an individual review page; the band, tint,
-and RGB↔HSV parameter-space exercises are carried forward from the
-2026-08-14 proposal. Previews are regenerated from current source during the
-color render step (Plan C of the 2026-08-14 proposal) and land in
-`docs/generative_colors/images/`; the prior 2026-08-14 generation baseline is
-removed from the portal.
-
-| Example | Content | Preview status |
-| --- | --- | --- |
-| `palette-izzi` | full default izzi palette (234 swatches) | LIVE — [palette-20260822-index](https://situationshipin.space/review/palette-20260822-index/) |
-| `palette-izzi-hue` | hue-only izzi palette, black/white/gray removed (213 swatches) | LIVE (same index) |
-| `palette-jp` | traditional colors of Japan (117 swatches) | LIVE (same index) |
-| `palette-colorbrewer2s3s/7s/9s` | ColorBrewer 2.0 single-hue 3/7/9-class sequential ramps | LIVE (same index) |
-| `palette-ciecam02` | CIECAM02 category-constrained set (72 swatches) | LIVE (same index) |
-| `palette-ciecam16` | CIECAM16 palette (60 swatches) | LIVE (same index) |
-| `palette-ciecam16j70` | CIECAM16 at fixed lightness J=70 (88 swatches) | LIVE (same index) |
-| `palette-esri-s-bathymetry` | ESRI shallow bathymetry ramp (7 swatches) | LIVE (same index) |
-| `palette-esri-m-bathymetry` | ESRI mid bathymetry ramp (11 swatches) | LIVE (same index) |
-| `color-band-expand-to-larger-v2` | four 100-swatch band sweeps (blue/orange/purple/red), HSV-sorted (issue #70) | LIVE (same index) |
-| `color-tint-perceptual-1/2` | perceptual tint exercises | LIVE (same index) |
-| `color-rgb-hsv-2/3` | RGB↔HSV quantization grids (up to 266 swatches) | LIVE (same index) |
-
-Status: `SECTION-CURRENT-20260822; PALETTE-KIND-PAGES-COMPLETE;
-PORTAL-INDEX-LIVE; PRIOR-20260814-BASELINE-REMOVED;
-SHARED-VIA-PUBLIC-MIRROR`
+Run `make color-check` for the palette examples, functional checks and vocabulary check. Run `make color-review` for SVGs grouped by palette, band, tint and conversion under `outputs/review/feedback/visual/color/round-01/`. The August gallery records an earlier rendering. Rendered RGB/HSV comparison · Review generator · [August gallery](https://situationshipin.space/review/palette-20260822-index/)

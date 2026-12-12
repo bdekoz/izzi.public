@@ -4,24 +4,22 @@ Headers: `src/izzi-svg-guilloche.h`, `src/izzi-svg-guilloche-json.h`,
 `src/izzi-svg-graph-guilloche.h`, `src/izzi-svg-lenticular.h` and
 `src/izzi-svg-lenticular-json.h`.
 
-The expanded field guide includes eight runnable scenes and a layered 22 × 17 inch proof of indexed cutting, compound eccentric lace, routed braid, paper reserves, continuous ink and relief ruling. [Guide, examples and comparison sheet](guilloche-expanded-field.md)
+For the placement of a single motif, repeated forms and the balance of
+light and dark, see [Combinatorics & Composition](../composition.md).
+The [expanded field guide](guilloche-expanded-field.md) includes eight
+runnable scenes and a layered 22 × 17 inch comparison sheet.
 
 The [native enrichment guide](../generative_patterns.md#native-guilloche-patterns) documents the
 September implementation: asymmetric contours and waves, basketweave,
 hobnail, three engraving variants, foliate/botanical/reef forms, Islamic
 geometric arabesque, graphic water, optical controls and lenticular export.
-Its [123-plate gallery](guilloche-enrichment/index.html) includes strict
+Its [native gallery](guilloche-enrichment/index.html) includes strict
 authoring examples, small-size reviews and two calibration packets.
 
 The [September 29 film studies](../generative_patterns.md#film-studies-and-review-4--2026-09-29)
 add a separate native recipe layer in `src/izzi-svg-guilloche-meta.h`
-(`izzi::guilloche::meta`). The completed main and moiré/illusion reels,
-78 review stills and 44-page PDF are linked from the
-[production record](../development/sessions/20260929.meta_guilloche_2.md).
-Review 4 includes the latest human-directed plant, coral and coffer
-revisions, 1–4 width comparisons, strict Izzi hues and complete-background
-exits. Technical verification passed; latest-artwork and full human
-playback/listening review remain open.
+(`izzi::guilloche::meta`). The [production record](../development/sessions/20260929.meta_guilloche_2.md)
+tracks revisions and review of the main and moiré reels.
 
 ## API surface
 
@@ -103,13 +101,10 @@ forms; arabesque covers Islamic geometry.
 
 ## Current example review — 2026-09-21
 
-The native examples now use wider, labeled parameter ranges and deliberately
-coupled wild variations: line lengths and gaps, ripple, multicolor offsets,
-opacity, mirrored/radial arrangements, and bounded fits. The capability suite
-has 261 plates (216 base-series plates plus 42 line-width and three opacity
-plates). These are example-level treatments, not changes to the preset API's
-default values. The P1–P3 ranges below document the original August rollout;
-they are not the current example generator's complete parameter space.
+The capability suite has 261 plates (216 base-series plates plus 42 line-width
+and three opacity plates). The P1–P3 ranges below document the original
+August presets. The examples explore a wider range. The [placement studies](../composition-studies.md#carry-the-arrangement-to-another-family)
+show how the wild examples share arrangements across families.
 
 The 12 latent plates likewise include coupled ripple, gap and ink experiments.
 Word plates use lowercase patterned text; selected typography studies use
@@ -530,12 +525,10 @@ phase progression and extent. `show_field`, `show_connectors`,
 
 The example supplies panel clipping, positive apertures, field knockouts,
 vector blackletter, constructed engraved `1000`, and a separate paper-light
-layer. It emits one faithful candidate and ten structural variations:
-chromatic fault, tidal ellipse, eclipse cartouche, rosette storm, braided
-serpent, faceted mint, density gravity, baroque reef, shattered register and
-radial transposition. These change registration, flow, negative space,
-rosette multiplicity, ribbon spine, carrier shape, density, organic growth,
-sector continuity and bilateral/radial composition respectively.
+layer. Compare the reconstruction with `eclipse-cartouche` for the effect of
+a larger opening, `density-gravity` for changes in field spacing and
+`radial-transposition` for [local rotational symmetry](../composition.md#repeating-a-form).
+The review renders all ten variations.
 
 ```sh
 make guilloche-dutch-stage6-review
@@ -625,12 +618,11 @@ explicitly separate from the procedural reconstruction: no historical machine
 settings are claimed. All visible artwork is vector geometry. The existing
 backdrop is reused unchanged; optional paper work is excluded.
 
-The ten wild variants change geometry and element counts: a ten-part chromatic
-crown; a twelve-part corona; a rounded-square seal with four satellite
-medallions; a six-part tidal frame; sixteen eclipse petals; seven displaced
-bands; interwoven ribbons; six additional botanical forms; twelve separated
-sectors around a registered `50`; and three visible instances of a repeating
-frieze. These are static artworks with recorded seeds and resolved parameters.
+Compare the twelve separated sectors of `fractured-seal` with the three
+visible repeats of `endless-scroll`. One keeps the numeral in register,
+the other tests the join between tiles. [Combining forms](../composition.md#combining-forms)
+explains how to read the gaps. The ten static variations retain their seeds
+and resolved parameters.
 
 ```sh
 make guilloche-dutch-stage7-review

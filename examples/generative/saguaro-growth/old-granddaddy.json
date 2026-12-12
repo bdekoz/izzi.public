@@ -1,0 +1,5 @@
+{
+  "form_id": "botanical-saguaro",
+  "seed": 116,
+  "parameters": {"age_years": 300, "max_arms": 52, "crested": false}
+}

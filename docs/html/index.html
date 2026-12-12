@@ -77,60 +77,23 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><p><a class="anchor" id="md_README"></a></p>
-<p>Izzi is a C++20 header-only library for directly creating visual elements using a shrewdly-selected subset of the full Scalable Vector Graphics <a href="https://www.w3.org/TR/SVG2/">(SVG) standard</a>.</p>
-<p>It supports graphing, cartography, scientific documentation, generative design, generative art, visual thinking, physical artifact generation for large-format inkjet printers, multi-channel animation, vertical video, and web workflows.</p>
-<p><b>DOCUMENTATION</b></p>
+<p>Izzi is a header-only C++20 library for constructing geometry, composing patterns and data graphics, and drawing them in <a href="https://www.w3.org/TR/SVG2/">SVG</a>.</p>
+<h1>Install and try it</h1>
+<p>Start with the <a href="https://bdekoz.github.io/izzi.public/docs/prerequisites.html">prerequisites</a> and the <a href="https://bdekoz.github.io/izzi.public/docs/installing.html">installation walkthrough</a>. The walkthrough installs the headers and schemas in a local prefix, builds a separate CMake consumer linked to <span class="tt">izzi::izzi</span> and prints <span class="tt">Cube has 6 faces</span>.</p>
+<p>For a first drawing, <a href="https://bdekoz.github.io/izzi.public/docs/generative_forms.html#from-three-points-to-a-solid">plot three points and draw a tetrahedron</a>. The <a href="https://bdekoz.github.io/izzi.public/docs/examples_detail.html">examples gallery</a> pairs finished SVGs with the C++ programs that made them.</p>
+<h1>Find a guide</h1>
 <ul>
-<li><b>Intro</b><ul>
-<li><a href="https://bdekoz.github.io/izzi.public/docs/prerequisites.html">Prerequisites</a></li>
-<li><a href="https://bdekoz.github.io/izzi.public/docs/building.html">Building and testing</a></li>
-<li><a href="https://bdekoz.github.io/izzi.public/docs/installing.html">Installing and consuming</a></li>
-<li><a href="https://bdekoz.github.io/izzi.public/docs/using.html">Using</a></li>
+<li>The <a href="https://bdekoz.github.io/izzi.public/#documentation">manual</a> introduces the eight generative families, the <a href="index.html">API reference</a> and production workflows.</li>
+<li><a href="https://bdekoz.github.io/izzi.public/docs/composition.html">Combinatorics &amp; Composition</a> follows a form from its first placement through repetition, combinations and revision.</li>
+<li><a href="https://bdekoz.github.io/izzi.public/docs/building.html">Building and testing</a> lists targets for the library, examples and release checks. <a href="https://bdekoz.github.io/izzi.public/docs/using.html">Using Izzi</a> describes the visual and audio workflows.</li>
+<li><a href="https://bdekoz.github.io/izzi.public/docs/development/index.html">Development</a> records decisions, verification and work still under review.</li>
 </ul>
-</li>
-<li><b>Generative families</b><ul>
-<li><a href="https://bdekoz.github.io/izzi.public/docs/generative_patterns.html">Pattern</a> — water motifs, engraving fields, tilings, projected triangles and optical patterns</li>
-<li><a href="https://bdekoz.github.io/izzi.public/docs/generative_colors.html">Color</a> — palettes, bands, RGB/HSV quantization, perceptual tints</li>
-<li><a href="https://bdekoz.github.io/izzi.public/docs/generative_movement.html">Movement</a> — camera paths, layered motion, reference geometry and screen media effects</li>
-<li><a href="https://bdekoz.github.io/izzi.public/docs/generative_movement/screen-glitch.html">Screen media glitch</a> — composition, <a href="https://bdekoz.github.io/izzi.public/docs/generative_movement/film-decay.html">film decay</a>, and <a href="https://bdekoz.github.io/izzi.public/docs/generative_movement/video-glitch.html">video glitch</a></li>
-<li><a href="https://bdekoz.github.io/izzi.public/docs/generative_visualization.html">Visualization</a> — line graphs, bars, histograms, radial and chord graphs, matrices, gauges and maps</li>
-</ul>
-</li>
-<li><b>API reference:</b> <a href="index.html">Doxygen</a>, <a href="namespaceizzi_1_1polyhedra.html">Polyhedral geometry</a>, <a href="namespaceizzi_1_1engraving.html">Engraving</a>, <a href="namespaceizzi_1_1guilloche.html">Guilloche</a>, <a href="namespaceizzi_1_1portrait.html">Portrait</a>, <a href="screen-glitch/index.html">Screen Glitch</a></li>
-<li><b>Workflows</b><ul>
-<li><a href="https://bdekoz.github.io/izzi.public/docs/workflows.html">General</a></li>
-<li><a href="https://bdekoz.github.io/izzi.public/docs/visual_workflow.html">Visual</a><ul>
-<li><a href="https://bdekoz.github.io/izzi.public/docs/visual_workflow.html#graphics">Graphics</a></li>
-<li><a href="https://bdekoz.github.io/izzi.public/docs/visual_workflow.html#motion-and-video">Motion and video</a></li>
-<li><a href="https://bdekoz.github.io/izzi.public/docs/visual_workflow.html#print-and-publication">Print and publication</a></li>
-</ul>
-</li>
-<li><a href="https://bdekoz.github.io/izzi.public/docs/audio_workflow.html">Audio</a><ul>
-<li><a href="https://bdekoz.github.io/izzi.public/docs/audio_workflow.html#speech-and-voices">Speech and voices</a></li>
-<li><a href="https://bdekoz.github.io/izzi.public/docs/audio_workflow.html#transcription">Transcription</a></li>
-</ul>
-</li>
-</ul>
-</li>
-<li><a href="https://situationshipin.space/review/izzi-generation-20260814/">Examples</a></li>
-</ul>
-<p><b>BUILD AND EXAMPLES</b></p>
-<div class="fragment"><div class="line">make all</div>
-<div class="line">make clean</div>
-<div class="line">make geometry-check</div>
-<div class="line">make examples-triangles</div>
-<div class="line">make polyhedral-atlas</div>
-<div class="line">make examples-forms</div>
-<div class="line">make examples-composition</div>
-</div><!-- fragment --><p><span class="tt">make all</span> configures <span class="tt">build/cmake</span> and compiles the registered library tests and examples. <span class="tt">make clean</span> removes those compiled artifacts while retaining CMake configuration. <span class="tt">make examples-forms</span> validates native form controls and temporal behavior; <span class="tt">make examples-composition</span> validates authored wild scenes and crossovers. Each independently exports an HTML/SVG/PNG book and compact PDF, with source hashes and coverage receipts. Evidence lives in <span class="tt">build/examples-study</span> and <span class="tt">build/examples-composition</span>; dated PDFs live in <span class="tt">outputs</span>. See <a href="https://bdekoz.github.io/izzi.public/docs/building.html">Building and testing</a> for dependencies and <a href="https://bdekoz.github.io/izzi.public/docs/development/examples-workflows.html">Examples workflows</a> for commands, selectors and output overrides.</p>
-<p><span class="tt">make examples-triangles</span> generates and tests three plates and twelve illustrated title cards. Open <span class="tt">build/cmake/triangle-examples/index.html</span> for each form's combinatorics and the settings drawn. <span class="tt">make geometry-check</span> compiles the public geometry headers and tests meshes, nets and star surfaces. <span class="tt">make polyhedral-atlas</span> writes the interactive HTML, 39-page vector PDF and SVG sampler to <span class="tt">outputs/polyhedral-atlas/</span>.</p>
-<p>The <a href="https://bdekoz.github.io/izzi.public/docs/development/sessions/20260929.meta_guilloche_2.html">Meta guilloche 2 production record</a> links the September 29 Review 4 stills, 44-page PDF and four technically verified compact reels. See the <a href="https://bdekoz.github.io/izzi.public/docs/visual_workflow/tool_guilloche.html">guilloche workflow</a> for native rendering, complete-background exits and delivery checks.</p>
-<p>The Anniversary Stage 7 print pair is the v7.0 Normal-blend front and v7.1 wild guilloche sheet. Holiday v3 and v4 each deliver fifty whole-photo designs. The signage editions model raised and incised letters at five solar hours. Compare their three noon shadows at the same cap height. <a href="https://bdekoz.github.io/izzi.public/docs/visual_workflow/tool_portrait_print.html">Portrait and print workflow</a> · <a href="https://bdekoz.github.io/izzi.public/docs/visual_workflow/tool_shadow_type.html#compare-the-noon-shadows">Noon font specimens</a></p>
-<p>The <a href="https://bdekoz.github.io/izzi.public/docs/development/index.html">development index</a> tracks recent work and distinguishes technical delivery from human acceptance. The November documentation survey records the public specimens, installed C++ examples, Make coverage and warning counts. <a href="https://bdekoz.github.io/izzi.public/docs/development/sessions/20261130.documentation_review_2.html#december-1-implementation">Implementation and verification</a></p>
-<p><b>PUBLISHING THE PUBLIC SITE</b></p>
-<p>The public docs site (<a href="https://bdekoz.github.io/izzi.public/">https://bdekoz.github.io/izzi.public/</a>) is a curated snapshot of this repository: <span class="tt">docs/</span>, <span class="tt">examples/</span>, <span class="tt">schemas/</span>, <span class="tt">config/publication/</span>, and the root documentation including <span class="tt">CHANGELOG.md</span>, with <span class="tt">src/</span> and other private trees excluded. Refresh it with:</p>
-<div class="fragment"><div class="line">scripts/publish-public-mirror.sh --push</div>
-</div><!-- fragment --><p>Add <span class="tt">--regen-doxygen</span> to rebuild the main and focused Screen Glitch references in <span class="tt">docs/html</span> and commit them to the source repository before publication. Both editions use <span class="tt">SOURCE_BROWSER = NO</span>. Use <span class="tt">--dry-run</span> for a local audit of the committed snapshot. In the snapshot, source-header links use available API pages and links to excluded local artifacts become plain labels; genuinely missing public targets still fail the audit. Dry runs use committed <span class="tt">HEAD</span>, so commit reviewed documentation changes before refreshing the public site. The three current workflow SVGs and their hardware inventory are copied from <span class="tt">resources.static/workflows/</span> into the snapshot's <span class="tt">docs/workflow-diagrams/</span>; their documentation links are rewritten to those public copies. The snapshot also includes the three finished files in <span class="tt">outputs/polyhedral-atlas/</span>. </p>
+<h1>Publish the manual</h1>
+<p>The <a href="https://bdekoz.github.io/izzi.public/">public manual</a> is a curated snapshot of committed <span class="tt">HEAD</span>. It includes documentation, examples, schemas, publication configuration and root documentation. The source headers and local production files stay in the source checkout. The publisher maps header links to available API pages and leaves the names of excluded local artifacts as plain text. Missing public targets fail the link audit.</p>
+<p>Review a local snapshot first. After checking it, use the second command to publish the committed edition.</p>
+<div class="fragment"><div class="line">scripts/publish-public-mirror.sh --dry-run</div>
+<div class="line">scripts/publish-public-mirror.sh --push</div>
+</div><!-- fragment --><p>Add <span class="tt">--regen-doxygen</span> to regenerate and commit both API references before publication. Both use <span class="tt">SOURCE_BROWSER = NO</span>. The snapshot also carries the three workflow diagrams and their hardware inventory from <span class="tt">resources.static/workflows/</span> into <span class="tt">docs/workflow-diagrams/</span>, and the finished HTML, PDF and SVG in <span class="tt">outputs/polyhedral-atlas/</span>. </p>
 </div></div><!-- PageDoc -->
 <a href="doxygen_crawl.html"></a>
 </div><!-- contents -->

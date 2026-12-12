@@ -1,7 +1,7 @@
 # Portrait engraving
 
-Izzi's installed C++20 portrait API converts decoded photographs into physical
-vector marks. It supports authored subject masks and complete photographs.
+The C++20 `engraving-stipple-hatch` renderer converts decoded photographs into
+physical vector marks. It supports authored subject masks and complete photographs.
 The native engine generates geometry; adapters handle decoding, color, layout,
 lettering and print delivery.
 
@@ -12,13 +12,22 @@ lettering and print delivery.
 | Prepare image fields, resolve marks, emit SVG | [Core contract and declarations](development/20261113_portrait_rendering_api.md) |
 | Browse generated declarations | [Core API reference](html/izzi-portrait_8h.html), [SVG adapter](html/izzi-svg-portrait_8h.html) |
 | Draw ornamental engraving paths, routed braids or variable-width burin cuts | [Engraving namespace](html/namespaceizzi_1_1engraving.html), [C++ example](generative_patterns/guilloche-expanded-field.md#standalone-engraving-paths) |
-| Control dots, lines, crosshatching, contours and flow | [Banknote controls and parameter exploration](development/20261114_banknote_portrait_api.md) |
+| Control dots, lines, crosshatching, contours and flow | [Tapered cut controls](development/20261113_portrait_rendering_api.md#tapered-cut-controls), [parameter exploration](development/20261113_portrait_rendering_api.md#exploration-design) |
 | Reproduce holiday cards or anniversary currency | [Portrait and print workflow](visual_workflow/tool_portrait_print.md) |
 | Inspect current development and deferred features | [November 30 documentation review](development/sessions/20261130.documentation_review_2.md) |
 
-The current banknote path uses `tensor-flow/1` preparation and `banknote/1`
-engraving. The earlier `tone-flow/1` and `tone-flow/2` paths remain supported;
-the latter serves `hedcut/2`. DLH means **dot / line / hash (crosshatch)**.
+## Renderer revisions
+
+| Renderer | Preparation | Marks |
+| --- | --- | --- |
+| `engraving-stipple-hatch/1` | `tone-flow/1` | Stipples and hatch passes |
+| `engraving-stipple-hatch/2` | `tone-flow/2` | Contour-following dots and curved shadow dashes |
+| `engraving-stipple-hatch/3` | `tensor-flow/1` | Tapered cuts, dot rows and crossing shadow lines |
+
+Use `engraving-stipple-hatch` in the native driver for `/3`. Recipes pin the
+revision so earlier editions can be replayed. [Recipe IDs and compatibility](development/20261113_portrait_rendering_api.md#renderer-revisions)
+
+DLH means **dot / line / hash (crosshatch)**.
 Its values are relative tone allocations, not percentages of final mark count
 or occupied sheet area. A 33/33/33 recipe is the equal allocation.
 
@@ -34,11 +43,11 @@ or occupied sheet area. A 33/33/33 recipe is the equal allocation.
   photo fades, typography and page composition belong to the adapters.
 
 Installed public headers are [izzi-portrait.h](html/izzi-portrait_8h.html) and
-[izzi-svg-portrait.h](html/izzi-svg-portrait_8h.html). The banknote implementation
+[izzi-svg-portrait.h](html/izzi-svg-portrait_8h.html). The tapered-cut implementation
 include is installed with them. The proposed `izzi-portrait-json.h` remains
 unimplemented; current Python recipe JSON and native receipts do not provide
 that C++ serialization API. Solid shadow masses are also a possible extension,
-not an implemented banknote control.
+outside the current renderer.
 
 ## Build and check
 
@@ -46,7 +55,7 @@ From the repository root:
 
 ```sh
 make configure
-cmake --build build/cmake --target izzi_portrait izzi_portrait_banknote izzi_portrait_plates izzi_engraving_patterns
+cmake --build build/cmake --target izzi_portrait izzi_portrait_engraving_stipple_hatch izzi_portrait_plates izzi_engraving_patterns
 ctest --test-dir build/cmake --output-on-failure -R '^(portrait\.|engraving\.)'
 ```
 

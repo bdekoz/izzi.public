@@ -15,23 +15,23 @@ status and evidence.
 
 | Route | Detailed documentation |
 | --- | --- |
-| SVG authoring | [Examples](../examples), [patterns](generative_patterns.md), [colors](generative_colors.md), [movement](generative_movement.md), [visualization](generative_visualization.md) |
-| Native form studies | [Examples workflows](development/examples-workflows.md): parameter comparisons, controls and study-book exports |
-| Authored compositions | [Examples workflows](development/examples-workflows.md#what-each-workflow-checks): wild scenes, crossovers and composition-book exports |
+| SVG authoring | [Family guides](../index.md#documentation) · [Rendered examples and source](examples_detail.md#as-rendered-svg) |
+| Form studies and compositions | [Placing and combining forms](composition.md) · [Build the two example books](development/examples-workflows.md#what-each-workflow-checks) |
 | Typed graph boundary | [Graph data, layout and resolved scenes](graph.md), [Kusama and chord rendering](generative_visualization/kusama-and-chord.md) |
 | Geometry and polyhedra | [C++ mesh construction, planar nets and the illustrated atlas](development/20261129.non_platonic_geometry.md) |
 | Guilloche engraving fields | [Indexed cuts, eccentric lace, routed braids, relief ruling and plate paint](generative_patterns/guilloche-expanded-field.md) |
-| Portrait engraving | [Native photograph-to-vector API](portrait.md), [banknote controls](development/20261114_banknote_portrait_api.md) |
+| Portrait engraving | [Native photograph-to-vector API](portrait.md), [tapered cut controls](development/20261113_portrait_rendering_api.md#tapered-cut-controls) |
 
 ### Motion and video
 
 | Route | Detailed documentation |
 | --- | --- |
+| 1080p video production | [Choose a canvas, prove the edit and verify the master and screening copy](#1080p-video-production) |
 | MOSS appearance and local animation | [Pinned appearance history, saved-asset CPU replay and full-episode review](visual_workflow/tool_moss_local.md) |
 | Duotone 111 museum cut | [Portrait episode, locked sound and captions, and decoded-picture verification](development/sessions/20261125.moebius_style_transfer_stage_4.md#november-26-fourth-review) |
 | Seedance image-to-video | [Provider adapter and delivery contract](visual_workflow/tool_seedance.md) |
 | Guilloche reels and title cards | [Native field animation and compact film delivery](visual_workflow/tool_guilloche.md) |
-| Screen media glitch | [Ordered native composition](generative_movement/screen-glitch.md), [film decay](generative_movement/film-decay.md), [video glitch](generative_movement/video-glitch.md) |
+| Frame construction | [Camera paths and layer timing](generative_movement.md) · [Film and signal effects](generative_movement/screen-glitch.md) |
 | Supercut | [Review-cut contracts and checks](supercut.md), [usage examples](#supercut-usage) |
 | DOCX word title videos | [Timed words, paragraph clips, layered reels and Instagram exports](visual_workflow/tool_docx_word_titles.md), [examples](../examples/docx-word-titles/README.md) |
 
@@ -46,6 +46,36 @@ status and evidence.
 Screenplay formatting from reviewed transcripts belongs to
 [Audio → Transcription](audio_workflow.md#transcription), with its
 [transcription enrichment guide](transcription-enrichment_workflow.md).
+
+## 1080p video production
+
+Choose the viewing orientation and the edit clock before rendering. Izzi has shipped landscape review cuts at 1920 × 1080, portrait dialogue at 1080 × 1920, and native plate reels in both orientations. The choice affects framing, caption placement and which timings the finished files must preserve.
+
+1. **Set the picture and timing.** Record the source clip or scene recipe, canvas, frame rate and edit length. For a dialogue edit, lock the sound, caption cues and chapter positions. For a plate reel, set the length of each slot and the frame on which the artwork must clear the screen. [Visual preparation and assembly](visual_workflow/etl.md) · [Guilloche exit timing](visual_workflow/tool_guilloche.md#complete-background-exits-and-verification)
+2. **Prove a short passage.** Render a cut, gesture or transition at the intended framing. Watch it at speed, then inspect the decoded frames around the change. Check caption clearance and audio sync when the passage contains speech. Keep the accepted inputs and frame positions for the full render. [Review proofs](visual_workflow/proofs.md)
+3. **Render and assemble.** Fit, crop or rotate each shot as the edit requires. Assemble picture, sound, subtitles and chapters on the agreed clock. Make a master at the delivery resolution and a smaller screening copy when the audience needs one. The examples below give the actual encoding choices for each production.
+4. **Verify the delivered files.** Use `ffprobe -show_streams -show_chapters -show_format` to inspect dimensions, frame rate, duration and tracks. Compare frame counts, cue and chapter timing, and any required color tags with the edit. Decode representative frames around cuts and exits. For locked sound, compare decoded master audio with the approved PCM. Record the output hashes alongside the settings. Workprint delivery checks · [Guilloche reel verification](visual_workflow/tool_guilloche.md#complete-background-exits-and-verification)
+
+| Production | Master and screening copy | Verification or recipe |
+| --- | --- | --- |
+| Landscape cut from existing footage | The 1920 × 1080 Matroska tier preserves source aspect by padding and uses H.264 with FLAC audio. The 640 × 360 proxy uses H.264 and AAC. | `make supercut-check` creates its own source clip and verifies the cut and resume path. [Supercut recipe](supercut.md) |
+| Native guilloche reel | The same edit ships at 1080 × 1920 and rotated 90° clockwise at 1920 × 1080. Both use 30 fps, square pixels and limited-range Rec.709 with identical encoded audio. | Decode the exits and compare the two orientations against the same frame and audio timeline. [Clip rendering and delivery](visual_workflow/tool_guilloche.md#clip-rendering-and-compact-delivery) |
+
+For timed typography, the word-title workflow carries a silent, 3,990-frame edit into a 1080 × 1920 export and records the framing and text checks. [Portrait word-title export](visual_workflow/tool_docx_word_titles.md#additional-1080p-vertical-instagram-export)
+
+### Try the portrait edit
+
+Play the two-second screening copy with subtitles enabled, or open the master to inspect the full-resolution cut and lossless sound. [Screening MP4](../examples/portrait-delivery/portrait-screening.mp4) · [Portrait master](../examples/portrait-delivery/portrait-master.mkv)
+
+Run `make portrait-delivery-check` from a fresh checkout with Python 3, FFmpeg (libx264, FLAC and AAC) and ffprobe on your path. The target verifies the checked-in pair, generates fresh picture, PCM and text, and writes the verified copies to `build/cmake/tests/portrait-delivery/`. Generation and verification script
+
+| Time at 24 fps | What to look and listen for |
+| --- | --- |
+| Frames 0–23 | The blue shot has a white patch in the upper left. The first chapter starts in silence. |
+| Frame 24 (1.000 s) | The picture cuts to orange with the patch in the lower right. The 880 Hz tone, selectable “Second shot” subtitle and second chapter all start here. |
+| Frames 30, 36 and 48 | The tone ends at frame 30, the subtitle ends at frame 36 and the two-second program ends at the frame 48 boundary. |
+
+The check decodes all 48 frames in each delivery, reads subtitle and chapter times, compares the master audio sample for sample and checks the AAC against the reference on each video frame. To verify a copied pair, run `python3 scripts/check-portrait-delivery.py --verify-only --output DIRECTORY`.
 
 ## Supercut usage
 
@@ -104,5 +134,5 @@ above.
 | [Visual experiments](visual_workflow/visual_workflow_experiments.md) | Historical first-pass material |
 | [Organization proposal](visual_workflow/reorganization_proposal.md) | Historical directory proposal |
 
-Navigation updated November 16, 2026. Dated experiments remain in the session
-records; the task guides above describe the currently delivered paths.
+Navigation updated December 10, 2026. Dated experiments are recorded in the
+session logs. The task guides above describe the current production routes.

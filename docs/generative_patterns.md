@@ -1,98 +1,55 @@
 # Generative pattern families
 
-Generative curves, pattern families and export treatments implemented in
-`izzi/src/`, with native examples, visual comparisons and construction notes.
-The [guilloché enrichment guide](#native-guilloche-patterns) is part of this
-page: contours, weaving, engraving, foliage, reef forms, Islamic geometry,
-graphic water, optical treatments and lenticular export.
+Izzi draws patterns from parameterized curves, scalar fields, tile topology and projected geometry. Start with the form you want to draw. The family guides give its inputs and examples, and the gallery below shows how changing parameters changes the result. [Visual-tester gallery](#visual-tester-gallery) · [Form and composition workflows](development/examples-workflows.md)
 
-## Pattern API references
+## Choose a pattern
 
-| Pattern family | C++ reference |
-| --- | --- |
-| Hamonshū water motifs | [Hamonshū API](https://bdekoz.github.io/izzi.public/docs/html/izzi-svg-curves-hamonshu_8h.html) |
-| Guilloche and engraving | [Guilloche API](https://bdekoz.github.io/izzi.public/docs/html/izzi-svg-guilloche_8h.html) · [Engraving API](https://bdekoz.github.io/izzi.public/docs/html/namespaceizzi_1_1engraving.html) |
-| Islamic geometric fields and bounded tilings | [Arabesque and patch authoring](https://bdekoz.github.io/izzi.public/docs/html/izzi-svg-guilloche_8h.html) · [Tiling API](https://bdekoz.github.io/izzi.public/docs/html/namespaceizzi_1_1tiling.html) |
-| Muqarnas | [Muqarnas API](https://bdekoz.github.io/izzi.public/docs/html/namespaceizzi_1_1guilloche_1_1muqarnas.html) |
-| Radial and triangular geometry | [Triangle-fill API](https://bdekoz.github.io/izzi.public/docs/html/namespacesvg_1_1triangle__fills.html) |
-| Lenticular export | [Lenticular API](https://bdekoz.github.io/izzi.public/docs/html/izzi-svg-lenticular_8h.html) |
-
-Browse all namespaces and files in the [Core API reference](https://bdekoz.github.io/izzi.public/docs/html/index.html).
-
-## docs/generative_patterns index
-
-| File | Content |
-| --- | --- |
-| `index.md` | Directory entry page mirroring this index |
-| `assessment_plan.md` | Assessment plan and per-family entry template |
-| `hamonshu.md` | Canonical Hamonshū guide: source groupings, volume 2 catalogue, native water APIs, provenance and revision map |
-| `guilloche.md` | Core guilloche API and historical capability/tuning notes; [native enrichment constructions](#native-guilloche-patterns) are documented on this page |
-| `organica.md` | Organic and botanical review group: plants, foliage, corals and anemones |
-| `moire.md` | Family entry: moire |
-| `danmu.md` | Family entry: danmu (danmaku text overlay), incl. W3C Bullet Chatting relation |
-| `surface_tension.md` | Family entry: surface tension |
-| `edge_tension.md` | Exact cubic bundles, sixteen authored reference recipes and eighty study plates |
-| `keyframes.md` | Family entry: deterministic keyframes, route-derived framing, and K4 asset/review handoff |
-| `radial.md` | Family entry: radial |
-| `harmonograph.md` | Family entry: damped harmonograph |
-| `grignani.md` | Family entry: grignani |
-| `roulette.md` | Family entry: roulette |
-| `images/` | Rendered previews from the parameter-space visual testers (gallery below) |
-| `guilloche-enrichment/` | Generated SVG/JSON, rasters and calibration assets for the [native patterns documented below](#native-guilloche-patterns) |
-| `docs/visual_workflow/visual_experiments_method.md` | Form-first method for visual experiments (cross-cutting, not family-specific) |
-
-## Family index (izzi/src)
-
-| Family | Headers | Docs / notes |
+| Form | Construction and source | Guide or example |
 | --- | --- | --- |
-| hamonshu | `src/izzi-svg-curves-hamonshu.h`, `src/izzi-svg-curves-hamonshu-v2.inc` | [Canonical Hamonshū guide](generative_patterns/hamonshu.md): APIs, three-volume source catalogue, native water fields, provenance and revision map |
-| guilloche | `src/izzi-svg-guilloche.h`, `src/izzi-svg-guilloche-json.h`, `src/izzi-svg-graph-guilloche.h` | [Native contours, waves, basketweave, hobnail and flinqué](#native-guilloche-patterns); [core family](generative_patterns/guilloche.md); [title-card workflow](visual_workflow/tool_guilloche.md) |
-| organica | `src/izzi-svg-guilloche.h` (`organic_spec`), `src/izzi-svg-guilloche-meta.h` | [31 organic and botanical forms](generative_patterns/organica.md), grouped into [plants and foliage](#foliate-and-botanical-forms), [corals and anemones](#reef-forms) |
-| arabesque | `src/izzi-svg-guilloche.h` (`arabesque_spec`, `tile_graph`) | [Islamic geometric patterns and shared tile edges](#islamic-geometric-arabesque) |
-| lenticular export | `src/izzi-svg-lenticular.h`, `src/izzi-svg-lenticular-json.h` | [Interlacing, physical units and calibration](#lenticular-export-and-calibration) |
-| moire | `src/izzi-svg-moire.h` | [Field API and exact grating reference](generative_patterns/moire.md); [six native optical effect/control pairs](#water-forms-and-optical-controls) |
-| danmu | `src/izzi-svg-text-overlay.h` | `docs/generative_patterns/danmu.md`; W3C Bullet Chatting relation; `examples/text-danmu-[1-5].cc` |
-| surface tension | `src/izzi-svg-surface-tension.h` | visual experiments method |
-| edge tension | `src/izzi-svg-edge-tension.h` | [Cubic API, sixteen reference recipes and study commands](generative_patterns/edge_tension.md) |
-| radial | `src/izzi-svg-radial*.h` (6 headers) | visual experiments method |
-| damped harmonograph | `src/izzi-svg-curves-damped-harmonograph.h` | — |
-| grignani | `src/izzi-svg-curves-grignani.h` | — |
-| roulette | `src/izzi-svg-curves-roulette.h` | — |
+| Wave | Hamonshū draws graphic water from three volumes of source motifs. Beach Features draws eight forms left in sediment. | [Wave family](generative_patterns/wave.md) · [Hamonshū catalogue](generative_patterns/wave-hamonshu.md) · [Beach Features API and plate](generative_patterns/wave-beach-features.md) |
+| Guilloche and engraving | Author contours, directed waves, basketweave, hobnail, flinqué, indexed cuts, eccentric centerlines, braids or relief ruling. [Guilloche API](https://bdekoz.github.io/izzi.public/docs/html/izzi-svg-guilloche_8h.html) · [Engraving API](https://bdekoz.github.io/izzi.public/docs/html/namespaceizzi_1_1engraving.html) | [Core guilloche](generative_patterns/guilloche.md) · [Expanded field examples](generative_patterns/guilloche-expanded-field.md) · [Native pattern comparisons](#native-guilloche-patterns) |
+| Organica | Shared controls for plants, foliage, corals and anemones. [Native compositions](html/izzi-svg-guilloche_8h.html) | [Foliate and botanical examples](#foliate-and-botanical-forms) · [Reef examples](#reef-forms) · [Organica catalog](generative_patterns/organica.md) |
+| Islamic geometric fields and bounded tilings | The arabesque API supplies periodic grilles and rosettes and a finite five-tile girih example. Bounded girih subdivision, Penrose P3 and Ammann–Beenker patches preserve source tiles when clipped to windows and triangular nets. [Arabesque and patch authoring](https://bdekoz.github.io/izzi.public/docs/html/izzi-svg-guilloche_8h.html) · [Tiling API](https://bdekoz.github.io/izzi.public/docs/html/namespaceizzi_1_1tiling.html) | [Illustrated study and accepted API](generative_patterns/islamic-geometry.md#accepted-izzi-api) · [Editable patch example](../examples/islamic-geometry/patch-scene.json) |
+| Muqarnas | Tiered niche cells, connecting facets and pendants build recessed iwan and dome forms. [Muqarnas API](https://bdekoz.github.io/izzi.public/docs/html/namespaceizzi_1_1guilloche_1_1muqarnas.html) | [Native review and reference studies](visual_workflow/tool_guilloche.md) |
+| Radial and triangular geometry | Radial gradients and fills, triangle packings and contours, spherical edge paths and selectively folded nets. [Triangle-fill API](https://bdekoz.github.io/izzi.public/docs/html/namespacesvg_1_1triangle__fills.html) | [Radial guide and projected triangles](generative_patterns/radial.md#triangle-fills) |
+| Moiré, surface tension and edge tension | Interfering gratings, scalar-field contours and paired cubic bundles use different geometry and controls. | [Moiré](generative_patterns/moire.md) · [Surface tension](generative_patterns/surface_tension.md) · [Edge tension](generative_patterns/edge_tension.md) |
+| Harmonograph, Grignani and roulette curves | Damped oscillators, ribbons and ripples, and rolling-circle paths. | [Harmonograph](generative_patterns/harmonograph.md) · [Grignani](generative_patterns/grignani.md) · [Roulette](generative_patterns/roulette.md) |
+| Text overlays and keyframes | Danmu places moving comments over an image. The keyframe API resolves seeded, discrete compositions with route-derived framing. | [Danmu](generative_patterns/danmu.md) · [Keyframes](generative_patterns/keyframes.md) |
+| Lenticular export | Interlace authored views at a specified physical pitch, orientation and raster resolution. [Lenticular API](https://bdekoz.github.io/izzi.public/docs/html/izzi-svg-lenticular_8h.html) | [Export and calibration packets](#lenticular-export-and-calibration) |
 
-Doxygen-generated API reference for the family headers lives in `docs/html/`.
+## Examples and checks
+
+Run `make examples-triangles` for the triangle studies, `make geometry-check` for mesh, fold and tiling contracts, and `make guilloche-check` for the guilloche and tiling renderers. The family guides below retain their worked examples and visual comparisons. [Build targets](building.md) · [Pattern directory](generative_patterns/index.md) · [Core API reference](https://bdekoz.github.io/izzi.public/docs/html/index.html)
+
+The Dutch Stage 7 font test also compares the rebuilt OTF and specimens byte for byte. The December review reproduced them with fontTools 4.62.1, Shapely 2.1.2 (GEOS 3.13.1), NumPy 2.0.2 and Pillow 12.3.0 on Python 3.11.13. The system environment with Shapely 2.2.0 produced different outline coordinates. CMake's `Python3_EXECUTABLE` selects the interpreter for that test. Font sources and recipe · Reproduction test
 
 ## Visual-tester gallery
 
-Each family's parameter-space explorer example renders a grid or plate set that
-sweeps its configuration surface. The previews below are those renders; the
-generation classes each example exercises are listed beside the image.
+Each preview comes from the C++ example in its row. The grids show parameter
+sweeps. For examples that generate a set of plates, the preview shows one named plate.
 
-| Family | Parameter-space example | Generation classes | Preview |
+| Family | Example and coverage | Types and functions used | Preview |
 | --- | --- | --- | --- |
-| hamonshu | `examples/curves-hamonshu.cc` (13 curated motifs × 7 curvature ratios) | `svg::hamonshu::motif_config`, `pattern_spec`, `pattern_box` | ![Hamonshu curated motif parameter grid](generative_patterns/images/hamonshu.png) |
-| guilloche | `examples/guilloche-plates.cc` (composition kinds × render profiles); `examples/guilloche-capability-plates.cc` (261 plates); `examples/guilloche-enrichment-plates.cc` ([123 new studies and lenticular packets](#native-guilloche-patterns)) | `izzi::guilloche::composition_spec`, `plate_spec`, `scene_spec`, `render_profile`, `pattern_class`, `pattern_family` | ![Guilloche data-orbit experimental plate](generative_patterns/images/guilloche.png) |
-| moire | `examples/moire-plates.cc` (10 named plate scenes) | `izzi::moire::scene_spec`, `render_profile` | ![Moire linear close-beat plate](generative_patterns/images/moire.png) |
-| surface tension | `examples/surface-tension-plates.cc` (10 named plate scenes) | `izzi::surface_tension::scene_spec`, `contour_layer_spec`, `render_profile` | ![Surface-tension paired-drops plate](generative_patterns/images/surface-tension.png) |
-| radial | `examples/radial-gradient-variants.cc`, `examples/radial-graph-kusama-1.cc` (gradient and orbit parameter variants) | `svg::graph::radial_orbit_spec`, `svg::graph::radial_dataset`, `svg::radial` | ![Radial gradient parameter variants](generative_patterns/images/radial-gradient-variants.png) ![Kusama radial orbit](generative_patterns/images/radial-kusama.png) |
-| damped harmonograph | `examples/curves-harmonic-4.cc` (interval × drift grid; `curves-harmonic-3.cc` triple explorer) | `generate_damped_harmonograph()`, `generate_triple_harmonograph()` | ![Damped harmonograph parameter explorer](generative_patterns/images/harmonograph-parameter.png) ![Triple harmonograph explorer](generative_patterns/images/harmonograph-triple.png) |
-| grignani | `examples/curves-grignani-2.cc` (ripple amplitude/frequency/phase/decay/tilt grid; `curves-grignani-1.cc` ribbon grid) | `svg::grignani::ribbon_config`, `ripple_config` | ![Grignani ripple parameter grid](generative_patterns/images/grignani-ripple.png) ![Grignani ribbon grid](generative_patterns/images/grignani-ribbon.png) |
-| roulette | `examples/curves-roulette.cc` (radius/kind parameter space) | `svg::roulette::trochoid_config`, `roulette_config`, `roulette_kind` | ![Roulette curve parameter space](generative_patterns/images/roulette.png) |
+| Hamonshū | [Curvature grid](../examples/curves-hamonshu.cc) of 13 curated motifs × seven curvature ratios | `svg::hamonshu::motif_config`, `pattern_spec`, `pattern_box` | ![Hamonshū curated motif parameter grid](generative_patterns/images/hamonshu.png) |
+| Guilloche | [46 review SVGs](../examples/guilloche-plates.cc), [261 capability plates](../examples/guilloche-capability-plates.cc) and [173 native studies with two lenticular packets](#native-guilloche-patterns) | `izzi::guilloche::composition_spec`, `plate_spec`, `scene_spec`, `render_profile`, `pattern_class`, `pattern_family` | ![Guilloche data-orbit experimental plate](generative_patterns/images/guilloche.png) |
+| Moiré | [28 plates](../examples/moire-plates.cc), with ten base scenes and six each for M1, M2 and M3 | `izzi::moire::scene_spec`, `family_spec`, `layer_spec`, `render_profile` | ![Moiré linear close-beat plate](generative_patterns/images/moire.png) |
+| Surface tension | [Contour plates](../examples/surface-tension-plates.cc), with ten base scenes, three S1 plates (`--s1`) and five S2 plates (`--s2`) | `izzi::surface_tension::scene_spec`, `contour_layer_spec`, `render_profile` | ![Paired-drop contours fitted to the surface-tension plate](generative_patterns/images/surface-tension.png) |
+| Radial | [Gradient variants](../examples/radial-gradient-variants.cc) and a [labeled Kusama orbit](../examples/radial-graph-kusama-1.cc) | `svg::radial_gradient`, `svg::kusama_ids_per_uvalue_on_arc()` | ![Radial gradient parameter variants](generative_patterns/images/radial-gradient-variants.png) ![Kusama radial orbit](generative_patterns/images/radial-kusama.png) |
+| Damped harmonograph | [Interval and drift grid](../examples/curves-harmonic-4.cc) and [triple harmonograph](../examples/curves-harmonic-3.cc) | `generate_damped_harmonograph()`, `generate_triple_harmonograph()` | ![Damped harmonograph parameter explorer](generative_patterns/images/harmonograph-parameter.png) ![Triple harmonograph explorer](generative_patterns/images/harmonograph-triple.png) |
+| Grignani | Six-by-six [ripple](../examples/curves-grignani-2.cc) and [rolling-ribbon](../examples/curves-grignani-1.cc) grids | `svg::ripple_config`, `svg::ribbon_config` | ![Grignani ripple parameter grid](generative_patterns/images/grignani-ripple.png) ![Grignani rolling-ribbon parameter grid](generative_patterns/images/grignani-ribbon.png) |
+| Roulette | [Rolling-curve grid](../examples/curves-roulette.cc) of 11 rolling geometries × nine tracing-point distances | `svg::trochoid_config`, `svg::roulette_config`, `svg::roulette_kind` | ![Roulette curve parameter space](generative_patterns/images/roulette.png) |
 
-The guilloche, moire, and surface-tension previews are the canonical named
-plates from their plate examples (`variant-data-orbit-experimental.svg`,
-`moire-01-linear-close-beat.svg`, `surface-tension-01-paired-drops.svg`).
+The three named previews are `variant-data-orbit-experimental.svg`,
+`moire-01-linear-close-beat.svg` and `surface-tension-01-paired-drops.svg`.
+Run `python3 scripts/render-pattern-guide-previews.py --check` from the
+repository root to compare all eleven images with fresh renders. Omit
+`--check` to update changed images. The script uses a C++20 compiler,
+Inkscape, ImageMagick and Pillow.
 
-The [Dutch stage-6 reconstruction](generative_patterns/guilloche.md#stage-6--rectified-dutch-security-panel)
-adds elliptical loop carriers, a complete security panel, engraved lettering,
-ten structural variations and measured source comparisons. Regenerate with
-`make guilloche-dutch-stage6-review`.
-
-The [Dutch stage-7 medallion](generative_patterns/guilloche.md#stage-7--scalloped-medallion-and-scroll-frame)
-adds scalloped loop carriers, a scroll-frame reconstruction, ten variations
-with different compositions and element counts, a source-fitted vector master,
-and a full script OTF with numerals, accents and tabular figures.
-Use `make guilloche-dutch-stage7-review` and open the
-local review index.
+For ways to arrange these forms, see [Combinatorics & Composition](composition.md).
+Compare the [Dutch panel](generative_patterns/guilloche.md#stage-6--rectified-dutch-security-panel)
+and [scalloped medallion](generative_patterns/guilloche.md#stage-7--scalloped-medallion-and-scroll-frame)
+to see which parts turn and which stay in register. [Build the local review](development/examples-workflows.md#dutch-stage-7-focused-review)
 
 ## Native guilloche patterns
 
@@ -112,21 +69,22 @@ Jump to [contours and waves](#positive-contours-and-directed-waves),
 [film studies](#film-studies-and-review-4--2026-09-29) have their own review
 and delivery record.
 
-The comparisons below are embedded in this document; select a sheet for
-its larger rendering. Open the [native gallery](generative_patterns/guilloche-enrichment/index.html) for 123 individual
-SVG studies, authoring JSON, resolved metadata and 320/96-pixel comparisons.
+Select a comparison sheet to see its larger rendering. The native gallery
+contains 173 SVG studies, with 320- and 96-pixel previews, plus two lenticular
+export packets. Individual plates have editable JSON wherever the example
+uses scene authoring. [Native gallery](generative_patterns/guilloche-enrichment/index.html)
 The [manifest](generative_patterns/guilloche-enrichment/manifest.json) records path and point
 counts; [artifact hashes](generative_patterns/guilloche-enrichment/artifact-hashes.json) identify
 the generated files. The original
 [research sketches](development/sessions/20260928.meta_guilloche_studies/optical-lab.html)
-remain design studies. Human acceptance of the new gallery remains pending.
+show how the optical studies began.
 
 | Review group | Contents |
 | --- | --- |
 | Core | Five families × three symmetry settings × two densities, three legacy controls and three directed waves: 36 plates. |
 | Arabesque | Construction and finished ornament for star8, hex6 and a finite five-tile girih10 patch: six plates. |
 | Flinqué | Lotus, swirl and eccentric engraving, bare and finished, plus legacy rays: seven plates. |
-| Botanical | Seven structure/detail pairs: 14 plates. |
+| Botanical | Seven structure/detail pairs (14 plates), eight cannabis growth-stage plates, 16 leaf variations, two bud and stem details, four papyrus clump studies, ten plant-count studies and ten mixed compositions. |
 | Reef | Eight coral and two anemone structure/detail pairs: 20 plates. |
 | Water | Seven source-crop/interpretation pairs plus eight one-parameter comparisons. |
 | Optical | Six effect/control pairs: 12 plates. |
@@ -135,14 +93,10 @@ remain design studies. Human acceptance of the new gallery remains pending.
 
 ### Film studies and Review 4 — 2026-09-29
 
-The [Meta guilloche 2 production record](development/sessions/20260929.meta_guilloche_2.md)
-extends the gallery into two complete films: 89 plates in the main Draft 3
-and 23 in the combined moiré/visual-illusion companion. Together they retain
-all 64 Draft 2 plates and add 48 selections. The local
-review contains 78 stills, 13 detail
-views and a 44-page PDF.
-These production studies have a separate review set from the 123-plate API
-gallery above.
+The main film uses 89 plates and the moiré and visual illusion companion
+uses 23. The [production record](development/sessions/20260929.meta_guilloche_2.md)
+lists the selections. The [revision ledger](development/sessions/20260929.meta_guilloche_2.md#human-review-revisions--29-september-2026)
+compares the plant, coral and architectural studies. [Rebuild and verify the review](visual_workflow/tool_guilloche.md#native-sources-and-review)
 
 Reference-led native recipes in
 [izzi-svg-guilloche-meta.h](html/izzi-svg-guilloche-meta_8h.html), under
@@ -155,21 +109,9 @@ separate from the generic scene JSON preset and optical-treatment enums.
 Peripheral drift and the existing optical, moiré and lenticular selections
 join the companion reel.
 
-Review 4 uses the warm central Imam vault, with an onion outline, three
-recessed ledges and triangular coffers curved inward like slices of a
-sphere. Jameh coffers grow toward the center. Saguaro arms sit close to an
-irregular trunk; brain coral retains its meander network with closer
-cropping and foreshortened edges. The
-[revision ledger](development/sessions/20260929.meta_guilloche_2.md#human-review-revisions--29-september-2026)
-also records foliage taper, branching and cluster variation, accepted
-studies, and superseded candidates.
-
-All artwork uses Izzi hues. Every ten-second clip expands and travels fully
-offscreen, leaving only ivory for its last eleven native frames. The four
-compact H.264/MP3 MKVs and all 112 endings passed technical verification;
-latest-artwork acceptance and full human playback/listening remain open.
-See the [rendering workflow](visual_workflow/tool_guilloche.md) for commands,
-delivery links, sizes and verification records.
+In each ten-second clip the artwork expands and travels offscreen, leaving
+only ivory for its last eleven native frames. The [rendering workflow](visual_workflow/tool_guilloche.md)
+covers the exit check and film delivery.
 
 ### Build and author
 
@@ -234,7 +176,8 @@ treating the top-level `pattern` metadata as a geometry selector.
 | `make_hobnail` | `hobnail_field` | Inset contours. |
 | `make_organic` | `organic_field` | Branches and internal detail. |
 | `make_engraved_flinque` | `flinque`, explicit `engraving` | Engraved rings. |
-| `make_arabesque` | `arabesque_field` | Periodic cell count/spacing; optional interlace. |
+| `make_arabesque` | `arabesque_field` | Cell counts, pitch, grille or rosette repeats, girih strapwork and mosaic fill. |
+| `make_tiling_patch` | `tiling_patch` | Bounded girih and multigrid fields with a world window, fine-edge pitch and selectable ink. |
 | `make_water` | `water_field` | Line density and bounded sampling. |
 | `make_optical_study` | `optical_field` | Texture pitch. |
 
@@ -333,23 +276,53 @@ These are original procedural interpretations of engraving vocabulary.
 
 ### Foliate and botanical forms
 
-[![Seven botanical structure and detail pairs](generative_patterns/guilloche-enrichment/sheets/botanical-96.png)](generative_patterns/guilloche-enrichment/sheets/botanical-320.png)
+#### Saguaro growth
 
-[![Leaflet counts, papyrus stems and foliate attachment variants](generative_patterns/guilloche-enrichment/sheets/attachments-96.png)](generative_patterns/guilloche-enrichment/sheets/attachments-320.png)
+The lifespan plate follows one ordinary Saguaro from **30 to 300 years** at a
+common scale. The young column at left has an enlarged detail. The first
+buds appear at 70 and the oldest plant carries six upright arms.
 
-[![Cannabis vegetative and flowering stages, each with structure and detail](generative_patterns/guilloche-enrichment/sheets/cannabis-growth-96.png)](generative_patterns/guilloche-enrichment/sheets/cannabis-growth-320.png)
+[![One Saguaro at ages 30, 50, 70, 86, 150 and 300 on the same ground line](generative_patterns/saguaro-growth/lifespan.png)](generative_patterns/saguaro-growth.md#from-30-to-300-years)
 
-[![Cannabis leaf forms and leaflet counts](generative_patterns/guilloche-enrichment/sheets/cannabis-leaves-96.png)](generative_patterns/guilloche-enrichment/sheets/cannabis-leaves-320.png)
+Read down each column to compare an ordinary crown with a cristate (crested)
+crown at the same age. Read across to follow each specimen from 30 to 300
+modeled years. The two rows share a seed, scale and six-arm limit. The
+enlarged tips show the first difference on the young, unbranched columns.
 
-[![Papyrus clumps with multiple fronds](generative_patterns/guilloche-enrichment/sheets/papyrus-stands-96.png)](generative_patterns/guilloche-enrichment/sheets/papyrus-stands-320.png)
+[![Ordinary and cristate Saguaro crowns at ages 30, 90, 150, 225 and 300, with enlarged views of the young tips](generative_patterns/saguaro-growth/adult-crowns.png)](generative_patterns/saguaro-growth.md#ordinary-and-cristate-crowns)
 
-[![One through five cannabis plants and papyrus culms](generative_patterns/botanical-wild/counts-1-5.png)](generative_patterns/botanical-wild/index.html)
+The Old Granddaddy study draws the same 52 arms in color and engraving.
+Fourteen grow from the trunk and 38 from older arms. The enlarged forks show
+where a nearer stem hides the ribs behind it. [Study and photograph](generative_patterns/saguaro-growth.md#old-granddaddy) · [Editable 300-year specimen](../examples/generative/saguaro-growth/old-granddaddy.json)
+
+[![Old Granddaddy at 300 modeled years, in color and engraving, with a detail of the lower forks](generative_patterns/saguaro-growth/old-granddaddy.png)](generative_patterns/saguaro-growth.md#old-granddaddy)
+
+For earlier growth, follow the first arm buds in 17 annual views or compare
+three plants of the same age with different branching histories.
+[Annual crown sequence](generative_patterns/saguaro-growth.md#sixteen-years-at-one-crown) · [Branching at age 95](generative_patterns/saguaro-growth.md#same-age-different-branching-histories)
+
+#### Leaves, stems and flowers
+
+The nine-culm papyrus and full-flower cannabis at left use the detailed,
+photograph-based drawings. Compare the rays spreading from each papyrus head
+and the flowering shoots attached at cannabis stem nodes with the folds at
+the growing tip of the Saguaro. [Papyrus scene](generative_patterns/guilloche-enrichment/json/papyrus-9-culms-detail.json) · [Cannabis scene](generative_patterns/guilloche-enrichment/json/cannabis-full-flower-detail.json) · [Cristate engraving recipe](../examples/generative/saguaro-growth/cristate.json)
+
+[![Nine-culm papyrus, full-flower cannabis and enlarged color and engraved views of a cristate Saguaro tip](generative_patterns/saguaro-growth/botanical-details.png)](generative_patterns/saguaro-growth/botanical-details.png)
+
+The seven pairs below compare outlines and internal linework. Both Saguaro
+plates use the same 300-year-old ordinary specimen and differ only in detail.
+[Editable outline](generative_patterns/guilloche-enrichment/json/saguaro-structure.json) · [Editable engraving](generative_patterns/guilloche-enrichment/json/saguaro-detail.json)
+
+[![Structure and detail for feather palm, fan palm, ginkgo, cannabis, papyrus, a 300-year-old Saguaro and willow](generative_patterns/guilloche-enrichment/sheets/botanical-96.png)](generative_patterns/guilloche-enrichment/sheets/botanical-320.png)
 
 Foliate supplies running vines, tangent-attached scrolling branches and
 palmettes. A running vine can select `interlace: true` for two crossing
 stems with alternating underpass fragments; it shares the basketweave
 interval splitter. Leaf bases attach to stems away from underpasses.
 Other branch/leaf junctions remain contacts, not weave crossings.
+
+[![Cannabis leaflet counts, three papyrus stems, running vine, palmette and interlaced vines](generative_patterns/guilloche-enrichment/sheets/attachments-96.png)](generative_patterns/guilloche-enrichment/sheets/attachments-320.png)
 
 Common controls are `span`, `branches` (3–32), `detail` (0–4),
 `samples` (24–512), bounded `asymmetry`, `rotation` (−2π through 2π radians)
@@ -363,9 +336,17 @@ blades suppress minor veins when their drawing-unit width is too small.
 | Fan palm | Divided fan perimeter and radiating veins. |
 | Ginkgo | Continuous notched fan with branching veins. |
 | Cannabis | Three, five, seven or nine leaflets; `leaf_form` selects `natural`, `slender`, `broad` or `folded`, with independently varied blade breadth, taper, curvature, rolled tips, unequal margins, directional teeth and branching veins. `growth_stage` selects an isolated `leaf` (default), `vegetative`, `early-flower`, `full-flower`, or `late-flower` plant. `plants` selects 1–5 whole plants, each with its own seed, height and branch count. |
-| Papyrus | One through twelve culms rooted across neighboring clumps, with upright, spreading, bent and emerging heads. `stems` selects the count; new studies and the catalog cover 1–5, while the earlier main plate retains seven. |
-| Saguaro | One connected candelabra silhouette, joined arms and longitudinal ribs. |
+| Papyrus | One through twelve culms rooted across neighboring clumps, with upright, spreading, bent and emerging heads. The count study shows one through five, the paired overview uses seven, and the detailed clump has nine. |
+| Saguaro | A ribbed column or a folded cristate crown, illustrated from 30 to 300 years. Plant age, first-arm age and lifetime arm limit vary independently. The Old Granddaddy study shows 52 arms in color and engraving. [Saguaro growth study and editable examples](generative_patterns/saguaro-growth.md). |
 | Willow | Drooping branchlets with separate narrow leaves. |
+
+The catalog sheet also shows the color forms. The engraved willow has hanging
+branchlets, while the dappled willow sends pink-tipped shoots upward. Wisteria
+hangs in long racemes. The sheet records the current drawings of the 13 forms
+outside the cannabis, papyrus and Saguaro studies. The botanical audit lists
+proposed revisions for each.
+
+[![Thirteen native botanical forms, including engraved and color palms, two willow habits, wisteria and foliate ornament](generative_patterns/botanical-v4/audit-baseline.png)](generative_patterns/botanical-v4/audit-baseline.png)
 
 The [November 7 botanical revision](development/sessions/20261107.botanical_papyrus_cannabis_v2.md)
 evaluates 61 local reference photographs and includes before/after proofs.
@@ -383,8 +364,13 @@ Leaves attach directly to main-stem nodes, and flowering stages carry
 flower groups at those same nodes up toward the apex. Natural plant foliage
 mixes broad, slender and folded fans at different sizes and angles, with
 fewer leaflets on small upper leaves. The late-flowering drawing reduces broad foliage and enlarges
-flower clusters. These are discrete visual stages, not a biological clock or
-an interpolation sequence. `growth_stage` values other than `leaf` require
+flower clusters. The four drawings use discrete stages.
+
+[![Cannabis vegetative and flowering stages, each with structure and detail](generative_patterns/guilloche-enrichment/sheets/cannabis-growth-96.png)](generative_patterns/guilloche-enrichment/sheets/cannabis-growth-320.png)
+
+[![Cannabis leaf forms and leaflet counts](generative_patterns/guilloche-enrichment/sheets/cannabis-leaves-96.png)](generative_patterns/guilloche-enrichment/sheets/cannabis-leaves-320.png)
+
+`growth_stage` values other than `leaf` require
 the cannabis preset. Non-default `leaf_form` and `flower_fullness` also
 require cannabis. Values of `plants` greater than one require a whole-plant
 stage; `organic-cannabis-stand` exposes this in the native catalog, with
@@ -393,15 +379,30 @@ remain within the default resource budget. Papyrus
 uses `branches` rays in each of three depth layers
 for open heads; emerging heads have three narrow blades. Detail adds
 terminal forks and spikelets without changing culms or primary rays.
+
+[![Five- and nine-culm papyrus clumps in outline and detail](generative_patterns/guilloche-enrichment/sheets/papyrus-stands-96.png)](generative_patterns/guilloche-enrichment/sheets/papyrus-stands-320.png)
+
+[![One through five full-flower cannabis plants and papyrus culms](generative_patterns/botanical-wild/counts-1-5.png)](generative_patterns/botanical-wild/counts-1-5.png)
+
 The [stem attachment comparisons](generative_patterns/botanical-axis/comparison-320.png)
 show the correction from a bare central scaffold to direct stem leaves,
 central shoots and nodal flowers.
-The [latest botanical comparisons](generative_patterns/botanical-density/comparison-320.png)
+The [branch and root density comparisons](generative_patterns/botanical-density/comparison-320.png)
 show the fuller branching, individual rolled leaf tips and spread papyrus roots.
 The [branching comparisons](generative_patterns/botanical-branching/comparison-320.png)
 preserve the earlier enclosed-bud drawings for direct comparison. Enlarged
 [bud and stem studies](generative_patterns/guilloche-enrichment/sheets/cannabis-details-320.png)
 show details that cannot be read in a 96 px whole-plant preview.
+
+#### Frames, borders and vignettes
+
+A vine frame meets at palmette corners around a rosette. A repeating ginkgo
+border sits above two wave fields. In the third panel a feather-palm and
+ginkgo spray tapers beside a medallion. The botanical ornaments and their
+companion patterns are separately editable in the scene.
+[Editable placement study](generative_patterns/botanical-v4/placement-study.json)
+
+[![Interlaced vine frame around a rosette, repeated ginkgo border over waves, and corner foliage beside a medallion](generative_patterns/botanical-v4/placement-study.png)](generative_patterns/botanical-v4/placement-study.png)
 
 The [ten wild botanical interference plates](generative_patterns/botanical-wild/index.html)
 combine both species with triangular and oval guilloche, arches, skewed
@@ -456,7 +457,16 @@ and [NOAA growth-form overview](https://oceanservice.noaa.gov/education/tutorial
 
 ### Islamic geometric arabesque
 
-[![Construction grids and geometric ornament for all three recipes](generative_patterns/guilloche-enrichment/sheets/arabesque-96.png)](generative_patterns/guilloche-enrichment/sheets/arabesque-320.png)
+The fifteen native panels show the Córdoba semicircle grille, Marrakech
+rosettes, girih subdivision, Penrose P3 and Ammann–Beenker patches. The two
+multigrid rows compare translated windows and their curved decoration.
+[Implemented recipes and editable patch example](generative_patterns/islamic-geometry.md#accepted-izzi-api)
+
+[![Fifteen native geometry panels comparing two periodic recipes and three bounded tilings](generative_patterns/islamic-geometry/native-patterns.svg)](generative_patterns/islamic-geometry/native-patterns.svg)
+
+The study also pairs six architectural details from Marrakech, Granada and Córdoba with their redrawings and follows a Penrose field across an icosahedron net. The sheet below shows the three earlier star8, hex6 and girih10 recipes. [Islamic geometry revisited](generative_patterns/islamic-geometry.md)
+
+[![Construction grids and geometric ornament for star8, hex6 and girih10](generative_patterns/guilloche-enrichment/sheets/arabesque-96.png)](generative_patterns/guilloche-enrichment/sheets/arabesque-320.png)
 
 `resolve_arabesque_topology` exposes shared vertices, unique edges and
 incident faces. `star8` and `hex6` are periodic square/hexagonal recipes.
@@ -467,8 +477,15 @@ counts must both be one; it does not claim a quasiperiodic tiling.
 Decoration connects matched edge-midpoint ports inside each face.
 Girih uses paired directions at 54°/126° relative to the edge. Interlacing
 splits the lower segment at interior crossings without breaking shared
-ports. Construction mode emits the tile graph alone. Grid dimensions are
-bounded at 32, samples at 64, and clearance at .06 of the pitch.
+ports. The construction switch exposes their tile graphs. Grid dimensions are
+bounded at 32, samples at 64, and strap clearance at .06 of the pitch.
+
+The Córdoba `semicircle_grille` decorates each unique square edge with a bar
+and an alternating semicircle. The Marrakech `rosette16` places sixteen
+closed petals and a satellite on a staggered lattice. Both have explicit period
+vectors and rectangular-wrap checks. Bounded girih, Penrose and Ammann–Beenker
+patches retain source IDs across clipping, including on unfolded triangular
+meshes. [Native API, rendered examples and tests](generative_patterns/islamic-geometry.md#accepted-izzi-api)
 
 The geometry follows the construction vocabulary in
 [The Met's geometric-design activities](https://resources.metmuseum.org/resources/metpublications/pdf/Islamic_Art_and_Geometric_Design_Activities_for_Learning.pdf)
@@ -507,7 +524,7 @@ geometric continuity, not a universal perceptual motion-safety claim.
 
 Hamonshū supplies seven native water interpretations: currents, eddies,
 arcs, crests, foam, braids and fans. The consolidated
-[Hamonshū guide](generative_patterns/hamonshu.md) documents their APIs,
+[Hamonshū guide](generative_patterns/wave-hamonshu.md) documents their APIs,
 geometry keys, parameters, legacy compatibility and source provenance,
 alongside the complete three-volume graphic-water catalogue. It is the
 reference for the next water-pattern revision.

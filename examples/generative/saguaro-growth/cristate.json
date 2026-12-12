@@ -1,0 +1,5 @@
+{
+  "form_id": "organic-saguaro",
+  "seed": 116,
+  "parameters": {"age_years": 150, "max_arms": 6, "crested": true, "span": 280, "detail": 3}
+}

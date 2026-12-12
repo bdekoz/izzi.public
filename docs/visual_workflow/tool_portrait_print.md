@@ -10,6 +10,9 @@ The earlier Epson 3880 jobs printed faint. Paper stock, nozzle condition,
 density and line survival still need to be recorded for the current pair.
 [Current proof files and printer diagnosis](../development/sessions/20261122.guilloche_anniversary_24_stage_7.md#current-proof-set)
 
+[Anniversary 24 as a composition study](../composition.md#anniversary-24)
+follows the changes from a single vignette to the two sheets.
+
 For multi-page books and ebooks, use the [publication workflow](tool_publication.md). It is separate from portrait mark geometry and physical mark constraints.
 
 ## Production flow

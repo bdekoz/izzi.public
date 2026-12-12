@@ -8,6 +8,19 @@ each construction with a same-scale control. For a multi-page publication,
 the A4 sampler supplies its own artwork and manifest.
 [Polyhedral atlas](../outputs/polyhedral-atlas/index.html) · [Guilloche scene examples](generative_patterns/guilloche-expanded-field.md#saved-authoring-examples) · [Publication sampler](../examples/publication/README.md) · [Make targets](building.md)
 
+## From a drawing to an example book
+
+Use the [SVG and source pairs](#as-rendered-svg) to see how a drawing was
+made. The two books let you compare changes to the drawing.
+
+- **Form book** — `make examples-forms` compares one control at a time.
+  For a smaller build, [select a single form](development/examples-workflows.md#individual-forms-and-scenes).
+- **Composition book** — `make examples-composition` compares arrangements
+  within a family and combinations across families. Try the
+  [same four placements in two families](composition-studies.md#carry-the-arrangement-to-another-family).
+
+[What each book checks](development/examples-workflows.md#what-each-workflow-checks) · [HTML, plate and PDF locations](development/examples-workflows.md#outputs-and-overrides)
+
 ## As rendered SVG
 
 Open a drawing on its own in a browser to use links, video and pointer

@@ -1,35 +1,24 @@
 # Generative movement families
 
-First-pass index for the generative movement surface implemented in
-`izzi/src/`. This is a pointer index only; the family entry holds the
-content. The section mirrors [generative pattern families](generative_patterns.md)
-and [generative color families](generative_colors.md) as a parallel tree.
+Choose what moves, the path it follows and the time it takes. Sample the
+same path with different easing to change the speed along it. For example,
+two layers can leave together and arrive together while passing the
+midpoint at different times. [Path and camera guide](generative_movement/movement.md)
 
-## docs/generative_movement index
+## Choose a movement
 
-| File | Content |
-| --- | --- |
-| `index.md` | Directory entry page mirroring this index |
-| `movement.md` | Family entry: movement (one-path, multi-path, serialization) |
-| [screen-glitch.md](generative_movement/screen-glitch.md) | Ordered film/VCR/TV/satellite composition, controls, JSON, source history and review |
-| [film-decay.md](generative_movement/film-decay.md) | Decasia and Forbidden Quest materials, film-damage vectors, clocks, controls and review |
-| [video-glitch.md](generative_movement/video-glitch.md) | Tape/TV/satellite vector effects, recursive copy passes, parameter plates and review video |
-| `assessment_plan.md` | Assessment plan and per-family entry template |
-
-## Family index (izzi/src)
-
-| Family | Headers | Docs / notes |
+| Task | Input and output | Implementation and example |
 | --- | --- | --- |
-| movement | `src/izzi-svg-movement.h` (uses `izzi-svg-curves-roulette.h`) | `docs/generative_movement/movement.md`; proposal `docs/development/sessions/20260814.movement.md` |
-| screen media glitch | `izzi-svg-screen-glitch.h`, `izzi-svg-screen-glitch-json.h`, `izzi-screen-receiver.h` | [Composition API and examples](generative_movement/screen-glitch.md) |
-| film decay | `izzi-svg-film-decay.h`, `izzi-svg-film-decay-json.h`; `izzi-svg-video-glitch.h` for `/1` film damage | [Film APIs, controls and studies](generative_movement/film-decay.md) |
-| video glitch | `izzi-svg-video-glitch.h`, `izzi-svg-video-glitch-json.h` | [Signal API and parameter plates](generative_movement/video-glitch.md) |
+| Move a camera or layer along a path | A movement document gives endpoints, duration and easing for a camera or layer. Izzi can follow a roulette trochoid, a Hamonshū motif, a surface-tension contour or one stroke of a beach feature. | [Movement API](html/izzi-svg-movement_8h.html) · [Asama camera and layers](../examples/movement-asama-loops.cc) · [Beach stroke example](../examples/wave-beach.movement.json) |
+| Derive a path preview from footage | The extractor measures changes in grayscale frames and writes a camera estimate plus a motion trace. The preview reads the JSON and draws the path and its endpoints in SVG. | Frame sampler · [Native camera preview](../examples/movement-camera-preview.cc) |
+| Animate native reference geometry | Orbit, radial ripple, breathing stroke, lattice drift, shape handoff and phase drift apply normalized progress to guilloche or moiré geometry. For discrete authored poses, the keyframe API resolves seeded motifs and route framing. | [Reference motion](html/izzi-svg-reference-motion_8h.html) · Motion checks · [Keyframe guide](generative_patterns/keyframes.md) |
+| Build a frame sequence or time on-screen text | Frame-sequence helpers emit SVG fragments for fades, blinks, winks and swipes. Danmu overlays use timed text runs and lanes. The word-title workflow turns a document into timed paragraph videos. | [Sequence API](html/izzi-svg-sequences_8h.html) · Sequence behavior examples · [Danmu](generative_patterns/danmu.md) · [Word-title videos](visual_workflow/tool_docx_word_titles.md) |
 
-## Visual-tester gallery
+## Examples and checks
 
-| Example | Content | Preview status |
-| --- | --- | --- |
-| `movement-asama-loops` | camera track along a roulette trochoid + ripple/raindrop/wave layers; JSON + SVG path preview | LIVE — [generation-movement-20260814](https://situationshipin.space/review/generation-movement-20260814/) |
+Run `make movement-check` for the Asama example and native reference motion.
+`make movement-review` builds a comparison with an extracted camera document
+selected by `MOVEMENT_CAMERA_JSON`. [Generate the input and review](generative_movement/movement.md#estimate-a-pan-from-a-clip) · [Camera gallery](https://situationshipin.space/review/generation-movement-20260814/)
 
-Index updated 2026-10-01. Local documentation and deployed public-site state
-are verified separately.
+For effects applied to the moving picture, see [Glitch](generative_movement/screen-glitch.md).
+For frame size, encoding and playback checks, see [1080p video production](visual_workflow.md#1080p-video-production).

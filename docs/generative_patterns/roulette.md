@@ -1,33 +1,77 @@
-# Family: roulette
+# Roulette curves
 
-Header: `src/izzi-svg-curves-roulette.h` (352 lines).
+Trace a point on a circle as it rolls. Along a line the trace is a trochoid.
+Around a fixed circle, rolling outside gives an epitrochoid and rolling
+inside gives a hypotrochoid. Try changing the distance from the rolling
+center to the tracing point. In the [rolling-curve grid](../../examples/curves-roulette.cc)
+each row holds the two radii fixed. At the rolling radius the trace develops
+cusps in the 5:2 row. Farther out it forms loops.
 
-## API surface
+[Compare eleven rolling geometries at nine tracing distances](images/roulette.png)
 
-- `svg::roulette::roulette_kind` (enum); `trochoid_config`,
-  `roulette_config`; `minimum_samples_per_turn = 8`,
-  `maximum_sample_count = 2'000'000`.
+## Choose the output
 
-## Config
+| Result | Header and call |
+| --- | --- |
+| Open curve along a line | [izzi-svg-curves-roulette.h](../html/izzi-svg-curves-roulette_8h.html) supplies `svg::trochoid_config` and `svg::make_trochoid_path`. |
+| Closed curve or samples | Use `svg::roulette_kind` with `svg::roulette_config` and `svg::make_roulette_path` or `svg::sample_roulette`. |
+| One curve in a registered ink plate | [izzi-svg-guilloche.h](../html/namespaceizzi_1_1guilloche.html) supplies `izzi::guilloche::roulette_spec` with its own `izzi::guilloche::roulette_kind`. |
 
-Trochoid and roulette configurations with explicit sampling bounds.
+Both enums have `epitrochoid` and `hypotrochoid` members. Use the type
+of the receiving API. For `rational_closed` the guilloche resolver maps
+each member by name to the SVG sampler. The guilloche specification also
+offers `open_cycle` with an explicit `open_turns`.
 
-## Tests and examples
+## From one curve to a family
 
-- Examples: `examples/guilloche-plates.cc`,
-  `examples/guilloche-transition-frames.cc`, `examples/curves-roulette.cc`
-  (roulette feeds guilloche plates); also
-  `examples/seedance2/title-transition-study.cc`.
-- Tests: no dedicated file; exercised via `tests/guilloche.cc` and the
-  package-consumer canonical test.
+Save this as `roulette.cc`. A 5:2 radius ratio closes in two orbits.
+At 192 samples per orbit the direct call returns 385 points including the
+closing endpoint. The plate uses the same curve five times, varying the
+initial angle by 0.06 radians between lines.
 
-## Usage
+![Five closely spaced loops meet at a shared center](images/roulette-phases.png)
 
-- Roulette sub-generator inside the guilloche family; also referenced by
-  `svg::guilloche::roulette_kind`.
+{% raw %}
+```cpp
+#include <izzi-svg-curves-roulette.h>
+#include <izzi-svg-guilloche.h>
+#include <iostream>
 
-## Assessment
+int main()
+{
+  const svg::roulette_config curve{5, 2, 3, 0, 192};
+  const auto points = svg::sample_roulette(
+      {100, 100}, 14, svg::roulette_kind::hypotrochoid, curve);
+  if (points.size() != 385) return 1;
 
-Status: `ASSESSED-FIRST-PASS`.
-Open items: dedicated `tests/` file; confirm the mapping between
-`svg::roulette::roulette_kind` and `svg::guilloche::roulette_kind`.
+  namespace g = izzi::guilloche;
+  g::roulette_spec trace{g::roulette_kind::hypotrochoid,
+                         g::closure_mode::rational_closed, 5, 2, 3};
+  g::composition_spec group;
+  group.id = "loops";
+  group.centerline = {{100, 100}, 14, trace};
+  group.family.count = 5;
+  group.family.phase_step = 0.06;
+
+  g::scene_spec sheet;
+  sheet.id = "roulette";
+  sheet.title = "Five phases of a hypotrochoid";
+  sheet.width = sheet.height = 200;
+  sheet.background_color = "#FAFAF7";
+  sheet.plates = {{"ink", "#193B50", 0.7}};
+  sheet.compositions = {group};
+  std::cout << g::render_svg(sheet);
+}
+```
+{% endraw %}
+
+From the source checkout, run
+
+```sh
+c++ -std=c++20 -Isrc roulette.cc -o roulette
+./roulette > roulette.svg
+```
+
+Set `phase_step` to zero. The five paths now coincide. Compare this
+with [moving copies around a common center](../composition.md#repeating-a-form).
+For a printing example, see the [Anniversary portrait frame](../development/sessions/20261121.guilloche_anniversary_24_stage_6_photo.md).

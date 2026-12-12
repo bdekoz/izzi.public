@@ -1,36 +1,75 @@
-# Generative visualization families — assessment plan
+# Assessment of Izzi data visualization forms
 
-Recorded: 2026-08-14 America/Los_Angeles
-Status: `FIRST-PASS; FACADE-AND-PIPELINE-IMPLEMENTED; NO-REMOVAL; NOT-SHARED`
+First assessed on December 9. The December 10 review at `a8dd56a5` identified the explicit-grid discrepancy. The approved follow-up added shared fixtures and corrected the WebAssembly reader.
 
-This plan assesses the generative visualization surface implemented in
-`izzi/src/` and records the assessment as the family entry under
-`docs/generative_visualization/`. It mirrors the pattern, color, and
-movement assessment plans.
+Izzi accepts seven chart kinds through `izzi.visualization/1`. Its C++ APIs, browser scripts, and study renderers also draw forms such as frequency orbits, count/share matrices, gauges, and geographic symbol maps. The tables below identify what each form measures and where to find a working example. A form qualifies here when source code maps records, values, or relationships to visible marks.
 
-## Families
+## Charts available from a visualization document
 
-| Family | Headers | Entry |
+Use the spelling in the second column for the JSON `kind`. The native CLI reads one document and writes SVG for six kinds or HTML for a table. The WebAssembly entry point returns the markup as a string. [Document model and emitters](../html/izzi-svg-visualization_8h.html) · [Native CLI](../../examples/visualization-render.cc) · WebAssembly driver
+
+| Form | JSON kind | What the reader sees | Working source or example |
+| --- | --- | --- | --- |
+| Line graph | `line-graph` | Ordered `[x, y]` observations joined by a line. A second series can share the axes as a dashed line. Point markers, labelled axes, rescaled y-axis units, and shaded weekend ranges are supported. | [Line renderer](../html/izzi-svg-graphs-line_8h.html) · [Weekly example](../../examples/visualization-alpha60-includes.cc) · Rendered SVG |
+| Horizontal bar chart | `bar-graph` | Each `[label, value]` in `bars` gets a category row. Length uses a common zero baseline and the value is printed at the bar end. Input order controls the ranking. The OTT example counts 576 non-exclusive title–vendor assignments. | [Bar renderer](../html/izzi-svg-graphs-bar_8h.html) · [OTT vendor ranking](../../examples/visualization-bar-graph-horizontal.cc) |
+| Vertical histogram | `bar-histogram` | Each `[left, right, count]` in `bins` supplies a numeric interval. Its bounds set the horizontal position and width, and its count sets the height. The Alien: Earth example groups 434 media-object sizes into 20 bins, including empty bins. | [Histogram renderer](../html/izzi-svg-graphs-bar_8h.html) · [Media-object size distribution](../../examples/visualization-bar-graph-vertical.cc) |
+| Count grid | `grid` | One equal rectangle per entry in `points`. The number of marks is meaningful. Their color and size are constant. Both JSON renderers accept `columns`, including a single row of eight cells. | [Grid emitter](../html/izzi-svg-visualization_8h.html) · Cumulative and GeoJSON grid inputs |
+| Data table | `table` | `headers` and `rows` become a captioned HTML table with column headers. The media-object adapter supplies IDs, names, sizes, and file counts. The browser sorter requires a button and a `column-idx` on each sortable header. | [Table emitter](../html/izzi-svg-visualization_8h.html) · Media-object adapter · Browser sorting |
+| Circular chord graph | `chord-graph` | Distinct entities occupy positions around a circle. Each row joins a source to a target with a straight chord. An optional third value sets bounded stroke width. Headers can supply additional nodes. | [Chord emitter](../html/izzi-svg-visualization_8h.html) · Media-to-attribute input builder |
+| Ordinal Kusama graph | `kusama-graph` | Identifiers occupy a low orbit in header order. When headers are absent, the renderer derives identifiers from point indices. The angle follows ordinal position. Use the frequency orbit below when the measure is a count. | [Kusama emitter](../html/izzi-svg-visualization_8h.html) · [Radial implementation](../html/izzi-svg-radial-kusama_8h.html) |
+
+## Comparisons, distributions, and change
+
+| Form | Data and visual encoding | Working source or example |
 | --- | --- | --- |
-| visualization | `izzi-svg-visualization.h` | `visualization.md` |
+| Overlaid and nested line graphs | The C++ line API layers multiple series on shared axes. It supports dashed strokes, marker shapes, point-value tooltips, and image tooltips. A complete plot can also be placed inside a larger SVG. | [Overlaid series](../../examples/line-graph-2.cc) · [Image tooltips](../../examples/line-graph-4.cc) · [Nested plot](../../examples/line-graph-nested.cc) |
+| Page-load milestone strip | Selected browser milestones occupy a single numbered row. Rectangle width increases with milestone order. | [Page-load example](../../examples/grid-matrix-1.cc) · [Grid layouts](../html/izzi-svg-grid-matrix-systems_8h.html) |
+| Grouped comparison table | Each browser has a two-column header over its median and relative standard deviation. Other table helpers present exact downloader and uploader totals and per-BTIH values for each media object. | [Table helpers](../html/izzi-tables_8h.html) |
+| Paired-role bars and time series | The Fuller studies compare downloader and uploader transfer volumes with two horizontal bars per title on a common scale. For a selected location they plot weekly counts or VPN shares against elapsed observation days, leaving gaps for missing observations. A separate two-series chart plots cumulative transfer through each week. | [Study renderer](../../examples/fuller-studies.cc) · [Weekly transfer data](../html/izzi-swarm-series_8h.html) |
+| Proportional circles and clustered bubble plots | Side-by-side circles encode scalar weights by **area**. In the clustered scatter plots, position comes from the cluster representative's x/y coordinates and circle area shows its weight. The grouping methods are grid, hierarchical, constrained k-means, and Voronoi-based. | [Proportional-circle example](../../examples/circle-scale-proportional.cc) · [Clustering algorithms](../html/izzi-points-cluster_8h.html) · [Plotted fixtures](../html/izzi-review-extra_8h.html) |
+| Paired-triangle count/share matrix | A two-measure heat map with one row per place and one column per metric. Two fixed-area triangles per cell show count by blue intensity on a `log1p` scale and share of the row total by gold intensity on a fixed 0–100% scale. Hatching marks missing or undefined values. | [Matrix renderer](../html/izzi-svg-graphs-matrix_8h.html) · [GeoJSON adapter](../html/izzi-svg-matrix-geojson_8h.html) · Olympics Week 1 SVG · Chart and exact-value table |
+| Independent ring gauges | Each labelled ring spans 0–100% for one indicator, with the percentage or `N/A` in its center. This lets a reader compare network memberships that can overlap. | [Gauge renderer](../html/izzi-svg-independent-gauges_8h.html) · [Gauge plates](../../examples/fuller-form-plates.cc) |
+| Polyhedral face nets and recursive share diagrams | Independent shares control shading on numbered faces of a tetrahedron, octahedron, icosahedron, cube, or cuboctahedron net. A second form uses fixed triangular or square subdivision slots. Face and slot area come from the geometry. The accompanying numbered solid and binding table identify the indicators. | [Net and slot renderers](../html/izzi-svg-polyhedral_8h.html) · [Parameter plates](../../examples/fuller-form-plates.cc) · [Observed network profiles](../../examples/fuller-studies.cc) |
 
-## Assessment results (first pass, 2026-08-14)
+## Radial and relationship graphs
 
-- **API**: `visualization_kind`, `visualization_document`,
-  `emit_line_graph` (make_line_graph wired), `emit_grid`,
-  `emit_table_html` (accessible), `emit_chord_graph`, `emit_kusama_graph`,
-  `emit_visualization_json` (schema `izzi.visualization/1`), and the
-  accessibility contract (title/desc/role).
-- **Data shapes**: mmrl-metadata `json/` supplies cast-lead attribute arrays
-  (kusama radial dot-fields; chord = derived media↔attribute pairs);
-  alpha60-results `data/*.json` + `*.geojson` supply tables/grids/line
-  series (554 documents generated).
-- **Pipeline**: `build-alpha60-visualizations.py` → `izzi.visualization/1`
-  documents → `izzi_visualization_render` CLI → `_includes`; sha-256 skip
-  and byte determinism verified (second run: 0 generated / 554 skipped).
-- **Improvements approved**: accessibility contract, WASM byte-parity,
-  payload bounds + sha-256 skip (visualization_grammar Response 2).
-- **Automation**: alpha60-results-animation push-path workflow (script-based
-  invocation) staged; izzi check-in/push and portal index gated.
+| Form | Data and visual encoding | Working source or example |
+| --- | --- | --- |
+| Radial value labels | A named value determines an angle on an arc. The grouped variant draws the identifiers sharing a value along the same ray. | [Radial value and grouped-label renderers](../html/izzi-svg-radial-arc_8h.html) |
+| Frequency-weighted Kusama orbit | Counts determine angle and, with weighted glyphs, satellite radius. Equal counts share a ray. The renderer supports low and high orbits, collision handling, and ray-only or multi-panel views. Examples cover cast-age frequencies, country associations by cohort, and paired principal-cast ethnicity profiles with an explicit missing-assertion bucket. | [Frequency adapter](../html/izzi-svg-radial-swarm-metadata_8h.html) · [Age example](../../examples/visualization-radial-kusama-swarm-age.cc) · [Country plates](../../examples/visualization-radial-kusama-swarm-countries.h) · [Two-panel cast comparison](../../examples/visualization-radial-kusama-swarm-ethnicities.cc) |
+| Flattened age chord with marginal bars | A shared horizontal age axis places actor-age counts above and playing-age counts below. A connector joins the two age buckets for a recorded relationship. Color identifies the playing-age bucket. The examples accept one work, a selection, or the full metadata corpus. | [Age chord renderer](../html/izzi-svg-graphs-chord_8h.html) · [One record](../../examples/visualization-chord-swarm-record.cc) · [Aggregate](../../examples/visualization-chord-swarm-aggregate.cc) |
+| Typed radial-orbit graph | Labelled items carry a numeric value and optional satellites. The layout resolves angles, radii, positions, stable identifiers, and reading order. The compact Kusama preset is available on this path. | [Graph layout API](../html/izzi-svg-graph_8h.html) · Radial authoring example |
+| Typed directed linear-chord graph | Nodes and weighted source-to-target relations resolve to a flattened layout with incoming and outgoing totals. Applications can inspect the resolved nodes and relations or draw them as the native review does. | [Typed graph contract](../graph.md) · Directed flow example · [Native review renderer](../html/izzi-review-extra_8h.html) |
+| Synchronized radial and chord views | One flow dataset supplies both panels. The radial panel summarizes the weight incident on each node. The chord panel preserves the direction and weight of each relation. Shared IDs connect both views to exact node and relation tables. | [Dual-view renderer](../html/izzi-svg-graph-guilloche_8h.html) · [Native review example](../html/izzi-review-catalog_8h.html) · Runnable checks |
 
-Status: `FIRST-PASS-COMPLETE; PIPELINE-VERIFIED; OPEN-ITEMS-RECORDED`
+The typed graph authoring format is `izzi.graph/1`. Its JSON parser produces an `izzi.graph-resolved/1` scene. The two layout names above belong to that contract. [JSON parser and serializer](../html/izzi-svg-graph-json_8h.html) · [Authoring schema](../../schemas/izzi.graph-1.schema.json) · [Resolved schema](../../schemas/izzi.graph-resolved-1.schema.json)
+
+Sankey is absent from this inventory. The implemented directed flow form is the linear-chord layout, which resolves weighted relations and incoming and outgoing totals. [Graph layouts and resolved scenes](../graph.md)
+
+## Maps and linked views
+
+| Form | Data and visual encoding | Working source or example |
+| --- | --- | --- |
+| Graduated-circle GeoJSON map | The Leaflet viewer projects coordinates onto a Cahill–Keyes basemap using Cartofreako. Select a downloader or uploader metric to size circles by its value. Nearby overlapping points can merge, and the legend reports the displayed range. The earlier tiled-map viewer uses the same circle-mark approach on OpenStreetMap. | Cahill–Keyes viewer · Tiled viewer |
+| Paired-bar symbol map | The Fuller studies place two vertical bars at each selected H3 location. Heights use `log(1 + role count)` on a shared scale. Dymaxion and Cahill–Keyes projections preserve the same feature IDs, which link the map to the count/share matrices and histories. | [Geographic study renderer](../../examples/fuller-studies.cc) · [Fuller implementation record](../development/sessions/20260920.buckminister-fuller-implementation.md) |
+| Parent–child lattice | Expanding an H3 parent shows its retained children in a deterministic integer grid, with both role counts in each cell. Here position expresses membership and order. The same child can be selected on the geographic map. | [Lattice addressing](../html/izzi-swarm-paired_8h.html) · [Linked hierarchy view](../../examples/fuller-studies.cc) |
+| Interactive multi-series line chart | The annual graphs highlight the active line and hide its endpoint label. Kusama v2 groups nearby **series identities** in a transparent orbit. Readers can choose a series by mouse, touch, or keyboard to see its final weekly count. The `kusama-picker` request is specific to the WebAssembly interaction. | Series hover · Endpoint picker · [Usage and annual charts](kusama-and-chord.md#interactive-title-picker) |
+
+## Figures used in repository studies
+
+| Form | Data and visual encoding | Working source or example |
+| --- | --- | --- |
+| Scalar-field contour plot | The surface-tension studies trace equal-value contours across a sampled field at specified levels. The level-set code also extracts closed regions at a threshold. The plotted values in these plates come from a generated field. | [Contour extraction](../html/izzi-levels-contours-regions_8h.html) · [Contour SVG renderer](../html/izzi-svg-surface-tension_8h.html) · [Study plates](../../examples/surface-tension-plates.cc) |
+| Audio waveform | Aligned audition panels show minimum and maximum sample amplitude over time as a filled envelope. | Waveform renderer |
+| Spectrogram | Audio candidate snapshots show time horizontally and frequency vertically. Color intensity represents spectral magnitude in decibels relative to the clip's peak. | [Candidate snapshot renderer](../../examples/seedance2/analyze-audio-candidates-energy.py) |
+| Color swatch chart | Palette entries supply the fill of each swatch. The RGB/HSV comparison prints both numeric representations and draws the same color band in original and sorted order. | [Palette example](../../examples/color-palette-kind.cc) · [RGB/HSV comparison](../../examples/color-rgb-hsv-2.cc) · Rendered SVG |
+| Projection calibration grid | Physical dimensions set the metre grid, half-metre ticks, and reference-height line. Labels report lens position and throw distance for each setup. | Calibration plate generator · [Metric projection study](../development/sessions/20261108.projection_grid_msp_3x3_metric.md) |
+| Workflow diagram | The documentation renderer maps named stages, resources, and handoffs to grouped nodes and labelled edges. The checked-in workflows include a production loop and a hardware/software diagram. | Diagram renderer · [Rendered workflows and diagram sources](../workflows.md) |
+
+## Data sources and verification
+
+- **Alpha60 results.** The document builder reads itemized media-object JSON for tables and size-by-ID lines, cumulative records for grids, weekly observations for lines, and GeoJSON features for count grids, place tables, and ranked downloader-size lines. Its metadata input defaults to `alpha60-swarm-metadata/metadata` (v2 records). Tags, release attributes, and cast-lead values supply the ordinal orbit and media-to-attribute chords. The include generator records both document and source hashes when it renders SVG or HTML. Document builder · Include generator
+- **Typed metadata.** The age charts read `identity.cast_leads[].ages`. Current country examples prefer the H15 v3 report when available. It counts a country association once per cast entry per sampled work. The principal-cast comparison joins credits to confirmed person-level assertions. Those three units answer different questions. [Metadata reader](../html/izzi-swarm-metadata_8h.html) · [Country report reader](../../examples/visualization-radial-kusama-swarm-round2.h) · [Interpretation guide](kusama-and-chord.md)
+- **Historical graph specimens.** The repository retains the MMRL Kusama plate and nine fixed chord SVGs with paired PNGs. Their characterization record identifies the surviving artifacts and records the unavailable original rendering recipes. MMRL Kusama plate · Aggregate chord plates · Corpus characterization
+- **Renderer coverage.** Fixtures for all seven JSON kinds run through the native CLI and shipped WebAssembly module. Eight points occupy one row with `columns: 8` and three columns with automatic sizing. A marked two-series line retains the dashed second line and weekend band. A table preserves its caption, header order and row contents. The compact writer round-trips every modeled field, and both renderers reproduce the original output byte for byte. Fixtures · Regression check · [JSON reader and writer](../html/izzi-svg-visualization_8h.html)
+- **Earlier assessment checks.** `make visualization-check` passed seven visualization tests before the reader and round-trip fixtures were added. Eleven additional graph and Fuller tests passed, covering line ticks, typed layouts and JSON contracts, dual-view SVG and manifest output, paired GeoJSON, and form plates. The August migration's 554-document parity run and later 622-include cutover are dated corpus measurements. Test registrations · [August migration record](../development/sessions/20260814.migration.md)

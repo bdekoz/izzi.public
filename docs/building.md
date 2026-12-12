@@ -9,7 +9,8 @@ Makefile wrappers:
 make configure          # cmake -S . -B build/cmake -DBUILD_TESTING=ON
 make all                # build the library and tests
 make clean              # remove compiled artifacts, keeping CMake configuration
-make geometry-check     # check the geometry headers, meshes, nets and star surfaces
+make geometry-check     # check geometry headers, meshes, nets, star surfaces and triangle fills
+make examples-triangles # generate and verify three plates and twelve triangle title cards
 make polyhedral-atlas   # render the interactive atlas, vector PDF and SVG sampler
 make examples-forms     # validate native forms and controls; export a study book
 make examples-composition # validate authored scenes; export a composition book
@@ -55,10 +56,12 @@ and Python 3. Atlas publication also uses the Python `reportlab` package.
 | Make target | What it does |
 | --- | --- |
 | `make geometry-check` | Compiles the geometry headers individually and tests convex meshes, automatic and supplied nets, crossing faces, edge visibility, triangle fills and their SVG examples. |
+| `make examples-triangles` | Verifies the geometry, three SVG plates and twelve illustrated title cards. Browse the counts and sampled settings at `$(BUILD_DIR)/triangle-examples/index.html`. [Recipes and controls](generative_patterns/radial.md#triangle-fills) |
+| `make wave-check` | Builds the beach plate and eight parameter studies and checks geometry, movement and public headers. [Wave family](generative_patterns/wave.md) · [Study inputs and examples](generative_patterns/wave-beach-features.md#parameter-studies) |
 | `make polyhedral-atlas` | Builds `izzi_polyhedral_atlas` and renders 139 entries into an [offline explorer](../outputs/polyhedral-atlas/index.html), a [41-page vector PDF](../outputs/polyhedral-atlas/polyhedral-atlas.pdf) and an [editable SVG sampler](../outputs/polyhedral-atlas/polyhedral-atlas.svg). |
 
 The atlas writes all three files to `outputs/polyhedral-atlas/`. Set
-`POLYHEDRAL_ATLAS_OUTPUT` for a different destination. Both targets accept
+`POLYHEDRAL_ATLAS_OUTPUT` for a different destination. These targets accept
 `BUILD_DIR`, `BUILD_TYPE` and `CXX`. Set `PYTHON` to the interpreter with
 ReportLab installed when building the atlas.
 
@@ -72,8 +75,9 @@ also gives the underlying CMake targets, CTest label and native mesh export.
 
 ## Example forms and compositions
 
-`make examples` builds both books by running `examples-forms` and
-`examples-composition`. Run either target on its own to rebuild one book.
+`make examples` builds both books through `examples-forms` and
+`examples-composition` and tests the triangle plates and title cards through `examples-triangles`.
+Each target can also run on its own.
 
 `make examples-forms` builds native baselines, parameter comparisons and
 temporal studies. `make examples-composition` builds authored wild scenes and
@@ -156,11 +160,18 @@ ordinary `make check` suite and under each compiler in `make check-compilers`.
   goal needs a command here. A rename reports both the missing command and the
   obsolete name. Put each invocation in an inline code span or a shell block.
   The inventory works in a source archive without Git history.
+- **Palette counts.** The check instantiates `spectrum<K>()` for each `palette_kind`
+  and compares the table size before its trailing sentinel with the corresponding
+  row in the color guide. A mismatch reports the tag, line and expected count.
+  [Palette catalogue](generative_colors.md#choose-a-palette)
 - **Installed C++ examples.** The check runs the installation guide's shell
   walkthrough and verifies that its cube program found the documented prefix.
   It also installs the Development component in a
   temporary prefix, moves it and builds a separate CMake consumer linked to
-  `izzi::izzi`. It compiles and runs every C++ listing in the geometry and
+  `izzi::izzi`. It compiles and runs every C++ listing in the
+  [Forms](generative_forms.md), [Raster Transformations](raster_transformations.md),
+  [Type](type.md), [roulette](generative_patterns/roulette.md),
+  [harmonograph](generative_patterns/harmonograph.md), geometry and
   expanded-field guides. Each listing supplies its own `main`. For a proposed
   interface, place `<!-- docs-example: proposal -->` directly above its fence.
   A compiler diagnostic identifies the guide and line. Use `BUILD_DIR` and
@@ -173,9 +184,10 @@ ordinary `make check` suite and under each compiler in `make check-compilers`.
 `make docs-api` generates the main and Screen Glitch references in a temporary
 build directory. It checks the generator output for startup diagnostics and
 requires both source-warning logs to be empty before installation. It
-checks the geometry, engraving, guilloche, portrait and Screen Glitch entry
-points, follows the rotated-text overloads and SVG image element to their
-anchors, and audits HTML links before replacing `docs/html`. The receipt,
+checks the geometry, engraving, guilloche, portrait, tiling and Screen Glitch entry
+points. It follows member links for palette selection, chart JSON reading and writing, movement JSON parsing,
+histograms, triangle projection, tiling generation and clipping, rotated text
+and SVG images. It audits HTML links before replacing `docs/html`. The receipt,
 generation logs and previous tree remain in the build directory. The API
 landing page links to the published manual, and header pages show paths
 relative to the project.
@@ -185,9 +197,17 @@ source to audit the curated public snapshot. The publisher checks the three
 embedded noon specimens along with the other public links. Use `--push` to
 publish the audited snapshot.
 
+After deployment, compare the [manual home](../index.md#documentation)
+with the audited snapshot. Follow all eight family links. Check the
+section headings, example links and illustrations against the same source
+revision. On the [composition page](composition.md), follow a section link
+and compare both offset studies. In the [SVG gallery](examples_detail.md#as-rendered-svg),
+open the drawing and the C++ source for each row. These checks catch stale
+pages and differences in rendered heading IDs that a file check can miss.
+
 ## Direct CMake and compiler checks
 
-For the native portrait and banknote targets, see
+For the native portrait engraving targets, see
 [Portrait engraving: build and check](portrait.md#build-and-check).
 Photograph-based edition exports have separate adapter dependencies and
 reproduction commands; they are not covered by the generic form/composition
@@ -230,6 +250,7 @@ the evidence it exercises in its output.
 | Drawing and motion study | Commands |
 | --- | --- |
 | Color, movement and visualization controls and review plates | `make color-check` · `make color-review` · `make movement-check` · `make movement-review` · `make visualization-check` · `make visualization-review` |
+| Two-shot portrait master and screening copy | `make portrait-delivery-check` uses Python, FFmpeg and ffprobe. [Edit and output files](visual_workflow.md#try-the-portrait-edit) |
 | Video glitch plates, supercut assembly, and voice selection | `make video-glitch-check` · `make video-glitch-review` · `make supercut-check` · `make voice-selection-check` · `make voice-selection-verify` |
 | Edge tension native checks, gallery plates and selected-form PDF study | `make edge-tension-check` · `make edge-tension-plates` · `make edge-tension-study` |
 | Guilloche native suite, enrichment plates, capability and latent-image studies | `make guilloche-check` · `make guilloche-enrichment-review` · `make guilloche-capability-review` · `make guilloche-latent-review` |

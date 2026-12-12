@@ -1,42 +1,26 @@
 # Generative visualization families
 
-First-pass index for the generative visualization surface implemented in
-`izzi/src/`. This is a pointer index only; the family entry holds the
-content. The section mirrors the pattern, color, and movement sections as a
-parallel tree.
+Use `izzi.visualization/1` for a chart that the native CLI or WebAssembly renderer can read from JSON. The C++ library, browser viewers and study renderers also provide data forms with their own inputs. The inventory identifies each form's measure, visual encoding and working source. [Inventory of existing forms](generative_visualization/assessment_plan.md) · [Visualization document API](html/izzi-svg-visualization_8h.html)
 
-## docs/generative_visualization index
+## Choose a chart
 
-| File | Content |
+| Reading task | JSON kind | Input and example |
+| --- | --- | --- |
+| Follow change across observations | `line-graph` | Ordered x/y points, with an optional second series, point markers and weekend bands. [Weekly series](../examples/visualization-alpha60-includes.cc) |
+| Compare named categories | `bar-graph` | Ordered label/value pairs become horizontal bars. [OTT vendor ranking](../examples/visualization-bar-graph-horizontal.cc) |
+| Read a numeric distribution | `bar-histogram` | The lower and upper bounds of each bin set its width. The count sets its height. [20-bin media-size histogram](../examples/visualization-bar-graph-vertical.cc) |
+| Count entries or look up exact values | `grid`, `table` | One rectangle per point, or an HTML table from column headers and rows. Alpha60 input adapter |
+| Inspect relationships or enumerate categories | `chord-graph`, `kusama-graph` | Source/target rows with optional weights become circular chords. The document Kusama form places category IDs in ordinal order. [Chord and orbit guide](generative_visualization/kusama-and-chord.md) |
+
+## Forms with other inputs
+
+| Form | Where to start |
 | --- | --- |
-| `index.md` | Directory entry page mirroring this index |
-| `visualization.md` | Family entry: visualization (grids, tables, line/chord/kusama graphs) |
-| `kusama-and-chord.md` | Kusama and chord semantics, APIs, metadata mappings, examples, and interpretation guidance |
-| `assessment_plan.md` | Assessment plan and per-family entry template |
+| Frequency-weighted Kusama orbits, flattened actor/playing-age chords and cohort comparisons | The metadata adapters read cast entries and country associations. The annual results charts use a separate endpoint picker for overlapping series. [Metadata encodings and examples](generative_visualization/kusama-and-chord.md) · [Interactive title picker](generative_visualization/kusama-and-chord.md#interactive-title-picker) |
+| Typed radial and directed flow layouts | `izzi.graph/1` resolves radial-orbit and linear-chord scenes. Synchronized views can share node IDs and exact-value tables. [Typed graph guide](graph.md) · [Dual-view renderer](html/izzi-svg-graph-guilloche_8h.html) |
+| Count/share matrices, gauges, bubble plots and share diagrams | The paired-triangle matrix uses color to show both a count and a share of its row total. The Olympics example includes its exact-value table. [Matrix guide and rendered example](development/sessions/20260915.count-share-matrix.md) · [Comparisons and distributions](generative_visualization/assessment_plan.md#comparisons-distributions-and-change) |
+| Maps, linked views and study figures | Geographic viewers size circles or paired bars by role counts. The wider inventory includes parent–child lattices, contour plots, waveforms, spectrograms and calibration grids. [Maps and linked views](generative_visualization/assessment_plan.md#maps-and-linked-views) · [Study figures](generative_visualization/assessment_plan.md#figures-used-in-repository-studies) |
 
-## Family index (izzi/src)
+## Examples and checks
 
-| Family | Headers | Docs / notes |
-| --- | --- | --- |
-| visualization | `src/izzi-svg-visualization.h` | `docs/generative_visualization/visualization.md`; Kusama/chord guide `docs/generative_visualization/kusama-and-chord.md`; proposal `docs/development/sessions/20260814.visualization_grammar.md` |
-
-## Visual-tester gallery
-
-| Example | Content | Preview status |
-| --- | --- | --- |
-| `visualization-alpha60-includes` | line-graph + accessible table re-creating the alpha60-results `_includes` shape | LIVE — [generation-visualization-20260814](https://situationshipin.space/review/generation-visualization-20260814/) |
-| `visualization-bar-graph-horizontal` | ordered OTT-vendor assignment comparison from Alpha60 metadata | CURRENT |
-| `visualization-bar-graph-vertical` | 20-bin media-object size distribution based on an Alpha60 cache audit | CURRENT |
-| `visualization-chord-swarm-record` | one-record age/playing-age chord from alpha60-swarm-metadata v2 | CURRENT |
-| `visualization-chord-swarm-aggregate` | full-corpus or selected age/playing-age aggregate from alpha60-swarm-metadata v2 | CURRENT |
-| `visualization-radial-kusama-swarm-age` | one-record age-frequency Kusama orbit from normalized swarm metadata | CURRENT |
-| `visualization-radial-kusama-swarm-asian-countries` | all 27 `asian-led-global` country-boundary values over current candidate records | CURRENT |
-| `visualization-radial-kusama-swarm-black-countries` | all 60 `black-led-global` country-boundary values over current candidate records | CURRENT |
-| `visualization-radial-kusama-swarm-latinx-countries` | all 20 `latinx-led-global` country-boundary values over current candidate records | CURRENT |
-| `visualization-radial-kusama-swarm-multi-countries` | observed actor-side countries over `multi-led-global` candidate records | CURRENT |
-| `visualization-radial-kusama-swarm-white-countries` | observed actor-side countries over `white-led-global` candidate records | CURRENT |
-| `visualization-radial-kusama-swarm-ethnicities` | two-panel full principal-cast ethnicity assertions for Ironheart and Altered Carbon | CURRENT |
-| `visualization-render` | JSON document render CLI (drives the facade from `izzi.visualization/1`) | CURRENT |
-
-Status: `SECTION-CURRENT-20260814; FACADE-AND-PIPELINE-IMPLEMENTED;
-PORTAL-INDEX-LIVE; SHARED-VIA-PUBLIC-MIRROR`
+Run `make visualization-check` with Node.js to exercise the native examples and compare all seven JSON kinds with the shipped WebAssembly renderer. Both readers honor explicit grid columns. The fixtures also check that writing and reading a document preserves the rendered SVG or HTML. Weekly line example · [Chart fixtures and CLI](generative_visualization/visualization.md#examples-and-checks) · [Verification and source data](generative_visualization/assessment_plan.md#data-sources-and-verification)

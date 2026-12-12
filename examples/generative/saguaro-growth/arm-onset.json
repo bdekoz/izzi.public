@@ -1,0 +1,17 @@
+{
+  "schema_version": "izzi.guilloche-scene/1",
+  "scene_id": "saguaro-arm-onset",
+  "canvas": {"width": 540, "height": 208, "background": "#faf8f2"},
+  "content": {"kind": "none", "accessible_label": "Three saguaros aged 95. The left plant branched at 70, the middle is just budding, and the right remains a single column."},
+  "treatment": {"kind": "floral-cycloid", "seed": 116, "floral_group_range": [1,3], "petal_range": [5,11], "cycloid_amplitude": 0, "density": "experimental"},
+  "layout": {
+    "kind": "radial", "symmetry_order": 6, "center": [270,104], "radius": 80, "include_radial_field": false,
+    "geometries": [
+      {"id": "established", "kind": "organic_field", "preset": "saguaro", "origin": [90,46], "span": 310, "detail": 2, "seed": 116, "age_years": 95, "first_arm_age_years": 70},
+      {"id": "first-buds", "kind": "organic_field", "preset": "saguaro", "origin": [270,46], "span": 310, "detail": 2, "seed": 116, "age_years": 95, "first_arm_age_years": 95},
+      {"id": "unbranched", "kind": "organic_field", "preset": "saguaro", "origin": [450,46], "span": 310, "detail": 2, "seed": 116, "age_years": 95, "first_arm_age_years": null}
+    ]
+  },
+  "palette": {"colors": ["#233b35"], "stroke_width": 0.7, "opacity": 1, "blend": "normal"},
+  "review": {"profile": "experimental", "human_acceptance": "PENDING"}
+}
