@@ -7,7 +7,7 @@
   * [Pattern](docs/generative_patterns.md) — Hamonshū, guilloche, moiré, surface tension, [edge tension](docs/generative_patterns/edge_tension.md), radial, damped harmonograph, Grignani, roulette and [Organica](docs/generative_patterns/organica.md)
   * [Color](docs/generative_colors.md) — palettes, bands, RGB/HSV quantization, perceptual tints
   * [Movement](docs/generative_movement.md) — path movement and screen media effects
-  * [Glitch](docs/generative_movement/screen-glitch.md) — composition, [film decay](docs/generative_movement/film-decay.md), and [video glitch](docs/generative_movement/video-glitch.md). [Screen Glitch](docs/html/screen-glitch/index.html)
+  * [Glitch](docs/generative_movement/screen-glitch.md) — composition, [film decay](docs/generative_movement/film-decay.md), and [video glitch](docs/generative_movement/video-glitch.md)
   * [Visualization](docs/generative_visualization.md) — grids, tables, line, bar, chord and Kusama graphs
   * Raster Transformations — [Portrait engraving](docs/portrait.md)
   * Type — [AtkinsonNextEL shadow type](docs/visual_workflow/tool_shadow_type.md) — Outside, Incised and Incised-CCW90, each at five solar hours
