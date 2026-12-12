@@ -278,24 +278,25 @@ These are original procedural interpretations of engraving vocabulary.
 
 #### Saguaro growth
 
-The lifespan plate follows one ordinary Saguaro from **30 to 300 years** at a
+The [lifespan plate](generative_patterns/saguaro-growth.md#from-30-to-300-years)
+follows one ordinary Saguaro from **30 to 300 years** at a
 common scale. The young column at left has an enlarged detail. The first
 buds appear at 70 and the oldest plant carries six upright arms.
 
-[![One Saguaro at ages 30, 50, 70, 86, 150 and 300 on the same ground line](generative_patterns/saguaro-growth/lifespan.png)](generative_patterns/saguaro-growth.md#from-30-to-300-years)
+[![One Saguaro at ages 30, 50, 70, 86, 150 and 300 on the same ground line](generative_patterns/saguaro-growth/lifespan.png)](generative_patterns/saguaro-growth/lifespan.png)
 
-Read down each column to compare an ordinary crown with a cristate (crested)
-crown at the same age. Read across to follow each specimen from 30 to 300
+Read down each column to compare [ordinary and cristate crowns](generative_patterns/saguaro-growth.md#ordinary-and-cristate-crowns)
+at the same age. Read across to follow each specimen from 30 to 300
 modeled years. The two rows share a seed, scale and six-arm limit. The
 enlarged tips show the first difference on the young, unbranched columns.
 
-[![Ordinary and cristate Saguaro crowns at ages 30, 90, 150, 225 and 300, with enlarged views of the young tips](generative_patterns/saguaro-growth/adult-crowns.png)](generative_patterns/saguaro-growth.md#ordinary-and-cristate-crowns)
+[![Ordinary and cristate Saguaro crowns at ages 30, 90, 150, 225 and 300, with enlarged views of the young tips](generative_patterns/saguaro-growth/adult-crowns.png)](generative_patterns/saguaro-growth/adult-crowns.png)
 
 The Old Granddaddy study draws the same 52 arms in color and engraving.
 Fourteen grow from the trunk and 38 from older arms. The enlarged forks show
 where a nearer stem hides the ribs behind it. [Study and photograph](generative_patterns/saguaro-growth.md#old-granddaddy) · [Editable 300-year specimen](../examples/generative/saguaro-growth/old-granddaddy.json)
 
-[![Old Granddaddy at 300 modeled years, in color and engraving, with a detail of the lower forks](generative_patterns/saguaro-growth/old-granddaddy.png)](generative_patterns/saguaro-growth.md#old-granddaddy)
+[![Old Granddaddy at 300 modeled years, in color and engraving, with a detail of the lower forks](generative_patterns/saguaro-growth/old-granddaddy.png)](generative_patterns/saguaro-growth/old-granddaddy.png)
 
 For earlier growth, follow the first arm buds in 17 annual views or compare
 three plants of the same age with different branching histories.

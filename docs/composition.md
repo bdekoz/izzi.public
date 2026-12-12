@@ -107,8 +107,8 @@ Closer lines, heavier strokes and overlapping fields can all darken an
 area. If a band closes up behind a word, moving the word may destroy an
 alignment. Try opening the band instead. In the [paper reserve](generative_patterns/guilloche-expanded-field.md#spatial-ink-and-paper),
 cutting a circle through one ink reveals another mesh. Cutting through
-both exposes the ground. A quiet area can be dark, too. The [holiday
-cards](development/sessions/20261114.dk_2026_holiday_v3.md#composition-system)
+both exposes the ground. A quiet area can be dark, too. The
+[holiday cards](development/sessions/20261114.dk_2026_holiday_v3.md#composition-system)
 use an off-center photograph, an opposing mass and a clear corner for type.
 
 ## Anniversary 24
