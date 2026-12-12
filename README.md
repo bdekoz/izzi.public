@@ -64,8 +64,8 @@ PDF, with source hashes and coverage receipts. Evidence lives in
 selectors and output overrides.
 
 `make geometry-check` compiles the public geometry headers and tests meshes,
-nets and star surfaces. `make polyhedral-atlas` writes the interactive HTML,
-39-page vector PDF and SVG sampler to `outputs/polyhedral-atlas/`.
+prescribed nets, crossing faces and edge visibility. `make polyhedral-atlas`
+writes the interactive HTML, 41-page vector PDF and SVG sampler to `outputs/polyhedral-atlas/`.
 
 The [Meta guilloche 2 production record](docs/development/sessions/20260929.meta_guilloche_2.md)
 links the September 29 Review 4 stills, 44-page PDF and four technically

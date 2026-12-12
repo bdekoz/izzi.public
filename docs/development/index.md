@@ -13,7 +13,7 @@ in-progress sentence without rewriting the original receipts.
 
 | Area | Current state | Guide and records |
 | --- | --- | --- |
-| Polyhedral geometry | Stages 1–5 cover 123 convex solids and their nets, four regular star polyhedra, and parameterized star prisms. Stages 6–7 are proposed. | [C++ guide and plan](20261129.non_platonic_geometry.md), [November 29 session](sessions/20261129.non_platonic_geometry.md), [39-page print atlas](../../outputs/polyhedral-atlas/polyhedral-atlas.pdf) |
+| Polyhedral geometry | All seven stages are complete. The catalog and star prisms now have companion examples for opaque crossing faces, edge visibility and caller-supplied nets. | [C++ guide and plan](20261129.non_platonic_geometry.md), [November 29 session](sessions/20261129.non_platonic_geometry.md), [41-page print atlas](../../outputs/polyhedral-atlas/polyhedral-atlas.pdf) |
 | Shadow type experiment | Outside, Incised and Incised-CCW90 each ship five OpenType faces. The recess and orientation change which parts of the stroke print in one ink. | [Fonts and specimens](../visual_workflow/tool_shadow_type.md), [upright recess](sessions/20261128.type_experiments_shadow_v2.md), [quarter-turned mounting](sessions/20261128.type_experiments_shadow_v3.md) |
 | Print books and EPUB | Landscape facing legends and full-bleed portrait spreads implemented; 16 tests pass; v4 real books have 162/38 pages | [Publication workflow](../visual_workflow/tool_publication.md), [layout reference](../publication.md), [production session](sessions/20261114.publication_production.md), [mobile PDF record](sessions/20261114_pdf_optimization_mobile.md), [landscape/portrait plan](sessions/20261114_pod_expanded_v2.md), [v4 spreads](sessions/20261114_pod_expanded_v4.md) |
 | Portrait API and banknote controls | Implemented; JSON C++ adapter and solid shadow masses remain proposed | [API entry](../portrait.md), [banknote exploration](20261114_banknote_portrait_api.md) |
@@ -40,7 +40,7 @@ in-progress sentence without rewriting the original receipts.
 Dated exploration logs live in [`sessions/`](sessions/):
 
 - [2026-11-30 Documentation review 2](sessions/20261130.documentation_review_2.md) — November changes, current guides and enrichment priorities.
-- [2026-11-29 Polyhedral geometry](sessions/20261129.non_platonic_geometry.md) — geometry headers, the 123-solid convex catalog, the print atlas, and the two open implementation stages.
+- [2026-11-29 Polyhedral geometry](sessions/20261129.non_platonic_geometry.md) — geometry headers, the 123-solid convex catalog, the print atlas, and the December 11 completion of stages 6–7.
 - [2026-10-30 Local Stage 5 durable workflow](sessions/20261030.local_rendering_exploration_stage_5_durable_workflow.md) —
   Opening-v7 approved November 1; the complete 52:35.375 episode is delivered for review.
   The accepted treatment uses complete walking surfaces,

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added checked multi-loop faces, opaque projection with visible edge intervals, and printable nets from directed hinge trees. Overlap errors identify both faces. [C++ guide](docs/development/20261129.non_platonic_geometry.md#header-names-and-call-sites) · [New atlas plates](outputs/polyhedral-atlas/polyhedral-atlas.pdf#page=40)
+
 - Fixed oversized EPUB captions in Okular. The spread-sampler proof records
   both print folds and shows the corrected reader page. The examples gallery
   pairs fourteen SVGs with their C++ sources. [Sampler proof](docs/visual_workflow/tool_publication.md#spread-sampler-proof) · [SVG examples](docs/examples_detail.md#as-rendered-svg)

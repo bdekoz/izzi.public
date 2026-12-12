@@ -54,8 +54,8 @@ and Python 3. Atlas publication also uses the Python `reportlab` package.
 
 | Make target | What it does |
 | --- | --- |
-| `make geometry-check` | Compiles the geometry umbrella, its four family headers, the mesh header and both SVG entry points individually. Builds and runs the native catalog test for convex meshes, nets, star surfaces and drawing adapters. |
-| `make polyhedral-atlas` | Builds `izzi_polyhedral_atlas` and renders 139 entries into an [offline explorer](../outputs/polyhedral-atlas/index.html), a [39-page vector PDF](../outputs/polyhedral-atlas/polyhedral-atlas.pdf) and an [editable SVG sampler](../outputs/polyhedral-atlas/polyhedral-atlas.svg). |
+| `make geometry-check` | Compiles the geometry headers individually and tests convex meshes, automatic and supplied nets, crossing faces, edge visibility, triangle fills and their SVG examples. |
+| `make polyhedral-atlas` | Builds `izzi_polyhedral_atlas` and renders 139 entries into an [offline explorer](../outputs/polyhedral-atlas/index.html), a [41-page vector PDF](../outputs/polyhedral-atlas/polyhedral-atlas.pdf) and an [editable SVG sampler](../outputs/polyhedral-atlas/polyhedral-atlas.svg). |
 
 The atlas writes all three files to `outputs/polyhedral-atlas/`. Set
 `POLYHEDRAL_ATLAS_OUTPUT` for a different destination. Both targets accept
