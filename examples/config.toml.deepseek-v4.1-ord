@@ -1,0 +1,27 @@
+# Codex runs on Rizal. The launcher forwards this loopback port to Gufo on Ord.
+model = "ds41-1017-ud-iq2-xxs"
+model_provider = "ord_gufo"
+model_context_window = 32768
+model_auto_compact_token_limit = 24576
+model_reasoning_effort = "none"
+web_search = "disabled"
+sandbox_mode = "read-only"
+approval_policy = "never"
+check_for_update_on_startup = false
+
+[model_providers.ord_gufo]
+name = "DeepSeek V4.1 Flash 1017 on Ord"
+base_url = "http://127.0.0.1:18081/v1"
+wire_api = "responses"
+requires_openai_auth = false
+supports_websockets = false
+stream_idle_timeout_ms = 300000
+
+[analytics]
+enabled = false
+
+[features]
+apps = false
+
+[agents]
+enabled = false

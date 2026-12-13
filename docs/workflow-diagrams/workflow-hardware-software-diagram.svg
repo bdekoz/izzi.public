@@ -1,135 +1,196 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1900 3180" width="1900" height="3180" role="img" aria-labelledby="diagram-title" font-family="DejaVu Sans">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1900 3996" width="1900" height="3996" role="img" aria-labelledby="diagram-title" font-family="DejaVu Sans">
   <title id="diagram-title">Compute software</title>
-  <rect width="1900" height="3180" fill="white" />
-  <rect id="group-SOFTWARE-frame" x="620" y="60" width="660" height="920" fill="#d9d9d9" stroke="#999999" stroke-width="2" />
-  <text x="950.0" y="102" text-anchor="middle" fill="#222222" font-size="24" font-weight="700">Custom Software</text>
-  <rect id="group-DATABASE-frame" x="620" y="1040" width="660" height="280" fill="#d9d9d9" stroke="#999999" stroke-width="2" />
-  <text x="950.0" y="1082" text-anchor="middle" fill="#222222" font-size="24" font-weight="700">Local Database</text>
-  <rect id="group-LOCALAI-frame" x="620" y="1380" width="660" height="1080" fill="#d9d9d9" stroke="#999999" stroke-width="2" />
-  <text x="950.0" y="1422" text-anchor="middle" fill="#222222" font-size="24" font-weight="700">Local AI</text>
-  <rect id="group-HOSTEDAI-frame" x="620" y="2520" width="660" height="600" fill="#d9d9d9" stroke="#999999" stroke-width="2" />
-  <text x="950.0" y="2562" text-anchor="middle" fill="#222222" font-size="24" font-weight="700">Hosted AI</text>
+  <rect width="1900" height="3996" fill="white" />
+  <rect id="group-SOFTWARE-frame" x="620" y="50" width="660" height="824" fill="#d9d9d9" stroke="#999999" stroke-width="2" />
+  <text x="950.0" y="92" text-anchor="middle" fill="#222222" font-size="24" font-weight="700">Custom Software</text>
+  <rect id="group-DATABASE-frame" x="620" y="924" width="660" height="224" fill="#d9d9d9" stroke="#999999" stroke-width="2" />
+  <text x="950.0" y="966" text-anchor="middle" fill="#222222" font-size="24" font-weight="700">Local Database</text>
+  <rect id="group-LOCALAI-frame" x="620" y="1198" width="660" height="1724" fill="#d9d9d9" stroke="#999999" stroke-width="2" />
+  <text x="950.0" y="1240" text-anchor="middle" fill="#222222" font-size="24" font-weight="700">Local AI</text>
+  <rect id="group-HOSTEDAI-frame" x="620" y="2972" width="660" height="974" fill="#d9d9d9" stroke="#999999" stroke-width="2" />
+  <text x="950.0" y="3014" text-anchor="middle" fill="#222222" font-size="24" font-weight="700">Hosted AI</text>
   <defs>
-    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
       <path d="M 0 0 L 10 5 L 0 10 Z" fill="#666666" />
     </marker>
   </defs>
-  <path d="M 500 1538 L 525 1538 L 525 220 L 660 220" fill="none" stroke="#666666" stroke-width="2" data-source="I" data-target="NATIVE" marker-end="url(#arrow)" />
-  <path d="M 500 1545 L 538 1545 L 538 380 L 660 380" fill="none" stroke="#666666" stroke-width="2" data-source="I" data-target="CARTO" marker-end="url(#arrow)" />
-  <path d="M 500 1552 L 551 1552 L 551 540 L 660 540" fill="none" stroke="#666666" stroke-width="2" data-source="I" data-target="IZZI" marker-end="url(#arrow)" />
-  <path d="M 500 1559 L 564 1559 L 564 700 L 660 700" fill="none" stroke="#666666" stroke-width="2" data-source="I" data-target="CLUSTEROPS" marker-end="url(#arrow)" />
-  <path d="M 500 1566 L 577 1566 L 577 860 L 660 860" fill="none" stroke="#666666" stroke-width="2" data-source="I" data-target="REPLAY" marker-end="url(#arrow)" />
-  <path d="M 500 1573 L 590 1573 L 590 1200 L 660 1200" fill="none" stroke="#666666" stroke-width="2" data-source="I" data-target="IPINFO" marker-end="url(#arrow)" />
-  <path d="M 500 1580 L 603 1580 L 603 1540 L 660 1540" fill="none" stroke="#666666" stroke-width="2" data-source="I" data-target="AUDIO" marker-end="url(#arrow)" />
-  <path d="M 500 1587 L 590 1587 L 590 1700 L 660 1700" fill="none" stroke="#666666" stroke-width="2" data-source="I" data-target="PRIOR" marker-end="url(#arrow)" />
-  <path d="M 500 1594 L 603 1594 L 603 1860 L 660 1860" fill="none" stroke="#666666" stroke-width="2" data-source="I" data-target="MOSS" marker-end="url(#arrow)" />
-  <path d="M 500 1601 L 590 1601 L 590 2020 L 660 2020" fill="none" stroke="#666666" stroke-width="2" data-source="I" data-target="SAM" marker-end="url(#arrow)" />
-  <path d="M 500 1608 L 577 1608 L 577 2180 L 660 2180" fill="none" stroke="#666666" stroke-width="2" data-source="I" data-target="DS" marker-end="url(#arrow)" />
-  <path d="M 500 1615 L 564 1615 L 564 2340 L 660 2340" fill="none" stroke="#666666" stroke-width="2" data-source="I" data-target="ORN" marker-end="url(#arrow)" />
-  <path d="M 500 1622 L 551 1622 L 551 2680 L 660 2680" fill="none" stroke="#666666" stroke-width="2" data-source="I" data-target="CLOUD" marker-end="url(#arrow)" stroke-dasharray="1 7" stroke-linecap="round" />
-  <path d="M 500 1629 L 538 1629 L 538 2840 L 660 2840" fill="none" stroke="#666666" stroke-width="2" data-source="I" data-target="IMAGE" marker-end="url(#arrow)" stroke-dasharray="1 7" stroke-linecap="round" />
-  <path d="M 500 1636 L 525 1636 L 525 3000 L 660 3000" fill="none" stroke="#666666" stroke-width="2" data-source="I" data-target="CODING" marker-end="url(#arrow)" stroke-dasharray="1 7" stroke-linecap="round" />
-  <path d="M 1240 220 L 1365 220 L 1365 1542 L 1400 1542" fill="none" stroke="#666666" stroke-width="2" data-source="NATIVE" data-target="REVIEW" marker-end="url(#arrow)" />
-  <path d="M 1240 380 L 1350 380 L 1350 1553 L 1400 1553" fill="none" stroke="#666666" stroke-width="2" data-source="CARTO" data-target="REVIEW" marker-end="url(#arrow)" />
-  <path d="M 1240 540 L 1335 540 L 1335 1564 L 1400 1564" fill="none" stroke="#666666" stroke-width="2" data-source="IZZI" data-target="REVIEW" marker-end="url(#arrow)" />
-  <path d="M 1240 860 L 1320 860 L 1320 1575 L 1400 1575" fill="none" stroke="#666666" stroke-width="2" data-source="REPLAY" data-target="REVIEW" marker-end="url(#arrow)" />
-  <path d="M 1240 1540 L 1335 1540 L 1335 1586 L 1400 1586" fill="none" stroke="#666666" stroke-width="2" data-source="AUDIO" data-target="REVIEW" marker-end="url(#arrow)" />
-  <path d="M 1240 1700 L 1320 1700 L 1320 1597 L 1400 1597" fill="none" stroke="#666666" stroke-width="2" data-source="PRIOR" data-target="REVIEW" marker-end="url(#arrow)" />
-  <path d="M 1240 1860 L 1335 1860 L 1335 1608 L 1400 1608" fill="none" stroke="#666666" stroke-width="2" data-source="MOSS" data-target="REVIEW" marker-end="url(#arrow)" />
-  <path d="M 1240 2020 L 1320 2020 L 1320 1619 L 1400 1619" fill="none" stroke="#666666" stroke-width="2" data-source="SAM" data-target="REVIEW" marker-end="url(#arrow)" />
-  <path d="M 1240 2680 L 1350 2680 L 1350 1630 L 1400 1630" fill="none" stroke="#666666" stroke-width="2" data-source="CLOUD" data-target="REVIEW" marker-end="url(#arrow)" stroke-dasharray="1 7" stroke-linecap="round" />
-  <path d="M 1240 2840 L 1365 2840 L 1365 1641 L 1400 1641" fill="none" stroke="#666666" stroke-width="2" data-source="IMAGE" data-target="REVIEW" marker-end="url(#arrow)" stroke-dasharray="1 7" stroke-linecap="round" />
+  <path d="M 500 1943 L 522 1943 L 522 188 L 660 188" fill="none" stroke="#666666" stroke-width="2" data-source="I" data-target="NATIVE" marker-end="url(#arrow)" />
+  <path d="M 500 1948 L 530 1948 L 530 338 L 660 338" fill="none" stroke="#666666" stroke-width="2" data-source="I" data-target="CARTO" marker-end="url(#arrow)" />
+  <path d="M 500 1953 L 538 1953 L 538 488 L 660 488" fill="none" stroke="#666666" stroke-width="2" data-source="I" data-target="IZZI" marker-end="url(#arrow)" />
+  <path d="M 500 1958 L 546 1958 L 546 638 L 660 638" fill="none" stroke="#666666" stroke-width="2" data-source="I" data-target="CLUSTEROPS" marker-end="url(#arrow)" />
+  <path d="M 500 1963 L 554 1963 L 554 788 L 660 788" fill="none" stroke="#666666" stroke-width="2" data-source="I" data-target="REPLAY" marker-end="url(#arrow)" />
+  <path d="M 500 1968 L 562 1968 L 562 1062 L 660 1062" fill="none" stroke="#666666" stroke-width="2" data-source="I" data-target="IPINFO" marker-end="url(#arrow)" />
+  <path d="M 500 1973 L 570 1973 L 570 1336 L 660 1336" fill="none" stroke="#666666" stroke-width="2" data-source="I" data-target="AUDIO" marker-end="url(#arrow)" />
+  <path d="M 500 1978 L 578 1978 L 578 1486 L 660 1486" fill="none" stroke="#666666" stroke-width="2" data-source="I" data-target="PRIOR" marker-end="url(#arrow)" />
+  <path d="M 500 1983 L 586 1983 L 586 1636 L 660 1636" fill="none" stroke="#666666" stroke-width="2" data-source="I" data-target="MOSS" marker-end="url(#arrow)" />
+  <path d="M 500 1988 L 594 1988 L 594 1786 L 660 1786" fill="none" stroke="#666666" stroke-width="2" data-source="I" data-target="SAM" marker-end="url(#arrow)" />
+  <path d="M 500 1993 L 602 1993 L 602 1936 L 660 1936" fill="none" stroke="#666666" stroke-width="2" data-source="I" data-target="DS41" marker-end="url(#arrow)" />
+  <path d="M 500 1998 L 610 1998 L 610 2086 L 660 2086" fill="none" stroke="#666666" stroke-width="2" data-source="I" data-target="E93" marker-end="url(#arrow)" />
+  <path d="M 500 2003 L 602 2003 L 602 2236 L 660 2236" fill="none" stroke="#666666" stroke-width="2" data-source="I" data-target="DS" marker-end="url(#arrow)" />
+  <path d="M 500 2008 L 594 2008 L 594 2386 L 660 2386" fill="none" stroke="#666666" stroke-width="2" data-source="I" data-target="ORN" marker-end="url(#arrow)" />
+  <path d="M 500 2013 L 586 2013 L 586 2536 L 660 2536" fill="none" stroke="#666666" stroke-width="2" data-source="I" data-target="WAN" marker-end="url(#arrow)" />
+  <path d="M 500 2018 L 578 2018 L 578 2686 L 660 2686" fill="none" stroke="#666666" stroke-width="2" data-source="I" data-target="LTX" marker-end="url(#arrow)" />
+  <path d="M 500 2023 L 570 2023 L 570 2836 L 660 2836" fill="none" stroke="#666666" stroke-width="2" data-source="I" data-target="H3BASE" marker-end="url(#arrow)" />
+  <path d="M 500 2028 L 562 2028 L 562 3110 L 660 3110" fill="none" stroke="#666666" stroke-width="2" data-source="I" data-target="CLOUD" marker-end="url(#arrow)" stroke-dasharray="1 7" stroke-linecap="round" />
+  <path d="M 500 2033 L 554 2033 L 554 3260 L 660 3260" fill="none" stroke="#666666" stroke-width="2" data-source="I" data-target="IMAGE" marker-end="url(#arrow)" stroke-dasharray="1 7" stroke-linecap="round" />
+  <path d="M 500 2038 L 546 2038 L 546 3410 L 660 3410" fill="none" stroke="#666666" stroke-width="2" data-source="I" data-target="H3MAX" marker-end="url(#arrow)" stroke-dasharray="1 7" stroke-linecap="round" />
+  <path d="M 500 2043 L 538 2043 L 538 3560 L 660 3560" fill="none" stroke="#666666" stroke-width="2" data-source="I" data-target="FALTRIALS" marker-end="url(#arrow)" stroke-dasharray="1 7" stroke-linecap="round" />
+  <path d="M 500 2048 L 530 2048 L 530 3710 L 660 3710" fill="none" stroke="#666666" stroke-width="2" data-source="I" data-target="CODING" marker-end="url(#arrow)" stroke-dasharray="1 7" stroke-linecap="round" />
+  <path d="M 500 2053 L 522 2053 L 522 3860 L 660 3860" fill="none" stroke="#666666" stroke-width="2" data-source="I" data-target="HOSTEDDS" marker-end="url(#arrow)" stroke-dasharray="1 7" stroke-linecap="round" />
+  <path d="M 1240 188 L 1378 188 L 1378 1947 L 1400 1947" fill="none" stroke="#666666" stroke-width="2" data-source="NATIVE" data-target="REVIEW" marker-end="url(#arrow)" />
+  <path d="M 1240 338 L 1370 338 L 1370 1956 L 1400 1956" fill="none" stroke="#666666" stroke-width="2" data-source="CARTO" data-target="REVIEW" marker-end="url(#arrow)" />
+  <path d="M 1240 488 L 1362 488 L 1362 1965 L 1400 1965" fill="none" stroke="#666666" stroke-width="2" data-source="IZZI" data-target="REVIEW" marker-end="url(#arrow)" />
+  <path d="M 1240 788 L 1354 788 L 1354 1974 L 1400 1974" fill="none" stroke="#666666" stroke-width="2" data-source="REPLAY" data-target="REVIEW" marker-end="url(#arrow)" />
+  <path d="M 1240 1336 L 1346 1336 L 1346 1984 L 1400 1984" fill="none" stroke="#666666" stroke-width="2" data-source="AUDIO" data-target="REVIEW" marker-end="url(#arrow)" />
+  <path d="M 1240 1486 L 1338 1486 L 1338 1993 L 1400 1993" fill="none" stroke="#666666" stroke-width="2" data-source="PRIOR" data-target="REVIEW" marker-end="url(#arrow)" />
+  <path d="M 1240 1636 L 1330 1636 L 1330 2002 L 1400 2002" fill="none" stroke="#666666" stroke-width="2" data-source="MOSS" data-target="REVIEW" marker-end="url(#arrow)" />
+  <path d="M 1240 1786 L 1322 1786 L 1322 2011 L 1400 2011" fill="none" stroke="#666666" stroke-width="2" data-source="SAM" data-target="REVIEW" marker-end="url(#arrow)" />
+  <path d="M 1240 2536 L 1354 2536 L 1354 2021 L 1400 2021" fill="none" stroke="#666666" stroke-width="2" data-source="WAN" data-target="REVIEW" marker-end="url(#arrow)" />
+  <path d="M 1240 2686 L 1362 2686 L 1362 2030 L 1400 2030" fill="none" stroke="#666666" stroke-width="2" data-source="LTX" data-target="REVIEW" marker-end="url(#arrow)" />
+  <path d="M 1240 3110 L 1370 3110 L 1370 2039 L 1400 2039" fill="none" stroke="#666666" stroke-width="2" data-source="CLOUD" data-target="REVIEW" marker-end="url(#arrow)" stroke-dasharray="1 7" stroke-linecap="round" />
+  <path d="M 1240 3260 L 1378 3260 L 1378 2048 L 1400 2048" fill="none" stroke="#666666" stroke-width="2" data-source="IMAGE" data-target="REVIEW" marker-end="url(#arrow)" stroke-dasharray="1 7" stroke-linecap="round" />
   <g id="group-SOFTWARE">
     <g id="node-NATIVE">
-      <rect x="660" y="160" width="580" height="120" rx="4" fill="#e6e6e6" stroke="#666666" stroke-width="2" />
-      <text x="950.0" y="203" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">FFmpeg / Inkscape / Ghostscript</text>
-      <text x="950.0" y="242" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">python scripted utilities</text>
+      <rect x="660" y="124" width="580" height="128" rx="4" fill="#e6e6e6" stroke="#666666" stroke-width="2" />
+      <text x="950.0" y="167" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">FFmpeg / Inkscape / Ghostscript</text>
+      <text x="950.0" y="206" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">python scripted utilities</text>
     </g>
     <g id="node-CARTO">
-      <rect x="660" y="320" width="580" height="120" rx="4" fill="#e6e6e6" stroke="#666666" stroke-width="2" />
-      <text x="950.0" y="363" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">Cartofreako</text>
-      <text x="950.0" y="402" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">cartographic visualization</text>
+      <rect x="660" y="274" width="580" height="128" rx="4" fill="#e6e6e6" stroke="#666666" stroke-width="2" />
+      <text x="950.0" y="317" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">Cartofreako</text>
+      <text x="950.0" y="356" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">cartographic visualization</text>
     </g>
     <g id="node-IZZI">
-      <rect x="660" y="480" width="580" height="120" rx="4" fill="#e6e6e6" stroke="#666666" stroke-width="2" />
-      <text x="950.0" y="523" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">Izzi</text>
-      <text x="950.0" y="562" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">2D / 4D visualization</text>
+      <rect x="660" y="424" width="580" height="128" rx="4" fill="#e6e6e6" stroke="#666666" stroke-width="2" />
+      <text x="950.0" y="467" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">Izzi</text>
+      <text x="950.0" y="506" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">2D / 4D visualization</text>
     </g>
     <g id="node-CLUSTEROPS">
-      <rect x="660" y="640" width="580" height="120" rx="4" fill="#e6e6e6" stroke="#666666" stroke-width="2" />
-      <text x="950.0" y="683" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">Clusterops</text>
-      <text x="950.0" y="722" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">ansible, python utilities</text>
+      <rect x="660" y="574" width="580" height="128" rx="4" fill="#e6e6e6" stroke="#666666" stroke-width="2" />
+      <text x="950.0" y="617" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">Clusterops</text>
+      <text x="950.0" y="656" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">ansible, python utilities</text>
     </g>
     <g id="node-REPLAY">
-      <rect x="660" y="800" width="580" height="120" rx="4" fill="#e6e6e6" stroke="#666666" stroke-width="2" />
-      <text x="950.0" y="843" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">HLT local animation · Python</text>
-      <text x="950.0" y="882" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">CPU replay · saved assets, PCM and captions</text>
+      <rect x="660" y="724" width="580" height="128" rx="4" fill="#e6e6e6" stroke="#666666" stroke-width="2" />
+      <text x="950.0" y="767" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">Local animation · Python</text>
+      <text x="950.0" y="806" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">CPU replay · saved poses, audio and captions</text>
     </g>
   </g>
   <g id="group-DATABASE">
     <g id="node-IPINFO">
-      <rect x="660" y="1140" width="580" height="120" rx="4" fill="#e6e6e6" stroke="#666666" stroke-width="2" />
-      <text x="950.0" y="1208.0" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">Ipinfo</text>
+      <rect x="660" y="998" width="580" height="128" rx="4" fill="#e6e6e6" stroke="#666666" stroke-width="2" />
+      <text x="950.0" y="1070.0" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">Ipinfo</text>
     </g>
   </g>
   <g id="group-LOCALAI">
     <g id="node-AUDIO">
-      <rect x="660" y="1480" width="580" height="120" rx="4" fill="#e6e6e6" stroke="#666666" stroke-width="2" />
-      <text x="950.0" y="1523" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">Kokoro voices + Whisper checks</text>
-      <text x="950.0" y="1562" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">rizal CPU · current HLT audio</text>
+      <rect x="660" y="1272" width="580" height="128" rx="4" fill="#e6e6e6" stroke="#666666" stroke-width="2" />
+      <text x="950.0" y="1315" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">Kokoro voices + Whisper checks</text>
+      <text x="950.0" y="1354" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">rizal CPU · current HLT audio</text>
     </g>
     <g id="node-PRIOR">
-      <rect x="660" y="1640" width="580" height="120" rx="4" fill="#e6e6e6" stroke="#666666" stroke-width="2" />
-      <text x="950.0" y="1683" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">Qwen image editing + Higgs TTS</text>
-      <text x="950.0" y="1722" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">eureka · retained earlier paths</text>
+      <rect x="660" y="1422" width="580" height="128" rx="4" fill="#e6e6e6" stroke="#666666" stroke-width="2" />
+      <text x="950.0" y="1465" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">Qwen image edits + Higgs speech</text>
+      <text x="950.0" y="1504" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">eureka · Qwen 2511 / 2.1 edits and Higgs TTS v2</text>
+      <text x="950.0" y="1535" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">ord · Higgs TTS 3 voice audition</text>
     </g>
     <g id="node-MOSS">
-      <rect x="660" y="1800" width="580" height="120" rx="4" fill="#e6e6e6" stroke="#666666" stroke-width="2" />
-      <text x="950.0" y="1843" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">MOSS-Image-Base + appearance LoRA</text>
-      <text x="950.0" y="1882" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">rizal GPU · accepted step 512 · saved artwork</text>
+      <rect x="660" y="1572" width="580" height="128" rx="4" fill="#e6e6e6" stroke="#666666" stroke-width="2" />
+      <text x="950.0" y="1615" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">MOSS-Image-Base + appearance LoRA</text>
+      <text x="950.0" y="1654" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">rizal GPU · HLT step 512 accepted</text>
+      <text x="950.0" y="1685" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">Duotone museum plates</text>
     </g>
     <g id="node-SAM">
-      <rect x="660" y="1960" width="580" height="120" rx="4" fill="#e6e6e6" stroke="#666666" stroke-width="2" />
-      <text x="950.0" y="2003" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">SAM 2.1 segmentation</text>
-      <text x="950.0" y="2042" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">rizal CPU · saved pose extraction</text>
+      <rect x="660" y="1722" width="580" height="128" rx="4" fill="#e6e6e6" stroke="#666666" stroke-width="2" />
+      <text x="950.0" y="1765" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">SAM 2.1 segmentation</text>
+      <text x="950.0" y="1804" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">rizal CPU · saved pose extraction</text>
+    </g>
+    <g id="node-DS41">
+      <rect x="660" y="1872" width="580" height="128" rx="4" fill="#e6e6e6" stroke="#666666" stroke-width="2" />
+      <text x="950.0" y="1915" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">DeepSeek V4.1 Flash 1017</text>
+      <text x="950.0" y="1954" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">ord · Gufo 0.41.0 / ROCm 10.1.0</text>
+      <text x="950.0" y="1985" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">32,768 tokens · Codex on rizal</text>
+    </g>
+    <g id="node-E93">
+      <rect x="660" y="2022" width="580" height="128" rx="4" fill="#e6e6e6" stroke="#666666" stroke-width="2" />
+      <text x="950.0" y="2065" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">MiniMax M3.1 Flash E93</text>
+      <text x="950.0" y="2104" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">eureka · ROCmFPX 0.7.0-dev / Vulkan</text>
+      <text x="950.0" y="2135" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">2,048 tokens · text and code</text>
     </g>
     <g id="node-DS">
-      <rect x="660" y="2120" width="580" height="120" rx="4" fill="#e6e6e6" stroke="#666666" stroke-width="2" />
-      <text x="950.0" y="2163" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">DeepSeek V4 Flash</text>
-      <text x="950.0" y="2202" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">eureka · ds4 / ROCm · on-demand runner</text>
+      <rect x="660" y="2172" width="580" height="128" rx="4" fill="#e6e6e6" stroke="#666666" stroke-width="2" />
+      <text x="950.0" y="2215" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">DeepSeek V4 Flash 0731</text>
+      <text x="950.0" y="2254" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">eureka · ds4 / ROCm · 4,096 tokens</text>
+      <text x="950.0" y="2285" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">October baseline · fallback</text>
     </g>
     <g id="node-ORN">
-      <rect x="660" y="2280" width="580" height="120" rx="4" fill="#e6e6e6" stroke="#666666" stroke-width="2" />
-      <text x="950.0" y="2323" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">Ornith 1.5 · 35B</text>
-      <text x="950.0" y="2362" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">eureka · Ollama · Q4_K_M</text>
+      <rect x="660" y="2322" width="580" height="128" rx="4" fill="#e6e6e6" stroke="#666666" stroke-width="2" />
+      <text x="950.0" y="2365" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">Ornith 1.5 · 35B</text>
+      <text x="950.0" y="2404" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">eureka · Ollama · Q4_K_M</text>
+      <text x="950.0" y="2435" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">Short prompt comparison</text>
+    </g>
+    <g id="node-WAN">
+      <rect x="660" y="2472" width="580" height="128" rx="4" fill="#e6e6e6" stroke="#666666" stroke-width="2" />
+      <text x="950.0" y="2515" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">Wan2.2 TI2V 5B · local video</text>
+      <text x="950.0" y="2554" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">eureka and ord · Duotone motion trials</text>
+    </g>
+    <g id="node-LTX">
+      <rect x="660" y="2622" width="580" height="128" rx="4" fill="#e6e6e6" stroke="#666666" stroke-width="2" />
+      <text x="950.0" y="2665" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">LTX-2.5 dev · local image-to-video</text>
+      <text x="950.0" y="2704" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">ord · animate Seedance reference frames</text>
+      <text x="950.0" y="2735" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">1080 × 1920 · 24 fps</text>
+    </g>
+    <g id="node-H3BASE">
+      <rect x="660" y="2772" width="580" height="128" rx="4" fill="#e6e6e6" stroke="#666666" stroke-width="2" />
+      <text x="950.0" y="2815" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">MiniMax H3 Base · prerequisites only</text>
+      <text x="950.0" y="2854" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">eureka and ord imported H3 classes</text>
+      <text x="950.0" y="2885" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">ord also passed the TorchAO int8 check</text>
     </g>
   </g>
   <g id="group-HOSTEDAI">
     <g id="node-CLOUD">
-      <rect x="660" y="2620" width="580" height="120" rx="4" fill="#e6e6e6" stroke="#666666" stroke-width="2" />
-      <text x="950.0" y="2663" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">Motion generation</text>
-      <text x="950.0" y="2702" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">fal.ai · Seedance 2.0 reference clips</text>
+      <rect x="660" y="3046" width="580" height="128" rx="4" fill="#e6e6e6" stroke="#666666" stroke-width="2" />
+      <text x="950.0" y="3089" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">Motion generation</text>
+      <text x="950.0" y="3128" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">fal.ai · Seedance 2.0 · October canaries</text>
+      <text x="950.0" y="3159" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">Seedance2AI · 2.0 Pro · November Duotone captures</text>
     </g>
     <g id="node-IMAGE">
-      <rect x="660" y="2780" width="580" height="120" rx="4" fill="#e6e6e6" stroke="#666666" stroke-width="2" />
-      <text x="950.0" y="2823" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">Image generation</text>
-      <text x="950.0" y="2862" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">Saved anchors · new fal models proposed</text>
+      <rect x="660" y="3196" width="580" height="128" rx="4" fill="#e6e6e6" stroke="#666666" stroke-width="2" />
+      <text x="950.0" y="3239" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">Image generation</text>
+      <text x="950.0" y="3278" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">Saved HLT style frames and anchors</text>
+    </g>
+    <g id="node-H3MAX">
+      <rect x="660" y="3346" width="580" height="128" rx="4" fill="#e6e6e6" stroke="#666666" stroke-width="2" />
+      <text x="950.0" y="3389" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">MiniMax H3 Max · fal.ai</text>
+      <text x="950.0" y="3428" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">Cat lip sync · prepared, unsubmitted</text>
+      <text x="950.0" y="3459" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">Museum reference-to-video · awaiting approval</text>
+    </g>
+    <g id="node-FALTRIALS">
+      <rect x="660" y="3496" width="580" height="128" rx="4" fill="#e6e6e6" stroke="#666666" stroke-width="2" />
+      <text x="950.0" y="3539" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">fal.ai · proposed comparisons</text>
+      <text x="950.0" y="3578" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">Wan 3.0 and Seedance 2.5 US motion</text>
+      <text x="950.0" y="3609" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">Still edits · MiniMax Speech 2.8 HD auditions</text>
     </g>
     <g id="node-CODING">
-      <rect x="660" y="2940" width="580" height="120" rx="4" fill="#e6e6e6" stroke="#666666" stroke-width="2" />
-      <text x="950.0" y="2983" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">Coding</text>
-      <text x="950.0" y="3022" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">Codex · GPT-family authoring</text>
+      <rect x="660" y="3646" width="580" height="128" rx="4" fill="#e6e6e6" stroke="#666666" stroke-width="2" />
+      <text x="950.0" y="3689" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">Coding</text>
+      <text x="950.0" y="3728" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">Codex · GPT-family authoring</text>
+    </g>
+    <g id="node-HOSTEDDS">
+      <rect x="660" y="3796" width="580" height="128" rx="4" fill="#e6e6e6" stroke="#666666" stroke-width="2" />
+      <text x="950.0" y="3839" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">DeepSeek V4 Pro / Flash · hosted LLMs</text>
+      <text x="950.0" y="3878" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">Time to Die AI interstitials · August</text>
     </g>
   </g>
   <g id="node-I">
-    <rect x="40" y="1530" width="460" height="120" rx="4" fill="#e6e6e6" stroke="#666666" stroke-width="2" />
-    <text x="270.0" y="1573" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">devp.ac</text>
-    <text x="270.0" y="1612" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">Planning and generation control</text>
+    <rect x="40" y="1938" width="460" height="120" rx="4" fill="#e6e6e6" stroke="#666666" stroke-width="2" />
+    <text x="270.0" y="1981" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">devp.ac</text>
+    <text x="270.0" y="2020" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">Planning and generation control</text>
   </g>
   <g id="node-REVIEW">
-    <rect x="1400" y="1530" width="460" height="120" rx="4" fill="#e6e6e6" stroke="#666666" stroke-width="2" />
-    <text x="1630.0" y="1573" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">situationshipin.space</text>
-    <text x="1630.0" y="1612" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">Human review</text>
+    <rect x="1400" y="1938" width="460" height="120" rx="4" fill="#e6e6e6" stroke="#666666" stroke-width="2" />
+    <text x="1630.0" y="1981" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">situationshipin.space</text>
+    <text x="1630.0" y="2020" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">Human review</text>
   </g>
 </svg>

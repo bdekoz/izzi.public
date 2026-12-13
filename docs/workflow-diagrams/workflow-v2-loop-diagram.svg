@@ -16,16 +16,20 @@
   <g id="node-PLAN">
     <rect x="40" y="40" width="440" height="230" rx="4" fill="#e6e6e6" stroke="#666666" stroke-width="2" />
     <text x="260.0" y="83" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">1. PLAN</text>
-    <text x="260.0" y="121" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">Audio, visual styling and video plans</text>
-    <text x="260.0" y="151" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">Optional local authoring on eureka:</text>
-    <text x="260.0" y="181" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">DeepSeek V4 Flash · Ornith 1.5</text>
+    <text x="260.0" y="121" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">Plan audio, visual style and motion</text>
+    <text x="260.0" y="151" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">ord · DeepSeek V4.1 Flash 1017</text>
+    <text x="260.0" y="181" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">eureka · MiniMax M3.1 Flash E93</text>
+    <text x="260.0" y="211" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">eureka · Ornith 1.5</text>
+    <text x="260.0" y="241" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">Fallback · DeepSeek V4 Flash 0731</text>
   </g>
   <g id="node-PRODUCE">
     <rect x="550" y="40" width="440" height="230" rx="4" fill="#e6e6e6" stroke="#666666" stroke-width="2" />
     <text x="770.0" y="83" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">2. PRODUCE</text>
-    <text x="770.0" y="121" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">Native SVG + portrait engraving</text>
-    <text x="770.0" y="151" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">MOSS stills + saved-asset animation</text>
-    <text x="770.0" y="181" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">Voice audio · video render + mux</text>
+    <text x="770.0" y="121" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">Native SVG, engraving and MOSS stills</text>
+    <text x="770.0" y="151" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">Hosted Seedance takes and references</text>
+    <text x="770.0" y="181" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">Local LTX-2.5 on ord · 1080p animation</text>
+    <text x="770.0" y="211" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">Local Wan trials · replay saved poses</text>
+    <text x="770.0" y="241" text-anchor="middle" fill="#222222" font-size="19" font-weight="400">Render and mux with locked audio</text>
   </g>
   <g id="node-REVIEW">
     <rect x="1060" y="40" width="440" height="230" rx="4" fill="#e6e6e6" stroke="#666666" stroke-width="2" />

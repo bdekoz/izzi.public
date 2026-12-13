@@ -1,0 +1,106 @@
+{
+  "schema_version": "izzi-local-model-inventory-1",
+  "observed_at": "2026-12-13T10:54:27-08:00",
+  "method": "Read-only checks on Eureka and Ord before the launcher test. Service states describe that check. Trial results come from the dated inference records. File checks used saved verification receipts and metadata without rehashing weights.",
+  "hosts": [
+    {
+      "host": "rizal",
+      "role": "Codex client, working files, shell and tests"
+    },
+    {
+      "host": "ord",
+      "role": "Gufo inference and video rendering in separate sessions",
+      "os": "Fedora 45",
+      "reported_gpu_vram_bytes": 536870912,
+      "gtt_limit_bytes": 67147329536
+    },
+    {
+      "host": "eureka",
+      "role": "One large local language model at a time",
+      "os": "Fedora 45",
+      "reported_gpu_vram_bytes": 103079215104
+    }
+  ],
+  "models": [
+    {
+      "name": "DeepSeek V4.1 Flash 1017",
+      "host": "ord",
+      "model_id": "ds41-1017-ud-iq2-xxs",
+      "runtime": "Gufo 0.41.0 / ROCm 10.1.0",
+      "runtime_revision": "06aea4c2a05a199eb053e10a14ec6ee4b858673f",
+      "weights": "unsloth/DeepSeek-V4.1-Flash-1017-GGUF/UD-IQ2_XXS",
+      "weights_revision": "dfcee0ec8d6b874c6663eca0fc55d90ab32534c8",
+      "model_bytes": 300475464795,
+      "shards": 6,
+      "configured_context_tokens": 32768,
+      "expert_cache_gib": 80,
+      "server_bind_when_launched": "127.0.0.1:18081",
+      "listener_active_at_inventory": false,
+      "trial_results": {
+        "date": "2026-12-12",
+        "source": "trial-20261212.tar.gz, reports/80-32",
+        "warm_vector_prompt_median_decode_tokens_per_second": 17.01,
+        "fresh_1024_token_median_first_text_seconds": 1.44,
+        "longest_tested_input_tokens": 24610,
+        "repetitions_per_case_including_first": 4,
+        "receipt_answers_passed": 12,
+        "receipt_answers_total": 12,
+        "repairs_passed_as_returned": 0,
+        "repairs_passed_after_removing_leading_spaces": 16,
+        "repairs_total": 16,
+        "codex_client": "Rizal",
+        "codex_scratch_edit_and_test_passed": true
+      }
+    },
+    {
+      "name": "MiniMax M3.1 Flash E93",
+      "host": "eureka",
+      "model_id": "minimax-m3.1-flash-e93",
+      "runtime": "ROCmFPX llama-server 0.7.0-dev / Vulkan",
+      "runtime_revision": "cfda7c2c1cf3deeda131068f597e391fe8eb1892",
+      "weights": "Harsha001/MiniMax-M3.1-Flash-StrixHalo-GGUF/UD-IQ1_M-E93",
+      "weights_revision": "92e9875a0aa11861d3c9b6e6e89cf286e586f948",
+      "model_bytes": 96632841344,
+      "shards": 3,
+      "configured_context_tokens": 2048,
+      "server_bind_when_launched": "127.0.0.1:18083",
+      "listener_active_at_inventory": false,
+      "trial_results": {
+        "date": "2026-12-04",
+        "source": "m31-flash-eureka-20261204.json, scoring.schema_trial",
+        "smoke_reply": "EUREKA_OK",
+        "passed": ["C1", "R1", "R2"],
+        "failed": ["C2", "R3"]
+      }
+    },
+    {
+      "name": "DeepSeek V4 Flash 0731",
+      "host": "eureka",
+      "runtime": "ds4 / ds4-server with ROCm",
+      "model_bytes": 86720111488,
+      "configured_context_tokens": 4096,
+      "server_bind_when_launched": "127.0.0.1:18080",
+      "listener_active_at_inventory": false,
+      "trial_results": {
+        "date": "2026-10-21",
+        "source": "local-model-inventory.20261027.json",
+        "structured_output_passed": true,
+        "tool_roundtrip_passed": true
+      }
+    },
+    {
+      "name": "Ornith 1.5",
+      "host": "eureka",
+      "model_id": "ornith-1.5:35b",
+      "runtime": "Ollama",
+      "quantization": "Q4_K_M",
+      "loaded_at_inventory": false,
+      "reported_context_limit_tokens": 262144,
+      "trial_results": {
+        "date": "2026-10-21",
+        "source": "ornith-baseline.json",
+        "warm_vector_prompt_median_wall_seconds": 2.048
+      }
+    }
+  ]
+}

@@ -14,8 +14,8 @@
   <path d="M 780 735 L 780 1040" fill="none" stroke="#666666" stroke-width="2" data-source="LINK" data-target="STORAGE" />
   <g id="node-R">
     <rect x="510" y="40" width="540" height="350" rx="4" fill="#f1f1f1" stroke="#666666" stroke-width="2" />
-    <text x="780.0" y="83" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">rizal · control plane and local rendering</text>
-    <text x="780.0" y="122" text-anchor="middle" fill="#222222" font-size="18" font-weight="400">Fedora 44 · Ryzen 9 3950X · 32 threads</text>
+    <text x="780.0" y="83" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">rizal · Codex client and local rendering</text>
+    <text x="780.0" y="122" text-anchor="middle" fill="#222222" font-size="18" font-weight="400">Fedora 45 · Ryzen 9 3950X · 32 threads</text>
     <text x="780.0" y="153" text-anchor="middle" fill="#222222" font-size="18" font-weight="400">62.7 GiB host RAM</text>
     <text x="780.0" y="184" text-anchor="middle" fill="#222222" font-size="18" font-weight="400">Quadro RTX 4000 · 8 GiB physical VRAM</text>
     <text x="780.0" y="215" text-anchor="middle" fill="#222222" font-size="18" font-weight="700">Local models</text>
@@ -27,24 +27,30 @@
   <g id="node-E">
     <rect x="40" y="540" width="540" height="390" rx="4" fill="#f1f1f1" stroke="#666666" stroke-width="2" />
     <text x="310.0" y="583" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">eureka: compute worker</text>
-    <text x="310.0" y="622" text-anchor="middle" fill="#222222" font-size="18" font-weight="400">Fedora 44 · Ryzen AI MAX+ 395 · 32 threads</text>
+    <text x="310.0" y="622" text-anchor="middle" fill="#222222" font-size="18" font-weight="400">Fedora 45 · Ryzen AI MAX+ 395 · 32 threads</text>
     <text x="310.0" y="653" text-anchor="middle" fill="#222222" font-size="18" font-weight="400">Radeon 8060S · gfx1151</text>
     <text x="310.0" y="684" text-anchor="middle" fill="#222222" font-size="18" font-weight="400">31.1 GiB host RAM · 96 GiB GPU allocation</text>
     <text x="310.0" y="715" text-anchor="middle" fill="#222222" font-size="18" font-weight="700">Local models</text>
-    <text x="310.0" y="746" text-anchor="middle" fill="#222222" font-size="18" font-weight="400">DeepSeek V4 Flash · ds4 / ROCm</text>
-    <text x="310.0" y="777" text-anchor="middle" fill="#222222" font-size="18" font-weight="400">Ornith 1.5 · 35B · Ollama</text>
-    <text x="310.0" y="808" text-anchor="middle" fill="#222222" font-size="18" font-weight="400">Qwen-Image-Edit-2511 · Higgs Audio TTS v2</text>
-    <text x="310.0" y="839" text-anchor="middle" fill="#222222" font-size="18" font-weight="400">Shared GPU · job-selected execution</text>
+    <text x="310.0" y="746" text-anchor="middle" fill="#222222" font-size="18" font-weight="400">MiniMax M3.1 Flash E93 · Vulkan</text>
+    <text x="310.0" y="777" text-anchor="middle" fill="#222222" font-size="18" font-weight="400">DeepSeek V4 Flash 0731 · fallback</text>
+    <text x="310.0" y="808" text-anchor="middle" fill="#222222" font-size="18" font-weight="400">Ornith 1.5 · 35B · Ollama</text>
+    <text x="310.0" y="839" text-anchor="middle" fill="#222222" font-size="18" font-weight="400">Qwen-Image-Edit-2511 / Qwen-Image-2.1</text>
+    <text x="310.0" y="870" text-anchor="middle" fill="#222222" font-size="18" font-weight="400">Higgs Audio TTS v2 · Wan2.2 TI2V 5B</text>
+    <text x="310.0" y="901" text-anchor="middle" fill="#222222" font-size="18" font-weight="400">MiniMax H3 Base · class imports only</text>
   </g>
   <g id="node-O">
     <rect x="980" y="540" width="540" height="390" rx="4" fill="#f1f1f1" stroke="#666666" stroke-width="2" />
     <text x="1250.0" y="583" text-anchor="middle" fill="#222222" font-size="22" font-weight="700">ord: compute worker</text>
-    <text x="1250.0" y="622" text-anchor="middle" fill="#222222" font-size="18" font-weight="400">Fedora 44 · Ryzen AI MAX+ 395 · 32 threads</text>
-    <text x="1250.0" y="653" text-anchor="middle" fill="#222222" font-size="18" font-weight="400">Radeon 8060S · gfx1151</text>
-    <text x="1250.0" y="684" text-anchor="middle" fill="#222222" font-size="18" font-weight="400">125.1 GiB host RAM · 512 MiB GPU allocation</text>
+    <text x="1250.0" y="622" text-anchor="middle" fill="#222222" font-size="18" font-weight="400">Fedora 45 · Ryzen AI MAX+ 395 · 32 threads</text>
+    <text x="1250.0" y="653" text-anchor="middle" fill="#222222" font-size="18" font-weight="400">Radeon 8060S · gfx1151 · 62.54 GiB GTT limit</text>
+    <text x="1250.0" y="684" text-anchor="middle" fill="#222222" font-size="18" font-weight="400">125.1 GiB host RAM · 512 MiB reserved for GPU</text>
     <text x="1250.0" y="715" text-anchor="middle" fill="#222222" font-size="18" font-weight="700">Local models</text>
-    <text x="1250.0" y="746" text-anchor="middle" fill="#222222" font-size="18" font-weight="400">MeanVC2 · retained voice-conversion path</text>
-    <text x="1250.0" y="777" text-anchor="middle" fill="#222222" font-size="18" font-weight="400">Native SVG · FFmpeg · canonical deliveries</text>
+    <text x="1250.0" y="746" text-anchor="middle" fill="#222222" font-size="18" font-weight="400">DeepSeek V4.1 Flash 1017 · Gufo 0.41.0</text>
+    <text x="1250.0" y="777" text-anchor="middle" fill="#222222" font-size="18" font-weight="400">LTX-2.5 dev · local 1080p character animation</text>
+    <text x="1250.0" y="808" text-anchor="middle" fill="#222222" font-size="18" font-weight="400">Wan2.2 TI2V 5B · Duotone motion trials</text>
+    <text x="1250.0" y="839" text-anchor="middle" fill="#222222" font-size="18" font-weight="400">Higgs TTS 3 audition · MeanVC2 retained</text>
+    <text x="1250.0" y="870" text-anchor="middle" fill="#222222" font-size="18" font-weight="400">MiniMax H3 Base · imports and int8 check only</text>
+    <text x="1250.0" y="901" text-anchor="middle" fill="#222222" font-size="18" font-weight="400">Native SVG · FFmpeg · canonical deliveries</text>
   </g>
   <g id="node-STORAGE">
     <path d="M 620 1058 A 160.0 18 0 0 1 940 1058 V 1132 A 160.0 18 0 0 1 620 1132 Z" fill="#f1f1f1" stroke="#666666" stroke-width="2" />
