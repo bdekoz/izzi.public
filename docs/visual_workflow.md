@@ -18,7 +18,7 @@ status and evidence.
 | SVG authoring | [Family guides](../index.md#documentation) · [Rendered examples and source](examples_detail.md#as-rendered-svg) |
 | Form studies and compositions | [Placing and combining forms](composition.md) · [Build the two example books](development/examples-workflows.md#what-each-workflow-checks) |
 | Typed graph boundary | [Graph data, layout and resolved scenes](graph.md), [Kusama and chord rendering](generative_visualization/kusama-and-chord.md) |
-| Geometry and polyhedra | [C++ mesh construction, planar nets and the illustrated atlas](development/20261129.non_platonic_geometry.md) |
+| Geometry and polyhedra | [C++ mesh construction, planar nets and the illustrated atlas](geometry.md) |
 | Guilloche engraving fields | [Indexed cuts, eccentric lace, routed braids, relief ruling and plate paint](generative_patterns/guilloche-expanded-field.md) |
 | Portrait engraving | [Native photograph-to-vector API](portrait.md), [tapered cut controls](development/20261113_portrait_rendering_api.md#tapered-cut-controls) |
 

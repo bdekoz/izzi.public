@@ -12,7 +12,7 @@ production routes and review. Its task groups are mirrored below.
 - [Native form studies](../development/examples-workflows.md)
 - [Combinatorics & Composition](../composition.md) · [Authored compositions](../development/examples-workflows.md#what-each-workflow-checks)
 - [Typed graph boundary](../graph.md)
-- [Geometry headers, polyhedral net and 3D atlas](../development/20261129.non_platonic_geometry.md)
+- [Geometry headers, polyhedral net and 3D atlas](../geometry.md)
 - [Guilloche field geometry and plate paint](../generative_patterns/guilloche-expanded-field.md)
 - [Portrait engraving](../portrait.md)
 

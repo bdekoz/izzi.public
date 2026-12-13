@@ -10,7 +10,7 @@ brings the following operations together.
 | Locate a mark | A pair of coordinates in `svg::point_2t` gives the center of a circle or an endpoint of a line. | [Point types](html/izzi-points_8h.html) |
 | Trace a curve | A rolling circle produces sampled points or SVG path data. An oscillator can write path data directly. | [Roulette](generative_patterns/roulette.md) · [Harmonograph](generative_patterns/harmonograph.md) |
 | Close a boundary | `svg::make_polygon` joins an ordered range of vertices and closes the last edge. | [Polygon builders](html/izzi-polygons_8h.html) · [Triangle fills](generative_patterns/radial.md#triangle-fills) |
-| Draw a solid | A catalog ID or a mesh supplies the vertices and faces. Select a camera for a view or unfold the faces for a net. | [Polyhedral geometry](development/20261129.non_platonic_geometry.md#header-names-and-call-sites) · [Interactive atlas](../outputs/polyhedral-atlas/index.html) · [Print PDF](../outputs/polyhedral-atlas/polyhedral-atlas.pdf) |
+| Draw a solid | A catalog ID or a mesh supplies the vertices and faces. Select a camera for a view or unfold the faces for a net. | [Polyhedral geometry](geometry.md#header-names-and-call-sites) · [Interactive atlas](../outputs/polyhedral-atlas/index.html) · [Print PDF](../outputs/polyhedral-atlas/polyhedral-atlas.pdf) |
 
 ## From three points to a solid
 

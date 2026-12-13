@@ -55,7 +55,7 @@ Use `izzi-svg.h` for SVG authoring, `izzi-geometry.h` to draw points,
 curves, polygons and polyhedra, or `izzi-polyhedra.h` for mesh calculations.
 The installation includes the solid catalog and header fragments. Public
 schemas, including graph and Screen Glitch, are versioned independently and
-installed under `share/izzi/schemas`. [Geometry headers and example](development/20261129.non_platonic_geometry.md#header-names-and-call-sites)
+installed under `share/izzi/schemas`. [Geometry headers and example](geometry.md#header-names-and-call-sites)
 
 Run `make docs-release-check` from the Izzi source checkout to exercise
 this walkthrough. `make check-install` also verifies build-tree discovery,

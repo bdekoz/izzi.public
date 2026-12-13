@@ -3,7 +3,7 @@
 ## Documentation
 
 * **Generative families**
-  * [Forms](docs/generative_forms.md) — points, curves, polygons and [polyhedral geometry](docs/development/20261129.non_platonic_geometry.md#header-names-and-call-sites).
+  * [Forms](docs/generative_forms.md) — points, curves, polygons and [polyhedral geometry](docs/geometry.md#header-names-and-call-sites).
 	* [Interactive atlas](outputs/polyhedral-atlas/index.html)
 	* [PDF atlas](outputs/polyhedral-atlas/polyhedral-atlas.pdf)
   * [Pattern](docs/generative_patterns.md) — wave, guilloche, moiré, surface-edge-line tension, radial, damped harmonograph, grignani, roulette and organica.

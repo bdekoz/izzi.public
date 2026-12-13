@@ -13,7 +13,7 @@ in-progress sentence without rewriting the original receipts.
 
 | Area | Current state | Guide and records |
 | --- | --- | --- |
-| Polyhedral geometry | All seven stages are complete. The catalog and star prisms now have companion examples for opaque crossing faces, edge visibility and caller-supplied nets. | [C++ guide and plan](20261129.non_platonic_geometry.md), [November 29 session](sessions/20261129.non_platonic_geometry.md), [41-page print atlas](../../outputs/polyhedral-atlas/polyhedral-atlas.pdf) |
+| Polyhedral geometry | All seven stages are complete. The catalog and star prisms now have companion examples for opaque crossing faces, edge visibility and caller-supplied nets. | [C++ guide and plan](../geometry.md), [November 29 session](sessions/20261129.non_platonic_geometry.md), [41-page print atlas](../../outputs/polyhedral-atlas/polyhedral-atlas.pdf) |
 | Shadow type experiment | Outside, Incised and Incised-CCW90 each ship five OpenType faces. The recess and orientation change which parts of the stroke print in one ink. | [Fonts and specimens](../visual_workflow/tool_shadow_type.md), [upright recess](sessions/20261128.type_experiments_shadow_v2.md), [quarter-turned mounting](sessions/20261128.type_experiments_shadow_v3.md) |
 | Print books and EPUB | Landscape facing legends and full-bleed portrait spreads implemented; 16 tests pass; v4 real books have 162/38 pages | [Publication workflow](../visual_workflow/tool_publication.md), [layout reference](../publication.md), [production session](sessions/20261114.publication_production.md), [mobile PDF record](sessions/20261114_pdf_optimization_mobile.md), [landscape/portrait plan](sessions/20261114_pod_expanded_v2.md), [v4 spreads](sessions/20261114_pod_expanded_v4.md) |
 | Portrait API and banknote controls | Implemented; JSON C++ adapter and solid shadow masses remain proposed | [API entry](../portrait.md), [banknote exploration](20261114_banknote_portrait_api.md) |
@@ -134,7 +134,7 @@ Dated exploration logs live in [`sessions/`](sessions/):
 
 ## Cross-cutting
 
-- [Geometry headers, polyhedral catalog, and print atlas](20261129.non_platonic_geometry.md)
+- [Geometry headers, polyhedral catalog, and print atlas](../geometry.md)
 - [Epson P9000 Commercial Edition low-ink colors and gamut notes](20261108_epson_9000_low_ink_gamut.md)
   — Metallic Photo Paper Glossy, confirmed ink inventory, reconstructed PDF
   swatches, MSP palette context, and Fedora/CUPS profile and status retrieval.

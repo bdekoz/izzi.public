@@ -70,7 +70,7 @@ make geometry-check BUILD_DIR=build/geometry BUILD_TYPE=Release
 make polyhedral-atlas BUILD_DIR=build/geometry BUILD_TYPE=Release POLYHEDRAL_ATLAS_OUTPUT=build/atlas-preview
 ```
 
-The [geometry guide](development/20261129.non_platonic_geometry.md#reproduce-the-examples)
+The [geometry guide](geometry.md#reproduce-the-examples)
 also gives the underlying CMake targets, CTest label and native mesh export.
 
 ## Example forms and compositions
@@ -176,7 +176,7 @@ ordinary `make check` suite and under each compiler in `make check-compilers`.
   interface, place `<!-- docs-example: proposal -->` directly above its fence.
   A compiler diagnostic identifies the guide and line. Use `BUILD_DIR` and
   `CXX` to repeat the check with a second compiler.
-  [Installation walkthrough](installing.md) · [Geometry example](development/20261129.non_platonic_geometry.md#header-names-and-call-sites) · [Engraving examples](generative_patterns/guilloche-expanded-field.md#native-geometry)
+  [Installation walkthrough](installing.md) · [Geometry example](geometry.md#header-names-and-call-sites) · [Engraving examples](generative_patterns/guilloche-expanded-field.md#native-geometry)
 - **Public examples.** The mirror check requires a drawing and its C++
   source on every gallery row. It parses the SVG to check local image, poster
   and video references in the published tree. [Rendered examples](examples_detail.md#as-rendered-svg)

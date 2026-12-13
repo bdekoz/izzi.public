@@ -2,13 +2,13 @@
 
 ## Unreleased
 
-- Added checked multi-loop faces, opaque projection with visible edge intervals, and printable nets from directed hinge trees. Overlap errors identify both faces. [C++ guide](docs/development/20261129.non_platonic_geometry.md#header-names-and-call-sites) · [New atlas plates](outputs/polyhedral-atlas/polyhedral-atlas.pdf#page=40)
+- Added checked multi-loop faces, opaque projection with visible edge intervals, and printable nets from directed hinge trees. Overlap errors identify both faces. [C++ guide](docs/geometry.md#header-names-and-call-sites) · [New atlas plates](outputs/polyhedral-atlas/polyhedral-atlas.pdf#page=40)
 
 - Fixed oversized EPUB captions in Okular. The spread-sampler proof records
   both print folds and shows the corrected reader page. The examples gallery
   pairs fourteen SVGs with their C++ sources. [Sampler proof](docs/visual_workflow/tool_publication.md#spread-sampler-proof) · [SVG examples](docs/examples_detail.md#as-rendered-svg)
 
-- Added `izzi-geometry.h` for C++ drawings and `izzi-polyhedra.h` for native meshes, duals, and nets. The atlas illustrates 123 convex solids, four regular star polyhedra, and twelve star-prism parameter pairs. [Geometry guide](docs/development/20261129.non_platonic_geometry.md) · [Print atlas](outputs/polyhedral-atlas/polyhedral-atlas.pdf)
+- Added `izzi-geometry.h` for C++ drawings and `izzi-polyhedra.h` for native meshes, duals, and nets. The atlas illustrates 123 convex solids, four regular star polyhedra, and twelve star-prism parameter pairs. [Geometry guide](docs/geometry.md) · [Print atlas](outputs/polyhedral-atlas/polyhedral-atlas.pdf)
 - Added fifteen AtkinsonNextEL signage fonts. Outside models a raised face, Incised shades an upright recessed face, and Incised-CCW90 shades the quarter-turned mounting. Each family spans five solar hours. [Fonts, specimens and build instructions](docs/visual_workflow/tool_shadow_type.md)
 - Added indexed cuts, compound eccentric curves, routed braids and relief ruling to the guilloche scene API. Plate paint now supports paper reserves and spatial ink transitions. Eight editable scenes demonstrate the controls on a layered 22 × 17 inch comparison sheet. [Authoring guide and examples](docs/generative_patterns/guilloche-expanded-field.md)
 - Added public noon specimens for all three signage families and a documentation release check for Make commands and the installed C++ examples. Both Doxygen editions now require clean warning logs before installation. [Compare the specimens](docs/visual_workflow/tool_shadow_type.md#compare-the-noon-shadows) · [Run the checks](docs/building.md#documentation-checks-and-api-generation)
