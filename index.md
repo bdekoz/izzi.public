@@ -3,7 +3,7 @@
 ## Documentation
 
 * **Generative families**
-  * [Forms](docs/generative_forms.md) — points, curves, polygons and [polyhedral geometry](docs/geometry.md#header-names-and-call-sites).
+  * [Forms](docs/generative_forms.md) — points, curves, polygons and [geometry](docs/geometry.md).
 	* [Interactive atlas](outputs/polyhedral-atlas/index.html)
 	* [PDF atlas](outputs/polyhedral-atlas/polyhedral-atlas.pdf)
   * [Pattern](docs/generative_patterns.md) — wave, guilloche, moiré, surface-edge-line tension, radial, damped harmonograph, grignani, roulette and organica.
@@ -12,7 +12,7 @@
   * [Glitch](docs/generative_movement/screen-glitch.md) — [film decay](docs/generative_movement/film-decay.md), and [video glitch](docs/generative_movement/video-glitch.md)
   * [Visualization](docs/generative_visualization.md) — grids, tables, line, bar, chord and radial (Kusama) graphs
   * [Raster Transformations](docs/raster_transformations.md) — image placement, tone and [portrait engraving](docs/portrait.md)
-  * [Type](docs/type.md) — text anchors, rotation and [AtkinsonNextEL shadow type](docs/visual_workflow/tool_shadow_type.md)
+  * [Typography](docs/type.md) — text anchors, rotation and [AtkinsonNextEL shadow type](docs/visual_workflow/tool_shadow_type.md)
 * **[Combinatorics & Composition](docs/composition.md)**
   * [One form in a field](docs/composition.md#one-form-in-a-field) — position, scale and negative space
   * [Repeating a form](docs/composition.md#repeating-a-form) — symmetry, asymmetry and randomness
