@@ -1,0 +1,7 @@
+<map id="izzi::polyhedra::detail::circuits::front_cell" name="izzi::polyhedra::detail::circuits::front_cell">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,36,147,73"/>
+<area shape="rect" id="Node000002" href="$group__elements.html#ad192becf9565fd5d15094d275e207481" title="Empty when the output buffer is." alt="" coords="199,5,332,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="146,40,186,36,181,38,147,46"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi_1_1polyhedra_1_1detail_1_1circuits.html#a1e9d1cfaabffad8f13a7ad7be2186904" title=" " alt="" coords="195,67,336,103"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="147,63,182,71,177,71,147,68"/>
+</map>

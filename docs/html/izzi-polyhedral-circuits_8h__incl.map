@@ -1,0 +1,25 @@
+<map id="src/izzi&#45;polyhedral&#45;circuits.h" name="src/izzi&#45;polyhedral&#45;circuits.h">
+<area shape="rect" id="Node000001" title="Directed face loops, winding fills and source&#45;edge visibility." alt="" coords="383,5,504,42"/>
+<area shape="rect" id="Node000002" href="$izzi-polyhedral-mesh_8h.html" title="Shared vertex, edge, mesh and orthographic camera types." alt="" coords="251,90,396,114"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="418,41,355,84,353,79,413,44"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="421,90,466,114"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="445,40,446,76,441,73,442,45"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="491,90,556,114"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="463,40,503,79,498,78,461,45"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,162,79,185"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="279,117,94,162,93,157,278,112"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="103,162,152,185"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="295,114,167,161,166,156,289,114"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="176,162,231,185"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="307,114,237,156,235,151,301,115"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="255,162,317,185"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="320,113,301,150,297,146,315,115"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="341,162,380,185"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="331,112,350,149,345,147,328,116"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="404,162,478,185"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="343,112,412,154,406,153,341,117"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="502,162,553,185"/>
+<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="357,112,490,158,484,159,356,117"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="577,162,632,185"/>
+<area shape="poly" id="edge9_Node000002_Node000010" title=" " alt="" coords="370,112,565,161,560,162,370,117"/>
+</map>

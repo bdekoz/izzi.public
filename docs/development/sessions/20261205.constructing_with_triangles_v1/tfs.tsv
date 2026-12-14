@@ -1,0 +1,10 @@
+id	geometry	source_file	left	top	right	bottom	sha256	selected_motif
+TFS-01	triangles	AGC_20260302_131916097.jpg	0.12	0.14	0.75	0.87	82cb34513c29ab335d4959a35c3e468f46bd469880d7de1bb44489c74f66a278	Hexagonal patch of branched triangular cells
+TFS-02	triangles	AGC_20260302_133556483.jpg	0.14	0.19	0.78	0.94	68db876c81dacf1829a59b96c9015df2f1897a31a805e86a86f25686ee3ee0df	Upright and inverted colored triangle outlines
+TFS-03	triangles	AGC_20260302_133849788.jpg	0.14	0.27	0.62	0.82	ca112bd0fb8a3febd61652ec6dfb085ae6dacd71da2bc994377c87041444e35e	Central sequence of nested upright and inverted triangles
+TFS-04	compound	AGC_20260302_131330190.jpg	0.27	0.12	0.92	0.77	e3fc2d33bd6fa925400e09e8a04cd96e3131b8ee0c552d0e881078d3f1337b80	Triangular frames in cubes and the larger polygonal scaffold
+TFS-05	compound	AGC_20260302_123322431.jpg	0.12	0.13	0.8	0.77	b06918490e66ab4c9e84f6662513490f5a6caec846b1ff687e6ac609e54e63a4	Circles around a triangular frame beside a spherical grid
+TFS-06	triangles	AGC_20260302_125451740.jpg	0.12	0.2	0.93	0.85	b13f2841367928c6581750ff904a5fae995bde92de956381e97315d7fe6b6426	Interrupted black triangle outlines turning around an opening
+TFS-07	compound	AGC_20260302_131609435.jpg	0.15	0.06	0.86	0.92	b49911a1899d5180af1ce8679aa60e0cdea46aaaa07478ca4d871eb121863ca2	Opposed triangle outlines over a faint circle grid
+TFS-08	compound	AGC_20260302_131744543.jpg	0.2	0.25	0.74	0.94	86d04abb5978aca60acab9e879b515278184b4a244aeb720109b93b45ca6317d	Straight icosahedral framework paired with a curved spherical grid
+TFS-09	compound	AGC_20260302_123521323.jpg	0.035	0.215	0.965	0.85	f9c114d6f6ebfe087cba8f9062684f3cbb074fb515faa52e66b0acb1cdb8c624	Unfolded triangular map faces with continuous geographic outlines

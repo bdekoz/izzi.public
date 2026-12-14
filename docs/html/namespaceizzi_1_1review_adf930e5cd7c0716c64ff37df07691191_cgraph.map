@@ -1,0 +1,12 @@
+<map id="izzi::review::append_beach_features" name="izzi::review::append_beach_features">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,53,136,90"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="34,53,32,44,37,35,50,29,71,27,92,29,106,37,101,38,91,34,70,32,52,34,41,39,37,45,40,53"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi_1_1review.html#ac841e601500800756726103f3656f995" title=" " alt="" coords="184,36,344,60"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="135,61,171,59,166,60,136,66"/>
+<area shape="rect" id="Node000004" href="$namespaceizzi_1_1review.html#a4c98d890ab2dd6571731b78ce057b309" title=" " alt="" coords="198,84,330,108"/>
+<area shape="poly" id="edge6_Node000001_Node000004" title=" " alt="" coords="136,77,185,85,179,86,136,82"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="231,34,225,27,229,17,242,11,264,9,287,12,301,21,296,20,286,17,264,14,243,16,233,21,230,26,237,36"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi_1_1review.html#a734327c267521cc97844c5e6e26797c7" title=" " alt="" coords="392,29,530,66"/>
+<area shape="poly" id="edge4_Node000002_Node000003" title=" " alt="" coords="344,45,379,47,373,48,345,50"/>
+<area shape="poly" id="edge5_Node000003_Node000003" title=" " alt="" coords="425,28,422,20,427,11,441,5,461,3,483,5,497,14,492,14,482,10,461,8,442,10,431,15,427,21,429,30"/>
+</map>

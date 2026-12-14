@@ -6,5 +6,6 @@ var searchData=
   ['unit_3',['unit',['../namespaceizzi_1_1film__decay__detail.html#ad9f5cc0c624fbe97f7b23867b4b658ae',1,'izzi::film_decay_detail::unit()'],['../namespaceizzi_1_1polyhedra.html#a620ed77808534edd89ab2c82b7ec9d7c',1,'izzi::polyhedra::unit()'],['../namespaceizzi_1_1portrait_1_1detail.html#ae40a320281853f4f69eacf5c5020ddb1',1,'izzi::portrait::detail::unit()']]],
   ['unit_5frandom_4',['unit_random',['../namespaceizzi_1_1guilloche_1_1detail.html#aef44dc0b481cd97d02ec23950b8deb8a',1,'izzi::guilloche::detail']]],
   ['unpack_5',['unpack',['../namespaceizzi_1_1polyhedra_1_1detail.html#a1a0a38730759b46df17ae30d29d017ac',1,'izzi::polyhedra::detail']]],
-  ['use_5fstyle_6',['use_style',['../structsvg_1_1typography.html#ad53dfb81b6702dc2712bc749b0e977ed',1,'svg::typography']]]
+  ['unsigned_5fparam_6',['unsigned_param',['../namespacesvg_1_1movement__detail.html#a670ea36a24d5d1e96a9e240dd6daeb99',1,'svg::movement_detail']]],
+  ['use_5fstyle_7',['use_style',['../structsvg_1_1typography.html#ad53dfb81b6702dc2712bc749b0e977ed',1,'svg::typography']]]
 ];

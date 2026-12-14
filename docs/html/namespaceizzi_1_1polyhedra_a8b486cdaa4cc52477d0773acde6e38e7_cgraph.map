@@ -1,0 +1,5 @@
+<map id="izzi::polyhedra::project_edge_visibility" name="izzi::polyhedra::project_edge_visibility">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,153,42"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi_1_1polyhedra.html#ac7c2e167c41c3197bb00db5f8cb61212" title="Return disjoint frontmost fills and maximal visible/hidden runs in source order. XY coordinates are i..." alt="" coords="201,5,348,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="153,21,187,23,182,24,153,26"/>
+</map>

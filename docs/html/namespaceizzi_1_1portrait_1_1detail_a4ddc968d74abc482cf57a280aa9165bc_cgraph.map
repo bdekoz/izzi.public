@@ -1,22 +1,22 @@
 <map id="izzi::portrait::detail::hash_spec" name="izzi::portrait::detail::hash_spec">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,123,122,165"/>
-<area shape="rect" id="Node000002" href="$structizzi_1_1portrait_1_1engraving__spec.html#a63dd175e00973b54c09fcb4798f3c81c" title=" " alt="" coords="170,5,309,48"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="91,120,168,64,188,54,184,58,171,69,95,124"/>
-<area shape="rect" id="Node000003" href="$classizzi_1_1portrait_1_1detail_1_1sha256.html#ae40a127355e06f37efdd4cfbabb68540" title=" " alt="" coords="357,140,473,183"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="121,120,169,108,240,99,271,101,310,108,339,117,368,132,363,133,337,122,308,113,270,106,240,105,170,113,124,125"/>
-<area shape="rect" id="Node000006" href="$classizzi_1_1portrait_1_1detail_1_1sha256.html#a67986221759f8552a524c082df7132c2" title=" " alt="" coords="181,123,298,165"/>
-<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="121,141,168,143,164,145,123,147"/>
-<area shape="rect" id="Node000007" href="$structizzi_1_1portrait_1_1engraving__spec.html#a0b00179bd86bc9b437c358799411fb7f" title=" " alt="" coords="170,189,309,232"/>
-<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="121,163,169,182,164,184,122,168"/>
-<area shape="rect" id="Node000008" href="$classizzi_1_1portrait_1_1detail_1_1sha256.html#a27ad0c1925bf26abc95b22060e876c63" title=" " alt="" coords="181,256,298,299"/>
-<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="85,163,124,203,171,242,178,248,173,247,168,246,120,206,83,169"/>
-<area shape="rect" id="Node000004" href="$classizzi_1_1portrait_1_1detail_1_1sha256.html#a714ef672de47fe29ae2b6f8996d6dec7" title=" " alt="" coords="521,191,638,233"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="474,177,509,190,504,189,474,182"/>
-<area shape="rect" id="Node000005" href="$classizzi_1_1portrait_1_1detail_1_1sha256.html#a97c306f7b86b0ee0bf0aa49dece4d5b1" title=" " alt="" coords="686,191,802,233"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="638,209,673,212,667,212,638,215"/>
-<area shape="poly" id="edge6_Node000006_Node000003" title=" " alt="" coords="298,147,344,154,339,155,298,152"/>
-<area shape="poly" id="edge9_Node000008_Node000003" title=" " alt="" coords="288,253,308,242,375,194,380,192,310,246,290,258"/>
-<area shape="rect" id="Node000009" href="$classizzi_1_1portrait_1_1detail_1_1sha256.html#a7776605712824dded2fe86d99ca15cdd" title=" " alt="" coords="357,240,473,283"/>
-<area shape="poly" id="edge10_Node000008_Node000009" title=" " alt="" coords="298,269,339,268,344,268,298,275"/>
-<area shape="poly" id="edge11_Node000009_Node000004" title=" " alt="" coords="473,241,504,234,509,233,475,246"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,117,132,154"/>
+<area shape="rect" id="Node000002" href="$structizzi_1_1portrait_1_1engraving__spec.html#a63dd175e00973b54c09fcb4798f3c81c" title=" " alt="" coords="180,5,330,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="94,115,178,59,202,48,198,51,181,63,97,119"/>
+<area shape="rect" id="Node000003" href="$classizzi_1_1portrait_1_1detail_1_1sha256.html#ae40a127355e06f37efdd4cfbabb68540" title=" " alt="" coords="378,133,504,170"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="125,114,179,102,255,94,288,95,331,102,363,112,394,126,389,126,361,117,329,108,288,101,255,99,180,108,127,119"/>
+<area shape="rect" id="Node000006" href="$classizzi_1_1portrait_1_1detail_1_1sha256.html#a67986221759f8552a524c082df7132c2" title=" " alt="" coords="192,117,318,154"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="131,133,179,134,174,137,133,138"/>
+<area shape="rect" id="Node000007" href="$structizzi_1_1portrait_1_1engraving__spec.html#a0b00179bd86bc9b437c358799411fb7f" title=" " alt="" coords="180,179,330,215"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="126,152,185,172,180,174,126,157"/>
+<area shape="rect" id="Node000008" href="$classizzi_1_1portrait_1_1detail_1_1sha256.html#a27ad0c1925bf26abc95b22060e876c63" title=" " alt="" coords="192,240,318,277"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="89,152,131,189,181,225,191,233,186,232,178,230,127,193,88,157"/>
+<area shape="rect" id="Node000004" href="$classizzi_1_1portrait_1_1detail_1_1sha256.html#a714ef672de47fe29ae2b6f8996d6dec7" title=" " alt="" coords="552,179,679,215"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="505,165,540,177,535,177,505,171"/>
+<area shape="rect" id="Node000005" href="$classizzi_1_1portrait_1_1detail_1_1sha256.html#a97c306f7b86b0ee0bf0aa49dece4d5b1" title=" " alt="" coords="727,179,853,215"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="679,194,714,197,709,197,679,200"/>
+<area shape="poly" id="edge6_Node000006_Node000003" title=" " alt="" coords="318,138,365,144,360,145,319,144"/>
+<area shape="poly" id="edge9_Node000008_Node000003" title=" " alt="" coords="305,237,329,225,399,180,404,179,331,230,307,242"/>
+<area shape="rect" id="Node000009" href="$classizzi_1_1portrait_1_1detail_1_1sha256.html#a7776605712824dded2fe86d99ca15cdd" title=" " alt="" coords="378,209,504,246"/>
+<area shape="poly" id="edge10_Node000008_Node000009" title=" " alt="" coords="318,245,360,241,365,240,319,251"/>
+<area shape="poly" id="edge11_Node000009_Node000004" title=" " alt="" coords="505,214,534,211,540,210,505,219"/>
 </map>

@@ -1,9 +1,9 @@
 # Seedance 2 title-transition studies
 
-This directory contains two offline, deterministic 10-second motion studies:
+The two JSON recipes build deterministic 10-second motion studies offline.
 
-- `hamonshu-10s.mkv` uses izzi's source-indexed Hamonshu geometry as a wave/mask reveal;
-- `roulette-10s.mkv` uses izzi's closed hypotrochoid geometry as an expanding iris.
+- The Hamonshū recipe draws a wave mask and writes `generated/hamonshu-10s.mkv`. [Hamonshū recipe](hamonshu-10s.json)
+- The roulette recipe draws a closed hypotrochoid as an expanding iris and writes `generated/roulette-10s.mkv`. [Roulette recipe](roulette-10s.json)
 
 Both clips are 1280×720, 30 fps, H.264 in a Matroska container, with no audio. The corresponding poster PNG is the fully revealed exact-title frame intended for use as a start-frame reference. The MKV is a transition proof and post-production asset; neither file calls a video-generation service.
 
@@ -58,7 +58,7 @@ and optional 100-second assembly workflow.
 
 ## Audio-first vertical profile
 
-The later [audio-first proposal](../../docs/development/seedance/audio.md)
+The later [audio-first proposal](../../docs/development/projects/seedance/audio.md)
 adds a smaller four-field input for recorded conversations. It treats each
 provider scene as one 9:16, ten-second vertical installment; acoustic analysis
 proposes candidate excerpts, and only ten explicit `USER`-sourced decisions can

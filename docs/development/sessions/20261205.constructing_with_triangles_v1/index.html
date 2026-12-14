@@ -1,0 +1,97 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Triangle pattern studies</title><style>
+* {box-sizing:border-box}
+html {background:#f9f6ed;color:#23363d;font:100%/1.5 system-ui,sans-serif}
+body {max-width:65rem;margin:0 auto;padding:clamp(1rem,4vw,3rem)}
+a {color:#255d63;text-underline-offset:.18em}
+a:focus-visible {outline:3px solid #ad5939;outline-offset:3px}
+h1,h2,h3 {font-family:Georgia,serif;font-weight:normal;line-height:1.15}
+h1 {font-size:clamp(2.6rem,6vw,4.6rem);margin:.3em 0}
+nav[aria-label="Study plates"] {display:flex;flex-wrap:wrap;gap:.5rem 1.4rem}
+section {margin-top:3rem}
+header {display:flex;flex-wrap:wrap;align-items:baseline;gap:.5rem 1.3rem;border-bottom:2px solid #58756f}
+h2 {font-size:clamp(1.6rem,4vw,2.2rem);margin:0 0 .4em}
+article {border-bottom:1px solid #b9b4a6;padding:1.5rem 0 2rem;break-inside:avoid}
+h3 {font-size:1.8rem;margin:0 0 .65em}
+.card {display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);align-items:center;gap:clamp(1rem,4vw,3rem)}
+figure {margin:0;text-align:center}
+figure svg {display:block;width:min(100%,21rem);height:auto;margin:auto;overflow:hidden}
+figcaption {margin-top:.8rem;color:#415b5d;font-size:.95rem}
+dl,dd {margin:0}
+dt {color:#306563;font-weight:650;margin-top:.75rem}
+@media(max-width:42rem){.card{grid-template-columns:1fr}figure svg{width:min(100%,16rem)}.card dl{max-width:36rem}}
+@media print {nav,header a{display:none}article{break-before:page}a{color:inherit;text-decoration:none}}
+</style></head><body>
+<main><nav aria-label="Breadcrumb"><a href="../../../../index.html">Manual</a> › <a href="../index.html#december-2026">Session logs</a> › <a href="../20261205.constructing_with_triangles_v1.html">Triangle study</a></nav><h1>Triangle pattern studies</h1><nav aria-label="Study plates">
+<a href="#triangle-radial-fills">Triangle forms in projection</a>
+<a href="#triangle-archive-patterns">Five triangle constructions</a>
+<a href="#triangle-coordinate-studies">Triangles through slicing, wrapping and folding</a>
+</nav>
+<section id="triangle-radial-fills"><header><h2>Triangle forms in projection</h2><a href="triangle-radial-fills.svg">Open full plate</a></header>
+<article><h3><a href="cards/lattice-relief.svg">Triangular lattice relief</a></h3><div class="card"><figure><svg viewBox="38 127 370 335" width="370" height="335" role="img" aria-label="Three lifted rings"><image href="cards/lattice-relief.svg" width="1000" height="560"/></svg><figcaption>Three lifted rings</figcaption></figure><dl>
+<dt>Parameter choices</dt><dd>64 ring counts. Sampling h rise values and f rim fractions gives 64 × h × f settings. Both fractions range from 0 to 1.</dd>
+<dt>Geometry</dt><dd>R rings give 6R² equilateral cells and 18R² facets. The rim fraction has no effect for one ring or zero rise.</dd>
+<dt>Shown on the plate</dt><dd>R = 3 gives 54 cells and 162 facets. The flat and lifted views use (rise, rim fraction) = (0, 1) and (0.63, 0.32).</dd>
+</dl></div></article>
+<article><h3><a href="cards/polygon-crown.svg">Polygon crown</a></h3><div class="card"><figure><svg viewBox="38 127 370 335" width="370" height="335" role="img" aria-label="Pentagonal roof at height 0.68"><image href="cards/polygon-crown.svg" width="1000" height="560"/></svg><figcaption>Pentagonal roof at height 0.68</figcaption></figure><dl>
+<dt>Parameter choices</dt><dd>62 roof sizes, from 3 to 64 sides. Sampling p roof ratios in (0, 1) and h heights in [0, 1] gives 62 × p × h settings.</dd>
+<dt>Geometry</dt><dd>An n-sided roof joins n triangles and n trapezoids. The open crown has 2n + 1 faces and a rim with 2n edges.</dd>
+<dt>Shown on the plate</dt><dd>All views use a pentagonal roof and 11 model faces. The (roof ratio, height) pairs are (0.55, 0), (0.55, 0.68) and (0.48, 0.60).</dd>
+</dl></div></article>
+<article><h3><a href="cards/crossed-sheets.svg">Crossed sheets</a></h3><div class="card"><figure><svg viewBox="38 127 370 335" width="370" height="335" role="img" aria-label="Two sheets at 0.54 radians of tilt"><image href="cards/crossed-sheets.svg" width="1000" height="560"/></svg><figcaption>Two sheets at 0.54 radians of tilt</figcaption></figure><dl>
+<dt>Parameter choices</dt><dd>Multiply the number of sampled tilts in [0, 90°) by the number of relative phases. The equilateral outline repeats every 120° of phase.</dd>
+<dt>Geometry</dt><dd>Two source triangles. In a visible crossing, one triangle splits along the intersection to give three painted pieces. The flat pair has two.</dd>
+<dt>Shown on the plate</dt><dd>Phase stays at 60°. Tilt takes three values in radians, 0, 0.54 and π/5. The last pair of views reverses the camera.</dd>
+</dl></div></article>
+</section>
+<section id="triangle-archive-patterns"><header><h2>Five triangle constructions</h2><a href="triangle-archive-patterns.svg">Open full plate</a></header>
+<article><h3><a href="cards/triangular-field.svg">Triangular field</a></h3><div class="card"><figure><svg viewBox="38 127 370 335" width="370" height="335" role="img" aria-label="Six rows in sector 4"><image href="cards/triangular-field.svg" width="1000" height="560"/></svg><figcaption>Six rows in sector 4</figcaption></figure><dl>
+<dt>Parameter choices</dt><dd>Six labeled sectors at each of 64 ring counts give 384 choices. With h sampled rises and f rim fractions, the grid has 384 × h × f settings.</dd>
+<dt>Geometry</dt><dd>A sector of R rings contains R² whole cells and 3R² facets. The six sector positions are rotations of the same field.</dd>
+<dt>Shown on the plate</dt><dd>Sector 4 with six flat rows gives 36 cells and 108 facets. The ink changes by row.</dd>
+</dl></div></article>
+<article><h3><a href="cards/nested-contours.svg">Nested contours</a></h3><div class="card"><figure><svg viewBox="38 127 370 335" width="370" height="335" role="img" aria-label="Five midpoint triangles"><image href="cards/nested-contours.svg" width="1000" height="560"/></svg><figcaption>Five midpoint triangles</figcaption></figure><dl>
+<dt>Parameter choices</dt><dd>Choose a positive depth L and one shrink ratio in (0, ½]. With d depths and r ratios there are d × r settings, within representable radii.</dd>
+<dt>Geometry</dt><dd>L levels give L outlines and 3L edges. Orientation alternates by construction. At depth one the ratio has no effect.</dd>
+<dt>Shown on the plate</dt><dd>Five levels at ratio ½ give three upright and two inverted outlines. Each child touches all three parent edge midpoints.</dd>
+</dl></div></article>
+<article><h3><a href="cards/circular-aperture.svg">Circular aperture</a></h3><div class="card"><figure><svg viewBox="38 127 370 335" width="370" height="335" role="img" aria-label="Three rings clipped to one disk"><image href="cards/circular-aperture.svg" width="1000" height="560"/></svg><figcaption>Three rings clipped to one disk</figcaption></figure><dl>
+<dt>Parameter choices</dt><dd>Two independent positive distances. Sampling s center spacings and r ring radii gives s × r settings. All three rings share each choice.</dd>
+<dt>Geometry</dt><dd>Three ring pairs share the same separation d. Before clipping, each pair has 0, 1 or 2 crossings as d is greater than, equal to or less than twice the ring radius.</dd>
+<dt>Shown on the plate</dt><dd>Center spacing 1.10 and ring radius 0.78, in disk radii. A single aperture clips all three rings and their triangle.</dd>
+</dl></div></article>
+<article><h3><a href="cards/spherical-frame.svg">Spherical frame</a></h3><div class="card"><figure><svg viewBox="38 127 370 335" width="370" height="335" role="img" aria-label="24 segments per visible edge"><image href="cards/spherical-frame.svg" width="1000" height="560"/></svg><figcaption>24 segments per visible edge</figcaption></figure><dl>
+<dt>Parameter choices</dt><dd>The adapter accepts all 123 catalog meshes and suitable custom meshes. Sampling m meshes, v views and s positive segment counts gives m × v × s settings.</dd>
+<dt>Geometry</dt><dd>With A visible edges and K segments per edge, the drawing has A open arcs, AK segments and A(K + 1) stored points.</dd>
+<dt>Shown on the plate</dt><dd>This view of the icosahedron exposes 20 of its 30 edges. K = 1 and K = 24 draw 20 and 480 segments with the same arc endpoints.</dd>
+</dl></div></article>
+<article><h3><a href="cards/net-strip.svg">Unfolded net strip</a></h3><div class="card"><figure><svg viewBox="38 127 370 335" width="370" height="335" role="img" aria-label="Twenty faces, one shared wash"><image href="cards/net-strip.svg" width="1000" height="560"/></svg><figcaption>Twenty faces, one shared wash</figcaption></figure><dl>
+<dt>Parameter choices</dt><dd>The catalog has 15 triangular-faced solids. The unfolder selects one layout per ordered mesh. The icosahedron alone has 5,184,000 candidate labeled hinge trees.</dd>
+<dt>Geometry</dt><dd>A net of F faces keeps F − 1 hinges. For a mesh with E edges, the other E − F + 1 edges are cut.</dd>
+<dt>Shown on the plate</dt><dd>One icosahedron yields 20 faces, 19 hinges and 11 cut edges. The wash crosses all 19 hinges in this layout.</dd>
+</dl></div></article>
+</section>
+<section id="triangle-coordinate-studies"><header><h2>Triangles through slicing, wrapping and folding</h2><a href="triangle-coordinate-studies.svg">Open full plate</a></header>
+<article><h3><a href="cards/cube-section.svg">Diagonal slice of a 4-cube</a></h3><div class="card"><figure><svg viewBox="38 127 370 335" width="370" height="335" role="img" aria-label="Truncated tetrahedron at t = 1.5"><image href="cards/cube-section.svg" width="1000" height="560"/></svg><figcaption>Truncated tetrahedron at t = 1.5</figcaption></figure><dl>
+<dt>Parameter choices</dt><dd>One slice level t in (0, 4) gives three combinatorial types. Levels t and 4 − t give congruent sections.</dd>
+<dt>Geometry</dt><dd>Up to t = 1 there are 4 triangular faces. For 1 &lt; t &lt; 2 there are 4 triangles and 4 hexagons. At t = 2 there are 8 triangles. The counts mirror above 2.</dd>
+<dt>Shown on the plate</dt><dd>Levels 0.85, 1.5 and 2 show a tetrahedron, a truncated tetrahedron and the central octahedron.</dd>
+</dl></div></article>
+<article><h3><a href="cards/polar-cells.svg">Equal-area polar cells</a></h3><div class="card"><figure><svg viewBox="38 127 370 335" width="370" height="335" role="img" aria-label="Annulus with inner radius 0.30"><image href="cards/polar-cells.svg" width="1000" height="560"/></svg><figcaption>Annulus with inner radius 0.30</figcaption></figure><dl>
+<dt>Parameter choices</dt><dd>Choose sectors S ≥ 3, bands B ≥ 1 and inner radius a in [0, 1). Each sampled triple is one field. Each positive edge resolution K adds a rendering choice.</dd>
+<dt>Geometry</dt><dd>The continuous map gives 2SB equal-area curvilinear triangles. Each outline uses 3K sampled points. At zero inner radius the inner boundary collapses to a point.</dd>
+<dt>Shown on the plate</dt><dd>S = 12, B = 3 and K = 12 stay fixed. Inner radii 0, 0.30 and 0.63 each give 72 triangles.</dd>
+</dl></div></article>
+<article><h3><a href="cards/folding-tetrahedron.svg">Hinged tetrahedral net</a></h3><div class="card"><figure><svg viewBox="38 127 370 335" width="370" height="335" role="img" aria-label="Two wings raised, one flat"><image href="cards/folding-tetrahedron.svg" width="1000" height="560"/></svg><figcaption>Two wings raised, one flat</figcaption></figure><dl>
+<dt>Parameter choices</dt><dd>Three labeled wings have independent fold fractions in [0, 1]. With q fractions per wing there are q³ settings. Flat or fully folded alone gives 2³ = 8 assignments.</dd>
+<dt>Geometry</dt><dd>One fixed base, three hinges and four rigid triangles. Three full folds bring the free tips to a single apex.</dd>
+<dt>Shown on the plate</dt><dd>The fold triples are (0, 0, 0), (0.75, 0, 0), (0.4, 0.85, 0) and (1, 1, 1). Two views show partially folded wings.</dd>
+</dl></div></article>
+<article><h3><a href="cards/folded-lattice.svg">Selective mesh folds</a></h3><div class="card"><figure><svg viewBox="38 127 370 335" width="370" height="335" role="img" aria-label="Three creases in a 9 × 9 sheet"><image href="cards/folded-lattice.svg" width="1000" height="560"/></svg><figcaption>Three creases in a 9 × 9 sheet</figcaption></figure><dl>
+<dt>Parameter choices</dt><dd>On 17 creases, k active with m nonzero turns give C(17, k) × mᵏ choices. Flat or one turn gives 2¹⁷ = 131,072. Allowing either sign gives 3¹⁷ = 129,140,163.</dd>
+<dt>Geometry</dt><dd>An n × n sheet has 2n² triangles, (n + 1)² vertices and 2n − 1 parallel crease lines. A turn acts along a whole lattice diagonal.</dd>
+<dt>Shown on the plate</dt><dd>Of 162 triangles, the flat sheet moves 0. A 64° fold at diagonal 4 moves 16. Turns of +75°, −65° and +50° at diagonals 4, 7 and 14 move 65.</dd>
+</dl></div></article>
+</section>
+</main></body></html>

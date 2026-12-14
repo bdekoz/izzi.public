@@ -42,9 +42,10 @@ struct review_writer
       "<title>Native guilloche enrichment</title><style>body{font:16px system-ui;margin:2rem;background:#f4f4f0;color:#202b2e}"
       "main{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:1rem}article{background:white;padding:1rem}"
       "img{width:100%;max-width:320px;height:auto}.small{width:96px;display:block}a{color:#21546b}code{font-size:12px}</style>"
+      "<nav aria-label=\"Breadcrumb\"><a href=\"../../../../index.md\">Manual</a> › <a href=\"../index.md\">Patterns</a></nav>"
       "<h1>Native guilloche enrichment</h1><p>Original procedural interpretations. "
       "Each plate has a full-size and a 96 px view. SVG coordinates and tone controls are reproducible; perceptual responses vary.</p>"
-      "<p><a href=\"../../generative_patterns.md#native-guilloche-patterns\">Construction, controls and references</a> · "
+      "<p><a href=\"../index.md#native-guilloche-patterns\">Construction, controls and references</a> · "
       "<a href=\"lenticular-two/diagnostic.html\">Two-view lenticular</a> · "
       "<a href=\"lenticular-four/diagnostic.html\">Four-view lenticular</a> · <a href=\"manifest.json\">Manifest</a></p><main>";
   }
@@ -113,9 +114,14 @@ void packet(review_writer& w,const std::string& name,std::size_t n){
   write(dir/"authoring.json",json+"\n");write(dir/"resolved.json",serialize_lenticular_json(a)+"\n");
   write(dir/"interlaced.svg",render_lenticular_svg(a));
   write(dir/"calibration.svg",render_lenticular_calibration_svg(a));
-  write(dir/"diagnostic.html",render_lenticular_diagnostic_html(a));
+  auto diagnostic=render_lenticular_diagnostic_html(a);
+  diagnostic.insert(diagnostic.find("<h1>"),
+                    R"(<nav aria-label="Breadcrumb"><a href="../../../../../index.md">Manual</a> › <a href="../../index.md">Patterns</a> › <a href="../index.html">Guilloche gallery</a></nav>)");
+  write(dir/"diagnostic.html",diagnostic);
   for(std::size_t i=0;i<n;++i)write(dir/("view-"+std::to_string(i)+".svg"),render_svg(a.views[i]));
-  write(dir/"README.md","# Lenticular software export\n\nPrint interlaced.svg at 100% with scaling disabled. The source crop is 320 × 320 units and the physical output is 25.4 × 25.4 mm. Source views occur once in SVG definitions. The calibration sheet has its own 70 × 100 mm dimensions. Measure its 25.4 mm ruler and test the nine pitches against the actual lens sheet before selecting LPI.\n\nThe browser diagnostic reports strip assignment only. No physical print/lens flip has been validated. Raster sampling is 600 image PPI, distinct from printer dot DPI. Resolved metadata reports fractional boundary rounding error without accumulating per-strip drift.\n");
+  write(dir/"README.md","# Lenticular software export\n\n"
+    "[Manual](../../../../../index.md) › [Patterns](../../index.md) › [Guilloche gallery](../index.html)\n\n"
+    "Print [interlaced.svg](interlaced.svg) at 100% with scaling disabled. The source crop is 320 × 320 units and the physical output is 25.4 × 25.4 mm. Source views occur once in SVG definitions. The calibration sheet has its own 70 × 100 mm dimensions. Measure its 25.4 mm ruler and test the nine pitches against the actual lens sheet before selecting LPI.\n\nThe [browser diagnostic](diagnostic.html) reports strip assignment only. No physical print/lens flip has been validated. Raster sampling is 600 image PPI, distinct from printer dot DPI. Resolved metadata reports fractional boundary rounding error without accumulating per-strip drift.\n");
 }
 }
 int main(int argc,char** argv){
@@ -167,11 +173,19 @@ int main(int argc,char** argv){
       ",\"engraving\":\""+name+"\",\"radius\":145,\"rings\":24,\"samples\":512,\"aperture_radius\":139,\"opacity\":"
       +(finish?"0.24":"0")+",\"tint\":\"#258BAB\""));
   w.legacy("legacy-flinque",make_p3_flinque({160,160},142));
-  for(std::size_t i=3;i<organic_preset_names.size();++i)for(int detail:{0,2})
-    w.emit(std::string(organic_preset_names[i])+(detail?"-detail":"-structure"),i<10?"botanical":"reef",
-      geom("organic_field",",\"preset\":\""+std::string(organic_preset_names[i])+"\",\"span\":280,\"detail\":"+std::to_string(detail)
-        +((i==6||i==7)?",\"asymmetry\":0.18,\"seed\":20261107":"")
-        +(i==7?",\"stems\":7,\"branches\":18":"")));
+  for(std::size_t i=3;i<organic_preset_names.size();++i){
+    const std::string preset(organic_preset_names[i]);
+    std::string specimen;
+    if(preset=="cannabis"||preset=="papyrus")
+      specimen=R"(,"asymmetry":0.18,"seed":20261107)";
+    if(preset=="papyrus")
+      specimen+=R"(,"stems":7,"branches":18)";
+    if(preset=="saguaro")
+      specimen=R"(,"age_years":300,"first_arm_age_years":70,"max_arms":6,"seed":116)";
+    for(int detail:{0,2})
+      w.emit(preset+(detail?"-detail":"-structure"),i<10?"botanical":"reef",
+        geom("organic_field",",\"preset\":\""+preset+"\",\"span\":280,\"detail\":"+std::to_string(detail)+specimen));
+  }
   for(std::size_t stage=1;stage<cannabis_growth_stage_names.size();++stage)for(int detail:{0,2})
     w.emit("cannabis-"+std::string(cannabis_growth_stage_names[stage])+(detail?"-detail":"-structure"),"cannabis-growth",
       geom("organic_field",",\"preset\":\"cannabis\",\"span\":280,\"branches\":16,\"growth_stage\":\""
@@ -230,14 +244,14 @@ int main(int argc,char** argv){
     w.emit_document(path.stem().string(),"botanical-wild",json);
   }
   fs::create_directories(w.root/"sources");
-  for(const char* crop:crops)fs::copy_file(repo/"docs/generative_patterns/images/hamonshu-groups"/(std::string(crop)+".jpg"),
+  for(const char* crop:crops)fs::copy_file(repo/"docs/generative/patterns/images/hamonshu-groups"/(std::string(crop)+".jpg"),
     w.root/"sources"/(std::string(crop)+".jpg"),fs::copy_options::overwrite_existing);
-  std::ifstream input(repo/"docs/generative_patterns/hamonshu-water-catalogue.json");
+  std::ifstream input(repo/"docs/generative/patterns/hamonshu-water-catalogue.json");
   const std::string catalogue{std::istreambuf_iterator<char>(input),{}};
   rapidjson::Document source;source.Parse(catalogue.c_str());
   if(source.HasParseError()||!source.HasMember("groups"))throw std::runtime_error("Water provenance catalogue unavailable");
   rapidjson::StringBuffer provenance;rapidjson::PrettyWriter<rapidjson::StringBuffer> pw(provenance);
-  pw.StartObject();pw.Key("catalogue");pw.String("docs/generative_patterns/hamonshu-water-catalogue.json");
+  pw.StartObject();pw.Key("catalogue");pw.String("docs/generative/patterns/hamonshu-water-catalogue.json");
   pw.Key("scope");pw.String("Graphic water crops only; scan numbers are distinct from printed-page numbers.");
   pw.Key("groups");source["groups"].Accept(pw);pw.EndObject();
   write(w.root/"sources/provenance.json",std::string(provenance.GetString(),provenance.GetSize())+"\n");

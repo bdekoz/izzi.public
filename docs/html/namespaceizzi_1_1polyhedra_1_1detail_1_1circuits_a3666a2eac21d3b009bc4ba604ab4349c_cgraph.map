@@ -1,0 +1,13 @@
+<map id="izzi::polyhedra::detail::circuits::check" name="izzi::polyhedra::detail::circuits::check">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,102,147,138"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi_1_1polyhedra.html#a664045046efb6ffd67abde9fb7365260" title=" " alt="" coords="196,5,334,29"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="100,99,142,69,193,39,211,33,206,37,196,44,145,73,103,103"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi_1_1polyhedra.html#a2cc9632af4654ad2721a3ae2da933d0f" title=" " alt="" coords="201,53,330,77"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="141,98,209,80,205,83,143,103"/>
+<area shape="rect" id="Node000004" href="$namespaceizzi_1_1polyhedra_1_1detail_1_1circuits.html#a7240c84de91a06828f58848673137cdc" title=" " alt="" coords="195,102,336,138"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="146,117,182,119,177,121,148,122"/>
+<area shape="rect" id="Node000005" href="$namespaceizzi_1_1polyhedra.html#a36d10eb03c47079d96630c1614548d72" title=" " alt="" coords="200,163,330,186"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="142,136,210,157,205,159,142,141"/>
+<area shape="rect" id="Node000006" href="$namespaceizzi_1_1polyhedra.html#a620ed77808534edd89ab2c82b7ec9d7c" title=" " alt="" coords="200,211,331,234"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="102,136,145,166,196,196,211,205,206,204,193,201,142,171,101,141"/>
+</map>

@@ -5,5 +5,6 @@ var searchData=
   ['nested_5fcontours_2',['nested_contours',['../structsvg_1_1triangle__fills_1_1nested__contours.html',1,'svg::triangle_fills']]],
   ['net_5fclipping_3',['net_clipping',['../structizzi_1_1tiling_1_1net__clipping.html',1,'izzi::tiling']]],
   ['net_5ffragment_4',['net_fragment',['../structizzi_1_1tiling_1_1net__fragment.html',1,'izzi::tiling']]],
-  ['net_5flayout_5',['net_layout',['../structizzi_1_1polyhedra_1_1net__layout.html',1,'izzi::polyhedra']]]
+  ['net_5flayout_5',['net_layout',['../structizzi_1_1polyhedra_1_1net__layout.html',1,'izzi::polyhedra']]],
+  ['net_5foverlap_6',['net_overlap',['../structizzi_1_1polyhedra_1_1net__overlap.html',1,'izzi::polyhedra']]]
 ];

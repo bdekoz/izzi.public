@@ -1,0 +1,9 @@
+<map id="izzi::polyhedra::detail::circuits::visibility" name="izzi::polyhedra::detail::circuits::visibility">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,54,147,90"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi_1_1polyhedra.html#a2cc9632af4654ad2721a3ae2da933d0f" title=" " alt="" coords="201,5,330,29"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="141,50,210,32,205,35,143,55"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi_1_1polyhedra_1_1detail_1_1circuits.html#a1e9d1cfaabffad8f13a7ad7be2186904" title=" " alt="" coords="195,54,336,90"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="146,69,182,71,177,73,147,74"/>
+<area shape="rect" id="Node000004" href="$namespaceizzi_1_1polyhedra.html#a36d10eb03c47079d96630c1614548d72" title=" " alt="" coords="200,115,330,138"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="142,88,210,109,205,110,142,93"/>
+</map>

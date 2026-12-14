@@ -110,7 +110,7 @@ directory. The joined pairs are in `validation/izzi-visual-sampler.pages/`
 and their measured results are in `validation/izzi-visual-sampler.review.json`.
 The guide includes a bundled Okular screenshot, Firefox text-size comparisons
 and the observations still needed on paper and a target ebook device.
-[December 1 proof](../../docs/visual_workflow/tool_publication.md#spread-sampler-proof)
+[December 1 proof](../../docs/workflow/visual/tool_publication.md#spread-sampler-proof)
 
 To repeat structural and pixel validation separately, use the spread profile
 with `build-publication.py validate`, then run `review-publication.py` against

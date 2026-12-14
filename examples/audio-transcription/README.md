@@ -21,7 +21,7 @@ is a listening reference rather than a byte-exact ASR golden file.
 Run commands from the repository root with Python 3.11+, FFmpeg, ffprobe,
 whisper.cpp `whisper-cli`, and a local GGML model. The first examples use
 this workspace's existing sibling checkout/model; substitute your model
-path elsewhere. See the [usage guide](../../docs/audio_workflow/tool_transcribe_audio.md)
+path elsewhere. See the [usage guide](../../docs/workflow/audio/tool_transcribe_audio.md)
 for all options, binary discovery, clocks, and verification.
 
 ## Example 1: speech fixture

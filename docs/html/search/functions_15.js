@@ -3,7 +3,7 @@ var searchData=
   ['water_5fconfig_0',['water_config',['../namespaceizzi_1_1guilloche_1_1detail.html#ac39861c5f0367ae4fc8bb6f2192c7900',1,'izzi::guilloche::detail']]],
   ['weigh_5fcluster_1',['weigh_cluster',['../classpoint__cluster.html#a6f85cdf1cd6edfd034d93bff0442f2d2',1,'point_cluster']]],
   ['weightedpoint_2',['WeightedPoint',['../structWeightedPoint.html#a5e9046e0472cb46fd6a73a5aa4e79b5a',1,'WeightedPoint']]],
-  ['width_3',['width',['../structsvg_1_1hamonshu_1_1pattern__box.html#ad1aee8d6f502558f9b47e530d6f19796',1,'svg::hamonshu::pattern_box']]],
+  ['width_3',['width',['../structsvg_1_1hamonshu_1_1pattern__box.html#ad1aee8d6f502558f9b47e530d6f19796',1,'svg::hamonshu::pattern_box::width()'],['../structsvg_1_1wave_1_1beach_1_1pattern__box.html#ad1aee8d6f502558f9b47e530d6f19796',1,'svg::wave::beach::pattern_box::width()']]],
   ['width_5fcount_5fparameter_4',['width_count_parameter',['../namespaceizzi_1_1review.html#abdcde49a1591c2ccb9c3cc22658a1287',1,'izzi::review']]],
   ['width_5fevidence_5',['width_evidence',['../namespaceizzi_1_1review.html#afde0e3f585fa0d8d5d8cd836cf9e17c5',1,'izzi::review']]],
   ['width_5fratio_6',['width_ratio',['../namespaceizzi_1_1guilloche_1_1meta.html#a8ae5cc71892faba4d1952c70e1abd2e6',1,'izzi::guilloche::meta']]],

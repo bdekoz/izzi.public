@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" aria-labelledby="card-title card-description" width="1000" height="560" viewBox="0 0 1000 560" role="img">
+  <title id="card-title">Unfolded net strip</title>
+  <desc id="card-description">Twenty faces, one shared wash. The catalog has 15 triangular-faced solids. The unfolder selects one layout per ordered mesh. The icosahedron alone has 5,184,000 candidate labeled hinge trees. A net of F faces keeps F − 1 hinges. For a mesh with E edges, the other E − F + 1 edges are cut. One icosahedron yields 20 faces, 19 hinges and 11 cut edges. The wash crosses all 19 hinges in this layout.</desc>
+  <rect width="1000" height="560" fill="#f9f6ed" />
+  <text font-family="Georgia,serif" font-size="44" x="38" y="73" fill="#23363d">Unfolded net strip</text>
+  <path d="M38 100H962" stroke="#b9b4a6" />
+  <svg x="38" y="127" width="370" height="335" viewBox="691 401 252 202">
+    <defs>
+      <linearGradient id="net-wash" gradientUnits="userSpaceOnUse" x1="610" y1="0" x2="1010" y2="0">
+        <stop stop-color="#276b74" />
+        <stop offset=".45" stop-color="#80b2a3" />
+        <stop offset=".73" stop-color="#edc982" />
+        <stop offset="1" stop-color="#ba634d" />
+      </linearGradient>
+    </defs>
+    <g id="net-strip" data-card="net-strip" data-view-box="691 401 252 202" aria-label="Twenty faces, one shared wash" stroke="#23363d" stroke-width="1.1">
+      <g>
+        <path d="M763.81818181818187 520.42272222595989L806.36363636363637 520.42272222595989L785.09090909090912 483.57727777404011Z" fill="url(#net-wash)" />
+        <path d="M785.09090909090912 557.26816667787966L806.36363636363637 520.42272222595989L763.81818181818187 520.42272222595989Z" fill="url(#net-wash)" />
+        <path d="M785.09090909090912 483.57727777404011L806.36363636363637 520.42272222595989L827.63636363636363 483.57727777404011Z" fill="url(#net-wash)" />
+        <path d="M827.63636363636363 557.26816667787966L806.36363636363637 520.42272222595989L785.09090909090912 557.26816667787966Z" fill="url(#net-wash)" />
+        <path d="M827.63636363636363 483.57727777404011L806.36363636363637 520.42272222595989L848.90909090909088 520.42272222595989Z" fill="url(#net-wash)" />
+        <path d="M848.90909090909088 446.73183332212034L870.18181818181824 483.57727777404011L891.4545454545455 446.73183332212034Z" fill="url(#net-wash)" />
+        <path d="M891.4545454545455 446.73183332212034L870.18181818181824 483.57727777404011L912.72727272727275 483.57727777404006Z" fill="url(#net-wash)" />
+        <path d="M827.63636363636363 483.57727777404011L870.18181818181824 483.57727777404011L848.90909090909088 446.73183332212034Z" fill="url(#net-wash)" />
+        <path d="M912.72727272727275 483.57727777404006L870.18181818181824 483.57727777404011L891.4545454545455 520.42272222595989Z" fill="url(#net-wash)" />
+        <path d="M848.90909090909088 520.42272222595989L870.18181818181813 483.57727777404011L827.63636363636363 483.57727777404011Z" fill="url(#net-wash)" />
+        <path d="M742.5454545454545 483.57727777404011L763.81818181818187 520.42272222595989L785.09090909090912 483.57727777404011Z" fill="url(#net-wash)" />
+        <path d="M785.09090909090912 557.26816667787966L763.81818181818187 520.42272222595989L742.5454545454545 557.26816667787966Z" fill="url(#net-wash)" />
+        <path d="M721.27272727272725 520.42272222595989L763.81818181818187 520.42272222595989L742.5454545454545 483.57727777404011Z" fill="url(#net-wash)" />
+        <path d="M848.90909090909088 446.73183332212034L891.4545454545455 446.73183332212034L870.18181818181813 409.88638887020056Z" fill="url(#net-wash)" />
+        <path d="M934 446.73183332212028L891.4545454545455 446.73183332212034L912.72727272727275 483.57727777404006Z" fill="url(#net-wash)" />
+        <path d="M742.5454545454545 483.57727777404011L700 483.57727777404011L721.27272727272725 520.42272222595989Z" fill="url(#net-wash)" />
+        <path d="M806.36363636363637 446.73183332212034L785.09090909090912 483.57727777404011L827.63636363636363 483.57727777404011Z" fill="url(#net-wash)" />
+        <path d="M742.5454545454545 483.57727777404011L785.09090909090912 483.57727777404011L763.81818181818187 446.73183332212039Z" fill="url(#net-wash)" />
+        <path d="M827.63636363636363 557.26816667787966L785.09090909090912 557.26816667787966L806.36363636363637 594.11361112979944Z" fill="url(#net-wash)" />
+        <path d="M763.81818181818187 594.11361112979944L785.09090909090912 557.26816667787966L742.5454545454545 557.26816667787966Z" fill="url(#net-wash)" />
+      </g>
+    </g>
+  </svg>
+  <g font-family="system-ui,sans-serif" fill="#23363d">
+    <text font-size="17" text-anchor="middle" x="223" y="505">Twenty faces, one shared wash</text>
+    <text font-size="17" font-weight="600" x="448" y="143" fill="#306563">Parameter choices</text>
+    <text font-size="19" data-section="Parameter choices">
+      <tspan x="448" y="172">The catalog has 15 triangular-faced solids. The</tspan>
+      <tspan x="448" y="197">unfolder selects one layout per ordered mesh.</tspan>
+      <tspan x="448" y="222">The icosahedron alone has 5,184,000 candidate</tspan>
+      <tspan x="448" y="247">labeled hinge trees.</tspan>
+    </text>
+    <text font-size="17" font-weight="600" x="448" y="289" fill="#306563">Geometry</text>
+    <text font-size="19" data-section="Geometry">
+      <tspan x="448" y="318">A net of F faces keeps F − 1 hinges. For a mesh</tspan>
+      <tspan x="448" y="343">with E edges, the other E − F + 1 edges are cut.</tspan>
+    </text>
+    <text font-size="17" font-weight="600" x="448" y="385" fill="#306563">Shown on the plate</text>
+    <text font-size="19" data-section="Shown on the plate">
+      <tspan x="448" y="414">One icosahedron yields 20 faces, 19 hinges and</tspan>
+      <tspan x="448" y="439">11 cut edges. The wash crosses all 19 hinges in</tspan>
+      <tspan x="448" y="464">this layout.</tspan>
+    </text>
+  </g>
+</svg>

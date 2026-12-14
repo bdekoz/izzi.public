@@ -55,7 +55,8 @@ var searchData=
   ['cube_52',['cube',['../namespaceizzi_1_1polyhedra.html#a0d796f54d97c447ef77110c96a0ab608a18a64f7251cfb123aa7c358135d00d10',1,'izzi::polyhedra']]],
   ['cuboctahedron_53',['cuboctahedron',['../namespaceizzi_1_1polyhedra.html#a0d796f54d97c447ef77110c96a0ab608a4deea5729ae7dcded7236c4b45b6fb89',1,'izzi::polyhedra']]],
   ['current_5finterference_54',['current_interference',['../namespaceizzi_1_1guilloche.html#abb9a07dc65d2dc7127a49f43ae8bef9ba5d00aa12afe5c4eb5e2af5de0b73a031',1,'izzi::guilloche']]],
-  ['cw_55',['cw',['../namespacesvg_1_1constants.html#ad4deba697d55091ac784c8a4f0080c03a0707ba092e91260b305c326e6a353593',1,'svg::constants']]],
-  ['cyan_56',['cyan',['../namespacesvg.html#a0e622bba4eee0e6528a9261d6aa251d1a6411532ba4971f378391776a9db629d3',1,'svg']]],
-  ['cycloid_5foutline_57',['cycloid_outline',['../namespaceizzi_1_1guilloche.html#adff89b0be195cce8a1327345adab62f6a25de8e3ec79048a706ecf022450c30a8',1,'izzi::guilloche']]]
+  ['cusps_55',['cusps',['../namespacesvg_1_1wave_1_1beach.html#ab6b42c6bf7586366313328e743204621ab935205585d97d62e94c24d4d760d2e9',1,'svg::wave::beach']]],
+  ['cw_56',['cw',['../namespacesvg_1_1constants.html#ad4deba697d55091ac784c8a4f0080c03a0707ba092e91260b305c326e6a353593',1,'svg::constants']]],
+  ['cyan_57',['cyan',['../namespacesvg.html#a0e622bba4eee0e6528a9261d6aa251d1a6411532ba4971f378391776a9db629d3',1,'svg']]],
+  ['cycloid_5foutline_58',['cycloid_outline',['../namespaceizzi_1_1guilloche.html#adff89b0be195cce8a1327345adab62f6a25de8e3ec79048a706ecf022450c30a8',1,'izzi::guilloche']]]
 ];

@@ -406,6 +406,9 @@
           },
           {
             "$ref": "#/$defs/relief_ruling"
+          },
+          {
+            "$ref": "#/$defs/tiling_patch"
           }
         ]
       }
@@ -1711,7 +1714,8 @@
             "indexed-cut",
             "compound-eccentric",
             "routed-braid",
-            "relief-ruling"
+            "relief-ruling",
+            "tiling"
           ]
         }
       }
@@ -1804,6 +1808,27 @@
             9
           ]
         },
+        "age_years": {
+          "type": "number",
+          "minimum": 30,
+          "maximum": 300,
+          "description": "Modeled plant age in years. Selects the age-aware saguaro construction."
+        },
+        "first_arm_age_years": {
+          "type": ["number", "null"],
+          "minimum": 1,
+          "maximum": 300,
+          "default": 70,
+          "description": "Age at first visible arm buds. Null draws an unbranched specimen."
+        },
+        "max_arms": {
+          "type": "integer", "minimum": 0, "maximum": 52, "default": 6,
+          "description": "Lifetime arm limit, including arms growing on other arms."
+        },
+        "crested": {
+          "type": "boolean", "default": false,
+          "description": "Fan-shaped growing tip on the main saguaro column."
+        },
         "growth_stage": {
           "enum": [
             "leaf",
@@ -1859,6 +1884,10 @@
         }
       },
       "allOf": [
+        {
+          "if": { "anyOf": [{"required": ["age_years"]}, {"required": ["first_arm_age_years"]}, {"required": ["max_arms"]}, {"required": ["crested"]}] },
+          "then": { "required": ["age_years"], "properties": { "preset": { "const": "saguaro" } } }
+        },
         {
           "if": {
             "properties": {
@@ -1990,7 +2019,9 @@
           "enum": [
             "star8",
             "hex6",
-            "girih10"
+            "girih10",
+            "semicircle_grille",
+            "rosette16"
           ]
         },
         "rows": {
@@ -2025,6 +2056,12 @@
         },
         "deformation": {
           "$ref": "#/$defs/deformation"
+        },
+        "rectangular_wrap": {
+          "type": "boolean"
+        },
+        "fill": {
+          "type": "boolean"
         }
       },
       "allOf": [
@@ -2046,6 +2083,108 @@
               },
               "columns": {
                 "const": 1
+              },
+              "rectangular_wrap": {
+                "const": false
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "required": [
+              "fill"
+            ]
+          },
+          "then": {
+            "required": [
+              "recipe"
+            ],
+            "properties": {
+              "recipe": {
+                "const": "rosette16"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "required": [
+              "recipe",
+              "rectangular_wrap"
+            ],
+            "properties": {
+              "recipe": {
+                "const": "semicircle_grille"
+              },
+              "rectangular_wrap": {
+                "const": true
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "columns",
+              "rows"
+            ],
+            "properties": {
+              "columns": {
+                "multipleOf": 2
+              },
+              "rows": {
+                "multipleOf": 2
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "required": [
+              "recipe",
+              "rectangular_wrap"
+            ],
+            "properties": {
+              "recipe": {
+                "const": "rosette16"
+              },
+              "rectangular_wrap": {
+                "const": true
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "rows"
+            ],
+            "properties": {
+              "rows": {
+                "multipleOf": 2
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "required": [
+              "recipe",
+              "rectangular_wrap"
+            ],
+            "properties": {
+              "recipe": {
+                "const": "hex6"
+              },
+              "rectangular_wrap": {
+                "const": true
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "columns"
+            ],
+            "properties": {
+              "columns": {
+                "multipleOf": 2
               }
             }
           }
@@ -2828,6 +2967,152 @@
       "items": {
         "type": "number"
       }
+    },
+    "tiling_patch": {
+      "type": "object",
+      "required": [
+        "id",
+        "kind",
+        "rule"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "origin": {
+          "$ref": "#/$defs/point"
+        },
+        "plate_index": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 7
+        },
+        "pitch": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 8192
+        },
+        "deformation": {
+          "$ref": "#/$defs/deformation"
+        },
+        "kind": {
+          "const": "tiling_patch"
+        },
+        "rule": {
+          "enum": [
+            "girih_bowtie",
+            "penrose_p3",
+            "ammann_beenker"
+          ]
+        },
+        "window": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "type": "number"
+          }
+        },
+        "ink": {
+          "enum": [
+            "construction",
+            "fine",
+            "combined"
+          ]
+        },
+        "depth": {
+          "const": 1
+        },
+        "phase": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          }
+        },
+        "candidate_limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 250000
+        },
+        "clipped_vertex_limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 500000
+        },
+        "ink_path_limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 250000
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "rule": {
+                "const": "girih_bowtie"
+              }
+            }
+          },
+          "then": {
+            "not": {
+              "required": [
+                "phase"
+              ]
+            }
+          },
+          "else": {
+            "not": {
+              "required": [
+                "depth"
+              ]
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "rule": {
+                "const": "penrose_p3"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "phase": {
+                "type": "array",
+                "minItems": 5,
+                "maxItems": 5,
+                "items": {
+                  "type": "number"
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "rule": {
+                "const": "ammann_beenker"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "phase": {
+                "type": "array",
+                "minItems": 4,
+                "maxItems": 4,
+                "items": {
+                  "type": "number"
+                }
+              }
+            }
+          }
+        }
+      ]
     }
   }
 }

@@ -1,5 +1,7 @@
 # Installing and consuming
 
+[Manual](../index.md)
+
 From the Izzi source checkout, this Unix shell example installs the C++20
 headers and schemas, builds a separate program against that installation and
 prints `Cube has 6 faces`. It requires CMake 3.20 or later and a C++20
@@ -55,7 +57,7 @@ Use `izzi-svg.h` for SVG authoring, `izzi-geometry.h` to draw points,
 curves, polygons and polyhedra, or `izzi-polyhedra.h` for mesh calculations.
 The installation includes the solid catalog and header fragments. Public
 schemas, including graph and Screen Glitch, are versioned independently and
-installed under `share/izzi/schemas`. [Geometry headers and example](geometry.md#header-names-and-call-sites)
+installed under `share/izzi/schemas`. [Geometry headers and example](generative/geometry.md#header-names-and-call-sites)
 
 Run `make docs-release-check` from the Izzi source checkout to exercise
 this walkthrough. `make check-install` also verifies build-tree discovery,

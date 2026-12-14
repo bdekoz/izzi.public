@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" aria-labelledby="card-title card-description" width="1000" height="560" viewBox="0 0 1000 560" role="img">
+  <title id="card-title">Hinged tetrahedral net</title>
+  <desc id="card-description">Two wings raised, one flat. Three labeled wings have independent fold fractions in [0, 1]. With q fractions per wing there are q³ settings. Flat or fully folded alone gives 2³ = 8 assignments. One fixed base, three hinges and four rigid triangles. Three full folds bring the free tips to a single apex. The fold triples are (0, 0, 0), (0.75, 0, 0), (0.4, 0.85, 0) and (1, 1, 1). Two views show partially folded wings.</desc>
+  <rect width="1000" height="560" fill="#f9f6ed" />
+  <text font-family="Georgia,serif" font-size="44" x="38" y="73" fill="#23363d">Hinged tetrahedral net</text>
+  <path d="M38 100H962" stroke="#b9b4a6" />
+  <svg x="38" y="127" width="370" height="335" viewBox="678 584 153 90">
+    <defs />
+    <g id="fold-2" data-card="folding-tetrahedron" data-view-box="678 584 153 90" aria-label="Two wings raised, one flat">
+      <g>
+        <path d="M742 593.93687084146165L782.18330361548237 664.31988748261654L701.81669638451763 661.74324167592181Z" style="fill:rgb(111,171,167); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:1.3" />
+        <path d="M742 593.93687084146165L701.81669638451763 661.74324167592181L686.16837861984652 591.93683289952401Z" style="fill:rgb(228,182,121); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:1.3" />
+        <path d="M782.18330361548237 664.31988748261654L742 593.93687084146165L822.36660723096486 596.51351664815638Z" style="fill:rgb(152,178,188); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:1.3" />
+        <path d="M701.81669638451763 661.74324167592181L782.18330361548237 664.31988748261654L753.21601773163013 645.54687066408292Z" style="fill:rgb(201,121,102); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:1.3" />
+      </g>
+    </g>
+  </svg>
+  <g font-family="system-ui,sans-serif" fill="#23363d">
+    <text font-size="17" text-anchor="middle" x="223" y="505">Two wings raised, one flat</text>
+    <text font-size="17" font-weight="600" x="448" y="143" fill="#306563">Parameter choices</text>
+    <text font-size="19" data-section="Parameter choices">
+      <tspan x="448" y="172">Three labeled wings have independent fold</tspan>
+      <tspan x="448" y="197">fractions in [0, 1]. With q fractions per wing</tspan>
+      <tspan x="448" y="222">there are q³ settings. Flat or fully folded</tspan>
+      <tspan x="448" y="247">alone gives 2³ = 8 assignments.</tspan>
+    </text>
+    <text font-size="17" font-weight="600" x="448" y="289" fill="#306563">Geometry</text>
+    <text font-size="19" data-section="Geometry">
+      <tspan x="448" y="318">One fixed base, three hinges and four rigid</tspan>
+      <tspan x="448" y="343">triangles. Three full folds bring the free tips</tspan>
+      <tspan x="448" y="368">to a single apex.</tspan>
+    </text>
+    <text font-size="17" font-weight="600" x="448" y="410" fill="#306563">Shown on the plate</text>
+    <text font-size="19" data-section="Shown on the plate">
+      <tspan x="448" y="439">The fold triples are (0, 0, 0), (0.75, 0, 0),</tspan>
+      <tspan x="448" y="464">(0.4, 0.85, 0) and (1, 1, 1). Two views show</tspan>
+      <tspan x="448" y="489">partially folded wings.</tspan>
+    </text>
+  </g>
+</svg>

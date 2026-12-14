@@ -20,7 +20,7 @@ python3 examples/docx-word-titles/create-fixture.py
 Run all following commands from the repository root. They require Python
 3.11+, Pillow, FFmpeg/libx264, ffprobe, and the default local Atkinson Next
 Regular font. Add `--font /path/to/font.otf` consistently to every stage on
-other machines. See the [full usage guide](../../docs/visual_workflow/tool_docx_word_titles.md)
+other machines. See the [full usage guide](../../docs/workflow/visual/tool_docx_word_titles.md)
 for typography, extraction, encoding, and provenance details.
 
 ## Example 1: separate videos for each paragraph
@@ -118,7 +118,7 @@ python3 outputs/text-document-to-video/20261012-shotwell-over-telemundo-v1/rende
 The output is a 2160 × 3840 composite MKV,
 **2:13 / 3,990 frames / 30 fps**, with no audio. It uses the first 133
 seconds of the background, without looping or retiming. The
-[layering guide](../../docs/visual_workflow/tool_docx_word_titles.md#layer-the-words-over-a-background-video)
+[layering guide](../../docs/workflow/visual/tool_docx_word_titles.md#layer-the-words-over-a-background-video)
 explains the filter graph and links the complete command, source identities,
 and verification receipts.
 
@@ -139,6 +139,6 @@ front-loaded MP4 metadata, and absence of edit lists. The completed file is
 
 These two production runners check source hashes and reuse a completed
 matching export; they do not take the DOCX renderer's CLI arguments.
-See the [Instagram export guide](../../docs/visual_workflow/tool_docx_word_titles.md#additional-1080p-vertical-instagram-export)
+See the [Instagram export guide](../../docs/workflow/visual/tool_docx_word_titles.md#additional-1080p-vertical-instagram-export)
 for settings and receipts. The original 4K master and title-only reels are
 preserved alongside the derivative.

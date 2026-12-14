@@ -1,5 +1,7 @@
 # Izzi runtime and build dependencies
 
+[Manual](../index.md)
+
 Records of third-party software and model assets required by izzi examples,
 renderers, and tooling.  New dependencies are appended here when a round
 introduces them; render-notes.json files record the exact versions observed
@@ -10,13 +12,13 @@ at render time.
 | Task | Dependencies used |
 | --- | --- |
 | Construct meshes, duals and nets | A C++20 compiler and the installed headers. To publish the illustrated atlas, add Python 3 and ReportLab. [Geometry targets](building.md#polyhedra-and-geometry-forms) |
-| Render the expanded guilloche examples | C++20 and RapidJSON for the JSON scene executable. The full comparison sheet uses Python, lxml, fontTools and the Inkscape exporter. [Render a sheet or a single example](generative_patterns/guilloche-expanded-field.md#render-a-sheet-or-a-single-example) |
-| Build or check shadow fonts | Python with `venv` and pip, the pinned fontTools, Pillow and skia-pathops packages, and HarfBuzz’s `hb-shape`. The Make recipes prepare the Python environment. [Build and verify all three editions](visual_workflow/tool_shadow_type.md#rebuild-and-verify) |
-| Documentation release checks and API reference | GNU Make, CMake, Python 3 and a C++20 compiler for the guide examples. The published references use Doxygen 1.16.1 and Graphviz. The small noon specimens can be viewed in a browser and regenerated with fontTools and the three shipped 13:00 OTFs. [Release checks and API generation](building.md#documentation-checks-and-api-generation) · [Noon specimens](visual_workflow/tool_shadow_type.md#compare-the-noon-shadows) |
+| Render the expanded guilloche examples | C++20 and RapidJSON for the JSON scene executable. The full comparison sheet uses Python, lxml, fontTools and the Inkscape exporter. [Render a sheet or a single example](generative/patterns/guilloche-expanded-field.md#render-a-sheet-or-a-single-example) |
+| Build or check shadow fonts | Python with `venv` and pip, the pinned fontTools, Pillow and skia-pathops packages, and HarfBuzz’s `hb-shape`. The Make recipes prepare the Python environment. [Build and verify all three editions](workflow/visual/tool_shadow_type.md#rebuild-and-verify) |
+| Documentation release checks and API reference | GNU Make, CMake, Python 3 and a C++20 compiler for the guide examples. The API reference uses Doxygen 1.16.1 and Graphviz. The small noon specimens can be viewed in a browser and regenerated with fontTools and the three shipped 13:00 OTFs. [Release checks and API generation](building.md#documentation-checks-and-api-generation) · [Noon specimens](workflow/visual/tool_shadow_type.md#compare-the-noon-shadows) |
 
 ## Portrait and print adapters (November 2026)
 
-The installed [portrait core](portrait.md) is standard-library C++20. The
+The installed [portrait core](generative/raster_transformations.md#portrait-engraving) is standard-library C++20. The
 holiday/anniversary drivers and delivery scripts add the following optional
 adapter dependencies; they are not requirements for all Izzi consumers.
 
@@ -32,7 +34,7 @@ Run `python3 scripts/portrait-edition.py preflight --edition fall-crazy-pants
 environment before rendering. The runner requires Python 3.11 or later and
 records versions plus photo, font, code, recipe and dependency hashes. It does
 not install packages or supply missing local resources. See the
-[candidate and restore workflow](visual_workflow/tool_portrait_print.md#isolated-holiday-v3v4-candidates).
+[candidate and restore workflow](workflow/visual/tool_portrait_print.md#isolated-holiday-v3v4-candidates).
 
 The November 14 preflight observed Python 3.14.10, NumPy 2.4.6, SciPy 1.16.2,
 Pillow 12.3.0 with LittleCMS 2.16, fontTools 4.62.1, Shapely 2.2.0,
@@ -45,7 +47,7 @@ remains the unchanged historical render record.
 
 ## MOSS and compiled local film (October–November 2026)
 
-[MOSS appearance and local animation](visual_workflow/tool_moss_local.md)
+[MOSS appearance and local animation](workflow/visual/tool_moss_local.md)
 separates the isolated historical training runtime from the system-Python CPU
 renderer. Model/trainer revisions, offload settings and complete package pins
 belong to the [saved appearance recipe](development/sessions/20261029.local_rendering_exploration_stage_4_durable_workflow.md#historical-moss-appearance-recipe).
@@ -98,7 +100,7 @@ listed below.
 
 The **devp.ac** compute resources comprise rizal, ord, and eureka. Rizal
 runs the shared dependency queue and completion notification; ord and
-eureka execute delivery stages. See [devp.ac compute topology](workflows.md#devpac-compute-resources-2026-10-27)
+eureka execute delivery stages. See [devp.ac compute topology](workflow/index.md#devpac-compute-resources-2026-10-27)
 and the [approved production plan](development/sessions/20261001.short_center_frame_2_screen_decay.md).
 
 | Dependency | Observed version / location | Purpose |
@@ -118,7 +120,7 @@ workload; this delivery does not install or substitute a GPU encoder.
 
 ## Publication production (November 2026)
 
-The [publication workflow](visual_workflow/tool_publication.md) adds optional
+The [publication workflow](workflow/visual/tool_publication.md) adds optional
 Python tools; these are not dependencies of Izzi's installed C++ headers.
 
 | Component | Required for | Exercised version |

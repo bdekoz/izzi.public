@@ -78,15 +78,22 @@ $(function() {
 <div id="doc-content">
 <div class="header">
   <div class="summary">
+<a href="#namespaces">Namespaces</a> &#124;
 <a href="#func-members">Functions</a>  </div>
   <div class="headertitle"><div class="title">svg::polyhedral Namespace Reference</div></div>
 </div><!--header-->
 <div class="contents">
 <table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
+Namespaces</h2></td></tr>
+<tr class="memitem:net_5Fdetail" id="r_net_5Fdetail"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespacesvg_1_1polyhedral_1_1net__detail.html">net_detail</a></td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:a772cca64154ea997b19ef33627832598" id="r_a772cca64154ea997b19ef33627832598"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#a772cca64154ea997b19ef33627832598">view</a> (const mesh &amp;m, const std::string &amp;title, camera c={})</td></tr>
 <tr class="memitem:a078742088e383f9b70552737ff8301e7" id="r_a078742088e383f9b70552737ff8301e7"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#a078742088e383f9b70552737ff8301e7">net</a> (const mesh &amp;m, const std::string &amp;title, const std::vector&lt; std::optional&lt; long double &gt; &gt; &amp;values={})</td></tr>
+<tr class="memitem:a2879bdcafb55472ea10f154dc90dc3a8" id="r_a2879bdcafb55472ea10f154dc90dc3a8"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#a2879bdcafb55472ea10f154dc90dc3a8">net</a> (const mesh &amp;m, std::span&lt; const hinge &gt; hinges, const std::string &amp;title, const std::vector&lt; std::optional&lt; long double &gt; &gt; &amp;values={})</td></tr>
+<tr class="memdesc:a2879bdcafb55472ea10f154dc90dc3a8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Print a prescribed net. Draw each hinge once and both copies of each cut.  <br /></td></tr>
 <tr class="memitem:a2d2b0d61de21de9a1c151e5038f94eed" id="r_a2d2b0d61de21de9a1c151e5038f94eed"><td class="memItemLeft">std::array&lt; std::array&lt; vec2, 3 &gt;, 4 &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a2d2b0d61de21de9a1c151e5038f94eed">midpoint_triangles</a> (vec2 a, vec2 b, vec2 c)</td></tr>
 <tr class="memdesc:a2d2b0d61de21de9a1c151e5038f94eed"><td class="mdescLeft">&#160;</td><td class="mdescRight">Four child triangles ordered by the parent's corners, then its center.  <br /></td></tr>
 <tr class="memitem:ab713d4c0797c8cdd481e573e8a52a5db" id="r_ab713d4c0797c8cdd481e573e8a52a5db"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#ab713d4c0797c8cdd481e573e8a52a5db">recursive_slots</a> (bool triangles, unsigned depth, const std::vector&lt; std::optional&lt; long double &gt; &gt; &amp;values)</td></tr>
@@ -128,7 +135,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="a078742088e383f9b70552737ff8301e7" name="a078742088e383f9b70552737ff8301e7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a078742088e383f9b70552737ff8301e7">&#9670;&#160;</a></span>net()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a078742088e383f9b70552737ff8301e7">&#9670;&#160;</a></span>net() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -158,6 +165,47 @@ Functions</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a2879bdcafb55472ea10f154dc90dc3a8" name="a2879bdcafb55472ea10f154dc90dc3a8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2879bdcafb55472ea10f154dc90dc3a8">&#9670;&#160;</a></span>net() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string svg::polyhedral::net </td>
+          <td>(</td>
+          <td class="paramtype">const mesh &amp;</td>          <td class="paramname"><span class="paramname"><em>m</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::span&lt; const hinge &gt;</td>          <td class="paramname"><span class="paramname"><em>hinges</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>title</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::vector&lt; std::optional&lt; long double &gt; &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>values</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Print a prescribed net. Draw each hinge once and both copies of each cut. </p>
 
 </div>
 </div>

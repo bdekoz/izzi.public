@@ -1,32 +1,39 @@
-![izzi wind graphic logo](docs/image/izzi-wind-square-v2.svg)
+![Izzi wind logo](docs/image/izzi-wind-square-v2.svg)
 
-## Documentation
+# Documentation
 
-* **Generative families**
-  * [Forms](docs/generative_forms.md) — points, curves, polygons and [geometry](docs/geometry.md).
-	* [Interactive atlas](outputs/polyhedral-atlas/index.html)
-	* [PDF atlas](outputs/polyhedral-atlas/polyhedral-atlas.pdf)
-  * [Pattern](docs/generative_patterns.md) — wave, guilloche, moiré, surface-edge-line tension, radial, damped harmonograph, grignani, roulette and organica.
-  * [Color](docs/generative_colors.md) — palettes, bands, RGB/HSV quantization, perceptual tints
-  * [Movement](docs/generative_movement.md) — camera paths, layers and timing
-  * [Glitch](docs/generative_movement/screen-glitch.md) — [film decay](docs/generative_movement/film-decay.md), and [video glitch](docs/generative_movement/video-glitch.md)
-  * [Visualization](docs/generative_visualization.md) — grids, tables, line, bar, chord and radial (Kusama) graphs
-  * [Raster Transformations](docs/raster_transformations.md) — image placement, tone and [portrait engraving](docs/portrait.md)
-  * [Typography](docs/type.md) — text anchors, rotation and [AtkinsonNextEL shadow type](docs/visual_workflow/tool_shadow_type.md)
-* **[Combinatorics & Composition](docs/composition.md)**
-  * [One form in a field](docs/composition.md#one-form-in-a-field) — position, scale and negative space
-  * [Repeating a form](docs/composition.md#repeating-a-form) — symmetry, asymmetry and randomness
-  * [Combining forms](docs/composition.md#combining-forms) — intervals, overlap, visual weight and notan
-  * [Anniversary 24](docs/composition.md#anniversary-24) — from form studies through revision to two finished sheets
-  * [Further experiments](docs/composition-studies.md) — editable arrangements and native scene syntax
-* **API reference:** [Doxygen](docs/html/index.html)
-* **Workflows**
-  * [Compute and production routes](docs/workflows.md)
-  * [Visual](docs/visual_workflow/)
-  * [Audio](docs/audio_workflow/)
-  * [MOSS appearance and local animation](docs/visual_workflow/tool_moss_local.md)
-  * [Portrait and print editions](docs/visual_workflow/tool_portrait_print.md)
+[Prerequisites](docs/prerequisites.md) · [Install Izzi](docs/installing.md) · [Build and test](docs/building.md) · [Dependencies](docs/dependencies.md) · [API reference](docs/html/index.html)
 
-## [Examples](docs/examples_detail.md)
+## Generative families
+
+| Family | Start here |
+| --- | --- |
+| [Forms](docs/generative/forms.md) | Place points and draw shapes. Explore [polyhedral geometry](docs/generative/geometry.md) in the [interactive atlas](outputs/polyhedral-atlas/index.html) or [print atlas](outputs/polyhedral-atlas/polyhedral-atlas.pdf). |
+| [Patterns](docs/generative/patterns/index.md) | Draw waves, guilloche, moiré, tiled fields, harmonographs and botanical forms. |
+| [Color](docs/generative/colors/index.md) | Choose a palette, build color bands and [browse high-contrast dyads](docs/generative/colors/dyads.html). |
+| [Movement](docs/generative/movement/index.md) | Animate a camera or layer along a path and control its timing. |
+| [Screen glitch](docs/generative/movement/screen-glitch.md) | Combine [film decay](docs/generative/movement/film-decay.md) and [video effects](docs/generative/movement/video-glitch.md). |
+| [Visualization](docs/generative/visualization/index.md) | Turn data into tables, charts and [graphs](docs/graph.md). |
+| [Raster transformations](docs/generative/raster_transformations.md) | Place and filter images, then try [portrait engraving](docs/generative/raster_transformations.md#portrait-engraving) or use the [C++ API](docs/generative/raster_transformations.md#portrait-engraving-c-api). |
+| [Typography](docs/generative/type.md) | Set and rotate text or make [shadow type for signage](docs/workflow/visual/tool_shadow_type.md). |
+
+## [Combinatorics & Composition](docs/composition/index.md)
+
+Start with [one form](docs/composition/index.md#one-form-in-a-field), [repeat it](docs/composition/index.md#repeating-a-form) or [combine forms](docs/composition/index.md#combining-forms).
+Follow [Anniversary 24](docs/composition/index.md#anniversary-24) from study to print, or try the [placement experiments](docs/composition/studies.md).
+
+## [Examples](docs/examples/index.md)
+
+[Browse drawings and C++ sources](docs/examples/index.md#as-rendered-svg) · [Build the form and composition books](docs/examples/workflows.md)
+
+## [Workflows](docs/workflow/index.md)
+
+[Choose a workflow](docs/using.md) by input and output, or compare [local models](docs/workflow/index.md#local-language-models).
+
+- [Visual](docs/workflow/visual/index.md) · [MOSS and local animation](docs/workflow/visual/tool_moss_local.md) · [Supercut](docs/workflow/visual/supercut.md) · [Vertical shorts](docs/workflow/visual/video-short-forms.md)
+- [Print and publication](docs/workflow/visual/index.md#print-and-publication) · [Portrait editions](docs/workflow/visual/tool_portrait_print.md) · [Epson P9000 proofs](docs/workflow/visual/epson-p9000.md) · [Publication manifests](docs/publication.md)
+- [Audio](docs/workflow/audio/index.md) · [Speech and voices](docs/workflow/audio/index.md#speech-and-voices) · [Transcription](docs/workflow/audio/index.md#transcription) · [Screenplay formatting](docs/workflow/audio/transcription-enrichment.md)
 
 ## [Development](docs/development/index.md)
+
+[Project plans](docs/development/index.md#projects) · [Session logs by date](docs/development/sessions/index.md)

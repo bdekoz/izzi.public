@@ -1,5 +1,7 @@
 # Guilloche, water, leaf, coral and optical studies
 
+[Manual](../../../../index.md) › [Development](../../index.md) › [Session logs](../index.md#september-2026)
+
 These are original explanatory constructions for the
 [September 28 survey](../20260928.meta_guilloche_survey.md), not new native
 Izzi presets. Source-derived Hamonshū thumbnails are explicitly separate.
@@ -11,8 +13,8 @@ Izzi presets. Source-derived Hamonshū thumbnails are explicitly separate.
 - [Interactive optical lab](optical-lab.html): parameters, comparison
   controls, primary references and individual SVG downloads. Open locally
   in a browser; no server or network connection is required for the drawings.
-- [Hamonshū source gallery](../../../generative_patterns/hamonshu-water-gallery.html)
-  and [complete index](../../../generative_patterns/hamonshu.md#graphic-water-catalogue):
+- [Hamonshū source gallery](../../../generative/patterns/hamonshu-water-gallery.html)
+  and [complete index](../../../generative/patterns/wave-hamonshu.md#graphic-water-catalogue):
   seven form groups across all 86 scans, excluding writing examples.
 
 ## Reproduction
@@ -34,7 +36,7 @@ classifications; the builder does not infer them from English names.
 
 The geometry scripts accept `--output PATH`; the catalogue builder accepts
 `--output-dir DIRECTORY`. It updates the marked catalogue section inside
-`docs/generative_patterns/hamonshu.md`, preserving the surrounding API and
+`docs/generative/patterns/wave-hamonshu.md`, preserving the surrounding API and
 consumer documentation. Scratch output includes the classification JSON and
 adjusts local links; the default location is the canonical repository guide.
 Source scans are read only. The seven JPEGs are literal crops, with no tracing

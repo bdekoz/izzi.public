@@ -1,6 +1,6 @@
 # Building and testing
 
-Back: [izzi](../README.md)
+[Manual](../index.md)
 
 The library target is `izzi::izzi`. The canonical entry points are the
 Makefile wrappers:
@@ -56,8 +56,8 @@ and Python 3. Atlas publication also uses the Python `reportlab` package.
 | Make target | What it does |
 | --- | --- |
 | `make geometry-check` | Compiles the geometry headers individually and tests convex meshes, automatic and supplied nets, crossing faces, edge visibility, triangle fills and their SVG examples. |
-| `make examples-triangles` | Verifies the geometry, three SVG plates and twelve illustrated title cards. Browse the counts and sampled settings at `$(BUILD_DIR)/triangle-examples/index.html`. [Recipes and controls](generative_patterns/radial.md#triangle-fills) |
-| `make wave-check` | Builds the beach plate and eight parameter studies and checks geometry, movement and public headers. [Wave family](generative_patterns/wave.md) · [Study inputs and examples](generative_patterns/wave-beach-features.md#parameter-studies) |
+| `make examples-triangles` | Verifies the geometry, three SVG plates and twelve illustrated title cards. Browse the counts and sampled settings at `$(BUILD_DIR)/triangle-examples/index.html`. [Recipes and controls](generative/patterns/radial.md#triangle-fills) |
+| `make wave-check` | Builds the beach plate and eight parameter studies and checks geometry, movement and public headers. [Wave family](generative/patterns/wave.md) · [Study inputs and examples](generative/patterns/wave-beach-features.md#parameter-studies) |
 | `make polyhedral-atlas` | Builds `izzi_polyhedral_atlas` and renders 139 entries into an [offline explorer](../outputs/polyhedral-atlas/index.html), a [41-page vector PDF](../outputs/polyhedral-atlas/polyhedral-atlas.pdf) and an [editable SVG sampler](../outputs/polyhedral-atlas/polyhedral-atlas.svg). |
 
 The atlas writes all three files to `outputs/polyhedral-atlas/`. Set
@@ -70,7 +70,7 @@ make geometry-check BUILD_DIR=build/geometry BUILD_TYPE=Release
 make polyhedral-atlas BUILD_DIR=build/geometry BUILD_TYPE=Release POLYHEDRAL_ATLAS_OUTPUT=build/atlas-preview
 ```
 
-The [geometry guide](geometry.md#reproduce-the-examples)
+The [geometry guide](generative/geometry.md#reproduce-the-examples)
 also gives the underlying CMake targets, CTest label and native mesh export.
 
 ## Example forms and compositions
@@ -113,7 +113,7 @@ uses Python with Pillow, Pycairo, PyGObject/librsvg and fontconfig, plus install
 Atkinson Hyperlegible Next Regular and Bold OTF fonts. PDF regression checks
 use Poppler tools. Reels additionally require FFmpeg and FFprobe.
 
-See [Example forms and compositions](development/examples-workflows.md)
+See [Example forms and compositions](examples/workflows.md)
 for selectors, artifact contracts, caching, coverage requirements and direct
 export commands. Historical example-generation evidence remains documented
 in the [September 21 session](development/sessions/20260921.make_examples_review_1.md).
@@ -122,10 +122,10 @@ in the [September 21 session](development/sessions/20260921.make_examples_review
 
 | Make target | Inputs, outputs and checks |
 | --- | --- |
-| `make guilloche-expanded-field` | Compiles the C++ scene renderer and produces the layered 22 × 17 inch SVG, 600 dpi PNG, swatches and resolved recipes in `outputs/guilloche-expanded-field/`. Set `GUILLOCHE_EXPANDED_OUTPUT` to redirect them. [Scene authoring and proof checks](generative_patterns/guilloche-expanded-field.md#render-a-sheet-or-a-single-example) |
+| `make guilloche-expanded-field` | Compiles the C++ scene renderer and produces the layered 22 × 17 inch SVG, 600 dpi PNG, swatches and resolved recipes in `outputs/guilloche-expanded-field/`. Set `GUILLOCHE_EXPANDED_OUTPUT` to redirect them. [Scene authoring and proof checks](generative/patterns/guilloche-expanded-field.md#render-a-sheet-or-a-single-example) |
 | `make type-experiment-shadow-v1`, `make check-type-experiment-shadow-v1` | Builds and checks the five Outside fonts. Both recipes use `TYPE_SHADOW_OUTPUT`. |
 | `make type-experiment-shadow-v2`, `make check-type-experiment-shadow-v2` | Builds and checks the upright Incised fonts and their shaded areas. Both use `TYPE_SHADOW_V2_OUTPUT`. |
-| `make type-experiment-shadow-v3`, `make check-type-experiment-shadow-v3` | Builds and checks the Incised-CCW90 mounting. Both use `TYPE_SHADOW_V3_OUTPUT`. [Font dependencies, specimens and print scale](visual_workflow/tool_shadow_type.md#rebuild-and-verify) |
+| `make type-experiment-shadow-v3`, `make check-type-experiment-shadow-v3` | Builds and checks the Incised-CCW90 mounting. Both use `TYPE_SHADOW_V3_OUTPUT`. [Font dependencies, specimens and print scale](workflow/visual/tool_shadow_type.md#rebuild-and-verify) |
 | `make check-publication-unit` | Runs the Python admission and page-geometry tests with temporary fixtures. |
 | `make check-publication-integration` | Builds and validates sample packages with the PDF tools, Java and EPUBCheck. Pass `EPUBCHECK_JAR` as the path to the installed jar. |
 | `make examples-publication` | Builds the portrait A4 sampler, reflowable EPUB, mobile PDF and review renders. `PUBLICATION_OUTPUT` defaults to `outputs/publication-example`. |
@@ -145,10 +145,16 @@ make docs-release-check
 make docs-api
 ```
 
-`docs-check` validates local Markdown targets and heading anchors and compares
+`docs-check` follows links from the [manual home](../index.md) to every
+documentation page and checks the route back. Link a new guide from its
+subject index. For dated notes, add a link under the appropriate month in
+the [session archive](development/sessions/index.md). Put a Manual link
+and any parent links directly below the page title.
+
+The check also validates Markdown targets and heading anchors and compares
 the three shared SVG diagrams with their source graphs. Missing local media
 are inventoried separately. Supplying the pinned Mermaid CLI also renders every
-Mermaid block; installation instructions are in [Workflow diagrams](workflows.md#provenance-and-diagram-files).
+Mermaid block; installation instructions are in [Workflow diagrams](workflow/index.md#provenance-and-diagram-files).
 It does not check external URLs or promise a complete Jekyll anchor emulation.
 
 `make docs-release-check` runs the documentation release tests with GNU Make,
@@ -162,35 +168,43 @@ ordinary `make check` suite and under each compiler in `make check-compilers`.
   The inventory works in a source archive without Git history.
 - **Palette counts.** The check instantiates `spectrum<K>()` for each `palette_kind`
   and compares the table size before its trailing sentinel with the corresponding
-  row in the color guide. A mismatch reports the tag, line and expected count.
-  [Palette catalogue](generative_colors.md#choose-a-palette)
+  row in the color guide. It also verifies the [dyad palette](generative/colors/index.md#color-dyads)
+  against every palette slot and named color, recomputes contrast offline and
+  checks the generated C++ rows and browser copy against the saved JSON.
+  A count mismatch reports the tag, line and expected count.
+  [Palette catalogue](generative/colors/index.md#choose-a-palette)
 - **Installed C++ examples.** The check runs the installation guide's shell
   walkthrough and verifies that its cube program found the documented prefix.
   It also installs the Development component in a
   temporary prefix, moves it and builds a separate CMake consumer linked to
-  `izzi::izzi`. It compiles and runs every C++ listing in the
-  [Forms](generative_forms.md), [Raster Transformations](raster_transformations.md),
-  [Type](type.md), [roulette](generative_patterns/roulette.md),
-  [harmonograph](generative_patterns/harmonograph.md), geometry and
-  expanded-field guides. Each listing supplies its own `main`. For a proposed
-  interface, place `<!-- docs-example: proposal -->` directly above its fence.
+  `izzi::izzi`. It compiles and runs every standalone C++ program in the
+  [Forms](generative/forms.md), [Color](generative/colors/index.md),
+  [Color API](generative/colors/color.md), [Raster Transformations](generative/raster_transformations.md),
+  [Type](generative/type.md), [roulette](generative/patterns/roulette.md),
+  [harmonograph](generative/patterns/harmonograph.md), geometry and
+  expanded-field guides. Each program supplies its own `main`. To exclude
+  a declaration or an excerpt that needs caller inputs, put
+  `<!-- docs-example: fragment -->` directly above its fence. Use
+  `<!-- docs-example: proposal -->` for a proposed interface.
   A compiler diagnostic identifies the guide and line. Use `BUILD_DIR` and
   `CXX` to repeat the check with a second compiler.
-  [Installation walkthrough](installing.md) · [Geometry example](geometry.md#header-names-and-call-sites) · [Engraving examples](generative_patterns/guilloche-expanded-field.md#native-geometry)
+  [Installation walkthrough](installing.md) · [Geometry example](generative/geometry.md#header-names-and-call-sites) · [Engraving examples](generative/patterns/guilloche-expanded-field.md#native-geometry)
 - **Public examples.** The mirror check requires a drawing and its C++
   source on every gallery row. It parses the SVG to check local image, poster
-  and video references in the published tree. [Rendered examples](examples_detail.md#as-rendered-svg)
+  and video references in the published tree. [Rendered examples](examples/index.md#as-rendered-svg)
 
-`make docs-api` generates the main and Screen Glitch references in a temporary
-build directory. It checks the generator output for startup diagnostics and
-requires both source-warning logs to be empty before installation. It
-checks the geometry, engraving, guilloche, portrait, tiling and Screen Glitch entry
-points. It follows member links for palette selection, chart JSON reading and writing, movement JSON parsing,
-histograms, triangle projection, tiling generation and clipping, rotated text
-and SVG images. It audits HTML links before replacing `docs/html`. The receipt,
-generation logs and previous tree remain in the build directory. The API
-landing page links to the published manual, and header pages show paths
-relative to the project.
+`make docs-api` runs Doxygen once with `docs/izzi.doxygen` in a temporary
+build directory. The build checks startup diagnostics and the warning log,
+then verifies the geometry, engraving, guilloche, portrait and tiling pages.
+It follows member links for palette selection, chart and movement JSON,
+histograms, triangle projection, tiling, rotated text and SVG images.
+For [Screen Glitch](html/namespacesvg_1_1screen__glitch.html), it checks
+composition planning, JSON output and all four receiver overloads.
+
+The build audits HTML links before replacing `docs/html`. The receipt,
+logs and previous tree remain in the build directory. The API landing page
+links to the published manual, and header pages show paths relative to the
+project.
 
 Use `scripts/publish-public-mirror.sh --dry-run` after committing the intended
 source to audit the curated public snapshot. The publisher checks the three
@@ -200,15 +214,15 @@ publish the audited snapshot.
 After deployment, compare the [manual home](../index.md#documentation)
 with the audited snapshot. Follow all eight family links. Check the
 section headings, example links and illustrations against the same source
-revision. On the [composition page](composition.md), follow a section link
-and compare both offset studies. In the [SVG gallery](examples_detail.md#as-rendered-svg),
+revision. On the [composition page](composition/index.md), follow a section link
+and compare both offset studies. In the [SVG gallery](examples/index.md#as-rendered-svg),
 open the drawing and the C++ source for each row. These checks catch stale
 pages and differences in rendered heading IDs that a file check can miss.
 
 ## Direct CMake and compiler checks
 
 For the native portrait engraving targets, see
-[Portrait engraving: build and check](portrait.md#build-and-check).
+[Portrait engraving: build and check](generative/raster_transformations.md#build-and-check).
 Photograph-based edition exports have separate adapter dependencies and
 reproduction commands; they are not covered by the generic form/composition
 books alone.
@@ -245,12 +259,12 @@ the evidence it exercises in its output.
 | Check the header migration inventory or test installed and build-tree packages | `make check-prefixes` · `make check-install` |
 | Check tracked files and the resource split, or exercise the resource adapters | `make check-tracked-secrets` · `make resources-check` · `make resources-smoke` |
 | Generate and compare visual fidelity evidence | `make visual-fidelity` · `make visual-fidelity-candidate` · `make visual-fidelity-compare` |
-| Create a project plan or a vertical plan | `make plan-scaffold PRODUCT=short NAME=sample CONCEPT="one-line concept"` · `make plan-vertical-scaffold NAME=sample CONCEPT="one-line concept"` |
+| Create a plan under [development projects](development/index.md#projects) | `make plan-scaffold PRODUCT=short NAME=sample CONCEPT="one-line concept"` · `make plan-vertical-scaffold NAME=sample CONCEPT="one-line concept"` |
 
 | Drawing and motion study | Commands |
 | --- | --- |
 | Color, movement and visualization controls and review plates | `make color-check` · `make color-review` · `make movement-check` · `make movement-review` · `make visualization-check` · `make visualization-review` |
-| Two-shot portrait master and screening copy | `make portrait-delivery-check` uses Python, FFmpeg and ffprobe. [Edit and output files](visual_workflow.md#try-the-portrait-edit) |
+| Two-shot portrait master and screening copy | `make portrait-delivery-check` uses Python, FFmpeg and ffprobe. [Edit and output files](workflow/visual/index.md#try-the-portrait-edit) |
 | Video glitch plates, supercut assembly, and voice selection | `make video-glitch-check` · `make video-glitch-review` · `make supercut-check` · `make voice-selection-check` · `make voice-selection-verify` |
 | Edge tension native checks, gallery plates and selected-form PDF study | `make edge-tension-check` · `make edge-tension-plates` · `make edge-tension-study` |
 | Guilloche native suite, enrichment plates, capability and latent-image studies | `make guilloche-check` · `make guilloche-enrichment-review` · `make guilloche-capability-review` · `make guilloche-latent-review` |

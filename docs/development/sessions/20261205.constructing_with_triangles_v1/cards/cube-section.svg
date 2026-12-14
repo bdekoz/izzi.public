@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" aria-labelledby="card-title card-description" width="1000" height="560" viewBox="0 0 1000 560" role="img">
+  <title id="card-title">Diagonal slice of a 4-cube</title>
+  <desc id="card-description">Truncated tetrahedron at t = 1.5. One slice level t in (0, 4) gives three combinatorial types. Levels t and 4 − t give congruent sections. Up to t = 1 there are 4 triangular faces. For 1 &lt; t &lt; 2 there are 4 triangles and 4 hexagons. At t = 2 there are 8 triangles. The counts mirror above 2. Levels 0.85, 1.5 and 2 show a tetrahedron, a truncated tetrahedron and the central octahedron.</desc>
+  <rect width="1000" height="560" fill="#f9f6ed" />
+  <text font-family="Georgia,serif" font-size="44" x="38" y="73" fill="#23363d">Diagonal slice of a 4-cube</text>
+  <path d="M38 100H962" stroke="#b9b4a6" />
+  <svg x="38" y="127" width="370" height="335" viewBox="599 102 151 150">
+    <defs />
+    <g id="cube-section-1" data-card="cube-section" data-view-box="599 102 151 150" aria-label="Truncated tetrahedron at t = 1.5">
+      <g>
+        <path d="M658.43706666706873 193.6450667461479L718.2587778351409 187.01949503829943L681.17396112555241 137.93579151998824Z" style="fill:rgb(112,171,167); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:1.3" />
+        <path d="M607.00432770637542 194.10550104696136L621.35224995748024 221.72992150963447L658.43706666706873 193.6450667461479L681.17396112555241 137.93579151998824L666.82603887444759 110.31137105731517L629.7412221648591 138.39622582080173Z" style="fill:rgb(227,178,114); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:1.3" />
+        <path d="M703.91085558403609 236.56363285742407L740.99567229362458 208.47877809393748L718.2587778351409 187.01949503829943L658.43706666706873 193.6450667461479L621.35224995748024 221.72992150963447L644.08914441596391 243.18920456527252Z" style="fill:rgb(203,127,109); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:1.3" />
+        <path d="M689.56293333293127 131.77065411295325L666.82603887444759 110.31137105731517L681.17396112555241 137.93579151998824L718.2587778351409 187.01949503829943L740.99567229362458 208.47877809393748L726.64775004251976 180.85435763126441Z" style="fill:rgb(128,162,176); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:1.3" />
+      </g>
+    </g>
+  </svg>
+  <g font-family="system-ui,sans-serif" fill="#23363d">
+    <text font-size="17" text-anchor="middle" x="223" y="505">Truncated tetrahedron at t = 1.5</text>
+    <text font-size="17" font-weight="600" x="448" y="143" fill="#306563">Parameter choices</text>
+    <text font-size="19" data-section="Parameter choices">
+      <tspan x="448" y="172">One slice level t in (0, 4) gives three</tspan>
+      <tspan x="448" y="197">combinatorial types. Levels t and 4 − t give</tspan>
+      <tspan x="448" y="222">congruent sections.</tspan>
+    </text>
+    <text font-size="17" font-weight="600" x="448" y="264" fill="#306563">Geometry</text>
+    <text font-size="19" data-section="Geometry">
+      <tspan x="448" y="293">Up to t = 1 there are 4 triangular faces. For 1</tspan>
+      <tspan x="448" y="318">&lt; t &lt; 2 there are 4 triangles and 4 hexagons. At</tspan>
+      <tspan x="448" y="343">t = 2 there are 8 triangles. The counts mirror</tspan>
+      <tspan x="448" y="368">above 2.</tspan>
+    </text>
+    <text font-size="17" font-weight="600" x="448" y="410" fill="#306563">Shown on the plate</text>
+    <text font-size="19" data-section="Shown on the plate">
+      <tspan x="448" y="439">Levels 0.85, 1.5 and 2 show a tetrahedron, a</tspan>
+      <tspan x="448" y="464">truncated tetrahedron and the central</tspan>
+      <tspan x="448" y="489">octahedron.</tspan>
+    </text>
+  </g>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" aria-labelledby="card-title card-description" width="1000" height="560" viewBox="0 0 1000 560" role="img">
+  <title id="card-title">Polygon crown</title>
+  <desc id="card-description">Pentagonal roof at height 0.68. 62 roof sizes, from 3 to 64 sides. Sampling p roof ratios in (0, 1) and h heights in [0, 1] gives 62 × p × h settings. An n-sided roof joins n triangles and n trapezoids. The open crown has 2n + 1 faces and a rim with 2n edges. All views use a pentagonal roof and 11 model faces. The (roof ratio, height) pairs are (0.55, 0), (0.55, 0.68) and (0.48, 0.60).</desc>
+  <rect width="1000" height="560" fill="#f9f6ed" />
+  <text font-family="Georgia,serif" font-size="44" x="38" y="73" fill="#23363d">Polygon crown</text>
+  <path d="M38 100H962" stroke="#b9b4a6" />
+  <svg x="38" y="127" width="370" height="335" viewBox="487 363 206 180">
+    <defs />
+    <g data-card="polygon-crown" data-view-box="487 363 206 180" aria-label="Pentagonal roof at height 0.68">
+      <g>
+        <path d="M658.8555541148171 420.31769018667069L623.13476233835206 374.40215370856555L565.33730713897376 380.90049873657904L565.33730713897376 430.83223331262036L623.13476233835195 455.19339736983875Z" style="fill:rgb(193,157,104); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.85" />
+        <path d="M683.99202818349715 492.61688643124717L683.99202818349715 442.43218820081023L658.8555541148171 420.31769018667069Z" style="fill:rgb(126,104,66); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.85" />
+        <path d="M683.99202818349715 442.43218820081023L648.0902680889393 396.2840348909516L623.13476233835206 374.40215370856555L658.8555541148171 420.31769018667069Z" style="fill:rgb(141,113,67); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.85" />
+        <path d="M590 371.79945254799628L531.90973191106082 378.33071942660774L565.33730713897376 380.90049873657904L623.13476233835206 374.40215370856555Z" style="fill:rgb(188,153,100); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.85" />
+        <path d="M531.90973191106082 378.33071942660774L496.0079718165029 413.38311356875283L565.33730713897376 380.90049873657904Z" style="fill:rgb(201,164,111); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.85" />
+        <path d="M496.0079718165029 413.38311356875283L496.0079718165029 463.56781179918977L565.33730713897376 430.83223331262036L565.33730713897376 380.90049873657904Z" style="fill:rgb(206,169,115); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.85" />
+        <path d="M496.0079718165029 463.56781179918977L531.9097319110607 509.7159651090484L565.33730713897376 430.83223331262036Z" style="fill:rgb(200,164,110); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.85" />
+        <path d="M531.9097319110607 509.7159651090484L590 534.20054745200366L623.13476233835195 455.19339736983875L565.33730713897376 430.83223331262036Z" style="fill:rgb(188,152,99); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.85" />
+        <path d="M590 534.20054745200366L648.09026808893918 527.66928057339226L623.13476233835195 455.19339736983875Z" style="fill:rgb(158,127,78); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.85" />
+        <path d="M648.09026808893918 527.66928057339226L683.99202818349715 492.61688643124717L658.8555541148171 420.31769018667069L623.13476233835195 455.19339736983875Z" style="fill:rgb(140,113,67); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.85" />
+      </g>
+    </g>
+  </svg>
+  <g font-family="system-ui,sans-serif" fill="#23363d">
+    <text font-size="17" text-anchor="middle" x="223" y="505">Pentagonal roof at height 0.68</text>
+    <text font-size="17" font-weight="600" x="448" y="143" fill="#306563">Parameter choices</text>
+    <text font-size="19" data-section="Parameter choices">
+      <tspan x="448" y="172">62 roof sizes, from 3 to 64 sides. Sampling p</tspan>
+      <tspan x="448" y="197">roof ratios in (0, 1) and h heights in [0, 1]</tspan>
+      <tspan x="448" y="222">gives 62 × p × h settings.</tspan>
+    </text>
+    <text font-size="17" font-weight="600" x="448" y="264" fill="#306563">Geometry</text>
+    <text font-size="19" data-section="Geometry">
+      <tspan x="448" y="293">An n-sided roof joins n triangles and n</tspan>
+      <tspan x="448" y="318">trapezoids. The open crown has 2n + 1 faces and</tspan>
+      <tspan x="448" y="343">a rim with 2n edges.</tspan>
+    </text>
+    <text font-size="17" font-weight="600" x="448" y="385" fill="#306563">Shown on the plate</text>
+    <text font-size="19" data-section="Shown on the plate">
+      <tspan x="448" y="414">All views use a pentagonal roof and 11 model</tspan>
+      <tspan x="448" y="439">faces. The (roof ratio, height) pairs are (0.55,</tspan>
+      <tspan x="448" y="464">0), (0.55, 0.68) and (0.48, 0.60).</tspan>
+    </text>
+  </g>
+</svg>

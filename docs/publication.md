@@ -1,10 +1,12 @@
 # Publication manifests and production
 
+[Manual](../index.md) › [Print and publication](workflow/visual/index.md#print-and-publication)
+
 Izzi's optional Python production tools make A4 print interiors, reflowable
 EPUBs, ebook covers, and mobile PDFs. They accept explicit assets and text;
 they do not acquire data or know about a particular creative domain.
 
-The [workflow](visual_workflow/tool_publication.md) covers production and
+The [workflow](workflow/visual/tool_publication.md) covers production and
 review. The [small example](../examples/publication/README.md) runs without
 Cartofreako or any geographic datasets. These tools are separate from the
 installed C++20 headers and `portrait::print_spec`.

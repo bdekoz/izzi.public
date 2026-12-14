@@ -1,6 +1,6 @@
 # Typed graph boundary
 
-Back: [izzi](../README.md)
+[Manual](../index.md) › [Visualization](generative/visualization/index.md)
 
 [`src/izzi-svg-graph.h`](https://bdekoz.github.io/izzi.public/docs/html/izzi-svg-graph_8h.html)
 separates graph data, layout

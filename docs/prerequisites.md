@@ -1,6 +1,6 @@
 # Prerequisites
 
-Back: [izzi](../README.md)
+[Manual](../index.md)
 
 Use a C++20 compiler for the installed headers. The source build uses CMake
 3.20 or later, and the Make wrappers configure tests with Python 3. Individual
@@ -36,4 +36,4 @@ subtitle capability):
   and one TorchAO int8 weight-only forward pass on ord before loading weights.
 
 Follow the shell commands and smoke test in
-[Install the prerequisites on ord](development/sessions/20261118_model_minimax_h3_explore.md#install-the-prerequisites-on-ord).
+[Install the prerequisites on ord](development/sessions/20261118.model_minimax_h3_explore.md#install-the-prerequisites-on-ord).

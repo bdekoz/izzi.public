@@ -17,7 +17,7 @@ var searchData=
   ['centered_5fframe_14',['centered_frame',['../namespaceizzi_1_1polyhedra_1_1detail.html#acd628b646e18f53770c06bd57b3a02de',1,'izzi::polyhedra::detail']]],
   ['centerline_5fclosed_15',['centerline_closed',['../namespaceizzi_1_1guilloche_1_1detail.html#ab36468ea3c6e86c037903657f45255eb',1,'izzi::guilloche::detail']]],
   ['centerline_5fpoint_5fcount_16',['centerline_point_count',['../namespaceizzi_1_1guilloche_1_1detail.html#ae999856a65093cbd6453e78f1b7f8f30',1,'izzi::guilloche::detail']]],
-  ['check_17',['check',['../namespacesvg_1_1video__glitch.html#a2eb5232a14444ad2bfc76bde5d3abde6',1,'svg::video_glitch']]],
+  ['check_17',['check',['../namespaceizzi_1_1polyhedra_1_1detail_1_1circuits.html#a3666a2eac21d3b009bc4ba604ab4349c',1,'izzi::polyhedra::detail::circuits::check()'],['../namespacesvg_1_1video__glitch.html#a2eb5232a14444ad2bfc76bde5d3abde6',1,'svg::video_glitch::check()']]],
   ['checked_18',['checked',['../namespaceizzi_1_1tiling_1_1detail.html#aba0a3f8d0cf4dd82eb733669550f9a18',1,'izzi::tiling::detail']]],
   ['checked_5fadd_19',['checked_add',['../namespaceizzi_1_1guilloche_1_1detail.html#a81e7d499c318294ec2e5baa2410a0df0',1,'izzi::guilloche::detail::checked_add()'],['../namespaceizzi_1_1keyframes_1_1detail.html#a6c3dd7d4a161f22f46624d1941ed3286',1,'izzi::keyframes::detail::checked_add()'],['../namespaceizzi_1_1moire_1_1detail.html#a78ca978fdf984d18d33f0154524e8c5c',1,'izzi::moire::detail::checked_add()'],['../namespaceizzi_1_1surface__tension_1_1detail.html#a27fd6ec09034da71a30d8c3e552fc7ca',1,'izzi::surface_tension::detail::checked_add()']]],
   ['checked_5fframe_20',['checked_frame',['../namespaceizzi_1_1polyhedra_1_1detail.html#ae41c2595fd92fcffe0b23c74af6da298',1,'izzi::polyhedra::detail']]],
@@ -89,5 +89,6 @@ var searchData=
   ['cumulative_5fincrement_86',['cumulative_increment',['../namespacesvg.html#ad34325e17bc823f421e5d6fda15815cf',1,'svg']]],
   ['curated_5fpattern_87',['curated_pattern',['../namespacesvg_1_1hamonshu.html#a42b6d35c4ef9f71e0013064fe82045eb',1,'svg::hamonshu']]],
   ['currency_5fengraving_5fv1_88',['currency_engraving_v1',['../namespaceizzi_1_1portrait.html#aade2b13715c3a6dc1bfae3972ccef1f0',1,'izzi::portrait']]],
-  ['curve_89',['curve',['../structizzi_1_1guilloche_1_1meta_1_1drawing.html#a38fba9384e5f45ae1c49d575b82ea874',1,'izzi::guilloche::meta::drawing']]]
+  ['curve_89',['curve',['../structizzi_1_1guilloche_1_1meta_1_1drawing.html#a38fba9384e5f45ae1c49d575b82ea874',1,'izzi::guilloche::meta::drawing']]],
+  ['cusps_90',['cusps',['../structsvg_1_1wave_1_1beach_1_1detail_1_1patch.html#a758f3268f3212d72794fb98cf90e9fa2',1,'svg::wave::beach::detail::patch']]]
 ];

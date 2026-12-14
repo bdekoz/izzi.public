@@ -11,10 +11,10 @@
 <!-- Node0 -->
 <g id="Node000000" class="node">
 <title>Node0</title>
-<g id="a_Node000000"><a xlink:href="structsvg_1_1triangle__fills_1_1projected__face.html" target="_top" xlink:title=" ">
+<g id="a_Node000000"><a xlink:href="structsvg_1_1triangle__fills_1_1crossed__sheets.html" target="_top" xlink:title="Two unit equilateral sheets hinged in opposite senses around the x axis.">
 <polygon fill="white" stroke="#666666" points="85.75,-27.5 0,-27.5 0,0 85.75,0 85.75,-27.5"/>
 <text xml:space="preserve" text-anchor="start" x="8" y="-15.9" font-family="SourceSans" font-size="8.00">svg::triangle_fills</text>
-<text xml:space="preserve" text-anchor="middle" x="42.88" y="-6.15" font-family="SourceSans" font-size="8.00">::projected_face</text>
+<text xml:space="preserve" text-anchor="middle" x="42.88" y="-6.15" font-family="SourceSans" font-size="8.00">::crossed_sheets</text>
 </a>
 </g>
 </g>

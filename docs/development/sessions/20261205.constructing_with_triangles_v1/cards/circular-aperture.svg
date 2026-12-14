@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" aria-labelledby="card-title card-description" width="1000" height="560" viewBox="0 0 1000 560" role="img">
+  <title id="card-title">Circular aperture</title>
+  <desc id="card-description">Three rings clipped to one disk. Two independent positive distances. Sampling s center spacings and r ring radii gives s × r settings. All three rings share each choice. Three ring pairs share the same separation d. Before clipping, each pair has 0, 1 or 2 crossings as d is greater than, equal to or less than twice the ring radius. Center spacing 1.10 and ring radius 0.78, in disk radii. A single aperture clips all three rings and their triangle.</desc>
+  <rect width="1000" height="560" fill="#f9f6ed" />
+  <text font-family="Georgia,serif" font-size="44" x="38" y="73" fill="#23363d">Circular aperture</text>
+  <path d="M38 100H962" stroke="#b9b4a6" />
+  <svg x="38" y="127" width="370" height="335" viewBox="812 139 170 170">
+    <defs>
+      <mask id="aperture-fade" maskUnits="userSpaceOnUse" x="818" y="145" width="158" height="158">
+        <circle cx="897" cy="224" r="78" fill="url(#ring-fade)" />
+      </mask>
+      <radialGradient id="ring-fade" gradientUnits="userSpaceOnUse" cx="897" cy="224" r="77">
+        <stop offset=".55" stop-color="white" />
+        <stop offset="1" stop-color="#777" />
+      </radialGradient>
+    </defs>
+    <g data-card="circular-aperture" data-view-box="812 139 170 170" aria-label="Three rings clipped to one disk">
+      <circle cx="897" cy="224" r="77" fill="#efe6cf" stroke="#b7a88c" />
+      <g id="circular-aperture" mask="url(#aperture-fade)">
+        <g>
+          <defs>
+            <clipPath clipPathUnits="userSpaceOnUse" id="ring-window">
+              <circle cx="897" cy="224" r="77" style="fill:rgb(0,0,0); fill-opacity:1; stroke:rgb(1,0,0); stroke-opacity:0; stroke-width:0" />
+            </clipPath>
+          </defs>
+          <g clip-path="url(#ring-window)">
+            <circle cx="897" cy="175.0984321996387" r="60.06" style="fill:rgb(1,0,0); fill-opacity:0; stroke:rgb(45,135,133); stroke-opacity:1; stroke-width:5" />
+            <circle cx="854.65" cy="248.45078390018065" r="60.06" style="fill:rgb(1,0,0); fill-opacity:0; stroke:rgb(45,135,133); stroke-opacity:1; stroke-width:5" />
+            <circle cx="939.35" cy="248.45078390018065" r="60.06" style="fill:rgb(1,0,0); fill-opacity:0; stroke:rgb(45,135,133); stroke-opacity:1; stroke-width:5" />
+            <g>
+              <path d="M897 175.09843219963869L854.64999999999998 248.45078390018065L939.35000000000002 248.45078390018065Z" style="fill:rgb(1,0,0); fill-opacity:0; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:2.4" />
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </svg>
+  <g font-family="system-ui,sans-serif" fill="#23363d">
+    <text font-size="17" text-anchor="middle" x="223" y="505">Three rings clipped to one disk</text>
+    <text font-size="17" font-weight="600" x="448" y="143" fill="#306563">Parameter choices</text>
+    <text font-size="19" data-section="Parameter choices">
+      <tspan x="448" y="172">Two independent positive distances. Sampling s</tspan>
+      <tspan x="448" y="197">center spacings and r ring radii gives s × r</tspan>
+      <tspan x="448" y="222">settings. All three rings share each choice.</tspan>
+    </text>
+    <text font-size="17" font-weight="600" x="448" y="264" fill="#306563">Geometry</text>
+    <text font-size="19" data-section="Geometry">
+      <tspan x="448" y="293">Three ring pairs share the same separation d.</tspan>
+      <tspan x="448" y="318">Before clipping, each pair has 0, 1 or 2</tspan>
+      <tspan x="448" y="343">crossings as d is greater than, equal to or less</tspan>
+      <tspan x="448" y="368">than twice the ring radius.</tspan>
+    </text>
+    <text font-size="17" font-weight="600" x="448" y="410" fill="#306563">Shown on the plate</text>
+    <text font-size="19" data-section="Shown on the plate">
+      <tspan x="448" y="439">Center spacing 1.10 and ring radius 0.78, in</tspan>
+      <tspan x="448" y="464">disk radii. A single aperture clips all three</tspan>
+      <tspan x="448" y="489">rings and their triangle.</tspan>
+    </text>
+  </g>
+</svg>

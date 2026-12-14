@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['valid_0',['valid',['../structsvg_1_1hamonshu_1_1pattern__box.html#a01e456e15dfd24d3c83a9df6aa6f5472',1,'svg::hamonshu::pattern_box']]],
+  ['valid_0',['valid',['../structsvg_1_1hamonshu_1_1pattern__box.html#a01e456e15dfd24d3c83a9df6aa6f5472',1,'svg::hamonshu::pattern_box::valid()'],['../structsvg_1_1wave_1_1beach_1_1pattern__box.html#a01e456e15dfd24d3c83a9df6aa6f5472',1,'svg::wave::beach::pattern_box::valid()']]],
   ['valid_5fcolor_1',['valid_color',['../namespaceizzi_1_1graph_1_1detail.html#abbc080f66b73b3402b35ca2bb16cb937',1,'izzi::graph::detail::valid_color()'],['../namespaceizzi_1_1guilloche_1_1json__detail.html#aeca3c2b5708ef36946197b2428e365ee',1,'izzi::guilloche::json_detail::valid_color()'],['../namespaceizzi_1_1guilloche_1_1detail.html#aedc4d89b5b52b269d1ec7f66810a1389',1,'izzi::guilloche::detail::valid_color()'],['../namespaceizzi_1_1keyframes_1_1detail.html#ad19978e155dd42555625c3037ebfc980',1,'izzi::keyframes::detail::valid_color()'],['../namespaceizzi_1_1moire_1_1detail.html#ad1c6073842a50706a6ae1c427046d3bb',1,'izzi::moire::detail::valid_color()'],['../namespaceizzi_1_1surface__tension_1_1detail.html#a341a7449526947ca2835653bb46b5933',1,'izzi::surface_tension::detail::valid_color()']]],
   ['valid_5fextension_5fname_2',['valid_extension_name',['../namespaceizzi_1_1guilloche_1_1json__detail.html#a2313b0a8ec47a0809f2dd058a15d9cba',1,'izzi::guilloche::json_detail']]],
   ['valid_5fextent_3',['valid_extent',['../namespacesvg_1_1graph_1_1detail.html#a238aac37ed154872c3f244fa112e9ebd',1,'svg::graph::detail']]],
@@ -41,9 +41,10 @@ var searchData=
   ['view_38',['view',['../structizzi_1_1portrait_1_1plane.html#a30f314b9688baaa09c4061e47ebc1596',1,'izzi::portrait::plane::view() const &amp;'],['../structizzi_1_1portrait_1_1plane.html#a614188baffbbb1e7da02fe2073d388bc',1,'izzi::portrait::plane::view() const &amp;&amp;=delete'],['../namespacesvg_1_1polyhedral.html#a772cca64154ea997b19ef33627832598',1,'svg::polyhedral::view()']]],
   ['viewport_39',['viewport',['../namespacesvg_1_1screen__glitch.html#ae5b5365d4cd994ee9c6495ac2929bd6c',1,'svg::screen_glitch']]],
   ['vine_40',['vine',['../namespaceizzi_1_1guilloche_1_1meta.html#a04762ae425a3248b331882ed126264d4',1,'izzi::guilloche::meta']]],
-  ['visible_5fintervals_41',['visible_intervals',['../namespaceizzi_1_1guilloche_1_1detail.html#a93e258eb0071dee6de7ec698b52969e9',1,'izzi::guilloche::detail']]],
-  ['visit_42',['visit',['../structizzi_1_1portrait_1_1detail_1_1capsule__index.html#a85b62f19fd15eb16fa7653cd6fa60687',1,'izzi::portrait::detail::capsule_index']]],
-  ['visualization_5ffrom_5fjson_43',['visualization_from_json',['../namespacesvg.html#a7d141047216e28b5a28444e19b333480',1,'svg']]],
-  ['voronoi_5fcell_44',['voronoi_cell',['../structvoronoi__cell.html#a85ce468975f674fa3689e08514424418',1,'voronoi_cell']]],
-  ['vrangenamed_5fto_5fpoints_45',['vrangenamed_to_points',['../namespacesvg.html#ac505dbc9ae310b0b9375806841564cd3',1,'svg']]]
+  ['visibility_41',['visibility',['../namespaceizzi_1_1polyhedra_1_1detail_1_1circuits.html#a16f16dc9c482b821c9385ac47ace353b',1,'izzi::polyhedra::detail::circuits']]],
+  ['visible_5fintervals_42',['visible_intervals',['../namespaceizzi_1_1guilloche_1_1detail.html#a93e258eb0071dee6de7ec698b52969e9',1,'izzi::guilloche::detail']]],
+  ['visit_43',['visit',['../structizzi_1_1portrait_1_1detail_1_1capsule__index.html#a85b62f19fd15eb16fa7653cd6fa60687',1,'izzi::portrait::detail::capsule_index']]],
+  ['visualization_5ffrom_5fjson_44',['visualization_from_json',['../namespacesvg.html#a7d141047216e28b5a28444e19b333480',1,'svg']]],
+  ['voronoi_5fcell_45',['voronoi_cell',['../structvoronoi__cell.html#a85ce468975f674fa3689e08514424418',1,'voronoi_cell']]],
+  ['vrangenamed_5fto_5fpoints_46',['vrangenamed_to_points',['../namespacesvg.html#ac505dbc9ae310b0b9375806841564cd3',1,'svg']]]
 ];

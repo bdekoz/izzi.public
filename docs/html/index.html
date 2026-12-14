@@ -80,11 +80,11 @@ $(function() {
 <p>Izzi is a header-only C++20 library for constructing geometry, composing patterns and data graphics, and drawing them in <a href="https://www.w3.org/TR/SVG2/">SVG</a>.</p>
 <h1>Install and try it</h1>
 <p>Start with the <a href="https://bdekoz.github.io/izzi.public/docs/prerequisites.html">prerequisites</a> and the <a href="https://bdekoz.github.io/izzi.public/docs/installing.html">installation walkthrough</a>. The walkthrough installs the headers and schemas in a local prefix, builds a separate CMake consumer linked to <span class="tt">izzi::izzi</span> and prints <span class="tt">Cube has 6 faces</span>.</p>
-<p>For a first drawing, <a href="https://bdekoz.github.io/izzi.public/docs/generative_forms.html#from-three-points-to-a-solid">plot three points and draw a tetrahedron</a>. The <a href="https://bdekoz.github.io/izzi.public/docs/examples_detail.html">examples gallery</a> pairs finished SVGs with the C++ programs that made them.</p>
+<p>For a first drawing, <a href="https://bdekoz.github.io/izzi.public/docs/generative/forms.html#from-three-points-to-a-solid">plot three points and draw a tetrahedron</a>. The <a href="https://bdekoz.github.io/izzi.public/docs/examples/index.html">examples gallery</a> pairs finished SVGs with the C++ programs that made them.</p>
 <h1>Find a guide</h1>
 <ul>
 <li>The <a href="https://bdekoz.github.io/izzi.public/#documentation">manual</a> introduces the eight generative families, the <a href="index.html">API reference</a> and production workflows.</li>
-<li><a href="https://bdekoz.github.io/izzi.public/docs/composition.html">Combinatorics &amp; Composition</a> follows a form from its first placement through repetition, combinations and revision.</li>
+<li><a href="https://bdekoz.github.io/izzi.public/docs/composition/index.html">Combinatorics &amp; Composition</a> follows a form from its first placement through repetition, combinations and revision.</li>
 <li><a href="https://bdekoz.github.io/izzi.public/docs/building.html">Building and testing</a> lists targets for the library, examples and release checks. <a href="https://bdekoz.github.io/izzi.public/docs/using.html">Using Izzi</a> describes the visual and audio workflows.</li>
 <li><a href="https://bdekoz.github.io/izzi.public/docs/development/index.html">Development</a> records decisions, verification and work still under review.</li>
 </ul>
@@ -93,7 +93,7 @@ $(function() {
 <p>Review a local snapshot first. After checking it, use the second command to publish the committed edition.</p>
 <div class="fragment"><div class="line">scripts/publish-public-mirror.sh --dry-run</div>
 <div class="line">scripts/publish-public-mirror.sh --push</div>
-</div><!-- fragment --><p>Add <span class="tt">--regen-doxygen</span> to regenerate and commit both API references before publication. Both use <span class="tt">SOURCE_BROWSER = NO</span>. The snapshot also carries the three workflow diagrams and their hardware inventory from <span class="tt">resources.static/workflows/</span> into <span class="tt">docs/workflow-diagrams/</span>, and the finished HTML, PDF and SVG in <span class="tt">outputs/polyhedral-atlas/</span>. </p>
+</div><!-- fragment --><p>Add <span class="tt">--regen-doxygen</span> to regenerate and commit the API reference before publication. Doxygen runs once with <span class="tt">SOURCE_BROWSER = NO</span>. The snapshot also carries the three workflow diagrams and their hardware inventory from <span class="tt">resources.static/workflows/</span> into <span class="tt">docs/workflow-diagrams/</span>, and the finished HTML, PDF and SVG in <span class="tt">outputs/polyhedral-atlas/</span>. </p>
 </div></div><!-- PageDoc -->
 <a href="doxygen_crawl.html"></a>
 </div><!-- contents -->

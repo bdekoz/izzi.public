@@ -102,6 +102,16 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A surface with ordered boundary walks. Its faces or face interiors may cross. The explicit boundary member allows wireframe rendering without a convexity claim.  <a href="structizzi_1_1polyhedra_1_1star__surface.html#details">More...</a><br /></td></tr>
 <tr class="memitem:hinge" id="r_hinge"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1polyhedra_1_1hinge.html">hinge</a></td></tr>
 <tr class="memitem:net_5Flayout" id="r_net_5Flayout"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1polyhedra_1_1net__layout.html">net_layout</a></td></tr>
+<tr class="memitem:net_5Foverlap" id="r_net_5Foverlap"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1polyhedra_1_1net__overlap.html">net_overlap</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">First pair of overlapping face interiors in a prescribed net.  <a href="structizzi_1_1polyhedra_1_1net__overlap.html#details">More...</a><br /></td></tr>
+<tr class="memitem:face_5Fcircuits" id="r_face_5Fcircuits"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1polyhedra_1_1face__circuits.html">face_circuits</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Each loop closes implicitly. Its direction contributes to the face winding.  <a href="structizzi_1_1polyhedra_1_1face__circuits.html#details">More...</a><br /></td></tr>
+<tr class="memitem:circuit_5Fsurface" id="r_circuit_5Fsurface"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1polyhedra_1_1circuit__surface.html">circuit_surface</a></td></tr>
+<tr class="memitem:edge_5Finterval" id="r_edge_5Finterval"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1polyhedra_1_1edge__interval.html">edge_interval</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fractions along an undirected edge, starting at its lower vertex ID.  <a href="structizzi_1_1polyhedra_1_1edge__interval.html#details">More...</a><br /></td></tr>
+<tr class="memitem:projected_5Ftriangle" id="r_projected_5Ftriangle"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1polyhedra_1_1projected__triangle.html">projected_triangle</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Only the renderer sees the new corners. Each triangle names its original face.  <a href="structizzi_1_1polyhedra_1_1projected__triangle.html#details">More...</a><br /></td></tr>
+<tr class="memitem:circuit_5Fprojection" id="r_circuit_5Fprojection"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1polyhedra_1_1circuit__projection.html">circuit_projection</a></td></tr>
 <tr class="memitem:mesh" id="r_mesh"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1polyhedra_1_1mesh.html">mesh</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Face rings run counterclockwise when viewed from outside.  <a href="structizzi_1_1polyhedra_1_1mesh.html#details">More...</a><br /></td></tr>
 <tr class="memitem:camera" id="r_camera"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1polyhedra_1_1camera.html">camera</a></td></tr>
@@ -109,8 +119,8 @@ Classes</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
 Typedefs</h2></td></tr>
-<tr class="memitem:a12f3d969c17df66fd31cd6f43b5d6490" id="r_a12f3d969c17df66fd31cd6f43b5d6490"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#a12f3d969c17df66fd31cd6f43b5d6490">vec2</a> = std::array&lt;double, 2&gt;</td></tr>
 <tr class="memitem:a8960f4993e82c7335ad4a3f2a0b9dda4" id="r_a8960f4993e82c7335ad4a3f2a0b9dda4"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#a8960f4993e82c7335ad4a3f2a0b9dda4">flat_face</a> = std::map&lt;std::size_t, <a class="el" href="#a12f3d969c17df66fd31cd6f43b5d6490">vec2</a>&gt;</td></tr>
+<tr class="memitem:a12f3d969c17df66fd31cd6f43b5d6490" id="r_a12f3d969c17df66fd31cd6f43b5d6490"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#a12f3d969c17df66fd31cd6f43b5d6490">vec2</a> = std::array&lt;double, 2&gt;</td></tr>
 <tr class="memitem:afa0ae2dfd27b044646481a2a654bdbb8" id="r_afa0ae2dfd27b044646481a2a654bdbb8"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#afa0ae2dfd27b044646481a2a654bdbb8">vec3</a> = std::array&lt;double, 3&gt;</td></tr>
 <tr class="memitem:a477244869df3d97199a97686f452099d" id="r_a477244869df3d97199a97686f452099d"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#a477244869df3d97199a97686f452099d">edge</a> = std::pair&lt;std::size_t, std::size_t&gt;</td></tr>
 </table><table class="memberdecls">
@@ -308,9 +318,16 @@ Functions</h2></td></tr>
 <tr class="memitem:ae1211f5bf5220a498258a268305259e8" id="r_ae1211f5bf5220a498258a268305259e8"><td class="memItemLeft"><a class="el" href="structizzi_1_1polyhedra_1_1net__layout.html">net_layout</a>&#160;</td><td class="memItemRight"><a class="el" href="#ae1211f5bf5220a498258a268305259e8">unfold_with_hinges</a> (const <a class="el" href="structizzi_1_1polyhedra_1_1mesh.html">mesh</a> &amp;m)</td></tr>
 <tr class="memdesc:ae1211f5bf5220a498258a268305259e8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Isometric face placement and the spanning tree of edges that stay joined.  <br /></td></tr>
 <tr class="memitem:ab6c4313415657a73b3b99240edeb2ffd" id="r_ab6c4313415657a73b3b99240edeb2ffd"><td class="memItemLeft"><a class="el" href="structizzi_1_1polyhedra_1_1net__layout.html">net_layout</a>&#160;</td><td class="memItemRight"><a class="el" href="#ab6c4313415657a73b3b99240edeb2ffd">unfold_with_hinges</a> (const <a class="el" href="structizzi_1_1polyhedra_1_1mesh.html">mesh</a> &amp;m, std::span&lt; const <a class="el" href="structizzi_1_1polyhedra_1_1hinge.html">hinge</a> &gt; hinges)</td></tr>
-<tr class="memdesc:ab6c4313415657a73b3b99240edeb2ffd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unfold exactly these hinges in parent-before-child order. The first parent is the root. Each hinge must be a common polygon perimeter edge.  <br /></td></tr>
+<tr class="memdesc:ab6c4313415657a73b3b99240edeb2ffd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unfold a directed spanning tree without searching for alternate hinges. Place the earliest ready input hinge first. Throw <a class="el" href="structizzi_1_1polyhedra_1_1net__overlap.html" title="First pair of overlapping face interiors in a prescribed net.">net_overlap</a> on the first collision, identifying the lowest-index conflicting face already placed.  <br /></td></tr>
 <tr class="memitem:a6a83d2b34e8feb8be8b09f67961c4194" id="r_a6a83d2b34e8feb8be8b09f67961c4194"><td class="memItemLeft">std::vector&lt; <a class="el" href="#a8960f4993e82c7335ad4a3f2a0b9dda4">flat_face</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a6a83d2b34e8feb8be8b09f67961c4194">unfold</a> (const <a class="el" href="structizzi_1_1polyhedra_1_1mesh.html">mesh</a> &amp;m)</td></tr>
 <tr class="memdesc:a6a83d2b34e8feb8be8b09f67961c4194"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the planar faces in mesh order. Use <a class="el" href="#ae1211f5bf5220a498258a268305259e8" title="Isometric face placement and the spanning tree of edges that stay joined.">unfold_with_hinges()</a> for fold adjacency.  <br /></td></tr>
+<tr class="memitem:a7f621ddbe19c1707986431606bd8709e" id="r_a7f621ddbe19c1707986431606bd8709e"><td class="memItemLeft"><a class="el" href="structizzi_1_1polyhedra_1_1circuit__surface.html">circuit_surface</a>&#160;</td><td class="memItemRight"><a class="el" href="#a7f621ddbe19c1707986431606bd8709e">make_circuit_surface</a> (std::vector&lt; <a class="el" href="#afa0ae2dfd27b044646481a2a654bdbb8">vec3</a> &gt; vertices, std::vector&lt; <a class="el" href="structizzi_1_1polyhedra_1_1face__circuits.html">face_circuits</a> &gt; faces)</td></tr>
+<tr class="memdesc:a7f621ddbe19c1707986431606bd8709e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check implicit closing edges, vertex IDs and a common plane for every face. Open surfaces, crossings and multiple disconnected loops are allowed.  <br /></td></tr>
+<tr class="memitem:ae4e17302c19461982007c1ab2ae3521c" id="r_ae4e17302c19461982007c1ab2ae3521c"><td class="memItemLeft"><a class="el" href="structizzi_1_1polyhedra_1_1circuit__surface.html">circuit_surface</a>&#160;</td><td class="memItemRight"><a class="el" href="#ae4e17302c19461982007c1ab2ae3521c">make_circuit_surface</a> (const <a class="el" href="structizzi_1_1polyhedra_1_1mesh.html">mesh</a> &amp;m)</td></tr>
+<tr class="memdesc:ae4e17302c19461982007c1ab2ae3521c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Use the original one-loop faces of a mesh, including a <a class="el" href="structizzi_1_1polyhedra_1_1star__surface.html" title="A surface with ordered boundary walks. Its faces or face interiors may cross. The explicit boundary m...">star_surface</a> boundary.  <br /></td></tr>
+<tr class="memitem:ac7c2e167c41c3197bb00db5f8cb61212" id="r_ac7c2e167c41c3197bb00db5f8cb61212"><td class="memItemLeft"><a class="el" href="structizzi_1_1polyhedra_1_1circuit__projection.html">circuit_projection</a>&#160;</td><td class="memItemRight"><a class="el" href="#ac7c2e167c41c3197bb00db5f8cb61212">project_circuits</a> (const <a class="el" href="structizzi_1_1polyhedra_1_1circuit__surface.html">circuit_surface</a> &amp;s, <a class="el" href="structizzi_1_1polyhedra_1_1camera.html">camera</a> c={}, <a class="el" href="#ac75e23f931fd38be1cd0216fe0f703ca">face_fill</a> rule=<a class="el" href="#ac75e23f931fd38be1cd0216fe0f703caa202bf93abd50eb997be2a31c03d9d057">face_fill::evenodd</a>)</td></tr>
+<tr class="memdesc:ac7c2e167c41c3197bb00db5f8cb61212"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return disjoint frontmost fills and maximal visible/hidden runs in source order. XY coordinates are in the caller's units, with positive camera Z toward the viewer.  <br /></td></tr>
+<tr class="memitem:a8b486cdaa4cc52477d0773acde6e38e7" id="r_a8b486cdaa4cc52477d0773acde6e38e7"><td class="memItemLeft">std::vector&lt; <a class="el" href="structizzi_1_1polyhedra_1_1edge__interval.html">edge_interval</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a8b486cdaa4cc52477d0773acde6e38e7">project_edge_visibility</a> (const <a class="el" href="structizzi_1_1polyhedra_1_1circuit__surface.html">circuit_surface</a> &amp;s, <a class="el" href="structizzi_1_1polyhedra_1_1camera.html">camera</a> c, <a class="el" href="#ac75e23f931fd38be1cd0216fe0f703ca">face_fill</a> rule)</td></tr>
 <tr class="memitem:a36d10eb03c47079d96630c1614548d72" id="r_a36d10eb03c47079d96630c1614548d72"><td class="memItemLeft"><a class="el" href="#afa0ae2dfd27b044646481a2a654bdbb8">vec3</a>&#160;</td><td class="memItemRight"><a class="el" href="#a36d10eb03c47079d96630c1614548d72">sub</a> (<a class="el" href="#afa0ae2dfd27b044646481a2a654bdbb8">vec3</a> a, <a class="el" href="#afa0ae2dfd27b044646481a2a654bdbb8">vec3</a> b)</td></tr>
 <tr class="memitem:a2cc9632af4654ad2721a3ae2da933d0f" id="r_a2cc9632af4654ad2721a3ae2da933d0f"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a2cc9632af4654ad2721a3ae2da933d0f">dot</a> (<a class="el" href="#afa0ae2dfd27b044646481a2a654bdbb8">vec3</a> a, <a class="el" href="#afa0ae2dfd27b044646481a2a654bdbb8">vec3</a> b)</td></tr>
 <tr class="memitem:a664045046efb6ffd67abde9fb7365260" id="r_a664045046efb6ffd67abde9fb7365260"><td class="memItemLeft"><a class="el" href="#afa0ae2dfd27b044646481a2a654bdbb8">vec3</a>&#160;</td><td class="memItemRight"><a class="el" href="#a664045046efb6ffd67abde9fb7365260">cross</a> (<a class="el" href="#afa0ae2dfd27b044646481a2a654bdbb8">vec3</a> a, <a class="el" href="#afa0ae2dfd27b044646481a2a654bdbb8">vec3</a> b)</td></tr>
@@ -320,20 +337,6 @@ Functions</h2></td></tr>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Indexed convex meshes, polar duals, connected face nets and star-surface boundary circuits. </p>
 </div><a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Typedef Documentation</h2>
-<a id="a12f3d969c17df66fd31cd6f43b5d6490" name="a12f3d969c17df66fd31cd6f43b5d6490"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a12f3d969c17df66fd31cd6f43b5d6490">&#9670;&#160;</a></span>vec2</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">using <a class="el" href="#a12f3d969c17df66fd31cd6f43b5d6490">izzi::polyhedra::vec2</a> = std::array&lt;double, 2&gt;</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
 <a id="a8960f4993e82c7335ad4a3f2a0b9dda4" name="a8960f4993e82c7335ad4a3f2a0b9dda4"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a8960f4993e82c7335ad4a3f2a0b9dda4">&#9670;&#160;</a></span>flat_face</h2>
 
@@ -342,6 +345,20 @@ Functions</h2></td></tr>
       <table class="memname">
         <tr>
           <td class="memname">using <a class="el" href="#a8960f4993e82c7335ad4a3f2a0b9dda4">izzi::polyhedra::flat_face</a> = std::map&lt;std::size_t, <a class="el" href="#a12f3d969c17df66fd31cd6f43b5d6490">vec2</a>&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a12f3d969c17df66fd31cd6f43b5d6490" name="a12f3d969c17df66fd31cd6f43b5d6490"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a12f3d969c17df66fd31cd6f43b5d6490">&#9670;&#160;</a></span>vec2</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#a12f3d969c17df66fd31cd6f43b5d6490">izzi::polyhedra::vec2</a> = std::array&lt;double, 2&gt;</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -1171,7 +1188,7 @@ Functions</h2></td></tr>
 <div id="dynsection-9-summary" class="dynsummary" style="display:block;">
 </div>
 <div id="dynsection-9-content" class="dyncontent" style="display:none;">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceizzi_1_1polyhedra_ae1211f5bf5220a498258a268305259e8_cgraph.svg" width="543" height="322"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceizzi_1_1polyhedra_ae1211f5bf5220a498258a268305259e8_cgraph.svg" width="543" height="372"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
@@ -1203,12 +1220,12 @@ Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Unfold exactly these hinges in parent-before-child order. The first parent is the root. Each hinge must be a common polygon perimeter edge. </p>
+<p>Unfold a directed spanning tree without searching for alternate hinges. Place the earliest ready input hinge first. Throw <a class="el" href="structizzi_1_1polyhedra_1_1net__overlap.html" title="First pair of overlapping face interiors in a prescribed net.">net_overlap</a> on the first collision, identifying the lowest-index conflicting face already placed. </p>
 <div id="dynsection-10" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
 <div id="dynsection-10-summary" class="dynsummary" style="display:block;">
 </div>
 <div id="dynsection-10-content" class="dyncontent" style="display:none;">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceizzi_1_1polyhedra_ab6c4313415657a73b3b99240edeb2ffd_cgraph.svg" width="543" height="322"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceizzi_1_1polyhedra_ab6c4313415657a73b3b99240edeb2ffd_cgraph.svg" width="543" height="372"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
@@ -1241,7 +1258,153 @@ Functions</h2></td></tr>
 <div id="dynsection-11-summary" class="dynsummary" style="display:block;">
 </div>
 <div id="dynsection-11-content" class="dyncontent" style="display:none;">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceizzi_1_1polyhedra_a6a83d2b34e8feb8be8b09f67961c4194_cgraph.svg" width="100%" height="541"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceizzi_1_1polyhedra_a6a83d2b34e8feb8be8b09f67961c4194_cgraph.svg" width="100%" height="579"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a7f621ddbe19c1707986431606bd8709e" name="a7f621ddbe19c1707986431606bd8709e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7f621ddbe19c1707986431606bd8709e">&#9670;&#160;</a></span>make_circuit_surface() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structizzi_1_1polyhedra_1_1circuit__surface.html">circuit_surface</a> izzi::polyhedra::make_circuit_surface </td>
+          <td>(</td>
+          <td class="paramtype">std::vector&lt; <a class="el" href="#afa0ae2dfd27b044646481a2a654bdbb8">vec3</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>vertices</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::vector&lt; <a class="el" href="structizzi_1_1polyhedra_1_1face__circuits.html">face_circuits</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>faces</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Check implicit closing edges, vertex IDs and a common plane for every face. Open surfaces, crossings and multiple disconnected loops are allowed. </p>
+<div id="dynsection-12" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-12-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-12-content" class="dyncontent" style="display:none;">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceizzi_1_1polyhedra_a7f621ddbe19c1707986431606bd8709e_cgraph.svg" width="530" height="240"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ae4e17302c19461982007c1ab2ae3521c" name="ae4e17302c19461982007c1ab2ae3521c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae4e17302c19461982007c1ab2ae3521c">&#9670;&#160;</a></span>make_circuit_surface() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structizzi_1_1polyhedra_1_1circuit__surface.html">circuit_surface</a> izzi::polyhedra::make_circuit_surface </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structizzi_1_1polyhedra_1_1mesh.html">mesh</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>m</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Use the original one-loop faces of a mesh, including a <a class="el" href="structizzi_1_1polyhedra_1_1star__surface.html" title="A surface with ordered boundary walks. Its faces or face interiors may cross. The explicit boundary m...">star_surface</a> boundary. </p>
+<div id="dynsection-13" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-13-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-13-content" class="dyncontent" style="display:none;">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceizzi_1_1polyhedra_ae4e17302c19461982007c1ab2ae3521c_cgraph.svg" width="100%" height="480"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="ac7c2e167c41c3197bb00db5f8cb61212" name="ac7c2e167c41c3197bb00db5f8cb61212"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac7c2e167c41c3197bb00db5f8cb61212">&#9670;&#160;</a></span>project_circuits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structizzi_1_1polyhedra_1_1circuit__projection.html">circuit_projection</a> izzi::polyhedra::project_circuits </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structizzi_1_1polyhedra_1_1circuit__surface.html">circuit_surface</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>s</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structizzi_1_1polyhedra_1_1camera.html">camera</a></td>          <td class="paramname"><span class="paramname"><em>c</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#ac75e23f931fd38be1cd0216fe0f703ca">face_fill</a></td>          <td class="paramname"><span class="paramname"><em>rule</em></span><span class="paramdefsep"> = </span><span class="paramdefval"><a class="el" href="#ac75e23f931fd38be1cd0216fe0f703caa202bf93abd50eb997be2a31c03d9d057">face_fill::evenodd</a></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Return disjoint frontmost fills and maximal visible/hidden runs in source order. XY coordinates are in the caller's units, with positive camera Z toward the viewer. </p>
+
+</div>
+</div>
+<a id="a8b486cdaa4cc52477d0773acde6e38e7" name="a8b486cdaa4cc52477d0773acde6e38e7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8b486cdaa4cc52477d0773acde6e38e7">&#9670;&#160;</a></span>project_edge_visibility()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; <a class="el" href="structizzi_1_1polyhedra_1_1edge__interval.html">edge_interval</a> &gt; izzi::polyhedra::project_edge_visibility </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structizzi_1_1polyhedra_1_1circuit__surface.html">circuit_surface</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>s</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structizzi_1_1polyhedra_1_1camera.html">camera</a></td>          <td class="paramname"><span class="paramname"><em>c</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#ac75e23f931fd38be1cd0216fe0f703ca">face_fill</a></td>          <td class="paramname"><span class="paramname"><em>rule</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div id="dynsection-14" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-14-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-14-content" class="dyncontent" style="display:none;">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceizzi_1_1polyhedra_a8b486cdaa4cc52477d0773acde6e38e7_cgraph.svg" width="354" height="48"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>

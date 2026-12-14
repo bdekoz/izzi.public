@@ -92,7 +92,7 @@ var searchData=
   ['j90_89',['j90',['../namespaceizzi_1_1polyhedra.html#a0d796f54d97c447ef77110c96a0ab608a88ed49928dd61a0f64c13b21892a9159',1,'izzi::polyhedra']]],
   ['j91_90',['j91',['../namespaceizzi_1_1polyhedra.html#a0d796f54d97c447ef77110c96a0ab608a696ad093fc61a643056bcd1fe0a8cba7',1,'izzi::polyhedra']]],
   ['j92_91',['j92',['../namespaceizzi_1_1polyhedra.html#a0d796f54d97c447ef77110c96a0ab608a22148a7e55d1a2f1201840cacfb71206',1,'izzi::polyhedra']]],
-  ['jitter_92',['jitter',['../structizzi_1_1guilloche_1_1family__spec.html#a0e6d6588cc6f6453c885d2a179d729b2',1,'izzi::guilloche::family_spec::jitter'],['../structsvg_1_1video__glitch_1_1vhs__generation.html#ae442b0fb126296a92b94fb1411a1046b',1,'svg::video_glitch::vhs_generation::jitter']]],
+  ['jitter_92',['jitter',['../structizzi_1_1guilloche_1_1family__spec.html#a0e6d6588cc6f6453c885d2a179d729b2',1,'izzi::guilloche::family_spec::jitter'],['../structsvg_1_1video__glitch_1_1vhs__generation.html#ae442b0fb126296a92b94fb1411a1046b',1,'svg::video_glitch::vhs_generation::jitter'],['../structsvg_1_1wave_1_1beach_1_1detail_1_1patch.html#a7040fa3b754acf45fd5d0f02f8cd0798',1,'svg::wave::beach::detail::patch::jitter()']]],
   ['johnson_93',['johnson',['../namespaceizzi_1_1polyhedra.html#ad973f6745cf39c421e9dc8436db28203a79ab945544e5bc017a2317b6146ed3aa',1,'izzi::polyhedra']]],
   ['johnson_5fid_94',['johnson_id',['../namespaceizzi_1_1polyhedra.html#a7c1e6a33957feacea4860870416ee42f',1,'izzi::polyhedra']]],
   ['johnson_5fmesh_95',['johnson_mesh',['../namespaceizzi_1_1polyhedra.html#af7d5db2030b5b2e2ed13d14b7b80cebd',1,'izzi::polyhedra']]],

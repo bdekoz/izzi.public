@@ -8,7 +8,7 @@ var searchData=
   ['impairment_5',['impairment',['../namespacesvg_1_1screen__glitch.html#ae3be150b0cae042a38df239641cad3d9',1,'svg::screen_glitch']]],
   ['import_5flegacy_6',['import_legacy',['../namespacesvg_1_1video__glitch_1_1film.html#a31c4dc13027848bf1145de7b673f686b',1,'svg::video_glitch::film']]],
   ['in_5frange_7',['in_range',['../namespaceizzi_1_1guilloche_1_1json__detail.html#aff13783685ee246a1430020f6b113872',1,'izzi::guilloche::json_detail']]],
-  ['include_8',['include',['../structsvg_1_1hamonshu_1_1pattern__box.html#aabeea0c0823e1f8e3335235002758990',1,'svg::hamonshu::pattern_box']]],
+  ['include_8',['include',['../structsvg_1_1hamonshu_1_1pattern__box.html#aabeea0c0823e1f8e3335235002758990',1,'svg::hamonshu::pattern_box::include()'],['../structsvg_1_1wave_1_1beach_1_1pattern__box.html#aabeea0c0823e1f8e3335235002758990',1,'svg::wave::beach::pattern_box::include()']]],
   ['index_9',['index',['../namespaceizzi_1_1film__decay__v2.html#a4aafa3b7f006d3429089b13384e35d12',1,'izzi::film_decay_v2']]],
   ['initialize_5fcentroids_10',['initialize_centroids',['../classpoint__cluster.html#a5400683736645ec67b9f09c6bff8e2ed',1,'point_cluster']]],
   ['ink_11',['ink',['../namespaceizzi_1_1review.html#aa71249e36ce187893a6ff18557e8b410',1,'izzi::review::ink()'],['../namespaceizzi_1_1review_1_1extra.html#a8ee1e82abd1e8f651ba58398fa385874',1,'izzi::review::extra::ink()'],['../namespacesvg_1_1matrix__detail.html#a4f022aed3a8dcb365edd1fed72e51414',1,'svg::matrix_detail::ink()']]],

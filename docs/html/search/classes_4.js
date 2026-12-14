@@ -1,7 +1,7 @@
 var searchData=
 [
   ['eccentric_5fstage_0',['eccentric_stage',['../structizzi_1_1guilloche_1_1eccentric__stage.html',1,'izzi::guilloche']]],
-  ['edge_5finterval_1',['edge_interval',['../structizzi_1_1tiling_1_1edge__interval.html',1,'izzi::tiling']]],
+  ['edge_5finterval_1',['edge_interval',['../structizzi_1_1polyhedra_1_1edge__interval.html',1,'izzi::polyhedra::edge_interval'],['../structizzi_1_1tiling_1_1edge__interval.html',1,'izzi::tiling::edge_interval']]],
   ['edge_5fport_2',['edge_port',['../structizzi_1_1tiling_1_1edge__port.html',1,'izzi::tiling']]],
   ['edge_5fside_3',['edge_side',['../structizzi_1_1tiling_1_1edge__side.html',1,'izzi::tiling']]],
   ['effect_5fspec_4',['effect_spec',['../structsvg_1_1video__glitch_1_1effect__spec.html',1,'svg::video_glitch']]],

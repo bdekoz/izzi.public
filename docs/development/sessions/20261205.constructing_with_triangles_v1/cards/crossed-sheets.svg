@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" aria-labelledby="card-title card-description" width="1000" height="560" viewBox="0 0 1000 560" role="img">
+  <title id="card-title">Crossed sheets</title>
+  <desc id="card-description">Two sheets at 0.54 radians of tilt. Multiply the number of sampled tilts in [0, 90°) by the number of relative phases. The equilateral outline repeats every 120° of phase. Two source triangles. In a visible crossing, one triangle splits along the intersection to give three painted pieces. The flat pair has two. Phase stays at 60°. Tilt takes three values in radians, 0, 0.54 and π/5. The last pair of views reverses the camera.</desc>
+  <rect width="1000" height="560" fill="#f9f6ed" />
+  <text font-family="Georgia,serif" font-size="44" x="38" y="73" fill="#23363d">Crossed sheets</text>
+  <path d="M38 100H962" stroke="#b9b4a6" />
+  <svg x="38" y="127" width="370" height="335" viewBox="807 342 184 176">
+    <defs />
+    <g data-card="crossed-sheets" data-view-box="807 342 184 176" aria-label="Two sheets at 0.54 radians of tilt">
+      <g>
+        <path d="M960.38078290208546 456.55796245062254L981.77480999658178 441.96097435380887L815.63246129032541 416.28708700194119L849.61921709791454 439.44203754937746" style="fill:rgb(170,106,93); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.85" />
+        <path d="M917.59272871309281 350.55595759274422L815.63246129032541 483.88507752769408L981.77480999658178 509.5589648795617Z" style="fill:rgb(79,141,139); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.85" />
+        <path d="M849.61921709791454 439.44203754937746L917.59272871309281 485.75193864425L960.38078290208546 456.55796245062254" style="fill:rgb(170,106,93); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.85" />
+      </g>
+    </g>
+  </svg>
+  <g font-family="system-ui,sans-serif" fill="#23363d">
+    <text font-size="17" text-anchor="middle" x="223" y="505">Two sheets at 0.54 radians of tilt</text>
+    <text font-size="17" font-weight="600" x="448" y="143" fill="#306563">Parameter choices</text>
+    <text font-size="19" data-section="Parameter choices">
+      <tspan x="448" y="172">Multiply the number of sampled tilts in [0, 90°)</tspan>
+      <tspan x="448" y="197">by the number of relative phases. The</tspan>
+      <tspan x="448" y="222">equilateral outline repeats every 120° of phase.</tspan>
+    </text>
+    <text font-size="17" font-weight="600" x="448" y="264" fill="#306563">Geometry</text>
+    <text font-size="19" data-section="Geometry">
+      <tspan x="448" y="293">Two source triangles. In a visible crossing, one</tspan>
+      <tspan x="448" y="318">triangle splits along the intersection to give</tspan>
+      <tspan x="448" y="343">three painted pieces. The flat pair has two.</tspan>
+    </text>
+    <text font-size="17" font-weight="600" x="448" y="385" fill="#306563">Shown on the plate</text>
+    <text font-size="19" data-section="Shown on the plate">
+      <tspan x="448" y="414">Phase stays at 60°. Tilt takes three values in</tspan>
+      <tspan x="448" y="439">radians, 0, 0.54 and π/5. The last pair of views</tspan>
+      <tspan x="448" y="464">reverses the camera.</tspan>
+    </text>
+  </g>
+</svg>

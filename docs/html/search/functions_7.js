@@ -15,7 +15,7 @@ var searchData=
   ['hash_5ftext_12',['hash_text',['../namespaceizzi_1_1keyframes_1_1detail.html#acf760cd29038d4bdd962ddd35a92d8e5',1,'izzi::keyframes::detail']]],
   ['hedcut_5fv1_13',['hedcut_v1',['../namespaceizzi_1_1portrait.html#a40b07d3eddaabf22114d83d32689dc51',1,'izzi::portrait']]],
   ['hedcut_5fv2_14',['hedcut_v2',['../namespaceizzi_1_1portrait.html#a7abd3e6b788722eef8403e835ab0f09d',1,'izzi::portrait']]],
-  ['height_15',['height',['../structsvg_1_1hamonshu_1_1pattern__box.html#a82ad24f5ff6375c4b684c9de8a7c68c3',1,'svg::hamonshu::pattern_box']]],
+  ['height_15',['height',['../structizzi_1_1polyhedra_1_1detail_1_1circuits_1_1plane.html#a2c136b3001798b932531192482a52142',1,'izzi::polyhedra::detail::circuits::plane::height()'],['../structsvg_1_1hamonshu_1_1pattern__box.html#a82ad24f5ff6375c4b684c9de8a7c68c3',1,'svg::hamonshu::pattern_box::height()'],['../structsvg_1_1wave_1_1beach_1_1pattern__box.html#a82ad24f5ff6375c4b684c9de8a7c68c3',1,'svg::wave::beach::pattern_box::height()']]],
   ['histogram_5fadd_5ftick_16',['histogram_add_tick',['../namespacesvg_1_1detail.html#a6039d1afa1b3671fdd85c74b96ead918',1,'svg::detail']]],
   ['histogram_5fnear_17',['histogram_near',['../namespacesvg_1_1detail.html#a567e53316c381d51a53166081c6ccf17',1,'svg::detail']]],
   ['histogram_5ftick_5flabel_18',['histogram_tick_label',['../namespacesvg_1_1detail.html#aeb837afda6affb9f3813cfcdc587b5fa',1,'svg::detail']]],

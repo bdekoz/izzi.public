@@ -36,7 +36,7 @@ var searchData=
   ['scene_5ftreatment_33',['scene_treatment',['../structizzi_1_1guilloche_1_1scene__treatment.html',1,'izzi::guilloche']]],
   ['script_34',['script',['../structizzi_1_1transcription__enrichment_1_1script.html',1,'izzi::transcription_enrichment']]],
   ['script_5felement_35',['script_element',['../group__elements.html#structsvg_1_1script__element',1,'svg']]],
-  ['segment_36',['segment',['../structizzi_1_1level__set_1_1segment.html',1,'izzi::level_set::segment'],['../structizzi_1_1surface__tension_1_1segment.html',1,'izzi::surface_tension::segment']]],
+  ['segment_36',['segment',['../structizzi_1_1level__set_1_1segment.html',1,'izzi::level_set::segment'],['../structizzi_1_1polyhedra_1_1detail_1_1circuits_1_1segment.html',1,'izzi::polyhedra::detail::circuits::segment'],['../structizzi_1_1surface__tension_1_1segment.html',1,'izzi::surface_tension::segment']]],
   ['sha256_37',['sha256',['../classizzi_1_1portrait_1_1detail_1_1sha256.html',1,'izzi::portrait::detail']]],
   ['solid_5finfo_38',['solid_info',['../structizzi_1_1polyhedra_1_1solid__info.html',1,'izzi::polyhedra']]],
   ['source_5fpath_39',['source_path',['../structsvg_1_1video__glitch_1_1film_1_1source__path.html',1,'svg::video_glitch::film']]],

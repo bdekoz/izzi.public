@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" aria-labelledby="card-title card-description" width="1000" height="560" viewBox="0 0 1000 560" role="img">
+  <title id="card-title">Triangular field</title>
+  <desc id="card-description">Six rows in sector 4. Six labeled sectors at each of 64 ring counts give 384 choices. With h sampled rises and f rim fractions, the grid has 384 × h × f settings. A sector of R rings contains R² whole cells and 3R² facets. The six sector positions are rotations of the same field. Sector 4 with six flat rows gives 36 cells and 108 facets. The ink changes by row.</desc>
+  <rect width="1000" height="560" fill="#f9f6ed" />
+  <text font-family="Georgia,serif" font-size="44" x="38" y="73" fill="#23363d">Triangular field</text>
+  <path d="M38 100H962" stroke="#b9b4a6" />
+  <svg x="38" y="127" width="370" height="335" viewBox="90 139 196 172">
+    <defs />
+    <g id="triangular-field" data-card="triangular-field" data-view-box="90 139 196 172" aria-label="Six rows in sector 4">
+      <g>
+        <path d="M188 148L173.25 173.54774941164095L188 165.03183294109397Z" style="fill:rgb(195,154,85); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M173.25 173.54774941164095L202.75 173.54774941164095L188 165.03183294109397Z" style="fill:rgb(195,154,85); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M202.75 173.54774941164095L188 148L188 165.03183294109397Z" style="fill:rgb(195,154,85); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M173.25 173.54774941164095L158.5 199.09549882328187L173.25 190.57958235273489Z" style="fill:rgb(170,151,93); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M158.5 199.09549882328187L188 199.09549882328187L173.25 190.57958235273489Z" style="fill:rgb(170,151,93); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M188 199.09549882328187L173.25 173.54774941164095L173.25 190.57958235273489Z" style="fill:rgb(170,151,93); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M173.25 173.54774941164095L188 199.09549882328187L188 182.06366588218791Z" style="fill:rgb(170,151,93); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M188 199.09549882328187L202.75 173.54774941164095L188 182.06366588218791Z" style="fill:rgb(170,151,93); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M202.75 173.54774941164095L173.25 173.54774941164095L188 182.06366588218791Z" style="fill:rgb(170,151,93); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M202.75 173.54774941164095L188 199.09549882328187L202.75 190.57958235273489Z" style="fill:rgb(170,151,93); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M188 199.09549882328187L217.5 199.09549882328187L202.75 190.57958235273489Z" style="fill:rgb(170,151,93); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M217.5 199.09549882328187L202.75 173.54774941164095L202.75 190.57958235273489Z" style="fill:rgb(170,151,93); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M158.5 199.09549882328187L143.75 224.64324823492282L158.5 216.12733176437584Z" style="fill:rgb(145,148,101); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M143.75 224.64324823492282L173.25 224.64324823492282L158.5 216.12733176437584Z" style="fill:rgb(145,148,101); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M173.25 224.64324823492282L158.5 199.09549882328187L158.5 216.12733176437584Z" style="fill:rgb(145,148,101); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M158.5 199.09549882328187L173.25 224.64324823492282L173.25 207.61141529382886Z" style="fill:rgb(145,148,101); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M173.25 224.64324823492282L188 199.09549882328187L173.25 207.61141529382886Z" style="fill:rgb(145,148,101); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M188 199.09549882328187L158.5 199.09549882328187L173.25 207.61141529382886Z" style="fill:rgb(145,148,101); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M188 199.09549882328187L173.25 224.64324823492282L188 216.12733176437584Z" style="fill:rgb(145,148,101); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M173.25 224.64324823492282L202.75 224.64324823492282L188 216.12733176437584Z" style="fill:rgb(145,148,101); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M202.75 224.64324823492282L188 199.09549882328187L188 216.12733176437584Z" style="fill:rgb(145,148,101); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M188 199.09549882328187L202.75 224.64324823492282L202.75 207.61141529382886Z" style="fill:rgb(145,148,101); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M202.75 224.64324823492282L217.5 199.09549882328187L202.75 207.61141529382886Z" style="fill:rgb(145,148,101); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M217.5 199.09549882328187L188 199.09549882328187L202.75 207.61141529382886Z" style="fill:rgb(145,148,101); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M217.5 199.09549882328187L202.75 224.64324823492282L217.5 216.12733176437584Z" style="fill:rgb(145,148,101); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M202.75 224.64324823492282L232.25 224.64324823492282L217.5 216.12733176437584Z" style="fill:rgb(145,148,101); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M232.25 224.64324823492282L217.5 199.09549882328187L217.5 216.12733176437584Z" style="fill:rgb(145,148,101); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M143.75 224.64324823492282L129 250.19099764656374L143.75 241.67508117601679Z" style="fill:rgb(120,144,109); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M129 250.19099764656374L158.5 250.19099764656374L143.75 241.67508117601679Z" style="fill:rgb(120,144,109); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M158.5 250.19099764656374L143.75 224.64324823492282L143.75 241.67508117601679Z" style="fill:rgb(120,144,109); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M143.75 224.64324823492282L158.5 250.19099764656374L158.5 233.15916470546981Z" style="fill:rgb(120,144,109); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M158.5 250.19099764656374L173.25 224.64324823492282L158.5 233.15916470546981Z" style="fill:rgb(120,144,109); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M173.25 224.64324823492282L143.75 224.64324823492282L158.5 233.15916470546981Z" style="fill:rgb(120,144,109); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M173.25 224.64324823492282L158.5 250.19099764656374L173.25 241.67508117601679Z" style="fill:rgb(120,144,109); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M158.5 250.19099764656374L188 250.19099764656374L173.25 241.67508117601679Z" style="fill:rgb(120,144,109); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M188 250.19099764656374L173.25 224.64324823492282L173.25 241.67508117601679Z" style="fill:rgb(120,144,109); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M173.25 224.64324823492282L188 250.19099764656374L188 233.15916470546981Z" style="fill:rgb(120,144,109); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M188 250.19099764656374L202.75 224.64324823492282L188 233.15916470546981Z" style="fill:rgb(120,144,109); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M202.75 224.64324823492282L173.25 224.64324823492282L188 233.15916470546981Z" style="fill:rgb(120,144,109); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M202.75 224.64324823492282L188 250.19099764656374L202.75 241.67508117601679Z" style="fill:rgb(120,144,109); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M188 250.19099764656374L217.5 250.19099764656374L202.75 241.67508117601679Z" style="fill:rgb(120,144,109); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M217.5 250.19099764656374L202.75 224.64324823492282L202.75 241.67508117601679Z" style="fill:rgb(120,144,109); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M202.75 224.64324823492282L217.5 250.19099764656374L217.5 233.15916470546981Z" style="fill:rgb(120,144,109); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M217.5 250.19099764656374L232.25 224.64324823492282L217.5 233.15916470546981Z" style="fill:rgb(120,144,109); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M232.25 224.64324823492282L202.75 224.64324823492282L217.5 233.15916470546981Z" style="fill:rgb(120,144,109); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M232.25 224.64324823492282L217.5 250.19099764656374L232.25 241.67508117601679Z" style="fill:rgb(120,144,109); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M217.5 250.19099764656374L247 250.19099764656374L232.25 241.67508117601679Z" style="fill:rgb(120,144,109); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M247 250.19099764656374L232.25 224.64324823492282L232.25 241.67508117601679Z" style="fill:rgb(120,144,109); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M129 250.19099764656374L114.25 275.73874705820469L129 267.22283058765771Z" style="fill:rgb(95,141,117); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M114.25 275.73874705820469L143.75 275.73874705820469L129 267.22283058765771Z" style="fill:rgb(95,141,117); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M143.75 275.73874705820469L129 250.19099764656374L129 267.22283058765771Z" style="fill:rgb(95,141,117); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M129 250.19099764656374L143.75 275.73874705820469L143.75 258.70691411711073Z" style="fill:rgb(95,141,117); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M143.75 275.73874705820469L158.5 250.19099764656374L143.75 258.70691411711073Z" style="fill:rgb(95,141,117); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M158.5 250.19099764656374L129 250.19099764656374L143.75 258.70691411711073Z" style="fill:rgb(95,141,117); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M158.5 250.19099764656374L143.75 275.73874705820469L158.5 267.22283058765771Z" style="fill:rgb(95,141,117); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M143.75 275.73874705820469L173.25 275.73874705820469L158.5 267.22283058765771Z" style="fill:rgb(95,141,117); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M173.25 275.73874705820469L158.5 250.19099764656374L158.5 267.22283058765771Z" style="fill:rgb(95,141,117); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M158.5 250.19099764656374L173.25 275.73874705820469L173.25 258.70691411711073Z" style="fill:rgb(95,141,117); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M173.25 275.73874705820469L188 250.19099764656374L173.25 258.70691411711073Z" style="fill:rgb(95,141,117); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M188 250.19099764656374L158.5 250.19099764656374L173.25 258.70691411711073Z" style="fill:rgb(95,141,117); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M188 250.19099764656374L173.25 275.73874705820469L188 267.22283058765771Z" style="fill:rgb(95,141,117); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M173.25 275.73874705820469L202.75 275.73874705820469L188 267.22283058765771Z" style="fill:rgb(95,141,117); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M202.75 275.73874705820469L188 250.19099764656374L188 267.22283058765771Z" style="fill:rgb(95,141,117); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M188 250.19099764656374L202.75 275.73874705820469L202.75 258.70691411711073Z" style="fill:rgb(95,141,117); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M202.75 275.73874705820469L217.5 250.19099764656374L202.75 258.70691411711073Z" style="fill:rgb(95,141,117); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M217.5 250.19099764656374L188 250.19099764656374L202.75 258.70691411711073Z" style="fill:rgb(95,141,117); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M217.5 250.19099764656374L202.75 275.73874705820469L217.5 267.22283058765771Z" style="fill:rgb(95,141,117); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M202.75 275.73874705820469L232.25 275.73874705820469L217.5 267.22283058765771Z" style="fill:rgb(95,141,117); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M232.25 275.73874705820469L217.5 250.19099764656374L217.5 267.22283058765771Z" style="fill:rgb(95,141,117); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M217.5 250.19099764656374L232.25 275.73874705820469L232.25 258.70691411711073Z" style="fill:rgb(95,141,117); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M232.25 275.73874705820469L247 250.19099764656374L232.25 258.70691411711073Z" style="fill:rgb(95,141,117); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M247 250.19099764656374L217.5 250.19099764656374L232.25 258.70691411711073Z" style="fill:rgb(95,141,117); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M247 250.19099764656374L232.25 275.73874705820469L247 267.22283058765771Z" style="fill:rgb(95,141,117); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M232.25 275.73874705820469L261.75 275.73874705820469L247 267.22283058765771Z" style="fill:rgb(95,141,117); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M261.75 275.73874705820469L247 250.19099764656374L247 267.22283058765771Z" style="fill:rgb(95,141,117); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M114.25 275.73874705820469L99.5 301.28649646984564L114.25 292.77057999929866Z" style="fill:rgb(70,138,125); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M99.5 301.28649646984564L129 301.28649646984564L114.25 292.77057999929866Z" style="fill:rgb(70,138,125); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M129 301.28649646984564L114.25 275.73874705820469L114.25 292.77057999929866Z" style="fill:rgb(70,138,125); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M114.25 275.73874705820469L129 301.28649646984564L129 284.25466352875168Z" style="fill:rgb(70,138,125); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M129 301.28649646984564L143.75 275.73874705820469L129 284.25466352875168Z" style="fill:rgb(70,138,125); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M143.75 275.73874705820469L114.25 275.73874705820469L129 284.25466352875168Z" style="fill:rgb(70,138,125); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M143.75 275.73874705820469L129 301.28649646984564L143.75 292.77057999929866Z" style="fill:rgb(70,138,125); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M129 301.28649646984564L158.5 301.28649646984564L143.75 292.77057999929866Z" style="fill:rgb(70,138,125); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M158.5 301.28649646984564L143.75 275.73874705820469L143.75 292.77057999929866Z" style="fill:rgb(70,138,125); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M143.75 275.73874705820469L158.5 301.28649646984564L158.5 284.25466352875168Z" style="fill:rgb(70,138,125); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M158.5 301.28649646984564L173.25 275.73874705820469L158.5 284.25466352875168Z" style="fill:rgb(70,138,125); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M173.25 275.73874705820469L143.75 275.73874705820469L158.5 284.25466352875168Z" style="fill:rgb(70,138,125); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M173.25 275.73874705820469L158.5 301.28649646984564L173.25 292.77057999929866Z" style="fill:rgb(70,138,125); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M158.5 301.28649646984564L188 301.28649646984564L173.25 292.77057999929866Z" style="fill:rgb(70,138,125); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M188 301.28649646984564L173.25 275.73874705820469L173.25 292.77057999929866Z" style="fill:rgb(70,138,125); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M173.25 275.73874705820469L188 301.28649646984564L188 284.25466352875168Z" style="fill:rgb(70,138,125); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M188 301.28649646984564L202.75 275.73874705820469L188 284.25466352875168Z" style="fill:rgb(70,138,125); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M202.75 275.73874705820469L173.25 275.73874705820469L188 284.25466352875168Z" style="fill:rgb(70,138,125); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M202.75 275.73874705820469L188 301.28649646984564L202.75 292.77057999929866Z" style="fill:rgb(70,138,125); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M188 301.28649646984564L217.5 301.28649646984564L202.75 292.77057999929866Z" style="fill:rgb(70,138,125); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M217.5 301.28649646984564L202.75 275.73874705820469L202.75 292.77057999929866Z" style="fill:rgb(70,138,125); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M202.75 275.73874705820469L217.5 301.28649646984564L217.5 284.25466352875168Z" style="fill:rgb(70,138,125); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M217.5 301.28649646984564L232.25 275.73874705820469L217.5 284.25466352875168Z" style="fill:rgb(70,138,125); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M232.25 275.73874705820469L202.75 275.73874705820469L217.5 284.25466352875168Z" style="fill:rgb(70,138,125); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M232.25 275.73874705820469L217.5 301.28649646984564L232.25 292.77057999929866Z" style="fill:rgb(70,138,125); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M217.5 301.28649646984564L247 301.28649646984564L232.25 292.77057999929866Z" style="fill:rgb(70,138,125); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M247 301.28649646984564L232.25 275.73874705820469L232.25 292.77057999929866Z" style="fill:rgb(70,138,125); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M232.25 275.73874705820469L247 301.28649646984564L247 284.25466352875168Z" style="fill:rgb(70,138,125); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M247 301.28649646984564L261.75 275.73874705820469L247 284.25466352875168Z" style="fill:rgb(70,138,125); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M261.75 275.73874705820469L232.25 275.73874705820469L247 284.25466352875168Z" style="fill:rgb(70,138,125); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M261.75 275.73874705820469L247 301.28649646984564L261.75 292.77057999929866Z" style="fill:rgb(70,138,125); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M247 301.28649646984564L276.5 301.28649646984564L261.75 292.77057999929866Z" style="fill:rgb(70,138,125); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+        <path d="M276.5 301.28649646984564L261.75 275.73874705820469L261.75 292.77057999929866Z" style="fill:rgb(70,138,125); fill-opacity:1; stroke:rgb(35,54,61); stroke-opacity:1; stroke-width:0.65" />
+      </g>
+    </g>
+  </svg>
+  <g font-family="system-ui,sans-serif" fill="#23363d">
+    <text font-size="17" text-anchor="middle" x="223" y="505">Six rows in sector 4</text>
+    <text font-size="17" font-weight="600" x="448" y="143" fill="#306563">Parameter choices</text>
+    <text font-size="19" data-section="Parameter choices">
+      <tspan x="448" y="172">Six labeled sectors at each of 64 ring counts</tspan>
+      <tspan x="448" y="197">give 384 choices. With h sampled rises and f rim</tspan>
+      <tspan x="448" y="222">fractions, the grid has 384 × h × f settings.</tspan>
+    </text>
+    <text font-size="17" font-weight="600" x="448" y="264" fill="#306563">Geometry</text>
+    <text font-size="19" data-section="Geometry">
+      <tspan x="448" y="293">A sector of R rings contains R² whole cells and</tspan>
+      <tspan x="448" y="318">3R² facets. The six sector positions are</tspan>
+      <tspan x="448" y="343">rotations of the same field.</tspan>
+    </text>
+    <text font-size="17" font-weight="600" x="448" y="385" fill="#306563">Shown on the plate</text>
+    <text font-size="19" data-section="Shown on the plate">
+      <tspan x="448" y="414">Sector 4 with six flat rows gives 36 cells and</tspan>
+      <tspan x="448" y="439">108 facets. The ink changes by row.</tspan>
+    </text>
+  </g>
+</svg>

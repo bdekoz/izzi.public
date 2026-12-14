@@ -10,15 +10,15 @@ Start with the [prerequisites](docs/prerequisites.md) and the
 the headers and schemas in a local prefix, builds a separate CMake consumer
 linked to `izzi::izzi` and prints `Cube has 6 faces`.
 
-For a first drawing, [plot three points and draw a tetrahedron](docs/generative_forms.md#from-three-points-to-a-solid).
-The [examples gallery](docs/examples_detail.md) pairs finished SVGs with
+For a first drawing, [plot three points and draw a tetrahedron](docs/generative/forms.md#from-three-points-to-a-solid).
+The [examples gallery](docs/examples/index.md) pairs finished SVGs with
 the C++ programs that made them.
 
 ## Find a guide
 
 - The [manual](index.md#documentation) introduces the eight generative
   families, the [API reference](docs/html/index.html) and production workflows.
-- [Combinatorics & Composition](docs/composition.md) follows a form from
+- [Combinatorics & Composition](docs/composition/index.md) follows a form from
   its first placement through repetition, combinations and revision.
 - [Building and testing](docs/building.md) lists targets for the library,
   examples and release checks. [Using Izzi](docs/using.md) describes the
@@ -43,8 +43,8 @@ scripts/publish-public-mirror.sh --dry-run
 scripts/publish-public-mirror.sh --push
 ```
 
-Add `--regen-doxygen` to regenerate and commit both API references before
-publication. Both use `SOURCE_BROWSER = NO`. The snapshot also carries
+Add `--regen-doxygen` to regenerate and commit the API reference before
+publication. Doxygen runs once with `SOURCE_BROWSER = NO`. The snapshot also carries
 the three workflow diagrams and their hardware inventory from
 `resources.static/workflows/` into `docs/workflow-diagrams/`, and the
 finished HTML, PDF and SVG in `outputs/polyhedral-atlas/`.

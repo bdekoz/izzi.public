@@ -32,5 +32,5 @@ var searchData=
   ['width_5fspread_29',['width_spread',['../structizzi_1_1film__decay__v2_1_1ribbon.html#ae9d95e46bc7d2bc5d6a4be74ed5dd3e6',1,'izzi::film_decay_v2::ribbon']]],
   ['window_30',['window',['../structizzi_1_1portrait_1_1detail_1_1coverage__grid.html#a7d017e6962d59bada046a379c25276c4',1,'izzi::portrait::detail::coverage_grid::window'],['../structizzi_1_1tiling_1_1patch__options.html#aa19c2faed089ccf75df1dd33ea029d25',1,'izzi::tiling::patch_options::window'],['../structizzi_1_1tiling_1_1tiling__patch.html#a9529c3e36d5b2c7862a34682cf64c321',1,'izzi::tiling::tiling_patch::window']]],
   ['word_31',['word',['../structizzi_1_1guilloche_1_1scene__content.html#ad6f44b83158081f063b848994cd89dd8',1,'izzi::guilloche::scene_content']]],
-  ['work_32',['work',['../structizzi_1_1portrait_1_1detail_1_1meter.html#ab702c5235b458229085bea3874a08561',1,'izzi::portrait::detail::meter']]]
+  ['work_32',['work',['../structizzi_1_1portrait_1_1detail_1_1meter.html#ab702c5235b458229085bea3874a08561',1,'izzi::portrait::detail::meter::work'],['../structsvg_1_1wave_1_1beach_1_1detail_1_1patch.html#aea9882618e40c77cc2080067fb00d06b',1,'svg::wave::beach::detail::patch::work']]]
 ];

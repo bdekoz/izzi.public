@@ -90,7 +90,7 @@ $(function() {
 
 <p>Construct and unfold indexed C++20 meshes, compute polar duals and inspect star-face circuits.
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &quot;<a class="el" href="izzi-polyhedral-mesh_8h.html">izzi-polyhedral-mesh.h</a>&quot;</code><br />
+<div class="textblock"><code>#include &quot;<a class="el" href="izzi-polyhedral-circuits_8h.html">izzi-polyhedral-circuits.h</a>&quot;</code><br />
 <code>#include &lt;charconv&gt;</code><br />
 <code>#include &lt;functional&gt;</code><br />
 <code>#include &lt;map&gt;</code><br />
@@ -105,7 +105,7 @@ $(function() {
 <div id="dynsection-0-summary" class="dynsummary" style="display:block;">
 </div>
 <div id="dynsection-0-content" class="dyncontent" style="display:none;">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="izzi-polyhedra_8h__incl.svg" width="100%" height="433"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="izzi-polyhedra_8h__incl.svg" width="100%" height="487"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
@@ -118,6 +118,8 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A surface with ordered boundary walks. Its faces or face interiors may cross. The explicit boundary member allows wireframe rendering without a convexity claim.  <a href="structizzi_1_1polyhedra_1_1star__surface.html#details">More...</a><br /></td></tr>
 <tr class="memitem:izzi_3A_3Apolyhedra_3A_3Ahinge" id="r_izzi_3A_3Apolyhedra_3A_3Ahinge"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1polyhedra_1_1hinge.html">izzi::polyhedra::hinge</a></td></tr>
 <tr class="memitem:izzi_3A_3Apolyhedra_3A_3Anet_5Flayout" id="r_izzi_3A_3Apolyhedra_3A_3Anet_5Flayout"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1polyhedra_1_1net__layout.html">izzi::polyhedra::net_layout</a></td></tr>
+<tr class="memitem:izzi_3A_3Apolyhedra_3A_3Anet_5Foverlap" id="r_izzi_3A_3Apolyhedra_3A_3Anet_5Foverlap"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1polyhedra_1_1net__overlap.html">izzi::polyhedra::net_overlap</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">First pair of overlapping face interiors in a prescribed net.  <a href="structizzi_1_1polyhedra_1_1net__overlap.html#details">More...</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
@@ -128,7 +130,6 @@ Namespaces</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
 Typedefs</h2></td></tr>
-<tr class="memitem:a12f3d969c17df66fd31cd6f43b5d6490" id="r_a12f3d969c17df66fd31cd6f43b5d6490"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi_1_1polyhedra.html#a12f3d969c17df66fd31cd6f43b5d6490">izzi::polyhedra::vec2</a> = std::array&lt;double, 2&gt;</td></tr>
 <tr class="memitem:a8960f4993e82c7335ad4a3f2a0b9dda4" id="r_a8960f4993e82c7335ad4a3f2a0b9dda4"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi_1_1polyhedra.html#a8960f4993e82c7335ad4a3f2a0b9dda4">izzi::polyhedra::flat_face</a> = std::map&lt;std::size_t, <a class="el" href="namespaceizzi_1_1polyhedra.html#a12f3d969c17df66fd31cd6f43b5d6490">vec2</a>&gt;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
@@ -284,9 +285,6 @@ Enumerations</h2></td></tr>
 , <a class="el" href="namespaceizzi_1_1polyhedra.html#a17826d5bed019eb25b2f0e09222e7b6aab78fdcc54652b20dd867e7f6bba8954a">izzi::polyhedra::great_stellated_dodecahedron</a>
 , <a class="el" href="namespaceizzi_1_1polyhedra.html#a17826d5bed019eb25b2f0e09222e7b6aa96f8b930caa9d02f0db816cd74f740fa">izzi::polyhedra::great_icosahedron</a>
  }</td></tr>
-<tr class="memitem:ac75e23f931fd38be1cd0216fe0f703ca" id="r_ac75e23f931fd38be1cd0216fe0f703ca"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi_1_1polyhedra.html#ac75e23f931fd38be1cd0216fe0f703ca">izzi::polyhedra::face_fill</a> { <a class="el" href="namespaceizzi_1_1polyhedra.html#ac75e23f931fd38be1cd0216fe0f703caa202bf93abd50eb997be2a31c03d9d057">izzi::polyhedra::evenodd</a>
-, <a class="el" href="namespaceizzi_1_1polyhedra.html#ac75e23f931fd38be1cd0216fe0f703caa1920ccd79561896c525ebae845d69cd4">izzi::polyhedra::nonzero</a>
- }</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
@@ -324,12 +322,12 @@ Functions</h2></td></tr>
 <tr class="memdesc:a3c40a6f24e305b77236c86de4903a33c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convex separating-axis test. A shared boundary has zero interior overlap.  <br /></td></tr>
 <tr class="memitem:a8040062808622c27c759f120fb8fbe19" id="r_a8040062808622c27c759f120fb8fbe19"><td class="memItemLeft"><a class="el" href="namespaceizzi_1_1polyhedra.html#a8960f4993e82c7335ad4a3f2a0b9dda4">flat_face</a>&#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi_1_1polyhedra_1_1detail.html#a8040062808622c27c759f120fb8fbe19">izzi::polyhedra::detail::across_hinge</a> (const std::vector&lt; <a class="el" href="namespaceizzi_1_1polyhedra.html#afa0ae2dfd27b044646481a2a654bdbb8">vec3</a> &gt; &amp;points, const std::vector&lt; std::size_t &gt; &amp;face, const <a class="el" href="namespaceizzi_1_1polyhedra.html#a8960f4993e82c7335ad4a3f2a0b9dda4">flat_face</a> &amp;parent, std::size_t ia, std::size_t ib)</td></tr>
 <tr class="memitem:a94980f6e1b663993953f0b7135a5d668" id="r_a94980f6e1b663993953f0b7135a5d668"><td class="memItemLeft"><a class="el" href="structizzi_1_1polyhedra_1_1net__layout.html">net_layout</a>&#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi_1_1polyhedra_1_1detail.html#a94980f6e1b663993953f0b7135a5d668">izzi::polyhedra::detail::start_net</a> (const <a class="el" href="structizzi_1_1polyhedra_1_1mesh.html">mesh</a> &amp;m, const <a class="el" href="structizzi_1_1polyhedra_1_1detail_1_1vertex__frame.html">vertex_frame</a> &amp;frame, std::size_t root)</td></tr>
-<tr class="memitem:a87f6d330f994fee7a103402bc58b0deb" id="r_a87f6d330f994fee7a103402bc58b0deb"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi_1_1polyhedra_1_1detail.html#a87f6d330f994fee7a103402bc58b0deb">izzi::polyhedra::detail::overlaps_net</a> (const <a class="el" href="structizzi_1_1polyhedra_1_1net__layout.html">net_layout</a> &amp;layout, const <a class="el" href="structizzi_1_1polyhedra_1_1mesh.html">mesh</a> &amp;m, std::size_t child, const <a class="el" href="namespaceizzi_1_1polyhedra.html#a8960f4993e82c7335ad4a3f2a0b9dda4">flat_face</a> &amp;candidate)</td></tr>
+<tr class="memitem:a242e7f491705ca6d56134e2909bd9a87" id="r_a242e7f491705ca6d56134e2909bd9a87"><td class="memItemLeft">std::optional&lt; std::size_t &gt;&#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi_1_1polyhedra_1_1detail.html#a242e7f491705ca6d56134e2909bd9a87">izzi::polyhedra::detail::first_overlap</a> (const <a class="el" href="structizzi_1_1polyhedra_1_1net__layout.html">net_layout</a> &amp;layout, const <a class="el" href="structizzi_1_1polyhedra_1_1mesh.html">mesh</a> &amp;m, std::size_t child, const <a class="el" href="namespaceizzi_1_1polyhedra.html#a8960f4993e82c7335ad4a3f2a0b9dda4">flat_face</a> &amp;candidate)</td></tr>
 <tr class="memitem:ace271656445971d587be522c2309a17d" id="r_ace271656445971d587be522c2309a17d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi_1_1polyhedra_1_1detail.html#ace271656445971d587be522c2309a17d">izzi::polyhedra::detail::restore_net_scale</a> (<a class="el" href="structizzi_1_1polyhedra_1_1net__layout.html">net_layout</a> &amp;layout, double extent)</td></tr>
 <tr class="memitem:ae1211f5bf5220a498258a268305259e8" id="r_ae1211f5bf5220a498258a268305259e8"><td class="memItemLeft"><a class="el" href="structizzi_1_1polyhedra_1_1net__layout.html">net_layout</a>&#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi_1_1polyhedra.html#ae1211f5bf5220a498258a268305259e8">izzi::polyhedra::unfold_with_hinges</a> (const <a class="el" href="structizzi_1_1polyhedra_1_1mesh.html">mesh</a> &amp;m)</td></tr>
 <tr class="memdesc:ae1211f5bf5220a498258a268305259e8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Isometric face placement and the spanning tree of edges that stay joined.  <br /></td></tr>
 <tr class="memitem:ab6c4313415657a73b3b99240edeb2ffd" id="r_ab6c4313415657a73b3b99240edeb2ffd"><td class="memItemLeft"><a class="el" href="structizzi_1_1polyhedra_1_1net__layout.html">net_layout</a>&#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi_1_1polyhedra.html#ab6c4313415657a73b3b99240edeb2ffd">izzi::polyhedra::unfold_with_hinges</a> (const <a class="el" href="structizzi_1_1polyhedra_1_1mesh.html">mesh</a> &amp;m, std::span&lt; const <a class="el" href="structizzi_1_1polyhedra_1_1hinge.html">hinge</a> &gt; hinges)</td></tr>
-<tr class="memdesc:ab6c4313415657a73b3b99240edeb2ffd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unfold exactly these hinges in parent-before-child order. The first parent is the root. Each hinge must be a common polygon perimeter edge.  <br /></td></tr>
+<tr class="memdesc:ab6c4313415657a73b3b99240edeb2ffd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unfold a directed spanning tree without searching for alternate hinges. Place the earliest ready input hinge first. Throw <a class="el" href="structizzi_1_1polyhedra_1_1net__overlap.html" title="First pair of overlapping face interiors in a prescribed net.">net_overlap</a> on the first collision, identifying the lowest-index conflicting face already placed.  <br /></td></tr>
 <tr class="memitem:a6a83d2b34e8feb8be8b09f67961c4194" id="r_a6a83d2b34e8feb8be8b09f67961c4194"><td class="memItemLeft">std::vector&lt; <a class="el" href="namespaceizzi_1_1polyhedra.html#a8960f4993e82c7335ad4a3f2a0b9dda4">flat_face</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi_1_1polyhedra.html#a6a83d2b34e8feb8be8b09f67961c4194">izzi::polyhedra::unfold</a> (const <a class="el" href="structizzi_1_1polyhedra_1_1mesh.html">mesh</a> &amp;m)</td></tr>
 <tr class="memdesc:a6a83d2b34e8feb8be8b09f67961c4194"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the planar faces in mesh order. Use <a class="el" href="namespaceizzi_1_1polyhedra.html#ae1211f5bf5220a498258a268305259e8" title="Isometric face placement and the spanning tree of edges that stay joined.">unfold_with_hinges()</a> for fold adjacency.  <br /></td></tr>
 </table><table class="memberdecls">

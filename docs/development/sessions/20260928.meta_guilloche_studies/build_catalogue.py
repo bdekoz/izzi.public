@@ -4,7 +4,7 @@
 Run from any directory. Pillow is used only for literal source-image crops;
 the historical artwork is neither traced nor restyled. --output-dir permits
 regeneration elsewhere for comparison. The JSON is the classification source;
-only the marked catalogue section of hamonshu.md is generated.
+only the marked catalogue section of wave-hamonshu.md is generated.
 """
 
 import argparse
@@ -19,8 +19,8 @@ from PIL import Image
 
 
 ROOT = Path(__file__).resolve().parents[4]
-SOURCE = ROOT / 'docs/generative_patterns/hamonshu-water-catalogue.json'
-GUIDE = SOURCE.with_name('hamonshu.md')
+SOURCE = ROOT / 'docs/generative/patterns/hamonshu-water-catalogue.json'
+GUIDE = SOURCE.with_name('wave-hamonshu.md')
 BEGIN_CATALOGUE = '<!-- BEGIN generated-hamonshu-water-catalogue -->'
 END_CATALOGUE = '<!-- END generated-hamonshu-water-catalogue -->'
 
@@ -28,7 +28,7 @@ END_CATALOGUE = '<!-- END generated-hamonshu-water-catalogue -->'
 def write_guide(out, catalogue):
     document = GUIDE.read_text()
     if document.count(BEGIN_CATALOGUE) != 1 or document.count(END_CATALOGUE) != 1:
-        raise ValueError('hamonshu.md must contain exactly one catalogue marker pair')
+        raise ValueError(f'{GUIDE.name} must contain exactly one catalogue marker pair')
     before, remaining = document.split(BEGIN_CATALOGUE)
     _, after = remaining.split(END_CATALOGUE)
     if out != GUIDE.parent:
@@ -184,24 +184,27 @@ def main():
                      f'Crop: {source["id"]}. {escape(group["construction"])}</p>'
                      f'<details><summary>Source scans</summary><ul>{"".join(items)}</ul></details></section>')
     options = ''.join(f'<option value="{g["id"]}">{escape(g["name"])}</option>' for g in groups)
+    manual = Path(os.path.relpath(ROOT / 'index.md', out)).as_posix()
+    patterns = Path(os.path.relpath(GUIDE.parent / 'index.md', out)).as_posix()
+    wave = Path(os.path.relpath(GUIDE.parent / 'wave.md', out)).as_posix()
     html = '''<!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hamonshū · graphic water forms</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f4f3ed;color:#203e42;font:17px/1.5 system-ui,sans-serif}
 header,main,footer{max-width:1180px;margin:auto;padding:24px}h1{font-size:36px;margin:8px 0}
-p{max-width:850px}a{color:#12636c}nav{display:flex;gap:24px;flex-wrap:wrap;padding:16px 0}
+p{max-width:850px}a{color:#12636c}nav:not([aria-label]){display:flex;gap:24px;flex-wrap:wrap;padding:16px 0}
 select{font:inherit;padding:7px;border:1px solid #708985;border-radius:4px;background:white}
 main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px}
 section{background:white;border:1px solid #d8ddd6;border-radius:8px;padding:22px}h2{font-size:23px;margin-top:0}
 img{width:100%;height:245px;object-fit:contain;background:#ece8dc}.muted{font-size:14px;color:#526966}
 summary{cursor:pointer;padding:8px 0}li{margin:10px 0;font-size:14px}[hidden]{display:none!important}
 </style>
-<header><p class="muted">Mori Yūzan · three volumes · reviewed 28 September 2026</p>
+<header><nav aria-label="Breadcrumb"><a href="''' + manual + '''">Manual</a> › <a href="''' + patterns + '''">Patterns</a> › <a href="''' + wave + '''">Wave</a></nav><p class="muted">Mori Yūzan · three volumes · reviewed 28 September 2026</p>
 <h1>Hamonshū: graphic water forms</h1>
 <p>Seven groups for browsing currents, waves and water ornament. The previews contain only water drawings.
 Group names are modern descriptions. Source scans may include writing, which is excluded from classification.</p>
-<p><a href="hamonshu.md#graphic-water-catalogue">Hamonshū guide and complete 86-scan index</a> ·
+<p><a href="''' + GUIDE.name + '''#graphic-water-catalogue">Hamonshū guide and complete 86-scan index</a> ·
 <a href="hamonshu-water-catalogue.json">Classification data</a></p>
 <nav><label>Form <select id="form"><option value="all">All seven groups</option>''' + options + '''</select></label>
 <label>Source volume <select id="volume"><option value="all">All volumes</option><option value="1">1</option>
