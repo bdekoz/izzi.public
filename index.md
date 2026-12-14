@@ -4,6 +4,9 @@
 
 [Prerequisites](docs/prerequisites.md) · [Install Izzi](docs/installing.md) · [Build and test](docs/building.md) · [Dependencies](docs/dependencies.md) · [API reference](docs/html/index.html)
 
+Run `make docs-pdf` for a [searchable edition](docs/building.md#pdf-manual)
+of this manual and the C++ reference at `outputs/izzi-manual.pdf`.
+
 ## Generative families
 
 | Family | Start here |

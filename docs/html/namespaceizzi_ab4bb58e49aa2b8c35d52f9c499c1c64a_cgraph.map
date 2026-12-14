@@ -1,0 +1,5 @@
+<map id="izzi::random_color" name="izzi::random_color">
+<area shape="rect" id="Node000001" title="Default&#45;seed deterministic overload." alt="" coords="5,5,127,29"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi.html#a9bbd51fe0e039662c696f52e500a73a9" title="Random entry with explicit seeded RNG." alt="" coords="175,5,296,29"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="127,15,162,17,156,17,127,20"/>
+</map>

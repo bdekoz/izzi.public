@@ -1,0 +1,11 @@
+<map id="izzi::matrix_detail::abbreviated" name="izzi::matrix_detail::abbreviated">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,27,123,64"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi_1_1matrix__detail.html#a99e126889d7f545017a629a77a2d77c9" title=" " alt="" coords="171,27,288,64"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="123,43,158,45,153,46,123,48"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi.html#a06ec4ecf10549022351639204ecba5f8" title="Escape unescaped data for an XML text node." alt="" coords="336,5,472,29"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="288,33,323,30,318,31,289,38"/>
+<area shape="rect" id="Node000005" href="$namespaceizzi_1_1matrix__detail.html#a76a0da1c6731ad719ab0fb14f048f56d" title=" " alt="" coords="346,54,463,90"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="289,51,333,61,327,61,288,57"/>
+<area shape="rect" id="Node000004" href="$namespaceizzi_1_1detail.html#a55b8b485b381040b925e7434b5e45f94" title="Escape unescaped character data at its XML serialization boundary. Existing entity spellings are data..." alt="" coords="520,5,671,29"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="472,15,508,17,502,17,473,20"/>
+</map>

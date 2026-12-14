@@ -1,0 +1,7 @@
+<map id="izzi::deserialize_json_to_dom_array" name="izzi::deserialize_json_to_dom_array">
+<area shape="rect" id="Node000001" title="Load JSON file to in&#45;memory DOM array." alt="" coords="5,5,141,42"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi.html#ae5200a408febbd722749f64d22ab8ebe" title="Deserialize input file." alt="" coords="189,5,324,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="141,21,176,23,171,24,141,26"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi.html#aa05e561c94f9341f2c107b3cf7ded157" title="Deserialize input string." alt="" coords="372,5,507,42"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="324,21,359,24,354,24,324,26"/>
+</map>

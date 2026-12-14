@@ -3,8 +3,8 @@
 [Manual](../../../index.md) › [Patterns](index.md) › [Wave](wave.md)
 
 Hamonshū is the graphic-water subgroup of the [Wave family](wave.md).
-Include `<izzi-wave.h>` to use `svg::wave::hamonshu`, an alias for
-the original `svg::hamonshu` namespace. For marks left in sediment, see
+Include `<izzi-wave.h>` to use `izzi::wave::hamonshu`, an alias for
+the `izzi::hamonshu` namespace. For marks left in sediment, see
 the [Beach Features guide](wave-beach-features.md).
 
 This is the canonical guide to Izzi's Hamonshū source collection,
@@ -132,23 +132,23 @@ volume preserves the existing books and their saved-draft identities.
 
 ## API surface
 
-- `svg::hamonshu::pattern_spec` (first/last page, motif, name);
+- `izzi::hamonshu::pattern_spec` (first/last page, motif, name);
   `pattern_specs` array.
-- `svg::hamonshu::curated_motif_selection` + `curated_motif_selections`
+- `izzi::hamonshu::curated_motif_selection` + `curated_motif_selections`
   array; `curated_curvature_ratios`; `curated_variation_count`.
-- `svg::hamonshu::pattern_box` (bounds with width/height helpers).
-- `svg::hamonshu::motif_kind` (enum) and `motif_config`.
+- `izzi::hamonshu::pattern_box` (bounds with width/height helpers).
+- `izzi::hamonshu::motif_kind` (enum) and `motif_config`.
 - `motif_polyline`, `motif_geometry`, `motif_budget`,
   `make_motif_geometry` and `serialize_motif_geometry`: structured paths,
   closure, bounds and counts beneath the legacy string renderer.
 - `water_interpretations`: seven label-independent geometry keys with
   explicit form and arrangement metadata.
 - Rendering helpers (`draw...` / `append...` family, detail namespace
-  `svg::hamonshu::detail`).
+  `izzi::hamonshu::detail`).
 
 ## Structured geometry
 
-Use `svg::hamonshu::make_motif_geometry` for sampled paths, closure, bounds
+Use `izzi::hamonshu::make_motif_geometry` for sampled paths, closure, bounds
 and point counts. It counts construction before allocating point arrays;
 default `motif_budget` limits are 20,000 paths and 2,000,000 points.
 `serialize_motif_geometry` produces the legacy SVG path-data representation.
@@ -161,7 +161,7 @@ the actual geometry, which can extend beyond the nominal placement box.
 
 int main()
 {
-  using namespace svg::hamonshu;
+  using namespace izzi::hamonshu;
   motif_config config;
   config.curvature = 1.3;
   const auto geometry = make_motif_geometry(
@@ -236,10 +236,10 @@ grid and the cartofreako ocean generator.
 
 `src/izzi-svg-curves-hamonshu.h` provides a C++20, header-only catalogue and
 deterministic procedural SVG paths for the 153 wave studies indexed to Mori
-Yūzan's 1903 *Hamonshū*, volume 2. The `svg::hamonshu::motif_config` API
+Yūzan's 1903 *Hamonshū*, volume 2. The `izzi::hamonshu::motif_config` API
 parameterizes line density, curvature, phase, rotation, reflection, and
 sampling resolution, and emits normalized motif linework inside a
-caller-supplied `svg::hamonshu::pattern_box`; clipping, styling, and SVG
+caller-supplied `izzi::hamonshu::pattern_box`; clipping, styling, and SVG
 layer assembly remain with the caller.
 
 Build and run the curated parameter grid from the repository root:
@@ -316,8 +316,8 @@ orientation, reflection, sampling, and SVG color remain fixed.
 
 These paths are clean vector interpretations intended for map texture, not
 pixel-by-pixel facsimile tracings of the paper scans.  Curves, ellipses, and
-spirals are sampled into `svg::vrange` values and serialized with Izzi's
-`svg::make_path_data_from_points`; Izzi also creates every final SVG path.
+spirals are sampled into `izzi::vrange` values and serialized with Izzi's
+`izzi::make_path_data_from_points`; Izzi also creates every final SVG path.
 
 <!-- BEGIN generated-hamonshu-water-catalogue -->
 

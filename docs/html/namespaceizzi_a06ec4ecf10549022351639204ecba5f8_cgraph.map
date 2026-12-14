@@ -1,0 +1,5 @@
+<map id="izzi::escape_xml_text" name="izzi::escape_xml_text">
+<area shape="rect" id="Node000001" title="Escape unescaped data for an XML text node." alt="" coords="5,5,142,29"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi_1_1detail.html#a55b8b485b381040b925e7434b5e45f94" title="Escape unescaped character data at its XML serialization boundary. Existing entity spellings are data..." alt="" coords="190,5,340,29"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="142,15,177,17,172,17,142,20"/>
+</map>

@@ -1,0 +1,11 @@
+<map id="izzi::defs_element" name="izzi::defs_element">
+<area shape="rect" id="Node000001" title=" " alt="" coords="85,77,207,101"/>
+<area shape="rect" id="Node000003" href="$group__elements.html#structizzi_1_1gradient__element" title=" " alt="" coords="74,149,218,172"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="147,114,148,149,144,147,145,118"/>
+<area shape="rect" id="Node000002" href="$group__elements.html#structizzi_1_1element__base" title="Abstract base class for all SVG Elements." alt="" coords="84,5,208,29"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="147,42,149,77,143,76,145,47"/>
+<area shape="rect" id="Node000004" href="$group__elements.html#structizzi_1_1linear__gradient" title="Linear gradients https://developer.mozilla.org/en&#45;US/docs/Web/SVG/Element/linearGradient." alt="" coords="5,220,135,244"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="125,183,84,222,80,218,120,184"/>
+<area shape="rect" id="Node000005" href="$group__elements.html#structizzi_1_1radial__gradient" title="Circular gradients https://developer.mozilla.org/en&#45;US/docs/Web/SVG/Element/radialGradient." alt="" coords="159,220,288,244"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="171,180,214,220,209,220,168,185"/>
+</map>

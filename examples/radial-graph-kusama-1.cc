@@ -5,9 +5,9 @@ void
 init_render_state()
 {
   using namespace std;
-  using namespace svg;
+  using namespace izzi;
 
-  using select = svg::select;
+  using select = izzi::select;
 
   // Set radial range for this viz.
   point_2t& rrange = get_radial_range();
@@ -28,7 +28,7 @@ void
 test_text(std::string ofile)
 {
   using namespace std;
-  using namespace svg;
+  using namespace izzi;
 
   area<> a = k::letter_096_h;
   auto [ width, height ] = a;
@@ -53,7 +53,7 @@ test_text(std::string ofile)
   obj.add_element(c);
 
   // Put together data set.
-  svg::id_value_umap ivm;
+  izzi::id_value_umap ivm;
   for (uint i = 0; i < 9; i++)
     ivm.insert(make_pair(to_string(i), i));
 

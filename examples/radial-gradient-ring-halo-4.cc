@@ -2,7 +2,7 @@
 #include "izzi-svg.h"
 
 using namespace std;
-using namespace svg;
+using namespace izzi;
 
 void
 test_radial_gradient(svg_element& obj)

@@ -1,0 +1,29 @@
+<map id="izzi::svg_element::svg_element" name="izzi::svg_element::svg_element">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,161,130,198"/>
+<area shape="rect" id="Node000002" href="$group__elements.html#ac11a4b2a351d667038c28b23108b89ee" title=" " alt="" coords="178,161,302,198"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="130,177,165,179,160,180,130,182"/>
+<area shape="rect" id="Node000003" href="$group__elements.html#acb6e5a1dc7ddebaddea7bae177484f1e" title=" " alt="" coords="350,161,474,198"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="302,177,337,179,332,180,303,182"/>
+<area shape="rect" id="Node000004" href="$group__elements.html#a2e26898423b23d3cef955bb4b4edabb8" title=" " alt="" coords="522,38,647,75"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="438,158,543,85,548,83,441,163"/>
+<area shape="rect" id="Node000009" href="$group__elements.html#abf3f5666b772f14149df12c692bcfd2e" title=" " alt="" coords="522,130,647,167"/>
+<area shape="poly" id="edge8_Node000003_Node000009" title=" " alt="" coords="474,166,504,163,510,162,475,171"/>
+<area shape="rect" id="Node000013" href="$group__elements.html#a1df678f8ed9dab5e7ed71ba4e6a41959" title="Default." alt="" coords="522,192,647,228"/>
+<area shape="poly" id="edge13_Node000003_Node000013" title=" " alt="" coords="471,196,509,205,504,205,471,201"/>
+<area shape="rect" id="Node000005" href="$group__elements.html#ad2a387bd4100b4791fbfd271a59e3fbe" title=" " alt="" coords="867,12,991,48"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="620,35,655,20,694,9,734,4,775,3,854,13,849,14,775,8,735,9,695,14,657,25,622,40"/>
+<area shape="rect" id="Node000007" href="$group__elements.html#ga51f1ae8bc7e875c4dbe5861bfea03d25" title=" " alt="" coords="695,24,818,60"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="647,49,682,48,677,49,648,54"/>
+<area shape="rect" id="Node000008" href="$group__elements.html#a6a2ca9beaa02cd6d1730a4d1e3ca582f" title=" " alt="" coords="695,85,818,122"/>
+<area shape="poly" id="edge7_Node000004_Node000008" title=" " alt="" coords="647,71,683,83,678,83,647,76"/>
+<area shape="rect" id="Node000006" href="$group__elements.html#a4d4b95e3acbfbb1ba5423a70e1cffde6" title=" " alt="" coords="1039,18,1186,42"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="991,27,1026,30,1021,30,992,33"/>
+<area shape="rect" id="Node000010" href="$group__elements.html#a61690e2ef815310b93ad3e61e3d670b4" title=" " alt="" coords="695,146,819,183"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="647,152,682,158,677,158,647,157"/>
+<area shape="poly" id="edge10_Node000010_Node000005" title=" " alt="" coords="799,143,817,132,862,95,899,61,904,58,866,99,821,136,801,148"/>
+<area shape="rect" id="Node000011" href="$group__elements.html#ga39c5d43e7c3bf1fd78ffb4fea39237c9" title=" " alt="" coords="870,116,988,152"/>
+<area shape="poly" id="edge11_Node000010_Node000011" title=" " alt="" coords="819,151,852,148,857,147,820,156"/>
+<area shape="rect" id="Node000012" href="$group__elements.html#a271ee3c57e8450b5377fd60ebe188abb" title=" " alt="" coords="870,177,988,214"/>
+<area shape="poly" id="edge12_Node000010_Node000012" title=" " alt="" coords="820,173,857,182,852,182,819,178"/>
+<area shape="poly" id="edge14_Node000013_Node000003" title=" " alt="" coords="523,191,489,187,490,182,529,191"/>
+</map>

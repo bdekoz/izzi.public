@@ -28,10 +28,10 @@ void write(const std::string& path, const std::string& body)
   out.close();
 }
 
-std::string html(const svg::geojson_matrix_result& result, const std::string& image)
+std::string html(const izzi::geojson_matrix_result& result, const std::string& image)
 {
   const auto& doc = result.matrix;
-  const auto esc = svg::escape_xml_text;
+  const auto esc = izzi::escape_xml_text;
   std::string out = "<!doctype html><html lang=\"en\"><meta charset=\"utf-8\">"
     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>"
     + esc(doc.title) + "</title>";
@@ -56,9 +56,9 @@ caption{text-align:left;font-size:16px;padding:12px 0}summary{cursor:pointer}
     "<div class=\"viewport\" tabindex=\"0\" aria-label=\"Scrollable count and share matrix\">"
     + image + "</div><details open><summary>Exact-value table</summary>"
     "<div class=\"viewport\" tabindex=\"0\" aria-label=\"Scrollable exact-value table\">"
-    + svg::render_count_share_table(doc) + "</div></details><p class=\"source\">Source: ";
+    + izzi::render_count_share_table(doc) + "</div></details><p class=\"source\">Source: ";
   if (doc.source.starts_with("https://") || doc.source.starts_with("http://"))
-    out += "<a href=\"" + svg::escape_xml_attribute(doc.source) + "\">" + esc(doc.source) + "</a>";
+    out += "<a href=\"" + izzi::escape_xml_attribute(doc.source) + "\">" + esc(doc.source) + "</a>";
   else out += esc(doc.source);
   out += "<br>Data version: " + esc(result.data_version) + "; source features: "
     + std::to_string(result.source_features) + "; source swarm_size_min: "
@@ -90,8 +90,8 @@ int main(int argc, char** argv)
             "[--row-shift 24] [--source URL] [--cumulative summary.json]\n";
           return 1;
         }
-      svg::geojson_matrix_options options;
-      svg::matrix_options layout;
+      izzi::geojson_matrix_options options;
+      izzi::matrix_options layout;
       std::string cumulative_path;
       options.source = argv[1];
       for (int i = 3; i < argc; i += 2)
@@ -130,26 +130,26 @@ int main(int argc, char** argv)
         throw std::invalid_argument("invalid JSON at byte " + std::to_string(json.GetErrorOffset()));
       if (options.category == "paired")
         {
-          auto data = svg::paired_swarm_from_geojson(json, options.source);
+          auto data = izzi::paired_swarm_from_geojson(json, options.source);
           std::erase_if(data.records, [&](const auto& r) {
             return options.minimum_size > 0
               && std::max(r.roles[0].counts[0].value_or(0),r.roles[1].counts[0].value_or(0)) < options.minimum_size;
           });
-          svg::geojson_matrix_result down, up;
+          izzi::geojson_matrix_result down, up;
           for (auto* result : {&down, &up})
             {
               result->data_version = data.version; result->resolution = data.resolution;
               result->partition = "hexagon"; result->source_features = json["features"].Size();
-              result->source_minimum = svg::matrix_detail::integer_metadata(json,"swarm_size_min");
+              result->source_minimum = izzi::matrix_detail::integer_metadata(json,"swarm_size_min");
               result->eligible_features = data.records.size();
             }
-          down.matrix = svg::paired_role_matrix(data,0,options.limit);
-          up.matrix = svg::paired_role_matrix(data,1,options.limit);
+          down.matrix = izzi::paired_role_matrix(data,0,options.limit);
+          up.matrix = izzi::paired_role_matrix(data,1,options.limit);
           layout.count_maximum = 0;
           for (const auto* result : {&down,&up}) for (const auto& row : result->matrix.rows)
             for (const auto count : row.counts) if (count) layout.count_maximum = std::max(*layout.count_maximum,*count);
-          const auto down_image = svg::render_count_share_matrix(down.matrix,layout);
-          const auto up_image = svg::render_count_share_matrix(up.matrix,layout);
+          const auto down_image = izzi::render_count_share_matrix(down.matrix,layout);
+          const auto up_image = izzi::render_count_share_matrix(up.matrix,layout);
           auto embedded_up = up_image;
           const auto replace = [&](const std::string& from,const std::string& to) {
             std::size_t pos=0;while((pos=embedded_up.find(from,pos))!=std::string::npos){embedded_up.replace(pos,from.size(),to);pos+=to.size();}
@@ -157,10 +157,10 @@ int main(int argc, char** argv)
           replace("matrix-missing","upload-matrix-missing");replace("id=\"cell-","id=\"upload-cell-");
           replace("id=\"count-share-matrix","id=\"upload-count-share-matrix");
           std::string additional = "<h2>Uploaders — same selected rows and count scale</h2><div class=\"viewport\" tabindex=\"0\" aria-label=\"Uploader matrix\">"
-            + embedded_up + "</div><div class=\"viewport\" tabindex=\"0\" aria-label=\"Uploader exact values\">" + svg::render_count_share_table(up.matrix) + "</div>";
+            + embedded_up + "</div><div class=\"viewport\" tabindex=\"0\" aria-label=\"Uploader exact values\">" + izzi::render_count_share_table(up.matrix) + "</div>";
           rapidjson::Document review;review.SetObject();auto& alloc=review.GetAllocator();
           review.AddMember("schema","izzi.paired-swarm-review/1",alloc);
-          rapidjson::Document d,u;d.Parse(svg::matrix_review_json(down).c_str());u.Parse(svg::matrix_review_json(up).c_str());
+          rapidjson::Document d,u;d.Parse(izzi::matrix_review_json(down).c_str());u.Parse(izzi::matrix_review_json(up).c_str());
           rapidjson::Value dv,uv;dv.CopyFrom(d,alloc);uv.CopyFrom(u,alloc);
           review.AddMember("downloaders",dv,alloc);review.AddMember("uploaders",uv,alloc);
           if (!cumulative_path.empty())
@@ -169,10 +169,10 @@ int main(int argc, char** argv)
               const std::string bytes{std::istreambuf_iterator<char>(file),{}};
               rapidjson::Document summary;summary.Parse<rapidjson::kParseValidateEncodingFlag>(bytes.data(),bytes.size());
               if(summary.HasParseError())throw std::invalid_argument("invalid cumulative JSON");
-              const auto transfer=svg::transfer_from_cumulative(summary,cumulative_path);
-              svg::require_transfer_scope(transfer,data.collection,data.period);
-              additional+="<h2>Collection transfer summary</h2><p>"+svg::escape_xml_text(transfer.collection+" · "+transfer.period)+". Collection-scoped payload-weighted transfer measure, not local H3 volume or a completed-transfer byte counter.</p><table><caption>Transfer volume, decimal units</caption><thead><tr><th scope=\"col\">Role</th><th scope=\"col\">Source size</th><th scope=\"col\">Source unit</th><th scope=\"col\">Normalized GB</th></tr></thead><tbody>";
-              for(int r=0;r<2;++r){const auto& v=transfer.roles[r];additional+="<tr><th scope=\"row\">"+std::string(r?"Uploaders":"Downloaders")+"</th><td>"+(v.original_size?svg::matrix_detail::number(*v.original_size,12):"N/A")+"</td><td>"+svg::escape_xml_text(v.original_unit)+"</td><td>"+(v.gigabytes?svg::matrix_detail::number(*v.gigabytes,6):"N/A")+"</td></tr>";}
+              const auto transfer=izzi::transfer_from_cumulative(summary,cumulative_path);
+              izzi::require_transfer_scope(transfer,data.collection,data.period);
+              additional+="<h2>Collection transfer summary</h2><p>"+izzi::escape_xml_text(transfer.collection+" · "+transfer.period)+". Collection-scoped payload-weighted transfer measure, not local H3 volume or a completed-transfer byte counter.</p><table><caption>Transfer volume, decimal units</caption><thead><tr><th scope=\"col\">Role</th><th scope=\"col\">Source size</th><th scope=\"col\">Source unit</th><th scope=\"col\">Normalized GB</th></tr></thead><tbody>";
+              for(int r=0;r<2;++r){const auto& v=transfer.roles[r];additional+="<tr><th scope=\"row\">"+std::string(r?"Uploaders":"Downloaders")+"</th><td>"+(v.original_size?izzi::matrix_detail::number(*v.original_size,12):"N/A")+"</td><td>"+izzi::escape_xml_text(v.original_unit)+"</td><td>"+(v.gigabytes?izzi::matrix_detail::number(*v.gigabytes,6):"N/A")+"</td></tr>";}
               additional+="</tbody></table>";
               if(summary.HasMember("data_transfer")){rapidjson::Value v;v.CopyFrom(summary["data_transfer"],alloc);review.AddMember("collection_data_transfer",v,alloc);}
             }
@@ -185,10 +185,10 @@ int main(int argc, char** argv)
           return 0;
         }
       if (!cumulative_path.empty()) throw std::invalid_argument("--cumulative requires --category paired");
-      const auto result = svg::matrix_from_geojson(json, options);
-      const auto image = svg::render_count_share_matrix(result.matrix, layout);
+      const auto result = izzi::matrix_from_geojson(json, options);
+      const auto image = izzi::render_count_share_matrix(result.matrix, layout);
       const auto page = html(result, image);
-      const auto review = svg::matrix_review_json(result);
+      const auto review = izzi::matrix_review_json(result);
       const std::filesystem::path stem(argv[2]);
       if (!stem.parent_path().empty()) std::filesystem::create_directories(stem.parent_path());
       write(stem.string() + ".svg", image);

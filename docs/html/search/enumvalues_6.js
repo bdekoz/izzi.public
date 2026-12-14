@@ -1,15 +1,15 @@
 var searchData=
 [
   ['facet_5ftones_0',['facet_tones',['../namespaceizzi_1_1guilloche.html#abb9a07dc65d2dc7127a49f43ae8bef9ba890564b34ec7b4261ddbb6c8fce3ba77',1,'izzi::guilloche']]],
-  ['fan_1',['fan',['../namespacesvg_1_1hamonshu.html#a6ef0408fcb2cb24c37c7db772489a6dea50bd8c21bfafa6e4e962f6a948b1ef92',1,'svg::hamonshu']]],
+  ['fan_1',['fan',['../namespaceizzi_1_1hamonshu.html#a714f4a2ab27196c696a173a372170f80a50bd8c21bfafa6e4e962f6a948b1ef92',1,'izzi::hamonshu']]],
   ['fan_5fpalm_2',['fan_palm',['../namespaceizzi_1_1guilloche.html#a094bcb02852bf8a6bfe223a35ed60a5cac32de36e1ef00071ba396b077e1e70b5',1,'izzi::guilloche']]],
   ['feather_5fpalm_3',['feather_palm',['../namespaceizzi_1_1guilloche.html#a094bcb02852bf8a6bfe223a35ed60a5ca4989a1d7a1ff18133dfc64a753ee5b35',1,'izzi::guilloche']]],
-  ['feblend_4',['feBlend',['../group__elements.html#ac64d934321130203c62ad7b07c5da07ca6e26ef44dfe2681a1351ab309c2494c6',1,'svg::filter_element']]],
-  ['fecolormatrix_5',['feColorMatrix',['../group__elements.html#ac64d934321130203c62ad7b07c5da07ca86d214f1e043af447b44daab17b7f64e',1,'svg::filter_element']]],
-  ['fecomponenttransfer_6',['feComponentTransfer',['../group__elements.html#ac64d934321130203c62ad7b07c5da07caa41c2ea9ede6c6e1981ac49ce436da62',1,'svg::filter_element']]],
-  ['fegaussianblur_7',['feGaussianBlur',['../group__elements.html#ac64d934321130203c62ad7b07c5da07caa0040de2355324fe2fb18afb650a23d1',1,'svg::filter_element']]],
-  ['feimage_8',['feImage',['../group__elements.html#ac64d934321130203c62ad7b07c5da07ca87910d77ca0b3e7ebc67baba5d9a7ba4',1,'svg::filter_element']]],
-  ['feoffset_9',['feOffset',['../group__elements.html#ac64d934321130203c62ad7b07c5da07ca13d0630294a66622d393a4dfc943e161',1,'svg::filter_element']]],
+  ['feblend_4',['feBlend',['../group__elements.html#aa7b2c7ec9911efbc53516c6c09b177e3a6e26ef44dfe2681a1351ab309c2494c6',1,'izzi::filter_element']]],
+  ['fecolormatrix_5',['feColorMatrix',['../group__elements.html#aa7b2c7ec9911efbc53516c6c09b177e3a86d214f1e043af447b44daab17b7f64e',1,'izzi::filter_element']]],
+  ['fecomponenttransfer_6',['feComponentTransfer',['../group__elements.html#aa7b2c7ec9911efbc53516c6c09b177e3aa41c2ea9ede6c6e1981ac49ce436da62',1,'izzi::filter_element']]],
+  ['fegaussianblur_7',['feGaussianBlur',['../group__elements.html#aa7b2c7ec9911efbc53516c6c09b177e3aa0040de2355324fe2fb18afb650a23d1',1,'izzi::filter_element']]],
+  ['feimage_8',['feImage',['../group__elements.html#aa7b2c7ec9911efbc53516c6c09b177e3a87910d77ca0b3e7ebc67baba5d9a7ba4',1,'izzi::filter_element']]],
+  ['feoffset_9',['feOffset',['../group__elements.html#aa7b2c7ec9911efbc53516c6c09b177e3a13d0630294a66622d393a4dfc943e161',1,'izzi::filter_element']]],
   ['filled_5fcircle_10',['filled_circle',['../namespaceizzi_1_1guilloche.html#a1c5823a9f635d53f0d4f78c8ade949bda8435b3ea8451aa55882946a05e157649',1,'izzi::guilloche']]],
   ['filled_5fpolygon_11',['filled_polygon',['../namespaceizzi_1_1guilloche.html#a1c5823a9f635d53f0d4f78c8ade949bda36ca7c9be861b6170cd04bbca3f50980',1,'izzi::guilloche']]],
   ['filled_5frect_12',['filled_rect',['../namespaceizzi_1_1guilloche.html#a1c5823a9f635d53f0d4f78c8ade949bda6973922cda86174e92d48b273a44c171',1,'izzi::guilloche']]],
@@ -22,12 +22,12 @@ var searchData=
   ['folded_19',['folded',['../namespaceizzi_1_1guilloche.html#a212afb01ee576911d562c7808d622d82a5e709f91a78b44b33ccb5233b8b505b3',1,'izzi::guilloche']]],
   ['folded_5fstar_20',['folded_star',['../namespaceizzi_1_1engraving.html#a575be10c7959844407014feb7e96d169aff8074fb40ded21e5255c06c31b5d4a9',1,'izzi::engraving']]],
   ['foliate_21',['foliate',['../namespaceizzi_1_1guilloche.html#a553985e613c78dd2c1716d2fea5b62c0ae47eacc15805ca7fa3f534441df879af',1,'izzi::guilloche']]],
-  ['foreigncrimson_22',['foreigncrimson',['../namespacesvg.html#a0e622bba4eee0e6528a9261d6aa251d1ab0ed08f51595f81841c56901776ceec8',1,'svg']]],
+  ['foreigncrimson_22',['foreigncrimson',['../namespaceizzi.html#a1cb2d02dcd46dbd188c4118f5ddb4979ab0ed08f51595f81841c56901776ceec8',1,'izzi']]],
   ['forward_23',['forward',['../namespaceizzi_1_1edge__tension.html#a3f4be05ee3757fa56dc2a8720b5ff1c8a965dbaac085fc891bfbbd4f9d145bbc8',1,'izzi::edge_tension']]],
-  ['fountain_24',['fountain',['../namespacesvg_1_1hamonshu.html#a6ef0408fcb2cb24c37c7db772489a6dea79de7a615c87693691e95d90d8c0ca96',1,'svg::hamonshu']]],
+  ['fountain_24',['fountain',['../namespaceizzi_1_1hamonshu.html#a714f4a2ab27196c696a173a372170f80a79de7a615c87693691e95d90d8c0ca96',1,'izzi::hamonshu']]],
   ['fox_25',['fox',['../namespaceizzi_1_1guilloche.html#a094bcb02852bf8a6bfe223a35ed60a5ca2b95d1f09b8b66c5c43622a4d9ec9a04',1,'izzi::guilloche']]],
   ['frame_26',['frame',['../namespaceizzi_1_1engraving.html#ac8b16ffdb8bc0d44b789fa144570c8bdadcf3e36ee8115282aad46485cab6a4be',1,'izzi::engraving']]],
   ['framed_27',['framed',['../namespaceizzi_1_1guilloche.html#aa3a8cda5e3a9c90dc13eb79643a7d5ceaeaeae9781ada28434d289493598ec6ff',1,'izzi::guilloche']]],
   ['full_5fflower_28',['full_flower',['../namespaceizzi_1_1guilloche.html#ad48ea0275e5de9ded0466db50c337106a6f140d9a492faa8eec80b939e15038e8',1,'izzi::guilloche']]],
-  ['futaai_29',['futaai',['../namespacesvg.html#a0e622bba4eee0e6528a9261d6aa251d1a3013e15655b013c7483949bb0ca16edc',1,'svg']]]
+  ['futaai_29',['futaai',['../namespaceizzi.html#a1cb2d02dcd46dbd188c4118f5ddb4979a3013e15655b013c7483949bb0ca16edc',1,'izzi']]]
 ];

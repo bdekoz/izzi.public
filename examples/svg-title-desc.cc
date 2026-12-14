@@ -4,7 +4,7 @@ void
 test_title_desc(std::string ofile)
 {
   using namespace std;
-  using namespace svg;
+  using namespace izzi;
   using atype = area<>::atype;
 
   area<> a = k::a4_096_v;

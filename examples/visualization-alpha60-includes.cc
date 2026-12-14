@@ -7,7 +7,7 @@ void
 test_visualization(std::string ofile)
 {
   using namespace std;
-  using namespace svg;
+  using namespace izzi;
 
   // Re-creates the alpha60-results-animation _includes line-graph shape
   // (animation-downloads-by-week-normalized-start.svg). The real data

@@ -1,0 +1,8 @@
+<map id="izzi::graph::detail::validate_radial_data" name="izzi::graph::detail::validate_radial_data">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,145,42"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi_1_1graph_1_1detail.html#a101c375bf32ae015b44f2c911594b099" title=" " alt="" coords="368,5,486,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="145,19,193,18,320,18,355,21,350,22,320,24,193,24,146,24"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi_1_1graph_1_1detail.html#a80862291369dc3bda8a55d46d466af00" title=" " alt="" coords="193,33,320,70"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="145,32,180,39,175,40,145,37"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="320,39,350,36,355,36,321,44"/>
+</map>

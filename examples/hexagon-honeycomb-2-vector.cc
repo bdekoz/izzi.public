@@ -4,7 +4,7 @@ void
 test_hex(std::string ofile)
 {
   using namespace std;
-  using namespace svg;
+  using namespace izzi;
 
   area<> a = k::letter_096_v;
   svg_element obj(ofile, a);
@@ -20,17 +20,17 @@ test_hex(std::string ofile)
 
   // Hexagon honeycomb 2
   const style styl2 = { color::blue, opc, color::black, 0, 0};
-  string xformr2 = svg::transform::rotate(15, x, y);
+  string xformr2 = izzi::transform::rotate(15, x, y);
   auto honey2 = make_hexagon_honeycomb(cp, len, 20, false, styl2, xformr2);
 
   // Hexagon honeycomb 3
   const style styl3 = { color::green, opc, color::black, 0, 0};
-  string xformr3 = svg::transform::rotate(30, x, y);
+  string xformr3 = izzi::transform::rotate(30, x, y);
   auto honey3 = make_hexagon_honeycomb(cp, len, 19, false, styl3, xformr3);
 
   // Hexagon honeycomb 4
   const style styl4 = { color::green, opc, color::wcag_gray, 0, 0};
-  string xformr4 = svg::transform::rotate(45, x, y);
+  string xformr4 = izzi::transform::rotate(45, x, y);
   auto honey4 = make_hexagon_honeycomb(cp, len, 18, false, styl4, xformr4);
 
   obj.add_element(honey1);

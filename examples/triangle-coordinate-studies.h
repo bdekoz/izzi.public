@@ -187,10 +187,10 @@ inline ph::mesh center_pyramid(int n, unsigned tuck = 0, bool other_center = fal
 inline std::vector<panel> folded_lattice(int n, const std::vector<crease>& creases)
 { return mesh_panels(folded_mesh(n, creases)); }
 
-inline svg::vvranges polar_cells(int sectors, int bands, double hole, int steps)
+inline izzi::vvranges polar_cells(int sectors, int bands, double hole, int steps)
 {
-  svg::vvranges outlines;
-  for (auto& cell : svg::triangle_fills::polar_cells({sectors, bands, hole, steps}))
+  izzi::vvranges outlines;
+  for (auto& cell : izzi::triangle_fills::polar_cells({sectors, bands, hole, steps}))
     outlines.push_back(std::move(cell.outline));
   return outlines;
 }

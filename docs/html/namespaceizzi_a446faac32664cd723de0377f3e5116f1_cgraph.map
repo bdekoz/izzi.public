@@ -1,0 +1,15 @@
+<map id="izzi::make_marker_rect" name="izzi::make_marker_rect">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,130,149,154"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi.html#a42a864ef12953144e4aad8daa781b68c" title="Base function for generating SVG markers in a defs section." alt="" coords="197,104,365,128"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="149,130,184,128,179,130,150,136"/>
+<area shape="rect" id="Node000006" href="$namespaceizzi.html#a249f6c453ff0cea132224c6f02112ae1" title="Create rect_element centered at origin." alt="" coords="204,154,358,178"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="149,148,191,155,185,156,149,153"/>
+<area shape="rect" id="Node000003" href="$group__elements.html#adf6c80d5a32bcd16efaa01da3bb4e5fe" title=" " alt="" coords="418,5,542,42"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="308,101,412,52,422,50,427,48,414,57,310,106"/>
+<area shape="rect" id="Node000004" href="$group__elements.html#gada5dc5ae9670086f376ef4646f6b7d78" title=" " alt="" coords="413,67,547,103"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="362,101,400,97,395,98,363,106"/>
+<area shape="rect" id="Node000005" href="$group__elements.html#ac6f12b67c3504f46d2063fc8e3d8f25f" title=" " alt="" coords="413,128,547,165"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="362,125,400,134,395,134,362,131"/>
+<area shape="rect" id="Node000007" href="$namespaceizzi.html#aab7a4004f3a0743edea7bb2923c6e736" title="Create rect_element at origin." alt="" coords="430,189,531,213"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="353,176,417,190,412,190,352,181"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="izzi::color_qf_lt" name="izzi::color_qf_lt">
+<area shape="rect" id="Node000001" title="Forwarding function." alt="" coords="5,5,108,29"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi.html#aadca0bc85233ba3013b9f73ac5632afc" title="Default compare distances from k1,k2 to black." alt="" coords="156,5,269,29"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="108,15,143,17,138,17,108,20"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi.html#a3c80a9af175ca36bb31c8761d360c9a8" title=" " alt="" coords="317,5,459,29"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="269,15,304,17,299,17,269,20"/>
+</map>

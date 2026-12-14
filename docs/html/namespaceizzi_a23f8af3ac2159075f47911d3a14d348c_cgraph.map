@@ -1,0 +1,5 @@
+<map id="izzi::active_spectrum" name="izzi::active_spectrum">
+<area shape="rect" id="Node000001" title="Legacy mutable working spectrum (default izzi hue palette). Kept for the ODR shared&#45;state contract in..." alt="" coords="5,5,142,29"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi.html#a5c565cf7d509f216e1b5f650121e711e" title="Explicit, pure spectrum selection by tag (constexpr; no hidden state)." alt="" coords="190,5,288,29"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="142,15,177,17,172,17,142,20"/>
+</map>

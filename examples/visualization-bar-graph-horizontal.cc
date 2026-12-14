@@ -3,8 +3,8 @@
 int
 main()
 {
-  svg::visualization_document graph;
-  graph.kind = svg::visualization_kind::bar_graph;
+  izzi::visualization_document graph;
+  graph.kind = izzi::visualization_kind::bar_graph;
   graph.title = "Distinct 2017–2026 OTT assignments by vendor";
   graph.description =
     "Horizontal bar graph of 576 non-exclusive object-vendor assignments, "
@@ -29,6 +29,6 @@ main()
     { "Viu", 1 },
   };
 
-  svg::emit_bar_graph(graph, "visualization-bar-graph-horizontal");
+  izzi::emit_bar_graph(graph, "visualization-bar-graph-horizontal");
   return 0;
 }

@@ -1,0 +1,29 @@
+<map id="izzi::emit_grid" name="izzi::emit_grid">
+<area shape="rect" id="Node000001" title="Emit a grid visualization as a deterministic SVG (N cells across, one rect per point) with the access..." alt="" coords="5,98,103,122"/>
+<area shape="rect" id="Node000002" href="$group__elements.html#ad2a387bd4100b4791fbfd271a59e3fbe" title=" " alt="" coords="698,5,822,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="88,96,150,77,254,54,336,39,525,20,587,18,650,20,685,22,680,23,650,25,587,23,526,25,337,44,255,59,151,82,91,100"/>
+<area shape="rect" id="Node000004" href="$namespaceizzi.html#a2d4771b0006a75884ccd3b3b47e5ec26" title="Append SVG &lt;title&gt; and &lt;desc&gt; elements to the visualization. Use the document title as the descriptio..." alt="" coords="157,92,299,129"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="102,108,143,109,139,112,104,113"/>
+<area shape="rect" id="Node000012" href="$namespaceizzi.html#a249f6c453ff0cea132224c6f02112ae1" title="Create rect_element centered at origin." alt="" coords="151,153,305,177"/>
+<area shape="poly" id="edge13_Node000001_Node000012" title=" " alt="" coords="94,120,151,138,176,147,170,149,150,144,94,125"/>
+<area shape="rect" id="Node000003" href="$group__elements.html#a4d4b95e3acbfbb1ba5423a70e1cffde6" title=" " alt="" coords="870,12,1016,36"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="822,21,857,23,852,24,823,26"/>
+<area shape="rect" id="Node000005" href="$group__elements.html#a2e26898423b23d3cef955bb4b4edabb8" title=" " alt="" coords="353,61,477,98"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="299,96,340,91,335,93,300,101"/>
+<area shape="rect" id="Node000008" href="$group__elements.html#abf3f5666b772f14149df12c692bcfd2e" title=" " alt="" coords="353,123,477,159"/>
+<area shape="poly" id="edge8_Node000004_Node000008" title=" " alt="" coords="299,119,340,128,335,129,300,125"/>
+<area shape="poly" id="edge5_Node000005_Node000002" title=" " alt="" coords="476,58,525,46,606,34,685,28,680,29,606,39,526,52,478,63"/>
+<area shape="rect" id="Node000006" href="$group__elements.html#ga51f1ae8bc7e875c4dbe5861bfea03d25" title=" " alt="" coords="526,61,649,98"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="477,77,513,79,508,80,478,82"/>
+<area shape="rect" id="Node000007" href="$group__elements.html#a6a2ca9beaa02cd6d1730a4d1e3ca582f" title=" " alt="" coords="526,123,649,159"/>
+<area shape="poly" id="edge7_Node000005_Node000007" title=" " alt="" coords="469,96,522,117,517,117,469,101"/>
+<area shape="rect" id="Node000009" href="$group__elements.html#a61690e2ef815310b93ad3e61e3d670b4" title=" " alt="" coords="525,184,650,221"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="469,157,522,178,517,178,468,163"/>
+<area shape="poly" id="edge10_Node000009_Node000002" title=" " alt="" coords="631,181,648,170,676,142,701,112,739,57,743,54,705,115,680,146,651,174,633,186"/>
+<area shape="rect" id="Node000010" href="$group__elements.html#ga39c5d43e7c3bf1fd78ffb4fea39237c9" title=" " alt="" coords="701,153,819,190"/>
+<area shape="poly" id="edge11_Node000009_Node000010" title=" " alt="" coords="650,189,682,185,688,185,650,194"/>
+<area shape="rect" id="Node000011" href="$group__elements.html#a271ee3c57e8450b5377fd60ebe188abb" title=" " alt="" coords="701,215,819,251"/>
+<area shape="poly" id="edge12_Node000009_Node000011" title=" " alt="" coords="650,211,688,220,682,220,650,216"/>
+<area shape="rect" id="Node000013" href="$namespaceizzi.html#aab7a4004f3a0743edea7bb2923c6e736" title="Create rect_element at origin." alt="" coords="364,184,466,208"/>
+<area shape="poly" id="edge14_Node000012_Node000013" title=" " alt="" coords="304,175,352,185,347,185,304,180"/>
+</map>

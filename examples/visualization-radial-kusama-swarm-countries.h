@@ -62,7 +62,7 @@ inline constexpr std::array observed_country_catalog = {
 };
 
 inline std::vector<country>
-observed_countries(const svg::swarm_metadata_visualization_data& data)
+observed_countries(const izzi::swarm_metadata_visualization_data& data)
 {
   std::vector<country> result;
   for (const auto& item : observed_country_catalog)
@@ -98,13 +98,13 @@ render_country_slice(const std::filesystem::path& repository,
 		     const std::span<const country> countries,
 		     const bool show_unobserved_boundary_countries)
 {
-  const svg::strings keys = svg::load_swarm_metadata_slice_candidate_keys(
+  const izzi::strings keys = izzi::load_swarm_metadata_slice_candidate_keys(
     report, slice_key);
-  const auto data = svg::load_swarm_metadata_visualization_data(
+  const auto data = izzi::load_swarm_metadata_visualization_data(
     repository / "metadata", keys);
 
-  svg::id_value_umap values;
-  std::array<svg::id_value_umap, 3> observed_bands;
+  izzi::id_value_umap values;
+  std::array<izzi::id_value_umap, 3> observed_bands;
   std::size_t represented = 0;
   for (const auto& item : countries)
     {
@@ -119,17 +119,17 @@ render_country_slice(const std::filesystem::path& repository,
       // A one-unit marker keeps only zero-observation boundary countries
       // visible. Positive observations retain their exact values.
       const auto radial_value = count == 0 ? 1U : count;
-      values.emplace(label, static_cast<svg::value_type>(radial_value));
+      values.emplace(label, static_cast<izzi::value_type>(radial_value));
       if (!show_unobserved_boundary_countries)
 	{
 	  const std::size_t band = count <= 5 ? 0 : (count <= 20 ? 1 : 2);
 	  observed_bands[band].emplace(
-	    label, static_cast<svg::value_type>(count));
+	    label, static_cast<izzi::value_type>(count));
 	}
     }
 
-  constexpr svg::area<> viewport = svg::k::v4k_h;
-  svg::svg_element obj(std::string(output_name), viewport);
+  constexpr izzi::area<> viewport = izzi::k::v4k_h;
+  izzi::svg_element obj(std::string(output_name), viewport);
   const std::string basis = show_unobserved_boundary_countries
     ? "the slice's explicit country boundary"
     : "observed actor-side country nationality values";
@@ -138,28 +138,28 @@ render_country_slice(const std::filesystem::path& repository,
 	       + ". Candidate membership follows " + method_file.filename().string()
 	       + " and its checked-in cohort report. These descriptive values do not determine slice "
 		 "qualification.");
-  svg::add_atkinson_hyperlegible_font(obj);
-  const svg::style background = {
-    svg::color::wcag_dgray, 1.0, svg::color::wcag_dgray, 0.0, 0.0
+  izzi::add_atkinson_hyperlegible_font(obj);
+  const izzi::style background = {
+    izzi::color::wcag_dgray, 1.0, izzi::color::wcag_dgray, 0.0, 0.0
   };
-  obj.add_element(svg::make_rect({ 0, 0 }, background,
+  obj.add_element(izzi::make_rect({ 0, 0 }, background,
 				 { viewport._M_width, viewport._M_height }));
 
-  svg::typography title = svg::k::hyperl_typo;
+  izzi::typography title = izzi::k::hyperl_typo;
   title._M_style = {
-    svg::color::white, 1.0, svg::color::white, 0.0, 0.0
+    izzi::color::white, 1.0, izzi::color::white, 0.0, 0.0
   };
-  title._M_anchor = svg::typography::anchor::start;
-  title._M_align = svg::typography::align::left;
-  title._M_w = svg::typography::weight::bold;
-  svg::sized_text(obj, title, 44,
+  title._M_anchor = izzi::typography::anchor::start;
+  title._M_align = izzi::typography::align::left;
+  title._M_w = izzi::typography::weight::bold;
+  izzi::sized_text(obj, title, 44,
 		  std::string(slice_key) + " / specific countries", 80, 96);
-  title._M_w = svg::typography::weight::normal;
+  title._M_w = izzi::typography::weight::normal;
   const std::string coverage = show_unobserved_boundary_countries
     ? std::to_string(represented) + " of " + std::to_string(countries.size())
 	+ " boundary countries observed"
     : std::to_string(represented) + " observed countries";
-  svg::sized_text(
+  izzi::sized_text(
     obj, title, 24,
     std::to_string(keys.size()) + " candidate records / " + coverage
     + " / v7.4 method / "
@@ -170,24 +170,24 @@ render_country_slice(const std::filesystem::path& repository,
 	 ? "; zeros use one-unit markers" : ""),
     80, 148);
   if (show_unobserved_boundary_countries)
-    svg::draw_swarm_metadata_kusama(
+    izzi::draw_swarm_metadata_kusama(
       obj, { viewport._M_width / 2.0, 1140 }, values, 100, 20, true, 16,
       true, false, false, 4.0);
   else
     {
-      constexpr std::array<svg::space_type, 3> panel_x = { 760, 1920, 3080 };
+      constexpr std::array<izzi::space_type, 3> panel_x = { 760, 1920, 3080 };
       constexpr std::array<std::string_view, 3> band_labels
 	= { "1–5 occurrences", "6–20 occurrences", "21+ occurrences" };
-      svg::typography panel_title = title;
-      panel_title._M_anchor = svg::typography::anchor::middle;
-      panel_title._M_align = svg::typography::align::center;
-      panel_title._M_w = svg::typography::weight::bold;
+      izzi::typography panel_title = title;
+      panel_title._M_anchor = izzi::typography::anchor::middle;
+      panel_title._M_align = izzi::typography::align::center;
+      panel_title._M_w = izzi::typography::weight::bold;
       for (std::size_t i = 0; i < observed_bands.size(); ++i)
 	{
-	  svg::sized_text(
+	  izzi::sized_text(
 	    obj, panel_title, 26, std::string(band_labels[i]), panel_x[i], 260);
 	  if (!observed_bands[i].empty())
-	    svg::draw_swarm_metadata_kusama(
+	    izzi::draw_swarm_metadata_kusama(
 	      obj, { panel_x[i], 1180 }, observed_bands[i], 80, 16, true,
 	      12, true, false, false, 4.0);
 	}
@@ -232,9 +232,9 @@ run_country_slice_example(const int argc, char* argv[],
     return render_country_slice(
       repository, report, method_file, slice_key, output_name, boundary, true);
 
-  const svg::strings keys = svg::load_swarm_metadata_slice_candidate_keys(
+  const izzi::strings keys = izzi::load_swarm_metadata_slice_candidate_keys(
     report, slice_key);
-  const auto data = svg::load_swarm_metadata_visualization_data(
+  const auto data = izzi::load_swarm_metadata_visualization_data(
     repository / "metadata", keys);
   const auto countries = observed_countries(data);
   return render_country_slice(

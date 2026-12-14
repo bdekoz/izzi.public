@@ -1,19 +1,19 @@
 #include "izzi-svg.h"
 
-using namespace svg;
+using namespace izzi;
 
 void
 test_tooltip(svg_element& obj)
 {
   using namespace std;
-  using namespace svg;
+  using namespace izzi;
 
   point_2t cp = obj.center_point();
   auto [ x, y ] = cp;
 
   // Graph object.
-  const svg::area<> agraph = { 900, 600 };
-  svg::svg_element gobj("line-graph", agraph, false);
+  const izzi::area<> agraph = { 900, 600 };
+  izzi::svg_element gobj("line-graph", agraph, false);
 
 
   const double r = 10;
@@ -48,7 +48,7 @@ test_tooltip(svg_element& obj)
   gobj.add_element(script_element::tooltip_script(context));
 
 
-  svg::svg_element embeddedobj = nest_inner_svg_element_centered(gobj, cp);
+  izzi::svg_element embeddedobj = nest_inner_svg_element_centered(gobj, cp);
   obj.add_element(embeddedobj);
 }
 

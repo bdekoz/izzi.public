@@ -1,0 +1,15 @@
+<map id="izzi::matrix_detail::polygon" name="izzi::matrix_detail::polygon">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,128,123,165"/>
+<area shape="rect" id="Node000002" href="$group__elements.html#a6f163106030d73d31cae7c905a484a0b" title=" " alt="" coords="171,5,312,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="81,126,120,89,169,52,180,48,176,52,172,57,124,93,85,129"/>
+<area shape="rect" id="Node000003" href="$group__elements.html#adf6c80d5a32bcd16efaa01da3bb4e5fe" title=" " alt="" coords="179,67,304,103"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="118,125,174,107,170,111,121,130"/>
+<area shape="rect" id="Node000004" href="$group__elements.html#a10b09fbfa1dcf982d5df0bf442e53fe5" title=" " alt="" coords="179,128,304,165"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="122,144,166,145,161,148,124,149"/>
+<area shape="rect" id="Node000006" href="$group__elements.html#gaa4bc96f8af75a958bd6c44d6ad35a07f" title=" " alt="" coords="171,189,312,226"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="119,163,174,183,169,185,119,168"/>
+<area shape="rect" id="Node000007" href="$group__elements.html#ae893ef1b6163a0a4156faa2b968a7b5c" title=" " alt="" coords="171,251,312,287"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="84,163,124,199,172,236,181,243,176,243,169,241,120,203,83,168"/>
+<area shape="rect" id="Node000005" href="$namespaceizzi.html#a6b973e4796232ac01bd54aaa26a9cff5" title="Convert point_2t to string." alt="" coords="360,134,454,158"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="303,144,347,146,342,147,304,149"/>
+</map>

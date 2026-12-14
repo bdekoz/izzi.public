@@ -8,7 +8,7 @@
 #include <ranges>
 
 namespace ph = izzi::polyhedra;
-namespace tf = svg::triangle_fills;
+namespace tf = izzi::triangle_fills;
 namespace ts = triangle_studies;
 namespace ix = triangle_studies::intersections;
 
@@ -169,7 +169,7 @@ void planes()
           for (int i=0;i<2;++i)
             {
               tf::placement at{{0,0},1,{.26+i*.63,-.23}};
-              std::vector<std::pair<ph::edge,svg::vrange>> paths;
+              std::vector<std::pair<ph::edge,izzi::vrange>> paths;
               for (auto& arc:tf::spherical_edge_paths(m,24,at)) paths.emplace_back(arc.vertices,std::move(arc.points));
               record("sphere:"+std::to_string(i),paths);
             }
@@ -184,7 +184,7 @@ void planes()
       for (auto& face:ts::cube_section(level)) faces.push_back(std::move(face.vertices));
       record("section:"+std::format("{:g}",level),faces);
     }
-  record("chart",svg::polyhedral::midpoint_triangles({-.5,0},{.5,0},{0,std::numbers::sqrt3/2}));
+  record("chart",izzi::polyhedral::midpoint_triangles({-.5,0},{.5,0},{0,std::numbers::sqrt3/2}));
 }
 void radial()
 {
@@ -206,7 +206,7 @@ void radial()
       {
         tf::polar_grid grid{12,3,hole*.35,12,law?tf::radial_law::equal_width:tf::radial_law::equal_area,
                             bool(phase),bool(diag)};
-        std::vector<std::tuple<int,int,int,double,svg::vrange>> cells;
+        std::vector<std::tuple<int,int,int,double,izzi::vrange>> cells;
         for (auto& c:tf::polar_cells(grid)) cells.emplace_back(c.band,c.sector,c.half,c.area,std::move(c.outline));
         record(std::format("polar:{}{}{}{}",law,hole,phase,diag),cells);
       }

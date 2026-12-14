@@ -4,7 +4,7 @@ void
 test_video(std::string ofile)
 {
   using namespace std;
-  using namespace svg;
+  using namespace izzi;
 
   svg_element obj(ofile, k::letter_096_v);
   auto cp = obj.center_point();

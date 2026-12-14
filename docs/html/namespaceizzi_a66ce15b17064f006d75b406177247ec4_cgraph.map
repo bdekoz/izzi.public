@@ -1,0 +1,7 @@
+<map id="izzi::make_randoma11y_pairs" name="izzi::make_randoma11y_pairs">
+<area shape="rect" id="Node000001" title="Return n foregrounds for an opaque sRGB background, saved partner first when available...." alt="" coords="5,23,156,60"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi.html#af1deac4bd7b18a52fa3a9f8d7219356f" title="Find the exact background in randoma11y_dyads. Return std::nullopt on a miss. The RGB encodings of co..." alt="" coords="204,5,378,29"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="156,30,191,28,186,29,157,35"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi.html#af78cf973234ae8575ef797624df79e41" title="sRGB gamma&#45;encoded channel (0..1) to linear&#45;light intensity." alt="" coords="229,53,352,77"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="156,47,217,56,211,57,156,52"/>
+</map>

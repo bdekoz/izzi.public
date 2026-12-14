@@ -11,7 +11,7 @@ Draw eight characteristic marks in sediment, from a row of cusp horns to a field
 ```cpp
 #include <izzi-wave-beach.h>
 
-namespace beach = svg::wave::beach;
+namespace beach = izzi::wave::beach;
 beach::config s;
 s.material = beach::sediment::shell_hash;
 s.grain_mm = 1.6;
@@ -20,7 +20,7 @@ s.direction_rad = 0.25;
 s.duration_s = 90;
 const beach::pattern_box panel{0, 0, 320, 180};
 auto patch = beach::make_geometry(beach::feature::rills, panel, s);
-auto d = svg::hamonshu::serialize_motif_geometry(patch);
+auto d = izzi::hamonshu::serialize_motif_geometry(patch);
 ```
 
 `make_path(kind, box, settings)` returns the same SVG path data directly. For vector editing or motion, keep `patch.paths`. Each stroke has `points` and `closed`. The result also reports the sampled `bounds` and total `point_count`. The box uses left, top, right and bottom coordinates. Rotation takes place in page units about its center and may extend the ink beyond the box. Apply an SVG clip when the frame is a hard boundary. [Overview plate example](../../../examples/wave-beach.cc)

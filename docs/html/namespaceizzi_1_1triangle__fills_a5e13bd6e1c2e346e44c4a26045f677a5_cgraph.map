@@ -1,0 +1,19 @@
+<map id="izzi::triangle_fills::render" name="izzi::triangle_fills::render">
+<area shape="rect" id="Node000001" title="Paint ordered faces into a composable SVG group. The painter can call path.add_style(ink) or path...." alt="" coords="5,67,119,103"/>
+<area shape="rect" id="Node000002" href="$group__elements.html#ad2a387bd4100b4791fbfd271a59e3fbe" title=" " alt="" coords="169,5,293,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="113,64,166,46,162,49,116,68"/>
+<area shape="rect" id="Node000004" href="$group__elements.html#ga2dd5aa847c9477ed86357c7aae00316c" title=" " alt="" coords="167,67,295,103"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="119,82,154,84,149,86,120,88"/>
+<area shape="rect" id="Node000006" href="$group__elements.html#adb9842aafa3b1eca9daa1b1b98f55e15" title="For groups of elements that have the same name." alt="" coords="167,128,295,165"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="115,101,167,121,161,123,114,107"/>
+<area shape="rect" id="Node000003" href="$group__elements.html#a4d4b95e3acbfbb1ba5423a70e1cffde6" title=" " alt="" coords="343,12,489,36"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="293,21,330,23,325,24,294,26"/>
+<area shape="rect" id="Node000005" href="$group__elements.html#a749cac31e936460720bd967e908c41d0" title=" " alt="" coords="352,67,480,103"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="295,82,339,85,334,85,296,88"/>
+<area shape="rect" id="Node000007" href="$group__elements.html#ad23f324db07f074af5e8e6a293a2e2e9" title=" " alt="" coords="352,128,480,165"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="295,144,339,146,334,146,296,149"/>
+<area shape="rect" id="Node000008" href="$namespaceizzi.html#ab92881901dcfe07f39368ec8a6fa7362" title="Escape unescaped data for a double&#45;quoted XML attribute value." alt="" coords="537,134,701,158"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="481,144,524,146,519,146,481,149"/>
+<area shape="rect" id="Node000009" href="$namespaceizzi_1_1detail.html#a55b8b485b381040b925e7434b5e45f94" title="Escape unescaped character data at its XML serialization boundary. Existing entity spellings are data..." alt="" coords="749,134,899,158"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="701,144,736,146,730,146,701,149"/>
+</map>

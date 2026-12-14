@@ -1,3 +1,14 @@
 <map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
-<area shape="rect" id="Node000000" href="$structsvg_1_1wave_1_1beach_1_1pattern__box.html" title=" " alt="" coords="5,5,197,29"/>
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,144,108,167"/>
+<area shape="rect" id="Node000001" href="$structizzi_1_1video__glitch_1_1film_1_1json__detail_1_1is__optional_3_01std_1_1optional_3_01T_01_4_01_4.html" title=" " alt="" coords="156,5,326,68"/>
+<area shape="poly" id="edge49_Node000000_Node000001" title=" " alt="" coords="84,132,154,77,176,67,172,70,157,82,87,135"/>
+<area shape="rect" id="Node000003" href="$structizzi_1_1video__glitch_1_1film_1_1json__detail_1_1is__vector_3_01std_1_1vector_3_01T_00_01A_01_4_01_4.html" title=" " alt="" coords="167,92,315,155"/>
+<area shape="poly" id="edge50_Node000000_Node000003" title=" " alt="" coords="122,141,168,135,164,138,124,146"/>
+<area shape="rect" id="Node000004" href="$structizzi_1_1video__glitch_1_1film_1_1json__detail_1_1is__optional.html" title=" " alt="" coords="181,178,300,228"/>
+<area shape="poly" id="edge51_Node000000_Node000004" title=" " alt="" coords="120,169,183,187,178,189,120,174"/>
+<area shape="rect" id="Node000005" href="$structizzi_1_1video__glitch_1_1film_1_1json__detail_1_1is__vector.html" title=" " alt="" coords="183,252,299,302"/>
+<area shape="poly" id="edge52_Node000000_Node000005" title=" " alt="" coords="80,176,116,208,157,238,185,255,180,255,154,243,112,212,79,181"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="8,80,105,103"/>
+<area shape="poly" id="edge53_Node000002_Node000001" title=" " alt="" coords="112,72,157,60,153,64,115,77"/>
+<area shape="poly" id="edge54_Node000002_Node000003" title=" " alt="" coords="120,100,168,109,164,112,121,105"/>
 </map>

@@ -3,7 +3,7 @@
 #include <filesystem>
 #include <fstream>
 #include <iostream>
-namespace film=svg::video_glitch::film;
+namespace film=izzi::video_glitch::film;
 namespace fs=std::filesystem;
 namespace {
 std::string read(const fs::path& path) {

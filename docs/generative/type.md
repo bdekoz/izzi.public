@@ -9,8 +9,8 @@ letter shapes can extend beyond those positions.
 
 | Task | Input and result | Example |
 | --- | --- | --- |
-| Align a label | Set the anchor in `svg::typography`. `svg::sized_text` places a live SVG text run at the given coordinates. | [Three anchors](../../examples/text-1.cc) |
-| Turn a label | `svg::sized_text_r` adds a rotation in degrees around the placement point. | [Rotated text](../../examples/rotated-text-1.cc) · [Drawing helpers](../html/izzi-svg-render-basics_8h.html) |
+| Align a label | Set the anchor in `izzi::typography`. `izzi::sized_text` places a live SVG text run at the given coordinates. | [Three anchors](../../examples/text-1.cc) |
+| Turn a label | `izzi::sized_text_r` adds a rotation in degrees around the placement point. | [Rotated text](../../examples/rotated-text-1.cc) · [Drawing helpers](../html/izzi-svg-render-basics_8h.html) |
 | Design a sign | Choose the mounting and light direction, then use the resulting OpenType font. | [AtkinsonNextEL shadow type](../workflow/visual/tool_shadow_type.md#compare-the-noon-shadows) |
 
 ## Put three words on one guide
@@ -25,7 +25,7 @@ The last word rotates around its middle anchor on the right.
 
 int main()
 {
-  using namespace svg;
+  using namespace izzi;
   svg_element page("type", {360, 180});
   const style guide{color::white, 0, color::red, 1, 1};
   page.add_element(make_line({130, 10}, {130, 170}, guide));

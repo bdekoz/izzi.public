@@ -1,0 +1,17 @@
+<map id="izzi::graph::json_detail::optional_string" name="izzi::graph::json_detail::optional_string">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,67,152,103"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi_1_1graph_1_1json__detail.html#a22ad2f806c3ba5a1be1f959a295ed1d0" title=" " alt="" coords="200,5,346,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="138,64,200,46,196,49,140,69"/>
+<area shape="rect" id="Node000004" href="$namespaceizzi_1_1graph_1_1json__detail.html#a0763538d40a15faccc8bb51b0f05e593" title=" " alt="" coords="200,67,346,103"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="152,82,187,84,182,86,153,88"/>
+<area shape="rect" id="Node000005" href="$namespaceizzi_1_1graph_1_1json__detail.html#a1bdfe464d5410a8f5eb7bfbd64ada02e" title=" " alt="" coords="200,128,346,165"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="139,101,200,122,195,124,139,107"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi_1_1graph_1_1json__detail.html#ab0eb6cb1969fc1c82b6adbd5dc014198" title=" " alt="" coords="394,5,540,42"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="346,21,381,23,376,24,347,26"/>
+<area shape="rect" id="Node000006" href="$namespaceizzi_1_1graph_1_1json__detail.html#acf7d83915ba25b72704cfdf3f857c496" title=" " alt="" coords="394,97,540,134"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="346,132,381,129,376,130,347,137"/>
+<area shape="rect" id="Node000008" href="$namespaceizzi_1_1graph_1_1json__detail.html#ae7b4505b161255cc84821767c14768bd" title=" " alt="" coords="394,159,540,195"/>
+<area shape="poly" id="edge7_Node000005_Node000008" title=" " alt="" coords="347,155,382,163,376,163,347,161"/>
+<area shape="rect" id="Node000007" href="$namespaceizzi_1_1graph_1_1detail.html#a101c375bf32ae015b44f2c911594b099" title=" " alt="" coords="588,97,707,134"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="541,113,576,115,570,116,541,118"/>
+</map>

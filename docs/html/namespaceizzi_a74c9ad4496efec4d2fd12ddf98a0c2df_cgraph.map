@@ -1,0 +1,10 @@
+<map id="izzi::next_color" name="izzi::next_color">
+<area shape="rect" id="Node000001" title="Legacy default&#45;spectrum overload." alt="" coords="5,29,108,53"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi.html#a23f8af3ac2159075f47911d3a14d348c" title="Legacy mutable working spectrum (default izzi hue palette). Kept for the ODR shared&#45;state contract in..." alt="" coords="156,5,292,29"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="108,31,143,28,138,30,109,36"/>
+<area shape="rect" id="Node000004" href="$namespaceizzi.html#a81ae5bba87dd8e7258427c558f45b201" title="Loop through spectrum starting at position c (explicit spectrum). Iff klr is not found,..." alt="" coords="173,53,275,77"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="108,46,160,55,155,56,108,51"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi.html#a5c565cf7d509f216e1b5f650121e711e" title="Explicit, pure spectrum selection by tag (constexpr; no hidden state)." alt="" coords="340,29,438,53"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="292,24,327,32,322,32,292,30"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="275,55,322,51,328,50,276,60"/>
+</map>

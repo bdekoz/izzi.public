@@ -3,7 +3,7 @@
 #include "izzi-points-cluster.h"
 
 using namespace std;
-using namespace svg;
+using namespace izzi;
 
 
 

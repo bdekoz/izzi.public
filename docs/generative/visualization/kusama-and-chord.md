@@ -30,10 +30,10 @@ Include `izzi-svg-radial-swarm-metadata.h` for the metadata adapter.
 ```cpp
 #include "izzi-svg-radial-swarm-metadata.h"
 
-const auto data = svg::load_swarm_metadata_visualization_data(
+const auto data = izzi::load_swarm_metadata_visualization_data(
   metadata_directory, { "succession-301" });
-svg::radial_kusama_swarm_metadata(
-  data, "radial-kusama-swarm-age", svg::k::v4k_h,
+izzi::radial_kusama_swarm_metadata(
+  data, "radial-kusama-swarm-age", izzi::k::v4k_h,
   240, 32, false);
 ```
 
@@ -160,9 +160,9 @@ Include `izzi-svg-graphs-chord.h` for the swarm-metadata age chord.
 ```cpp
 #include "izzi-svg-graphs-chord.h"
 
-const auto data = svg::load_swarm_metadata_chord_data(
+const auto data = izzi::load_swarm_metadata_chord_data(
   metadata_directory, { "game-of-thrones-610" });
-svg::h_chord_graph(data, "game-of-thrones-610");
+izzi::h_chord_graph(data, "game-of-thrones-610");
 ```
 
 The horizontal axis is the normalized age domain. Plain actor-age counts rise

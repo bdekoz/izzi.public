@@ -5,7 +5,7 @@
 #include <fstream>
 #include <iostream>
 
-namespace beach = svg::wave::beach;
+namespace beach = izzi::wave::beach;
 namespace fs = std::filesystem;
 
 namespace {

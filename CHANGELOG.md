@@ -2,7 +2,13 @@
 
 ## Unreleased
 
-- Added `svg::color_dyad` and offline RandomA11y foreground lookup for all 554 distinct palette and named colors. `make_randoma11y_pairs` finds additional high-contrast foregrounds across 24-bit RGB. [Color guide](docs/generative/colors/index.md#color-dyads) · [Browse the pairs](docs/generative/colors/dyads.html) · [Ten foregrounds on Asama blue](examples/color-dyads-ten.cc)
+- Moved the C++ API from `svg::` to `izzi::`, including graph layout,
+  drawing and color. Request Izzi 5 and rebuild all consumers. Header
+  names and the CMake target are unchanged. The optional
+  `izzi-compat-svg.h` supports the previous spelling during migration.
+  [Migration guide](docs/installing.md#migrating-from-izzi-4)
+
+- Added `izzi::color_dyad` and offline RandomA11y foreground lookup for all 554 distinct palette and named colors. `make_randoma11y_pairs` finds additional high-contrast foregrounds across 24-bit RGB. [Color guide](docs/generative/colors/index.md#color-dyads) · [Browse the pairs](docs/generative/colors/dyads.html) · [Ten foregrounds on Asama blue](examples/color-dyads-ten.cc)
 
 - Added checked multi-loop faces, opaque projection with visible edge intervals, and printable nets from directed hinge trees. Overlap errors identify both faces. [C++ guide](docs/generative/geometry.md#header-names-and-call-sites) · [New atlas plates](outputs/polyhedral-atlas/polyhedral-atlas.pdf#page=40)
 
@@ -16,7 +22,7 @@
 - Added fifteen AtkinsonNextEL signage fonts. Outside models a raised face, Incised shades an upright recessed face, and Incised-CCW90 shades the quarter-turned mounting. Each family spans five solar hours. [Fonts, specimens and build instructions](docs/workflow/visual/tool_shadow_type.md)
 - Added indexed cuts, compound eccentric curves, routed braids and relief ruling to the guilloche scene API. Plate paint now supports paper reserves and spatial ink transitions. Eight editable scenes demonstrate the controls on a layered 22 × 17 inch comparison sheet. [Authoring guide and examples](docs/generative/patterns/guilloche-expanded-field.md)
 - Added public noon specimens for all three signage families and a documentation release check for Make commands and the installed C++ examples. [Compare the specimens](docs/workflow/visual/tool_shadow_type.md#compare-the-noon-shadows)
-- Consolidated the API reference into one Doxygen build. It checks warnings and member links, including [Screen Glitch](docs/html/namespacesvg_1_1screen__glitch.html), before installation. [Run the checks](docs/building.md#documentation-checks-and-api-generation)
+- Consolidated the API reference into one Doxygen build. It checks warnings and member links, including [Screen Glitch](docs/html/namespaceizzi_1_1screen__glitch.html), before installation. [Run the checks](docs/building.md#documentation-checks-and-api-generation)
 
 ## v4.20261116 — 2026-11-16
 

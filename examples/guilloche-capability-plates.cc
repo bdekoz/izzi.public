@@ -78,7 +78,7 @@ grignani_experiment(resolved_scene& resolved, const std::size_t variation)
   const std::array<double, 4> roll {0.3, 2.2, 4.8, 1.3};
   for (int layer = 0; layer < layers.at(variation-1); ++layer)
     {
-      svg::ribbon_config config;
+      izzi::ribbon_config config;
       config.fold_amplitude = amplitude[variation-1];
       config.fold_frequency = frequency[variation-1];
       config.torsion = torsion[variation-1];
@@ -88,7 +88,7 @@ grignani_experiment(resolved_scene& resolved, const std::size_t variation)
       const double angle = 2*pi*(layer%3)/3;
       const point origin = variation == 4
         ? point{600 + 260*std::cos(angle), 600 + 260*std::sin(angle)} : center;
-      const auto ribbon = svg::make_rolling_ribbon(origin.x, origin.y,
+      const auto ribbon = izzi::make_rolling_ribbon(origin.x, origin.y,
         variation == 4 ? 105 + 10*(layer/3) : 150 + 12*layer, 1, 0.045 + 0.01*(layer%3), config, 2880);
       const auto begin = ribbon.find("d=\"") + 3;
       std::istringstream coordinates(ribbon.substr(begin, ribbon.find('"', begin)-begin));

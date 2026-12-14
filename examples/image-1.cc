@@ -4,7 +4,7 @@ void
 test_image(std::string ofile)
 {
   using namespace std;
-  using namespace svg;
+  using namespace izzi;
 
   svg_element obj(ofile, k::letter_096_v);
   point_2t cp = obj.center_point();

@@ -4,9 +4,9 @@ void
 test_color(std::string ofile, auto spectrum)
 {
   using namespace std;
-  using namespace svg;
+  using namespace izzi;
 
-  const area<> a = svg::k::square8bis_096;
+  const area<> a = izzi::k::square8bis_096;
   svg_element obj(ofile, a);
 
   svg_element emb = display_color_qis(spectrum, a, k::default_typo);
@@ -16,7 +16,7 @@ test_color(std::string ofile, auto spectrum)
 
 int main()
 {
-  test_color("color-palette-source-colorbrewer2-3", svg::colorbrewer2s3s_palette);
-  test_color("color-palette-source-colorbrewer2-9", svg::colorbrewer2s9s_palette);
+  test_color("color-palette-source-colorbrewer2-3", izzi::colorbrewer2s3s_palette);
+  test_color("color-palette-source-colorbrewer2-9", izzi::colorbrewer2s9s_palette);
   return 0;
 }

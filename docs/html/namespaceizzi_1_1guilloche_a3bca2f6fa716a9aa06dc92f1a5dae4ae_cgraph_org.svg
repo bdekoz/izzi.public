@@ -1689,9 +1689,9 @@
 <!-- Node60 -->
 <g id="Node000060" class="node">
 <title>Node60</title>
-<g id="a_Node000060"><a xlink:href="namespacesvg.html#acb09147a4660e9ed01ecf52561143042" target="_top" xlink:title="Sample an automatically closed epi&#45; or hypotrochoid.">
-<polygon fill="white" stroke="#666666" points="716.75,-777.62 615.25,-777.62 615.25,-759.88 716.75,-759.88 716.75,-777.62"/>
-<text xml:space="preserve" text-anchor="middle" x="666" y="-766.02" font-family="SourceSans" font-size="8.00">svg::sample_roulette</text>
+<g id="a_Node000060"><a xlink:href="namespaceizzi.html#a597faa58a146594578a25b05ea8e3c0e" target="_top" xlink:title="Sample an automatically closed epi&#45; or hypotrochoid.">
+<polygon fill="white" stroke="#666666" points="716.38,-777.62 615.62,-777.62 615.62,-759.88 716.38,-759.88 716.38,-777.62"/>
+<text xml:space="preserve" text-anchor="middle" x="666" y="-766.02" font-family="SourceSans" font-size="8.00">izzi::sample_roulette</text>
 </a>
 </g>
 </g>

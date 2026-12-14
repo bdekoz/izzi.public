@@ -966,7 +966,7 @@ write_scene(const fs::path& output_directory, const std::string& filename,
       for (std::size_t i=0; i<review.plates.size(); ++i)
         {
           auto& plate = review.plates[i];
-          const auto rgb = svg::esri_m_bathymetry_palette[indices[i%indices.size()]];
+          const auto rgb = izzi::esri_m_bathymetry_palette[indices[i%indices.size()]];
           std::ostringstream hex;
           hex << '#' << std::hex << std::setfill('0') << std::setw(2) << rgb.r
               << std::setw(2) << rgb.g << std::setw(2) << rgb.b;

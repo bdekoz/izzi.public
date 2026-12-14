@@ -1,0 +1,16 @@
+<map id="izzi::screen_glitch::plan" name="izzi::screen_glitch::plan">
+<area shape="rect" id="Node000001" title="Validate and resolve a frame at frame/rate + offset, for the supplied domain." alt="" coords="5,123,124,159"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi_1_1screen__glitch.html#acb982e3b780e0a5e5d7cafb39764b842" title=" " alt="" coords="172,5,290,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="84,120,123,87,170,52,180,48,176,52,173,57,127,91,88,124"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi_1_1screen__glitch.html#aa763a70d8e696f002d081bc77daa68cb" title=" " alt="" coords="172,67,290,103"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="120,120,162,107,158,111,123,124"/>
+<area shape="rect" id="Node000005" href="$namespaceizzi_1_1screen__glitch.html#a3006c74b2269a53540efeadba24e6b33" title=" " alt="" coords="338,123,456,159"/>
+<area shape="poly" id="edge7_Node000001_Node000005" title=" " alt="" coords="124,138,324,139,321,143,124,144"/>
+<area shape="rect" id="Node000006" href="$namespaceizzi_1_1screen__glitch.html#ab53603b3dfe4c235218d7d0b1ad7dde7" title=" " alt="" coords="172,179,290,215"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="121,157,162,172,157,174,121,163"/>
+<area shape="rect" id="Node000007" href="$namespaceizzi_1_1screen__glitch.html#ac4a58dbc3f54fefdf17ec64c9088df83" title=" " alt="" coords="172,240,290,277"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="87,157,127,191,173,225,181,232,176,232,170,230,123,195,86,163"/>
+<area shape="rect" id="Node000004" href="$namespaceizzi_1_1screen__glitch.html#a31de80e590c9a5ffb58dfdea3f5d0d8a" title=" " alt="" coords="338,61,456,98"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="290,81,325,81,320,83,291,86"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="288,101,329,117,324,118,288,107"/>
+</map>

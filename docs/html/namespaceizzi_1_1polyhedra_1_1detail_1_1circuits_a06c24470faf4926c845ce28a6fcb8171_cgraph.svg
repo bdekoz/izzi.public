@@ -32,10 +32,10 @@
 <!-- Node2 -->
 <g id="Node000002" class="node">
 <title>Node2</title>
-<g id="a_Node000002"><a xlink:href="group__elements.html#ad192becf9565fd5d15094d275e207481" target="_top" xlink:title="Empty when the output buffer is.">
-<polygon fill="white" stroke="#666666" points="245,-73.5 145,-73.5 145,-46 245,-46 245,-73.5"/>
-<text xml:space="preserve" text-anchor="start" x="153" y="-61.9" font-family="SourceSans" font-size="8.00">svg::element_base::</text>
-<text xml:space="preserve" text-anchor="middle" x="195" y="-52.15" font-family="SourceSans" font-size="8.00">empty</text>
+<g id="a_Node000002"><a xlink:href="group__elements.html#a59767e05ac21470870360fc34e7ad685" target="_top" xlink:title="Empty when the output buffer is.">
+<polygon fill="white" stroke="#666666" points="241.62,-73.5 148.38,-73.5 148.38,-46 241.62,-46 241.62,-73.5"/>
+<text xml:space="preserve" text-anchor="start" x="156.38" y="-61.9" font-family="SourceSans" font-size="8.00">izzi::element_base</text>
+<text xml:space="preserve" text-anchor="middle" x="195" y="-52.15" font-family="SourceSans" font-size="8.00">::empty</text>
 </a>
 </g>
 </g>
@@ -43,8 +43,8 @@
 <g id="edge1_Node000001_Node000002" class="edge">
 <title>Node1&#45;&gt;Node2</title>
 <g id="a_edge1_Node000001_Node000002"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M106.13,-45.31C114.99,-46.77 124.25,-48.29 133.3,-49.78"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="132.68,-53.22 143.12,-51.39 133.82,-46.32 132.68,-53.22"/>
+<path fill="none" stroke="#63b8ff" d="M106.13,-45.31C116.19,-46.97 126.77,-48.7 136.97,-50.38"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="136.35,-53.82 146.78,-51.99 137.48,-46.92 136.35,-53.82"/>
 </a>
 </g>
 </g>

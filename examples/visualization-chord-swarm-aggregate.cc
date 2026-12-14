@@ -15,15 +15,15 @@ main(int argc, char* argv[])
     }
 
   const std::filesystem::path metadata_directory(argv[1]);
-  svg::strings keys;
+  izzi::strings keys;
   for (int index = 2; index < argc; ++index)
     keys.emplace_back(argv[index]);
 
-  const auto data = svg::load_swarm_metadata_chord_data(
+  const auto data = izzi::load_swarm_metadata_chord_data(
     metadata_directory, keys);
   const std::string name = keys.empty()
     ? "all-swarm-metadata" : "selected-swarm-metadata";
-  svg::h_chord_graph(data, name);
+  izzi::h_chord_graph(data, name);
 
   std::cout << "rendered " << data.record_count << " records, "
 	    << data.lead_count << " cast leads, and "

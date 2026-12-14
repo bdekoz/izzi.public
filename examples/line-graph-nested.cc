@@ -5,8 +5,8 @@
 // static local
 namespace {
 
-const svg::area<> a = { 1920, 1080 };
-const svg::area<> agraph = { 900, 600 };
+const izzi::area<> a = { 1920, 1080 };
+const izzi::area<> agraph = { 900, 600 };
 
 }
 
@@ -14,7 +14,7 @@ void
 test_chart()
 {
   using namespace std;
-  using namespace svg;
+  using namespace izzi;
 
   // JSON location, offsets, fields.
   const string jdir("/home/bkoz/src/mozilla-a11y-data-visual-forms/data/");
@@ -32,8 +32,8 @@ test_chart()
   const style styl3 = { color::wcag_dgray, 0.0, color::wcag_dgray, 1.0, 1 };
 
   // Set graph styles.
-  //svg::select glayers { select::ticks | select::axis };
-  //svg::select glayers { select::ticks | select::vector };
+  //izzi::select glayers { select::ticks | select::axis };
+  //izzi::select glayers { select::ticks | select::vector };
 
   graph_rstate gs1 { select::vector,
 		     "firefox", a, chart_line_style_2,
@@ -59,7 +59,7 @@ test_chart()
   vrange vunion = union_vrange(vr1, vr2);
 
   // Graph object.
-  svg::svg_element gobj("line-graph", agraph, false);
+  izzi::svg_element gobj("line-graph", agraph, false);
 
   // Find combined ranges, assume zero start.
   auto [ maxx, maxy ] = max_vrange(vunion, graph_rstate::xticdigits, 1000);
@@ -78,9 +78,9 @@ test_chart()
   gobj.add_element(chart1);
   gobj.add_element(chart2);
 
-  svg::svg_element obj("line-graph-centered", a);
-  svg::point_2t cp = obj.center_point();
-  svg::svg_element embeddedobj = nest_inner_svg_element_centered(gobj, cp);
+  izzi::svg_element obj("line-graph-centered", a);
+  izzi::point_2t cp = obj.center_point();
+  izzi::svg_element embeddedobj = nest_inner_svg_element_centered(gobj, cp);
   obj.add_element(embeddedobj);
 }
 

@@ -1,0 +1,26 @@
+<map id="izzi::vertical_sync_roll_seq" name="izzi::vertical_sync_roll_seq">
+<area shape="rect" id="Node000001" title="Simulated vertical roll, with fades. r == frame size." alt="" coords="5,179,123,215"/>
+<area shape="rect" id="Node000002" href="$group__elements.html#a6eab7247cc329f181f710c1bf8b118e9" title="Either serialize immediately (as below), or create data structure that adds data to data_vec and then..." alt="" coords="185,5,302,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="74,177,112,120,139,88,169,59,187,48,184,52,172,63,143,92,116,124,79,180"/>
+<area shape="rect" id="Node000003" href="$group__elements.html#aea9e692a25dbbe08daa954e3b292d9c3" title=" " alt="" coords="387,63,511,99"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="78,177,116,138,142,118,170,103,220,86,273,77,325,73,374,74,369,76,325,78,274,82,222,91,172,107,145,122,120,141,82,180"/>
+<area shape="rect" id="Node000006" href="$group__elements.html#a10b09fbfa1dcf982d5df0bf442e53fe5" title=" " alt="" coords="182,117,306,154"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="118,176,176,158,172,161,121,180"/>
+<area shape="rect" id="Node000008" href="$group__elements.html#ada2c56e210f80f1255ea67e6c0095465" title=" " alt="" coords="182,179,306,215"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="122,195,169,195,164,199,124,199"/>
+<area shape="rect" id="Node000010" href="$group__elements.html#ga5118e84e63967d3dcfd4b76effbd9709" title=" " alt="" coords="185,240,302,277"/>
+<area shape="poly" id="edge10_Node000001_Node000010" title=" " alt="" coords="120,213,176,233,171,236,120,219"/>
+<area shape="rect" id="Node000011" href="$group__elements.html#a5f84f67d428f336f90604eb213daff5f" title=" " alt="" coords="185,301,302,338"/>
+<area shape="poly" id="edge11_Node000001_Node000011" title=" " alt="" coords="84,213,124,250,172,287,182,294,176,294,169,291,120,254,83,219"/>
+<area shape="rect" id="Node000012" href="$group__elements.html#a4d4b95e3acbfbb1ba5423a70e1cffde6" title=" " alt="" coords="171,362,317,386"/>
+<area shape="poly" id="edge12_Node000001_Node000012" title=" " alt="" coords="74,214,112,280,139,317,172,348,181,356,175,355,169,352,135,320,107,283,72,218"/>
+<area shape="rect" id="Node000004" href="$namespaceizzi.html#ab92881901dcfe07f39368ec8a6fa7362" title="Escape unescaped data for a double&#45;quoted XML attribute value." alt="" coords="581,126,745,150"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="511,95,604,121,599,122,512,100"/>
+<area shape="rect" id="Node000005" href="$namespaceizzi_1_1detail.html#a55b8b485b381040b925e7434b5e45f94" title="Escape unescaped character data at its XML serialization boundary. Existing entity spellings are data..." alt="" coords="793,126,943,150"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="744,136,780,138,775,139,745,141"/>
+<area shape="rect" id="Node000007" href="$namespaceizzi.html#a6b973e4796232ac01bd54aaa26a9cff5" title="Convert point_2t to string." alt="" coords="402,124,496,148"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="306,133,389,135,384,137,307,138"/>
+<area shape="rect" id="Node000009" href="$group__elements.html#a775ed6b2fd051d8b548446c57ff97c22" title="Common transforms include rotate(180)." alt="" coords="365,175,533,211"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="306,193,352,194,347,196,307,198"/>
+<area shape="poly" id="edge9_Node000009_Node000004" title=" " alt="" coords="523,171,602,154,597,155,525,177"/>
+</map>

@@ -1578,9 +1578,9 @@
 <!-- Node57 -->
 <g id="Node000057" class="node">
 <title>Node57</title>
-<g id="a_Node000057"><a xlink:href="namespacesvg.html#acb09147a4660e9ed01ecf52561143042" target="_top" xlink:title="Sample an automatically closed epi&#45; or hypotrochoid.">
-<polygon fill="white" stroke="#666666" points="428.25,-585.74 326.75,-585.74 326.75,-567.99 428.25,-567.99 428.25,-585.74"/>
-<text xml:space="preserve" text-anchor="middle" x="377.5" y="-574.14" font-family="SourceSans" font-size="8.00">svg::sample_roulette</text>
+<g id="a_Node000057"><a xlink:href="namespaceizzi.html#a597faa58a146594578a25b05ea8e3c0e" target="_top" xlink:title="Sample an automatically closed epi&#45; or hypotrochoid.">
+<polygon fill="white" stroke="#666666" points="427.88,-585.74 327.12,-585.74 327.12,-567.99 427.88,-567.99 427.88,-585.74"/>
+<text xml:space="preserve" text-anchor="middle" x="377.5" y="-574.14" font-family="SourceSans" font-size="8.00">izzi::sample_roulette</text>
 </a>
 </g>
 </g>

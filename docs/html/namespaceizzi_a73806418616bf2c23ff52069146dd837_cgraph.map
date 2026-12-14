@@ -1,0 +1,68 @@
+<map id="izzi::make_line_graph_annotations" name="izzi::make_line_graph_annotations">
+<area shape="rect" id="Node000001" title="Return the axes, grid and labels selected in the graph state." alt="" coords="5,271,144,307"/>
+<area shape="rect" id="Node000002" href="$group__elements.html#ad2a387bd4100b4791fbfd271a59e3fbe" title=" " alt="" coords="370,377,494,414"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="99,305,142,334,193,360,233,372,275,381,357,392,352,394,274,386,232,377,191,365,139,339,99,311"/>
+<area shape="rect" id="Node000004" href="$group__elements.html#adf6c80d5a32bcd16efaa01da3bb4e5fe" title=" " alt="" coords="194,92,318,129"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="84,269,126,207,156,171,190,139,199,135,195,139,193,143,160,175,130,210,89,272"/>
+<area shape="rect" id="Node000005" href="$group__elements.html#a749cac31e936460720bd967e908c41d0" title=" " alt="" coords="192,153,320,190"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="96,268,139,235,190,200,201,196,198,200,193,205,142,239,100,272"/>
+<area shape="rect" id="Node000006" href="$structizzi_1_1render__state__base.html#aade34e985947ed40635e47ffc8512bbe" title=" " alt="" coords="198,215,314,251"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="135,268,185,253,181,257,138,272"/>
+<area shape="rect" id="Node000007" href="$namespaceizzi.html#aac26cc4882cb5b2dc3060eda1fd5b390" title="Line primitive." alt="" coords="747,174,848,198"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="143,280,320,261,546,227,733,197,729,199,547,232,320,266,145,286"/>
+<area shape="rect" id="Node000015" href="$group__elements.html#ad23f324db07f074af5e8e6a293a2e2e9" title=" " alt="" coords="368,5,496,42"/>
+<area shape="poly" id="edge14_Node000001_Node000015" title=" " alt="" coords="78,270,91,229,113,177,146,123,166,99,190,78,228,55,270,39,312,29,355,24,350,28,313,34,271,44,230,60,193,82,170,102,150,126,118,180,96,231,83,271"/>
+<area shape="rect" id="Node000016" href="$namespaceizzi.html#a1d011290a93a5afd8a481173538382b3" title="Append text with an optional SVG transform." alt="" coords="203,326,308,350"/>
+<area shape="poly" id="edge16_Node000001_Node000016" title=" " alt="" coords="143,305,197,321,192,323,144,310"/>
+<area shape="rect" id="Node000026" href="$namespaceizzi.html#aee7e05a40429d8f41ee0485d092fc4ca" title="Append text rotated about its own anchor." alt="" coords="199,425,313,449"/>
+<area shape="poly" id="edge32_Node000001_Node000026" title=" " alt="" coords="91,305,135,353,193,404,213,418,208,418,190,408,132,357,91,310"/>
+<area shape="rect" id="Node000029" href="$namespaceizzi.html#ad7ee791d2797d228245c72af141bf769" title="Map data points to Cartesian points on graph area." alt="" coords="198,473,314,510"/>
+<area shape="poly" id="edge37_Node000001_Node000029" title=" " alt="" coords="85,305,127,379,157,421,193,459,199,465,194,464,190,463,153,425,122,382,84,310"/>
+<area shape="rect" id="Node000003" href="$group__elements.html#a4d4b95e3acbfbb1ba5423a70e1cffde6" title=" " alt="" coords="544,396,691,420"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="495,397,532,402,526,402,495,402"/>
+<area shape="rect" id="Node000008" href="$group__elements.html#a4994652cea2ecca89d5266973e47029f" title=" " alt="" coords="1115,143,1232,179"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="806,172,844,130,872,108,903,92,941,81,972,78,1003,83,1042,92,1090,109,1134,134,1129,134,1088,114,1041,97,1002,88,972,84,942,86,905,97,875,113,848,134,809,176"/>
+<area shape="rect" id="Node000011" href="$group__elements.html#a10b09fbfa1dcf982d5df0bf442e53fe5" title=" " alt="" coords="910,107,1035,143"/>
+<area shape="poly" id="edge10_Node000007_Node000011" title=" " alt="" coords="833,171,906,148,901,150,835,176"/>
+<area shape="rect" id="Node000013" href="$group__elements.html#ga2674de991c37513e2533c3f1fa2c69bd" title=" " alt="" coords="914,168,1031,205"/>
+<area shape="poly" id="edge12_Node000007_Node000013" title=" " alt="" coords="848,184,901,186,896,187,849,189"/>
+<area shape="rect" id="Node000014" href="$group__elements.html#aa8566a77c2b21a828244180c8dab4e65" title=" " alt="" coords="914,229,1031,266"/>
+<area shape="poly" id="edge13_Node000007_Node000014" title=" " alt="" coords="834,196,907,224,901,224,834,201"/>
+<area shape="rect" id="Node000009" href="$namespaceizzi.html#ab92881901dcfe07f39368ec8a6fa7362" title="Escape unescaped data for a double&#45;quoted XML attribute value." alt="" coords="1306,292,1469,315"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="1204,177,1358,283,1353,283,1202,183"/>
+<area shape="rect" id="Node000010" href="$namespaceizzi_1_1detail.html#a55b8b485b381040b925e7434b5e45f94" title="Escape unescaped character data at its XML serialization boundary. Existing entity spellings are data..." alt="" coords="1517,404,1667,428"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="1412,313,1558,396,1553,396,1410,319"/>
+<area shape="rect" id="Node000012" href="$namespaceizzi.html#a6b973e4796232ac01bd54aaa26a9cff5" title="Convert point_2t to string." alt="" coords="1126,404,1221,428"/>
+<area shape="poly" id="edge11_Node000011_Node000012" title=" " alt="" coords="1029,141,1043,154,1062,185,1069,216,1069,246,1066,275,1063,304,1064,332,1072,360,1091,388,1114,406,1109,405,1087,392,1067,362,1058,333,1057,303,1061,274,1064,246,1064,217,1057,187,1039,157,1028,146"/>
+<area shape="poly" id="edge15_Node000015_Node000009" title=" " alt="" coords="496,20,796,16,974,16,1061,22,1096,29,1127,41,1189,76,1259,128,1297,164,1330,204,1375,279,1370,277,1326,207,1293,167,1256,132,1186,80,1125,46,1094,35,1060,27,974,21,796,21,497,25"/>
+<area shape="poly" id="edge17_Node000016_Node000002" title=" " alt="" coords="295,348,362,371,357,373,295,353"/>
+<area shape="rect" id="Node000017" href="$namespaceizzi.html#aab4ecd9287376af015c0bbf2efe81669" title="Return a finished text element that the caller can add to a drawing." alt="" coords="568,348,667,372"/>
+<area shape="poly" id="edge18_Node000016_Node000017" title=" " alt="" coords="309,339,555,354,551,357,309,344"/>
+<area shape="rect" id="Node000018" href="$group__elements.html#a0c29ec3e13ac4968c9649642ed84eef3" title="Either serialize immediately (as below), or create data structure that adds data to data_vec and then..." alt="" coords="739,341,856,378"/>
+<area shape="poly" id="edge19_Node000017_Node000018" title=" " alt="" coords="667,357,726,359,721,360,668,362"/>
+<area shape="rect" id="Node000024" href="$group__elements.html#gac5f79a3b885b4696fbbc080ecfa3a3e7" title=" " alt="" coords="739,403,856,439"/>
+<area shape="poly" id="edge30_Node000017_Node000024" title=" " alt="" coords="657,369,692,381,732,397,726,397,690,386,656,375"/>
+<area shape="rect" id="Node000025" href="$group__elements.html#a290955eed924a913e38cf4f5819d62f6" title=" " alt="" coords="739,464,856,501"/>
+<area shape="poly" id="edge31_Node000017_Node000025" title=" " alt="" coords="668,369,692,382,709,399,718,416,726,432,741,450,745,456,740,454,737,454,721,435,713,418,705,402,689,386,667,374"/>
+<area shape="poly" id="edge26_Node000018_Node000009" title=" " alt="" coords="854,338,904,326,1006,313,1110,305,1293,302,1287,303,1110,310,1007,318,904,332,856,343"/>
+<area shape="poly" id="edge29_Node000018_Node000012" title=" " alt="" coords="856,376,905,388,1013,403,1113,413,1108,413,1013,408,903,393,856,381"/>
+<area shape="rect" id="Node000019" href="$structizzi_1_1typography.html#a19d16e775df98a37f49c08a5ba62526d" title=" " alt="" coords="904,453,1041,490"/>
+<area shape="poly" id="edge20_Node000018_Node000019" title=" " alt="" coords="838,376,858,388,882,410,906,432,923,446,918,445,902,436,878,414,854,392,837,381"/>
+<area shape="rect" id="Node000021" href="$group__elements.html#ada2c56e210f80f1255ea67e6c0095465" title=" " alt="" coords="910,341,1035,378"/>
+<area shape="poly" id="edge23_Node000018_Node000021" title=" " alt="" coords="856,357,898,359,893,360,857,362"/>
+<area shape="rect" id="Node000023" href="$namespaceizzi.html#a06ec4ecf10549022351639204ecba5f8" title="Escape unescaped data for an XML text node." alt="" coords="1319,428,1456,452"/>
+<area shape="poly" id="edge27_Node000018_Node000023" title=" " alt="" coords="842,376,858,389,869,404,875,420,879,450,885,477,892,489,906,500,952,526,994,541,1033,547,1072,545,1156,527,1257,500,1309,481,1352,461,1357,459,1311,486,1258,505,1157,532,1073,551,1033,552,992,546,949,531,902,505,888,492,880,479,874,451,870,421,864,407,854,392,841,381"/>
+<area shape="poly" id="edge21_Node000019_Node000012" title=" " alt="" coords="1041,450,1111,433,1116,432,1042,455"/>
+<area shape="rect" id="Node000020" href="$structizzi_1_1typography.html#a222c62278fc7c1ae5fe99a1edc89f8c1" title=" " alt="" coords="1110,453,1237,490"/>
+<area shape="poly" id="edge22_Node000019_Node000020" title=" " alt="" coords="1042,469,1097,472,1092,472,1042,474"/>
+<area shape="rect" id="Node000022" href="$group__elements.html#a775ed6b2fd051d8b548446c57ff97c22" title="Common transforms include rotate(180)." alt="" coords="1089,341,1258,378"/>
+<area shape="poly" id="edge24_Node000021_Node000022" title=" " alt="" coords="1035,357,1076,359,1071,360,1035,362"/>
+<area shape="poly" id="edge25_Node000022_Node000009" title=" " alt="" coords="1246,338,1322,321,1327,319,1247,343"/>
+<area shape="poly" id="edge28_Node000023_Node000010" title=" " alt="" coords="1456,429,1499,427,1504,426,1456,434"/>
+<area shape="poly" id="edge33_Node000026_Node000002" title=" " alt="" coords="308,422,358,413,352,415,310,427"/>
+<area shape="rect" id="Node000027" href="$namespaceizzi.html#a083df9ad5fc7994945f3c566027666fb" title="Return rotated text with a central baseline." alt="" coords="378,438,486,462"/>
+<area shape="poly" id="edge34_Node000026_Node000027" title=" " alt="" coords="313,439,366,445,361,446,314,444"/>
+<area shape="poly" id="edge36_Node000027_Node000017" title=" " alt="" coords="471,435,495,424,518,403,528,392,543,381,553,379,558,377,546,386,532,396,522,407,498,429,473,440"/>
+<area shape="rect" id="Node000028" href="$structizzi_1_1transform.html#adbeb4d2802a48a2d43948a1cab3622bf" title=" " alt="" coords="547,444,688,468"/>
+<area shape="poly" id="edge35_Node000027_Node000028" title=" " alt="" coords="486,449,534,453,529,453,487,455"/>
+</map>

@@ -1,0 +1,9 @@
+<map id="izzi::iframe_element::start_element" name="izzi::iframe_element::start_element">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,33,138,70"/>
+<area shape="rect" id="Node000002" href="$group__elements.html#a59767e05ac21470870360fc34e7ad685" title="Empty when the output buffer is." alt="" coords="205,5,330,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="138,40,192,34,187,35,139,45"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi.html#ab92881901dcfe07f39368ec8a6fa7362" title="Escape unescaped data for a double&#45;quoted XML attribute value." alt="" coords="186,66,349,90"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="138,58,173,65,167,65,138,63"/>
+<area shape="rect" id="Node000004" href="$namespaceizzi_1_1detail.html#a55b8b485b381040b925e7434b5e45f94" title="Escape unescaped character data at its XML serialization boundary. Existing entity spellings are data..." alt="" coords="397,66,547,90"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="349,76,384,78,379,78,349,81"/>
+</map>

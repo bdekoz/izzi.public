@@ -13,7 +13,7 @@ int main(int argc, char** argv)
     }
   std::ofstream out(argc == 2 ? argv[1] : "wave-beach.svg");
   if (!out) return 1;
-  namespace beach = svg::wave::beach;
+  namespace beach = izzi::wave::beach;
   const beach::config settings;
   out << R"(<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="548" viewBox="0 0 1040 548" role="img" aria-labelledby="title description">
 <title id="title">Minor beach features</title>

@@ -1,15 +1,15 @@
 #include "izzi-svg.h"
 
 using namespace std;
-using namespace svg;
+using namespace izzi;
 
 double rwidth = 25;
 double rheight = 400;
 auto rspace = 5;
 
 void
-draw_klr(svg::svg_element& obj, const svg::color_qi& klr,
-	 const svg::point_2t po, uint i)
+draw_klr(izzi::svg_element& obj, const izzi::color_qi& klr,
+	 const izzi::point_2t po, uint i)
 {
   const uint tsize = 24;
   typography typo = k::default_typo;
@@ -54,7 +54,7 @@ test_color(std::string ofile)
   // Set up color per series.
   // 8 bands, 11 colors in each for 88 colors total.
   // In each band, lightest is 1 darkest is 11.
-  auto spectrum = svg::ciecam16j70_palette;
+  auto spectrum = izzi::ciecam16j70_palette;
   for (uint i = 0; i < 35; i++)
     {
       //auto klr = spectrum[10 + i * 10];

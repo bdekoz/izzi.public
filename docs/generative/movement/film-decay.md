@@ -92,7 +92,7 @@ done
 ```
 
 `variant_preset(name)` is the C++ equivalent. New parameter types are available
-under `svg::video_glitch::film::variants`; `describe(motion)` and
+under `izzi::video_glitch::film::variants`; `describe(motion)` and
 `set(motion, name, value)` provide the same bounds as the CLI. V2 motion JSON
 contains `family`, `variant` and the complete `controls` object. Unknown,
 missing, duplicate, incompatible or out-of-range values fail. Integer counts
@@ -206,7 +206,7 @@ build/cmake/tests/izzi_video_glitch_plates --render \
 ## Installed C++ interface
 
 The `film-damage` family belongs to `izzi.video-glitch/1`, with the C++ type
-`svg::video_glitch::film_damage`. Include `izzi-svg-video-glitch.h` for its
+`izzi::video_glitch::film_damage`. Include `izzi-svg-video-glitch.h` for its
 vector engine or `izzi-svg-video-glitch-json.h` for JSON recipes. It fades
 native strokes, removes polyline segments in procedural erosion regions, and
 adds scratches and transient dust. The source-matched materials use the
@@ -216,7 +216,7 @@ construction, ordered effects, event timing and serialization for `/1`.
 
 Include `izzi-svg-film-decay.h` for geometry and planning, and
 `izzi-svg-film-decay-json.h` for recipes. Both use
-`svg::video_glitch::film`. Generic region extraction and density arithmetic
+`izzi::video_glitch::film`. Generic region extraction and density arithmetic
 remain in `izzi-levels-contours-regions.h`. `izzi-film-decay-fields.h` contains
 the shared generator used by both the original study and production; its
 `film_decay_detail` namespace is an implementation detail.
@@ -227,7 +227,7 @@ the shared generator used by both the original study and production; its
 
 int main()
 {
-  namespace film = svg::video_glitch::film;
+  namespace film = izzi::video_glitch::film;
   auto recipe = film::preset(0); // Zero-based row; optional second arg is column.
   film::scene source;
   source.width = 800;
@@ -258,7 +258,7 @@ in the ordered effect list:
 
 int main()
 {
-  namespace vg = svg::video_glitch;
+  namespace vg = izzi::video_glitch;
   vg::scene source;
   source.width = 640;
   source.height = 360;

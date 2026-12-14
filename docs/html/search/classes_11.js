@@ -2,8 +2,8 @@ var searchData=
 [
   ['tapered_5fcuts_5fspec_0',['tapered_cuts_spec',['../structizzi_1_1portrait_1_1tapered__cuts__spec.html',1,'izzi::portrait']]],
   ['tensor_5fflow_5fspec_1',['tensor_flow_spec',['../structizzi_1_1portrait_1_1tensor__flow__spec.html',1,'izzi::portrait']]],
-  ['text_5felement_2',['text_element',['../group__elements.html#structsvg_1_1text__element',1,'svg']]],
-  ['text_5fpath_5felement_3',['text_path_element',['../group__elements.html#structsvg_1_1text__path__element',1,'svg']]],
+  ['text_5felement_2',['text_element',['../group__elements.html#structizzi_1_1text__element',1,'izzi']]],
+  ['text_5fpath_5felement_3',['text_path_element',['../group__elements.html#structizzi_1_1text__path__element',1,'izzi']]],
   ['texture_5fspec_4',['texture_spec',['../structizzi_1_1keyframes_1_1texture__spec.html',1,'izzi::keyframes']]],
   ['tide_5',['tide',['../structizzi_1_1film__decay__detail_1_1tide.html',1,'izzi::film_decay_detail::tide'],['../structizzi_1_1film__decay__v2_1_1tide.html',1,'izzi::film_decay_v2::tide']]],
   ['tile_5fedge_6',['tile_edge',['../structizzi_1_1guilloche_1_1tile__edge.html',1,'izzi::guilloche']]],
@@ -13,10 +13,10 @@ var searchData=
   ['tile_5fplacement_10',['tile_placement',['../structizzi_1_1tiling_1_1tile__placement.html',1,'izzi::tiling']]],
   ['tiling_5fpatch_11',['tiling_patch',['../structizzi_1_1tiling_1_1tiling__patch.html',1,'izzi::tiling']]],
   ['time_5frange_12',['time_range',['../structizzi_1_1media_1_1supercut_1_1time__range.html',1,'izzi::media::supercut']]],
-  ['title_5felement_13',['title_element',['../group__elements.html#structsvg_1_1title__element',1,'svg']]],
+  ['title_5felement_13',['title_element',['../group__elements.html#structizzi_1_1title__element',1,'izzi']]],
   ['tone_5fspec_14',['tone_spec',['../structizzi_1_1portrait_1_1tone__spec.html',1,'izzi::portrait']]],
-  ['transform_15',['transform',['../structsvg_1_1transform.html',1,'svg']]],
-  ['triangular_5ffield_16',['triangular_field',['../structsvg_1_1triangle__fills_1_1triangular__field.html',1,'svg::triangle_fills']]],
-  ['trochoid_5fconfig_17',['trochoid_config',['../structsvg_1_1trochoid__config.html',1,'svg']]],
-  ['typography_18',['typography',['../structsvg_1_1typography.html',1,'svg']]]
+  ['transform_15',['transform',['../structizzi_1_1transform.html',1,'izzi']]],
+  ['triangular_5ffield_16',['triangular_field',['../structizzi_1_1triangle__fills_1_1triangular__field.html',1,'izzi::triangle_fills']]],
+  ['trochoid_5fconfig_17',['trochoid_config',['../structizzi_1_1trochoid__config.html',1,'izzi']]],
+  ['typography_18',['typography',['../structizzi_1_1typography.html',1,'izzi']]]
 ];

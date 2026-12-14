@@ -6,7 +6,7 @@
 #include <iostream>
 #include <iterator>
 
-namespace sg = svg::screen_glitch;
+namespace sg = izzi::screen_glitch;
 
 static void save(const std::filesystem::path& path, const std::string& data)
 {

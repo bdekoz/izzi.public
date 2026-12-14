@@ -1756,9 +1756,9 @@
 <!-- Node65 -->
 <g id="Node000065" class="node">
 <title>Node65</title>
-<g id="a_Node000065"><a xlink:href="namespacesvg.html#acb09147a4660e9ed01ecf52561143042" target="_top" xlink:title="Sample an automatically closed epi&#45; or hypotrochoid.">
-<polygon fill="white" stroke="#666666" points="762.5,-1616.22 661,-1616.22 661,-1598.47 762.5,-1598.47 762.5,-1616.22"/>
-<text xml:space="preserve" text-anchor="middle" x="711.75" y="-1604.62" font-family="SourceSans" font-size="8.00">svg::sample_roulette</text>
+<g id="a_Node000065"><a xlink:href="namespaceizzi.html#a597faa58a146594578a25b05ea8e3c0e" target="_top" xlink:title="Sample an automatically closed epi&#45; or hypotrochoid.">
+<polygon fill="white" stroke="#666666" points="762.12,-1616.22 661.38,-1616.22 661.38,-1598.47 762.12,-1598.47 762.12,-1616.22"/>
+<text xml:space="preserve" text-anchor="middle" x="711.75" y="-1604.62" font-family="SourceSans" font-size="8.00">izzi::sample_roulette</text>
 </a>
 </g>
 </g>
@@ -1766,8 +1766,8 @@
 <g id="edge117_Node000064_Node000065" class="edge">
 <title>Node64&#45;&gt;Node65</title>
 <g id="a_edge117_Node000064_Node000065"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M593.33,-1627.64C610.99,-1624.59 631.03,-1621.13 649.49,-1617.93"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="650,-1621.4 659.25,-1616.25 648.8,-1614.5 650,-1621.4"/>
+<path fill="none" stroke="#63b8ff" d="M593.33,-1627.64C611.07,-1624.58 631.21,-1621.09 649.74,-1617.89"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="650.28,-1621.35 659.54,-1616.2 649.09,-1614.45 650.28,-1621.35"/>
 </a>
 </g>
 </g>

@@ -19,7 +19,7 @@ struct study
   std::optional<ph::edge> highlight = {};
 };
 
-constexpr std::array<svg::color_qi,7> colors{{
+constexpr std::array<izzi::color_qi,7> colors{{
   {125,205,186}, {247,180,98}, {148,185,216}, {214,223,232},
   {158,199,192}, {101,157,180}, {181,164,206}
 }};
@@ -43,26 +43,26 @@ std::vector<study> studies()
 // A small, directly composable SVG example. The default invocation writes one SVG.
 void sampler()
 {
-  const svg::style ink{svg::color::white, 0, svg::color::black, 1, 1.5};
-  const svg::style wash{svg::color::gray50, 0.45, svg::color::black, 1, 1.5};
-  svg::svg_element page("polyhedral-atlas", {760, 616});
+  const izzi::style ink{izzi::color::white, 0, izzi::color::black, 1, 1.5};
+  const izzi::style wash{izzi::color::gray50, 0.45, izzi::color::black, 1, 1.5};
+  izzi::svg_element page("polyhedral-atlas", {760, 616});
   const auto mode = ph::edge_mode::dashed_hidden;
-  page.add_element(svg::make_polyhedron({80, 110}, ink, 72, ph::solid_id::dodecahedron, "Dodecahedron", {}, mode));
-  page.add_element(svg::make_polyhedron({230, 110}, ink, 72, ph::solid_id::truncated_icosahedron, "Truncated icosahedron", {}, mode));
-  page.add_element(svg::make_polyhedron({380, 110}, ink, 72, ph::solid_id::rhombic_dodecahedron, "Rhombic dodecahedron", {}, mode));
-  page.add_element(svg::make_polyhedron({530, 110}, ink, 72, ph::johnson_mesh(92), "J92", {}, mode));
-  page.add_element(svg::make_star_face({680, 110}, wash, 65, ph::star_mesh(ph::star_id::small_stellated_dodecahedron)));
-  const svg::style solid{svg::color::white, 1, {22,45,53}, 1, 1.35};
+  page.add_element(izzi::make_polyhedron({80, 110}, ink, 72, ph::solid_id::dodecahedron, "Dodecahedron", {}, mode));
+  page.add_element(izzi::make_polyhedron({230, 110}, ink, 72, ph::solid_id::truncated_icosahedron, "Truncated icosahedron", {}, mode));
+  page.add_element(izzi::make_polyhedron({380, 110}, ink, 72, ph::solid_id::rhombic_dodecahedron, "Rhombic dodecahedron", {}, mode));
+  page.add_element(izzi::make_polyhedron({530, 110}, ink, 72, ph::johnson_mesh(92), "J92", {}, mode));
+  page.add_element(izzi::make_star_face({680, 110}, wash, 65, ph::star_mesh(ph::star_id::small_stellated_dodecahedron)));
+  const izzi::style solid{izzi::color::white, 1, {22,45,53}, 1, 1.35};
   unsigned i = 0;
   for (const auto& item : studies())
     {
       const unsigned x = 95 + (i%4)*190, y = 290 + (i/4)*202;
-      page.add_element(svg::make_opaque_polyhedron({x,y},solid,item.scale,item.surface,
+      page.add_element(izzi::make_opaque_polyhedron({x,y},solid,item.scale,item.surface,
                        item.title + " / " + item.note,item.camera,item.rule,colors));
       const auto caption = [&](double cx, double cy, unsigned size, const std::string& label) {
         page.add_raw("<text x=\"" + std::to_string(cx) + "\" y=\"" + std::to_string(cy)
                      + "\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\""
-                     + std::to_string(size) + "\" fill=\"#162d35\">" + svg::escape_xml_text(label) + "</text>");
+                     + std::to_string(size) + "\" fill=\"#162d35\">" + izzi::escape_xml_text(label) + "</text>");
       };
       if (item.highlight)
         for (auto id : {item.highlight->first,item.highlight->second})

@@ -22,7 +22,7 @@ cmake --install izzi-build --component Development
 cat > consumer/CMakeLists.txt <<'CMAKE'
 cmake_minimum_required(VERSION 3.20)
 project(izzi_consumer LANGUAGES CXX)
-find_package(izzi 4 CONFIG REQUIRED)
+find_package(izzi 5 CONFIG REQUIRED)
 
 add_executable(my-program main.cc)
 target_link_libraries(my-program PRIVATE izzi::izzi)
@@ -63,3 +63,31 @@ Run `make docs-release-check` from the Izzi source checkout to exercise
 this walkthrough. `make check-install` also verifies build-tree discovery,
 relocation, exact inventories and external consumers.
 [Build and release checks](building.md#documentation-checks-and-api-generation)
+
+## Migrating from Izzi 4
+
+1. Request version 5 in `find_package` as shown above. Keep your existing
+   headers and the CMake target `izzi::izzi`.
+2. Change the leading C++ qualifier `svg::` to `izzi::`. For example,
+   `svg::svg_element` becomes `izzi::svg_element` and
+   `svg::graph::graph_document` becomes `izzi::graph::graph_document`.
+   Existing `izzi::` calls stay the same. Replace `using namespace svg;`
+   with qualified names or individual declarations such as
+   `using izzi::make_circle;`.
+3. Rebuild your application and any libraries that use Izzi types together.
+   The namespace changes the C++ symbols even though the drawing format
+   and JSON schemas stay the same.
+
+If a dependency still refers to `svg::`, include `<izzi-compat-svg.h>`
+before that dependency in each affected translation unit. This optional
+header aliases the global name `svg` to `izzi` and loads no drawing APIs.
+Keep including the feature headers you use. Remove the compatibility
+include once the dependency has migrated.
+
+An alias cannot be reopened. If your code declares types inside
+`namespace svg`, include their Izzi definitions directly and keep your
+own extensions in a separate namespace. A different library that owns
+`svg` can coexist with the regular Izzi headers. In that case migrate
+your calls directly and omit the alias.
+
+[Namespace review and migration checks](development/sessions/20261213.documentation_review_6_namespaces.md)

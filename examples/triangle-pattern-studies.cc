@@ -6,13 +6,13 @@
 #include <iostream>
 #include <string_view>
 
-namespace tf = svg::triangle_fills;
+namespace tf = izzi::triangle_fills;
 namespace ph = izzi::polyhedra;
 
 namespace {
-constexpr svg::color_qi ink{35,54,61}, teal{45,135,133}, ochre{221,158,77},
+constexpr izzi::color_qi ink{35,54,61}, teal{45,135,133}, ochre{221,158,77},
                         coral{190,91,70}, paper{249,246,237};
-constexpr svg::style pen{svg::color::none, 0, ink, 1, 1.4};
+constexpr izzi::style pen{izzi::color::none, 0, ink, 1, 1.4};
 
 void start(std::ostream& out, int height, std::string_view title, std::string_view desc)
 {
@@ -54,19 +54,19 @@ void archive_plate(std::ostream& out)
   const auto field = tf::project(tf::triangular_field{{6,0,1},4}, {{188,148},177});
   out << "<g id=\"triangular-field\" data-card=\"triangular-field\" data-view-box=\"90 139 196 172\" aria-label=\"Six rows in sector 4\">"
       << tf::render(field, [](auto& p, const auto& f) {
-    const auto color = svg::combine_color_qi(ochre, 7-f.ring, teal, f.ring);
+    const auto color = izzi::combine_color_qi(ochre, 7-f.ring, teal, f.ring);
     p.add_style({color,1,ink,1,.65});
   }).str() << "</g>\n";
   const auto contours = tf::project(tf::nested_contours{5,.5}, {{543,244},94});
   out << "<g id=\"nested-contours\" data-card=\"nested-contours\" data-view-box=\"452 140 182 161\" aria-label=\"Five midpoint triangles\">"
       << tf::render(contours, [](auto& p, const auto& f) {
-    p.add_style({svg::color::none,0,f.id % 2 ? teal : ink,1,2.0});
+    p.add_style({izzi::color::none,0,f.id % 2 ? teal : ink,1,2.0});
   }).str() << "</g>\n";
   out << "<g data-card=\"circular-aperture\" data-view-box=\"812 139 170 170\" aria-label=\"Three rings clipped to one disk\">"
       << "<circle cx=\"897\" cy=\"224\" r=\"77\" fill=\"#efe6cf\" stroke=\"#b7a88c\"/>\n"
       << "<g id=\"circular-aperture\" mask=\"url(#aperture-fade)\">"
       << tf::render(tf::circular_aperture{1.1,.78}, {897,224}, 77, "ring-window",
-                    {svg::color::none,0,teal,1,5}, {svg::color::none,0,ink,1,2.4}).str()
+                    {izzi::color::none,0,teal,1,5}, {izzi::color::none,0,ink,1,2.4}).str()
       << "</g></g>\n";
   text(out, 188, 327, "Six rows of complete cells", "key");
   text(out, 543, 327, "Each level meets three midpoints", "key");
@@ -80,7 +80,7 @@ void archive_plate(std::ostream& out)
       const auto card = steps == 24 ? " data-card=\"spherical-frame\" data-view-box=\"301 410 182 182\" aria-label=\"24 segments per visible edge\"" : "";
       out << std::format("<g id=\"sphere-{}\"{}><circle cx=\"{}\" cy=\"501\" r=\"82\" fill=\"#d3e3d9\" stroke=\"#738e88\"/>\n", steps, card, x);
       const auto arcs = tf::spherical_edges(ico, steps, {{double(x),501},82,{.38,-.27}});
-      for (const auto& arc : arcs) out << svg::make_polyline(arc, pen).str();
+      for (const auto& arc : arcs) out << izzi::make_polyline(arc, pen).str();
       out << "</g>\n";
       text(out, x, 624, steps == 1 ? "1 segment per visible edge" : "24 segments per visible edge", "key");
     }
@@ -95,7 +95,7 @@ void archive_plate(std::ostream& out)
 // hull, so the reverse sides visible through the opening can be painted first.
 enum class subject { section, wings, lattice };
 
-svg::group_element surface(const std::vector<triangle_studies::panel>& panels,
+izzi::group_element surface(const std::vector<triangle_studies::panel>& panels,
                            tf::placement at, subject shape)
 {
   tf::drawing drawing;
@@ -114,18 +114,18 @@ svg::group_element surface(const std::vector<triangle_studies::panel>& panels,
       drawing.push_back(std::move(face));
     }
   std::stable_partition(drawing.begin(), drawing.end(), [](const auto& f) { return f.normal[2] < 0; });
-  constexpr std::array palette{teal, ochre, coral, svg::color_qi{105,146,165}};
+  constexpr std::array palette{teal, ochre, coral, izzi::color_qi{105,146,165}};
   return tf::render(drawing, [&](auto& p, const auto& f) {
     if (shape == subject::lattice)
       {
-        const auto base = f.id % 2 ? teal : svg::color_qi{89,155,142};
-        const auto shade = svg::combine_color_qi(base, 1, f.normal[0] > 0 ? ochre : ink,
+        const auto base = f.id % 2 ? teal : izzi::color_qi{89,155,142};
+        const auto shade = izzi::combine_color_qi(base, 1, f.normal[0] > 0 ? ochre : ink,
                                                   1.8 * std::abs(f.normal[0]));
         p.add_style({shade,1,ink,1,.48});
         return;
       }
     const auto base = palette[shape == subject::wings ? f.id : f.id/2];
-    const auto shade = svg::combine_color_qi(base, 1, paper, .16 + .34*std::abs(f.normal[2]));
+    const auto shade = izzi::combine_color_qi(base, 1, paper, .16 + .34*std::abs(f.normal[2]));
     p.add_style({shade,1,ink,1,1.3});
   });
 }
@@ -163,8 +163,8 @@ void coordinate_plate(std::ostream& out)
       for (std::size_t j = 0; j < cells.size(); ++j)
         {
           const auto pigment = j % 2 ? teal : ochre;
-          const auto shade = svg::combine_color_qi(pigment, 1, paper, .18 * (j / 24));
-          out << svg::make_path(svg::make_path_data_from_points(cells[j]) + "Z",
+          const auto shade = izzi::combine_color_qi(pigment, 1, paper, .18 * (j / 24));
+          out << izzi::make_path(izzi::make_path_data_from_points(cells[j]) + "Z",
                                 {shade,1,ink,1,.008}).str();
         }
       out << "</g>\n";

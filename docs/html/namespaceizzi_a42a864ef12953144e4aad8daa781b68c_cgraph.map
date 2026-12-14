@@ -1,0 +1,9 @@
+<map id="izzi::make_marker_element" name="izzi::make_marker_element">
+<area shape="rect" id="Node000001" title="Base function for generating SVG markers in a defs section." alt="" coords="5,73,174,97"/>
+<area shape="rect" id="Node000002" href="$group__elements.html#adf6c80d5a32bcd16efaa01da3bb4e5fe" title=" " alt="" coords="227,5,351,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="130,70,215,45,210,49,132,75"/>
+<area shape="rect" id="Node000003" href="$group__elements.html#gada5dc5ae9670086f376ef4646f6b7d78" title=" " alt="" coords="222,67,356,103"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="174,82,209,84,204,86,175,88"/>
+<area shape="rect" id="Node000004" href="$group__elements.html#ac6f12b67c3504f46d2063fc8e3d8f25f" title=" " alt="" coords="222,128,356,165"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="131,95,215,122,210,124,130,100"/>
+</map>

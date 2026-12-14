@@ -2,13 +2,13 @@
 
 
 void
-point_to_line_centered(svg::svg_element& obj, const svg::style styl,
-		       const svg::point_2t p, uint n)
+point_to_line_centered(izzi::svg_element& obj, const izzi::style styl,
+		       const izzi::point_2t p, uint n)
 {
   auto [ x, y ] = p;
-  svg::point_2t pb(x - n, y);
-  svg::point_2t pe(x + n, y);
-  auto l = svg::make_line(pb, pe, styl);
+  izzi::point_2t pb(x - n, y);
+  izzi::point_2t pe(x + n, y);
+  auto l = izzi::make_line(pb, pe, styl);
   obj.add_element(l);
 }
 
@@ -17,10 +17,10 @@ void
 test_text(std::string ofile)
 {
   using namespace std;
-  using namespace svg;
+  using namespace izzi;
 
   // Inject text characteristics.
-  using baseline = svg::typography::baseline;
+  using baseline = izzi::typography::baseline;
 
   area<> a = k::letter_096_h;
   svg_element obj(ofile, a);

@@ -1,0 +1,9 @@
+<map id="izzi::deserialize_json_array_object_field_n" name="izzi::deserialize_json_array_object_field_n">
+<area shape="rect" id="Node000001" title="Deserialize json array, extract specific fields from array objects, return as vec of point_2t." alt="" coords="5,36,141,73"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi.html#ae5200a408febbd722749f64d22ab8ebe" title="Deserialize input file." alt="" coords="195,5,330,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="140,41,182,36,177,38,141,46"/>
+<area shape="rect" id="Node000004" href="$namespaceizzi.html#aad064109c00ef42e95f3391697e677d1" title="Extract from raw JSON value to double." alt="" coords="189,67,337,103"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="141,63,176,70,171,71,141,68"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi.html#aa05e561c94f9341f2c107b3cf7ded157" title="Deserialize input string." alt="" coords="385,5,520,42"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="330,21,372,23,367,24,331,26"/>
+</map>

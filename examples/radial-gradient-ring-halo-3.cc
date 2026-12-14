@@ -2,7 +2,7 @@
 #include "izzi-svg.h"
 
 using namespace std;
-using namespace svg;
+using namespace izzi;
 
 const uint rectw = 100;
 

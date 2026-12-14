@@ -4,7 +4,7 @@
 int
 main()
 {
-  using namespace svg;
+  using namespace izzi;
   svg_element page("color-dyads", {1080, 342});
   constexpr auto original = *find_randoma11y_dyad(color::asamablue);
   constexpr color_dyad reversed{original.foreground, original.background};

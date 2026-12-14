@@ -1,0 +1,18 @@
+<map id="izzi::screen_glitch::render_native" name="izzi::screen_glitch::render_native">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,123,124,159"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi_1_1screen__glitch.html#a1ab4a6fb15282509eaf9789c6e60e50b" title="Validate and resolve a frame at frame/rate + offset, for the supplied domain." alt="" coords="172,123,290,159"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="123,138,159,140,154,142,125,144"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi_1_1screen__glitch.html#acb982e3b780e0a5e5d7cafb39764b842" title=" " alt="" coords="338,5,456,42"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="251,120,290,87,336,52,347,49,342,52,340,57,293,91,254,124"/>
+<area shape="rect" id="Node000004" href="$namespaceizzi_1_1screen__glitch.html#aa763a70d8e696f002d081bc77daa68cb" title=" " alt="" coords="338,67,456,103"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="287,120,329,108,324,110,289,124"/>
+<area shape="rect" id="Node000006" href="$namespaceizzi_1_1screen__glitch.html#a3006c74b2269a53540efeadba24e6b33" title=" " alt="" coords="504,123,623,159"/>
+<area shape="poly" id="edge8_Node000002_Node000006" title=" " alt="" coords="290,138,491,140,487,142,291,144"/>
+<area shape="rect" id="Node000007" href="$namespaceizzi_1_1screen__glitch.html#ab53603b3dfe4c235218d7d0b1ad7dde7" title=" " alt="" coords="338,179,456,215"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="288,157,329,173,324,173,287,163"/>
+<area shape="rect" id="Node000008" href="$namespaceizzi_1_1screen__glitch.html#ac4a58dbc3f54fefdf17ec64c9088df83" title=" " alt="" coords="338,240,456,277"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="253,157,293,191,340,225,347,232,342,231,336,230,290,195,252,162"/>
+<area shape="rect" id="Node000005" href="$namespaceizzi_1_1screen__glitch.html#a31de80e590c9a5ffb58dfdea3f5d0d8a" title=" " alt="" coords="504,61,623,98"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="456,80,492,81,486,83,457,86"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="454,101,495,117,490,117,454,107"/>
+</map>

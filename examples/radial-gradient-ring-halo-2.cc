@@ -2,7 +2,7 @@
 #include "izzi-svg.h"
 
 using namespace std;
-using namespace svg;
+using namespace izzi;
 using atype = svg_element::atype;
 
 void

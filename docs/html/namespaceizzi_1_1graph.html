@@ -80,6 +80,8 @@ $(function() {
   <div class="summary">
 <a href="#namespaces">Namespaces</a> &#124;
 <a href="#nested-classes">Classes</a> &#124;
+<a href="#typedef-members">Typedefs</a> &#124;
+<a href="#enum-members">Enumerations</a> &#124;
 <a href="#func-members">Functions</a> &#124;
 <a href="#var-members">Variables</a>  </div>
   <div class="headertitle"><div class="title">izzi::graph Namespace Reference</div></div>
@@ -89,6 +91,7 @@ $(function() {
 <tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
 <tr class="memitem:detail" id="r_detail"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi_1_1graph_1_1detail.html">detail</a></td></tr>
+<tr class="memitem:json_5Fdetail" id="r_json_5Fdetail"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespaceizzi_1_1graph_1_1json__detail.html">json_detail</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
@@ -96,18 +99,309 @@ Classes</h2></td></tr>
 <tr class="memitem:dual_5Fview_5Fspec" id="r_dual_5Fview_5Fspec"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1graph_1_1dual__view__spec.html">dual_view_spec</a></td></tr>
 <tr class="memitem:graph_5Fcomposite_5Fspec" id="r_graph_5Fcomposite_5Fspec"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1graph_1_1graph__composite__spec.html">graph_composite_spec</a></td></tr>
 <tr class="memitem:dual_5Fview_5Fresult" id="r_dual_5Fview_5Fresult"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1graph_1_1dual__view__result.html">dual_view_result</a></td></tr>
+<tr class="memitem:graph_5Fjson_5Fcontext" id="r_graph_5Fjson_5Fcontext"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1graph_1_1graph__json__context.html">graph_json_context</a></td></tr>
+<tr class="memitem:graph_5Fjson_5Fresult" id="r_graph_5Fjson_5Fresult"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1graph_1_1graph__json__result.html">graph_json_result</a></td></tr>
+<tr class="memitem:resolved_5Fgraph_5Fjson_5Fresult" id="r_resolved_5Fgraph_5Fjson_5Fresult"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1graph_1_1resolved__graph__json__result.html">resolved_graph_json_result</a></td></tr>
+<tr class="memitem:degrees" id="r_degrees"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1graph_1_1degrees.html">degrees</a></td></tr>
+<tr class="memitem:radius" id="r_radius"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1graph_1_1radius.html">radius</a></td></tr>
+<tr class="memitem:extent" id="r_extent"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1graph_1_1extent.html">extent</a></td></tr>
+<tr class="memitem:point" id="r_point"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1graph_1_1point.html">point</a></td></tr>
+<tr class="memitem:source_5Fprovenance" id="r_source_5Fprovenance"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1graph_1_1source__provenance.html">source_provenance</a></td></tr>
+<tr class="memitem:orbit_5Fitem" id="r_orbit_5Fitem"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1graph_1_1orbit__item.html">orbit_item</a></td></tr>
+<tr class="memitem:radial_5Fdataset" id="r_radial_5Fdataset"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1graph_1_1radial__dataset.html">radial_dataset</a></td></tr>
+<tr class="memitem:relation_5Fnode" id="r_relation_5Fnode"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1graph_1_1relation__node.html">relation_node</a></td></tr>
+<tr class="memitem:weighted_5Frelation" id="r_weighted_5Frelation"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1graph_1_1weighted__relation.html">weighted_relation</a></td></tr>
+<tr class="memitem:flow_5Fdataset" id="r_flow_5Fdataset"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1graph_1_1flow__dataset.html">flow_dataset</a></td></tr>
+<tr class="memitem:angular_5Fdomain" id="r_angular_5Fdomain"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1graph_1_1angular__domain.html">angular_domain</a></td></tr>
+<tr class="memitem:radial_5Forbit_5Fspec" id="r_radial_5Forbit_5Fspec"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1graph_1_1radial__orbit__spec.html">radial_orbit_spec</a></td></tr>
+<tr class="memitem:linear_5Fchord_5Fspec" id="r_linear_5Fchord_5Fspec"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1graph_1_1linear__chord__spec.html">linear_chord_spec</a></td></tr>
+<tr class="memitem:accessibility_5Fspec" id="r_accessibility_5Fspec"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1graph_1_1accessibility__spec.html">accessibility_spec</a></td></tr>
+<tr class="memitem:output_5Frequest" id="r_output_5Frequest"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1graph_1_1output__request.html">output_request</a></td></tr>
+<tr class="memitem:resolution_5Fprovenance" id="r_resolution_5Fprovenance"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1graph_1_1resolution__provenance.html">resolution_provenance</a></td></tr>
+<tr class="memitem:graph_5Fdocument" id="r_graph_5Fdocument"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1graph_1_1graph__document.html">graph_document</a></td></tr>
+<tr class="memitem:diagnostic" id="r_diagnostic"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1graph_1_1diagnostic.html">diagnostic</a></td></tr>
+<tr class="memitem:scene_5Fnode" id="r_scene_5Fnode"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1graph_1_1scene__node.html">scene_node</a></td></tr>
+<tr class="memitem:scene_5Frelation" id="r_scene_5Frelation"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1graph_1_1scene__relation.html">scene_relation</a></td></tr>
+<tr class="memitem:graph_5Fscene" id="r_graph_5Fscene"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1graph_1_1graph__scene.html">graph_scene</a></td></tr>
+<tr class="memitem:layout_5Fresult" id="r_layout_5Fresult"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structizzi_1_1graph_1_1layout__result.html">layout_result</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
+Typedefs</h2></td></tr>
+<tr class="memitem:a359152e928743ecfe4a6af27a887f9ac" id="r_a359152e928743ecfe4a6af27a887f9ac"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#a359152e928743ecfe4a6af27a887f9ac">dataset</a> = std::variant&lt;<a class="el" href="structizzi_1_1graph_1_1radial__dataset.html">radial_dataset</a>, <a class="el" href="structizzi_1_1graph_1_1flow__dataset.html">flow_dataset</a>&gt;</td></tr>
+<tr class="memitem:ae8c2b6eeb56ed6fec57aa007fbaaed16" id="r_ae8c2b6eeb56ed6fec57aa007fbaaed16"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#ae8c2b6eeb56ed6fec57aa007fbaaed16">layout_spec</a> = std::variant&lt;<a class="el" href="structizzi_1_1graph_1_1radial__orbit__spec.html">radial_orbit_spec</a>, <a class="el" href="structizzi_1_1graph_1_1linear__chord__spec.html">linear_chord_spec</a>&gt;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
+Enumerations</h2></td></tr>
+<tr class="memitem:a6aa58d55fd090bdda384ca6908842f45" id="r_a6aa58d55fd090bdda384ca6908842f45"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#a6aa58d55fd090bdda384ca6908842f45">satellite_scale</a> { <a class="el" href="#a6aa58d55fd090bdda384ca6908842f45a617ac08757d38a5a7ed91c224f0e90a0">constant</a>
+, <a class="el" href="#a6aa58d55fd090bdda384ca6908842f45ab1fc8b12a2b69b2660923b1c0bf91ec1">by_value</a>
+ }</td></tr>
+<tr class="memitem:a635c817a587392904a03a0608c75aa2d" id="r_a635c817a587392904a03a0608c75aa2d"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#a635c817a587392904a03a0608c75aa2d">collision_policy</a> { <a class="el" href="#a635c817a587392904a03a0608c75aa2da334c4a4c42fdb79d7ebc3e73b517e6f8">none</a>
+, <a class="el" href="#a635c817a587392904a03a0608c75aa2da063a5ceb9a470415f3d69eda3558b3e7">outward_orbit</a>
+, <a class="el" href="#a635c817a587392904a03a0608c75aa2da0bfc6f1ec8e27bd5526b2c16a76c9174">compact_splay</a>
+ }</td></tr>
+<tr class="memitem:a5d2fdb9d50783b6f1c8e7eef1c733905" id="r_a5d2fdb9d50783b6f1c8e7eef1c733905"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#a5d2fdb9d50783b6f1c8e7eef1c733905">label_order</a> { <a class="el" href="#a5d2fdb9d50783b6f1c8e7eef1c733905aa43c1b0aa53a0c908810c06ab1ff3967">input</a>
+, <a class="el" href="#a5d2fdb9d50783b6f1c8e7eef1c733905af393f3f5e496869a15bc72cbfd56f541">identifier</a>
+, <a class="el" href="#a5d2fdb9d50783b6f1c8e7eef1c733905a705578a427ece44455144cfb4be2684b">shortest_first</a>
+ }</td></tr>
+<tr class="memitem:ad9337864c904fc954f43948d58b9f202" id="r_ad9337864c904fc954f43948d58b9f202"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#ad9337864c904fc954f43948d58b9f202">output_format</a> { <a class="el" href="#ad9337864c904fc954f43948d58b9f202aae8eb96df05e788ac39d88948eaf295c">svg</a>
+, <a class="el" href="#ad9337864c904fc954f43948d58b9f202abff139fa05ac583f685a523ab3d110a0">png</a>
+, <a class="el" href="#ad9337864c904fc954f43948d58b9f202a437175ba4191210ee004e1d937494d09">pdf</a>
+ }</td></tr>
+<tr class="memitem:ac24c502b3f8f85b0ae0e0e976dd14ae6" id="r_ac24c502b3f8f85b0ae0e0e976dd14ae6"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#ac24c502b3f8f85b0ae0e0e976dd14ae6">diagnostic_severity</a> { <a class="el" href="#ac24c502b3f8f85b0ae0e0e976dd14ae6abb3ccd5881d651448ded1dac904054ac">information</a>
+, <a class="el" href="#ac24c502b3f8f85b0ae0e0e976dd14ae6a7b83d3f08fa392b79e3f553b585971cd">warning</a>
+, <a class="el" href="#ac24c502b3f8f85b0ae0e0e976dd14ae6acb5e100e5a9a3e7f6d1fd97512215282">error</a>
+ }</td></tr>
+<tr class="memitem:a150a6fb2d4729c7bab58d3c43c6cd18c" id="r_a150a6fb2d4729c7bab58d3c43c6cd18c"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#a150a6fb2d4729c7bab58d3c43c6cd18c">scene_kind</a> { <a class="el" href="#a150a6fb2d4729c7bab58d3c43c6cd18ca37591d1f60a20e980b0393952f30e328">radial_orbit</a>
+, <a class="el" href="#a150a6fb2d4729c7bab58d3c43c6cd18ca7a5e5aa81a5d9e092ea41d89bf1acd4e">linear_chord</a>
+ }</td></tr>
+<tr class="memitem:ab0a42e58d77addffd0d40a90a76dfa1d" id="r_ab0a42e58d77addffd0d40a90a76dfa1d"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#ab0a42e58d77addffd0d40a90a76dfa1d">scene_node_role</a> { <a class="el" href="#ab0a42e58d77addffd0d40a90a76dfa1da31496c5248ff413bd622cf4b2fc55022">datum</a>
+, <a class="el" href="#ab0a42e58d77addffd0d40a90a76dfa1da53bb79002a8ade0bc488f4469ce3fcd7">satellite</a>
+, <a class="el" href="#ab0a42e58d77addffd0d40a90a76dfa1dac4ef352f74e502ef5e7bc98e6f4e493d">category</a>
+ }</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:a3621d0b2ffd306ae8011b10d01bd7863" id="r_a3621d0b2ffd306ae8011b10d01bd7863"><td class="memItemLeft"><a class="el" href="structizzi_1_1graph_1_1dual__view__result.html">dual_view_result</a>&#160;</td><td class="memItemRight"><a class="el" href="#a3621d0b2ffd306ae8011b10d01bd7863">resolve_dual_view_guilloche</a> (const <a class="el" href="structsvg_1_1graph_1_1graph__document.html">svg::graph::graph_document</a> &amp;document, <a class="el" href="structizzi_1_1graph_1_1dual__view__spec.html">dual_view_spec</a> spec={}, <a class="el" href="structizzi_1_1graph_1_1graph__composite__spec.html">graph_composite_spec</a> composite={})</td></tr>
+<tr class="memitem:a00bc96422042c4813c8a87d8eca97948" id="r_a00bc96422042c4813c8a87d8eca97948"><td class="memItemLeft"><a class="el" href="structizzi_1_1graph_1_1dual__view__result.html">dual_view_result</a>&#160;</td><td class="memItemRight"><a class="el" href="#a00bc96422042c4813c8a87d8eca97948">resolve_dual_view_guilloche</a> (const <a class="el" href="structizzi_1_1graph_1_1graph__document.html">graph_document</a> &amp;document, <a class="el" href="structizzi_1_1graph_1_1dual__view__spec.html">dual_view_spec</a> spec={}, <a class="el" href="structizzi_1_1graph_1_1graph__composite__spec.html">graph_composite_spec</a> composite={})</td></tr>
+<tr class="memitem:a775bac6c4c1f5d1f1fa9f03ac30a39e2" id="r_a775bac6c4c1f5d1f1fa9f03ac30a39e2"><td class="memItemLeft"><a class="el" href="structizzi_1_1graph_1_1graph__json__result.html">graph_json_result</a>&#160;</td><td class="memItemRight"><a class="el" href="#a775bac6c4c1f5d1f1fa9f03ac30a39e2">parse_graph_json</a> (const std::string_view input, const <a class="el" href="structizzi_1_1graph_1_1graph__json__context.html">graph_json_context</a> &amp;context={})</td></tr>
+<tr class="memitem:a95a0ce1253b03112b72fe8e024b716fd" id="r_a95a0ce1253b03112b72fe8e024b716fd"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#a95a0ce1253b03112b72fe8e024b716fd">to_resolved_graph_json</a> (const <a class="el" href="structizzi_1_1graph_1_1graph__document.html">graph_document</a> &amp;document, const <a class="el" href="structizzi_1_1graph_1_1graph__scene.html">graph_scene</a> &amp;scene)</td></tr>
+<tr class="memitem:a11bc134688973509dc519f16844000e7" id="r_a11bc134688973509dc519f16844000e7"><td class="memItemLeft"><a class="el" href="structizzi_1_1graph_1_1resolved__graph__json__result.html">resolved_graph_json_result</a>&#160;</td><td class="memItemRight"><a class="el" href="#a11bc134688973509dc519f16844000e7">resolve_graph_json</a> (const std::string_view input, const <a class="el" href="structizzi_1_1graph_1_1graph__json__context.html">graph_json_context</a> &amp;context={})</td></tr>
+<tr class="memitem:a9b892ea0b7286e1f39a81ee720018376" id="r_a9b892ea0b7286e1f39a81ee720018376"><td class="memItemLeft">constexpr std::string_view&#160;</td><td class="memItemRight"><a class="el" href="#a9b892ea0b7286e1f39a81ee720018376">to_string</a> (const <a class="el" href="#a6aa58d55fd090bdda384ca6908842f45">satellite_scale</a> value) noexcept</td></tr>
+<tr class="memitem:a0cd80f399770dd971b2308976399fc08" id="r_a0cd80f399770dd971b2308976399fc08"><td class="memItemLeft">constexpr std::string_view&#160;</td><td class="memItemRight"><a class="el" href="#a0cd80f399770dd971b2308976399fc08">to_string</a> (const <a class="el" href="#a635c817a587392904a03a0608c75aa2d">collision_policy</a> value) noexcept</td></tr>
+<tr class="memitem:a774af8f14c92da1c20edaa5990605ef1" id="r_a774af8f14c92da1c20edaa5990605ef1"><td class="memItemLeft">constexpr std::string_view&#160;</td><td class="memItemRight"><a class="el" href="#a774af8f14c92da1c20edaa5990605ef1">to_string</a> (const <a class="el" href="#a5d2fdb9d50783b6f1c8e7eef1c733905">label_order</a> value) noexcept</td></tr>
+<tr class="memitem:abfe38a5f46263c7f5bd95deb8732efc1" id="r_abfe38a5f46263c7f5bd95deb8732efc1"><td class="memItemLeft">constexpr std::string_view&#160;</td><td class="memItemRight"><a class="el" href="#abfe38a5f46263c7f5bd95deb8732efc1">to_string</a> (const <a class="el" href="#ad9337864c904fc954f43948d58b9f202">output_format</a> value) noexcept</td></tr>
+<tr class="memitem:adff1e0437f2931464e7fc77c81e37f79" id="r_adff1e0437f2931464e7fc77c81e37f79"><td class="memItemLeft">constexpr std::string_view&#160;</td><td class="memItemRight"><a class="el" href="#adff1e0437f2931464e7fc77c81e37f79">to_string</a> (const <a class="el" href="#ac24c502b3f8f85b0ae0e0e976dd14ae6">diagnostic_severity</a> value) noexcept</td></tr>
+<tr class="memitem:a7636faa13b7417585cadd8250e093948" id="r_a7636faa13b7417585cadd8250e093948"><td class="memItemLeft">constexpr std::string_view&#160;</td><td class="memItemRight"><a class="el" href="#a7636faa13b7417585cadd8250e093948">to_string</a> (const <a class="el" href="#a150a6fb2d4729c7bab58d3c43c6cd18c">scene_kind</a> value) noexcept</td></tr>
+<tr class="memitem:a469c06d18d096ebfc84d39f798f90dcd" id="r_a469c06d18d096ebfc84d39f798f90dcd"><td class="memItemLeft">constexpr std::string_view&#160;</td><td class="memItemRight"><a class="el" href="#a469c06d18d096ebfc84d39f798f90dcd">to_string</a> (const <a class="el" href="#ab0a42e58d77addffd0d40a90a76dfa1d">scene_node_role</a> value) noexcept</td></tr>
+<tr class="memitem:ad53a5046dba9b78e7d0880dcb4840ab7" id="r_ad53a5046dba9b78e7d0880dcb4840ab7"><td class="memItemLeft"><a class="el" href="structizzi_1_1graph_1_1layout__result.html">layout_result</a>&#160;</td><td class="memItemRight"><a class="el" href="#ad53a5046dba9b78e7d0880dcb4840ab7">layout_radial_orbit</a> (const <a class="el" href="structizzi_1_1graph_1_1radial__dataset.html">radial_dataset</a> &amp;data, const <a class="el" href="structizzi_1_1graph_1_1radial__orbit__spec.html">radial_orbit_spec</a> &amp;spec)</td></tr>
+<tr class="memitem:a1b37b2df849d925d9e2180d9c22854f6" id="r_a1b37b2df849d925d9e2180d9c22854f6"><td class="memItemLeft"><a class="el" href="structizzi_1_1graph_1_1layout__result.html">layout_result</a>&#160;</td><td class="memItemRight"><a class="el" href="#a1b37b2df849d925d9e2180d9c22854f6">layout_linear_chord</a> (const <a class="el" href="structizzi_1_1graph_1_1flow__dataset.html">flow_dataset</a> &amp;data, const <a class="el" href="structizzi_1_1graph_1_1linear__chord__spec.html">linear_chord_spec</a> &amp;spec)</td></tr>
+<tr class="memitem:a0d31584ede1181d226af6381a1c252c6" id="r_a0d31584ede1181d226af6381a1c252c6"><td class="memItemLeft"><a class="el" href="structizzi_1_1graph_1_1layout__result.html">layout_result</a>&#160;</td><td class="memItemRight"><a class="el" href="#a0d31584ede1181d226af6381a1c252c6">layout</a> (const <a class="el" href="structizzi_1_1graph_1_1graph__document.html">graph_document</a> &amp;document)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
 <tr class="memitem:acb54ab05451873eff604e1c79352990f" id="r_acb54ab05451873eff604e1c79352990f"><td class="memItemLeft">constexpr std::string_view&#160;</td><td class="memItemRight"><a class="el" href="#acb54ab05451873eff604e1c79352990f">synthesis_api_version</a> = &quot;izzi.graph-<a class="el" href="namespaceizzi_1_1guilloche.html">guilloche</a>-synthesis/1&quot;</td></tr>
+<tr class="memitem:a80fb81eb8cbe8c1399bc8b3ab70199ba" id="r_a80fb81eb8cbe8c1399bc8b3ab70199ba"><td class="memItemLeft">constexpr std::string_view&#160;</td><td class="memItemRight"><a class="el" href="#a80fb81eb8cbe8c1399bc8b3ab70199ba">authoring_schema_version</a> = &quot;izzi.graph/1&quot;</td></tr>
+<tr class="memitem:a836a8e4490148a548d873dc7083ba7ef" id="r_a836a8e4490148a548d873dc7083ba7ef"><td class="memItemLeft">constexpr std::string_view&#160;</td><td class="memItemRight"><a class="el" href="#a836a8e4490148a548d873dc7083ba7ef">resolved_schema_version</a></td></tr>
 </table>
+<a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Typedef Documentation</h2>
+<a id="a359152e928743ecfe4a6af27a887f9ac" name="a359152e928743ecfe4a6af27a887f9ac"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a359152e928743ecfe4a6af27a887f9ac">&#9670;&#160;</a></span>dataset</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#a359152e928743ecfe4a6af27a887f9ac">izzi::graph::dataset</a> = std::variant&lt;<a class="el" href="structizzi_1_1graph_1_1radial__dataset.html">radial_dataset</a>, <a class="el" href="structizzi_1_1graph_1_1flow__dataset.html">flow_dataset</a>&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ae8c2b6eeb56ed6fec57aa007fbaaed16" name="ae8c2b6eeb56ed6fec57aa007fbaaed16"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae8c2b6eeb56ed6fec57aa007fbaaed16">&#9670;&#160;</a></span>layout_spec</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#ae8c2b6eeb56ed6fec57aa007fbaaed16">izzi::graph::layout_spec</a> = std::variant&lt;<a class="el" href="structizzi_1_1graph_1_1radial__orbit__spec.html">radial_orbit_spec</a>, <a class="el" href="structizzi_1_1graph_1_1linear__chord__spec.html">linear_chord_spec</a>&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Enumeration Type Documentation</h2>
+<a id="a6aa58d55fd090bdda384ca6908842f45" name="a6aa58d55fd090bdda384ca6908842f45"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6aa58d55fd090bdda384ca6908842f45">&#9670;&#160;</a></span>satellite_scale</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#a6aa58d55fd090bdda384ca6908842f45">izzi::graph::satellite_scale</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a6aa58d55fd090bdda384ca6908842f45a617ac08757d38a5a7ed91c224f0e90a0" name="a6aa58d55fd090bdda384ca6908842f45a617ac08757d38a5a7ed91c224f0e90a0"></a>constant&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a6aa58d55fd090bdda384ca6908842f45ab1fc8b12a2b69b2660923b1c0bf91ec1" name="a6aa58d55fd090bdda384ca6908842f45ab1fc8b12a2b69b2660923b1c0bf91ec1"></a>by_value&#160;</td><td class="fielddoc"></td></tr>
+</table>
+
+</div>
+</div>
+<a id="a635c817a587392904a03a0608c75aa2d" name="a635c817a587392904a03a0608c75aa2d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a635c817a587392904a03a0608c75aa2d">&#9670;&#160;</a></span>collision_policy</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#a635c817a587392904a03a0608c75aa2d">izzi::graph::collision_policy</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a635c817a587392904a03a0608c75aa2da334c4a4c42fdb79d7ebc3e73b517e6f8" name="a635c817a587392904a03a0608c75aa2da334c4a4c42fdb79d7ebc3e73b517e6f8"></a>none&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a635c817a587392904a03a0608c75aa2da063a5ceb9a470415f3d69eda3558b3e7" name="a635c817a587392904a03a0608c75aa2da063a5ceb9a470415f3d69eda3558b3e7"></a>outward_orbit&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a635c817a587392904a03a0608c75aa2da0bfc6f1ec8e27bd5526b2c16a76c9174" name="a635c817a587392904a03a0608c75aa2da0bfc6f1ec8e27bd5526b2c16a76c9174"></a>compact_splay&#160;</td><td class="fielddoc"></td></tr>
+</table>
+
+</div>
+</div>
+<a id="a5d2fdb9d50783b6f1c8e7eef1c733905" name="a5d2fdb9d50783b6f1c8e7eef1c733905"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5d2fdb9d50783b6f1c8e7eef1c733905">&#9670;&#160;</a></span>label_order</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#a5d2fdb9d50783b6f1c8e7eef1c733905">izzi::graph::label_order</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a5d2fdb9d50783b6f1c8e7eef1c733905aa43c1b0aa53a0c908810c06ab1ff3967" name="a5d2fdb9d50783b6f1c8e7eef1c733905aa43c1b0aa53a0c908810c06ab1ff3967"></a>input&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a5d2fdb9d50783b6f1c8e7eef1c733905af393f3f5e496869a15bc72cbfd56f541" name="a5d2fdb9d50783b6f1c8e7eef1c733905af393f3f5e496869a15bc72cbfd56f541"></a>identifier&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a5d2fdb9d50783b6f1c8e7eef1c733905a705578a427ece44455144cfb4be2684b" name="a5d2fdb9d50783b6f1c8e7eef1c733905a705578a427ece44455144cfb4be2684b"></a>shortest_first&#160;</td><td class="fielddoc"></td></tr>
+</table>
+
+</div>
+</div>
+<a id="ad9337864c904fc954f43948d58b9f202" name="ad9337864c904fc954f43948d58b9f202"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad9337864c904fc954f43948d58b9f202">&#9670;&#160;</a></span>output_format</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#ad9337864c904fc954f43948d58b9f202">izzi::graph::output_format</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="ad9337864c904fc954f43948d58b9f202aae8eb96df05e788ac39d88948eaf295c" name="ad9337864c904fc954f43948d58b9f202aae8eb96df05e788ac39d88948eaf295c"></a>svg&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ad9337864c904fc954f43948d58b9f202abff139fa05ac583f685a523ab3d110a0" name="ad9337864c904fc954f43948d58b9f202abff139fa05ac583f685a523ab3d110a0"></a>png&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ad9337864c904fc954f43948d58b9f202a437175ba4191210ee004e1d937494d09" name="ad9337864c904fc954f43948d58b9f202a437175ba4191210ee004e1d937494d09"></a>pdf&#160;</td><td class="fielddoc"></td></tr>
+</table>
+
+</div>
+</div>
+<a id="ac24c502b3f8f85b0ae0e0e976dd14ae6" name="ac24c502b3f8f85b0ae0e0e976dd14ae6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac24c502b3f8f85b0ae0e0e976dd14ae6">&#9670;&#160;</a></span>diagnostic_severity</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#ac24c502b3f8f85b0ae0e0e976dd14ae6">izzi::graph::diagnostic_severity</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="ac24c502b3f8f85b0ae0e0e976dd14ae6abb3ccd5881d651448ded1dac904054ac" name="ac24c502b3f8f85b0ae0e0e976dd14ae6abb3ccd5881d651448ded1dac904054ac"></a>information&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ac24c502b3f8f85b0ae0e0e976dd14ae6a7b83d3f08fa392b79e3f553b585971cd" name="ac24c502b3f8f85b0ae0e0e976dd14ae6a7b83d3f08fa392b79e3f553b585971cd"></a>warning&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ac24c502b3f8f85b0ae0e0e976dd14ae6acb5e100e5a9a3e7f6d1fd97512215282" name="ac24c502b3f8f85b0ae0e0e976dd14ae6acb5e100e5a9a3e7f6d1fd97512215282"></a>error&#160;</td><td class="fielddoc"></td></tr>
+</table>
+
+</div>
+</div>
+<a id="a150a6fb2d4729c7bab58d3c43c6cd18c" name="a150a6fb2d4729c7bab58d3c43c6cd18c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a150a6fb2d4729c7bab58d3c43c6cd18c">&#9670;&#160;</a></span>scene_kind</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#a150a6fb2d4729c7bab58d3c43c6cd18c">izzi::graph::scene_kind</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a150a6fb2d4729c7bab58d3c43c6cd18ca37591d1f60a20e980b0393952f30e328" name="a150a6fb2d4729c7bab58d3c43c6cd18ca37591d1f60a20e980b0393952f30e328"></a>radial_orbit&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a150a6fb2d4729c7bab58d3c43c6cd18ca7a5e5aa81a5d9e092ea41d89bf1acd4e" name="a150a6fb2d4729c7bab58d3c43c6cd18ca7a5e5aa81a5d9e092ea41d89bf1acd4e"></a>linear_chord&#160;</td><td class="fielddoc"></td></tr>
+</table>
+
+</div>
+</div>
+<a id="ab0a42e58d77addffd0d40a90a76dfa1d" name="ab0a42e58d77addffd0d40a90a76dfa1d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab0a42e58d77addffd0d40a90a76dfa1d">&#9670;&#160;</a></span>scene_node_role</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#ab0a42e58d77addffd0d40a90a76dfa1d">izzi::graph::scene_node_role</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="ab0a42e58d77addffd0d40a90a76dfa1da31496c5248ff413bd622cf4b2fc55022" name="ab0a42e58d77addffd0d40a90a76dfa1da31496c5248ff413bd622cf4b2fc55022"></a>datum&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab0a42e58d77addffd0d40a90a76dfa1da53bb79002a8ade0bc488f4469ce3fcd7" name="ab0a42e58d77addffd0d40a90a76dfa1da53bb79002a8ade0bc488f4469ce3fcd7"></a>satellite&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ab0a42e58d77addffd0d40a90a76dfa1dac4ef352f74e502ef5e7bc98e6f4e493d" name="ab0a42e58d77addffd0d40a90a76dfa1dac4ef352f74e502ef5e7bc98e6f4e493d"></a>category&#160;</td><td class="fielddoc"></td></tr>
+</table>
+
+</div>
+</div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
-<a id="a3621d0b2ffd306ae8011b10d01bd7863" name="a3621d0b2ffd306ae8011b10d01bd7863"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3621d0b2ffd306ae8011b10d01bd7863">&#9670;&#160;</a></span>resolve_dual_view_guilloche()</h2>
+<a id="a00bc96422042c4813c8a87d8eca97948" name="a00bc96422042c4813c8a87d8eca97948"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a00bc96422042c4813c8a87d8eca97948">&#9670;&#160;</a></span>resolve_dual_view_guilloche()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -118,7 +412,7 @@ Variables</h2></td></tr>
         <tr>
           <td class="memname"><a class="el" href="structizzi_1_1graph_1_1dual__view__result.html">dual_view_result</a> izzi::graph::resolve_dual_view_guilloche </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="structsvg_1_1graph_1_1graph__document.html">svg::graph::graph_document</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>document</em></span>, </td>
+          <td class="paramtype">const <a class="el" href="structizzi_1_1graph_1_1graph__document.html">graph_document</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>document</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -137,6 +431,375 @@ Variables</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a775bac6c4c1f5d1f1fa9f03ac30a39e2" name="a775bac6c4c1f5d1f1fa9f03ac30a39e2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a775bac6c4c1f5d1f1fa9f03ac30a39e2">&#9670;&#160;</a></span>parse_graph_json()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structizzi_1_1graph_1_1graph__json__result.html">graph_json_result</a> izzi::graph::parse_graph_json </td>
+          <td>(</td>
+          <td class="paramtype">const std::string_view</td>          <td class="paramname"><span class="paramname"><em>input</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structizzi_1_1graph_1_1graph__json__context.html">graph_json_context</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>context</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a95a0ce1253b03112b72fe8e024b716fd" name="a95a0ce1253b03112b72fe8e024b716fd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a95a0ce1253b03112b72fe8e024b716fd">&#9670;&#160;</a></span>to_resolved_graph_json()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string izzi::graph::to_resolved_graph_json </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structizzi_1_1graph_1_1graph__document.html">graph_document</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>document</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structizzi_1_1graph_1_1graph__scene.html">graph_scene</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>scene</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div id="dynsection-0" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-0-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-0-content" class="dyncontent" style="display:none;">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceizzi_1_1graph_a95a0ce1253b03112b72fe8e024b716fd_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a11bc134688973509dc519f16844000e7" name="a11bc134688973509dc519f16844000e7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a11bc134688973509dc519f16844000e7">&#9670;&#160;</a></span>resolve_graph_json()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structizzi_1_1graph_1_1resolved__graph__json__result.html">resolved_graph_json_result</a> izzi::graph::resolve_graph_json </td>
+          <td>(</td>
+          <td class="paramtype">const std::string_view</td>          <td class="paramname"><span class="paramname"><em>input</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structizzi_1_1graph_1_1graph__json__context.html">graph_json_context</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>context</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a9b892ea0b7286e1f39a81ee720018376" name="a9b892ea0b7286e1f39a81ee720018376"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9b892ea0b7286e1f39a81ee720018376">&#9670;&#160;</a></span>to_string() <span class="overload">[1/7]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string_view izzi::graph::to_string </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a6aa58d55fd090bdda384ca6908842f45">satellite_scale</a></td>          <td class="paramname"><span class="paramname"><em>value</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a0cd80f399770dd971b2308976399fc08" name="a0cd80f399770dd971b2308976399fc08"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0cd80f399770dd971b2308976399fc08">&#9670;&#160;</a></span>to_string() <span class="overload">[2/7]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string_view izzi::graph::to_string </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a635c817a587392904a03a0608c75aa2d">collision_policy</a></td>          <td class="paramname"><span class="paramname"><em>value</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a774af8f14c92da1c20edaa5990605ef1" name="a774af8f14c92da1c20edaa5990605ef1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a774af8f14c92da1c20edaa5990605ef1">&#9670;&#160;</a></span>to_string() <span class="overload">[3/7]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string_view izzi::graph::to_string </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a5d2fdb9d50783b6f1c8e7eef1c733905">label_order</a></td>          <td class="paramname"><span class="paramname"><em>value</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="abfe38a5f46263c7f5bd95deb8732efc1" name="abfe38a5f46263c7f5bd95deb8732efc1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abfe38a5f46263c7f5bd95deb8732efc1">&#9670;&#160;</a></span>to_string() <span class="overload">[4/7]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string_view izzi::graph::to_string </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#ad9337864c904fc954f43948d58b9f202">output_format</a></td>          <td class="paramname"><span class="paramname"><em>value</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="adff1e0437f2931464e7fc77c81e37f79" name="adff1e0437f2931464e7fc77c81e37f79"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adff1e0437f2931464e7fc77c81e37f79">&#9670;&#160;</a></span>to_string() <span class="overload">[5/7]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string_view izzi::graph::to_string </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#ac24c502b3f8f85b0ae0e0e976dd14ae6">diagnostic_severity</a></td>          <td class="paramname"><span class="paramname"><em>value</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a7636faa13b7417585cadd8250e093948" name="a7636faa13b7417585cadd8250e093948"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7636faa13b7417585cadd8250e093948">&#9670;&#160;</a></span>to_string() <span class="overload">[6/7]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string_view izzi::graph::to_string </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a150a6fb2d4729c7bab58d3c43c6cd18c">scene_kind</a></td>          <td class="paramname"><span class="paramname"><em>value</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a469c06d18d096ebfc84d39f798f90dcd" name="a469c06d18d096ebfc84d39f798f90dcd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a469c06d18d096ebfc84d39f798f90dcd">&#9670;&#160;</a></span>to_string() <span class="overload">[7/7]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string_view izzi::graph::to_string </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#ab0a42e58d77addffd0d40a90a76dfa1d">scene_node_role</a></td>          <td class="paramname"><span class="paramname"><em>value</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad53a5046dba9b78e7d0880dcb4840ab7" name="ad53a5046dba9b78e7d0880dcb4840ab7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad53a5046dba9b78e7d0880dcb4840ab7">&#9670;&#160;</a></span>layout_radial_orbit()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structizzi_1_1graph_1_1layout__result.html">layout_result</a> izzi::graph::layout_radial_orbit </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structizzi_1_1graph_1_1radial__dataset.html">radial_dataset</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>data</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structizzi_1_1graph_1_1radial__orbit__spec.html">radial_orbit_spec</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>spec</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div id="dynsection-1" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-1-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-1-content" class="dyncontent" style="display:none;">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceizzi_1_1graph_ad53a5046dba9b78e7d0880dcb4840ab7_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a1b37b2df849d925d9e2180d9c22854f6" name="a1b37b2df849d925d9e2180d9c22854f6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1b37b2df849d925d9e2180d9c22854f6">&#9670;&#160;</a></span>layout_linear_chord()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structizzi_1_1graph_1_1layout__result.html">layout_result</a> izzi::graph::layout_linear_chord </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structizzi_1_1graph_1_1flow__dataset.html">flow_dataset</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>data</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structizzi_1_1graph_1_1linear__chord__spec.html">linear_chord_spec</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>spec</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div id="dynsection-2" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-2-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-2-content" class="dyncontent" style="display:none;">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceizzi_1_1graph_a1b37b2df849d925d9e2180d9c22854f6_cgraph.svg" width="663" height="291"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a0d31584ede1181d226af6381a1c252c6" name="a0d31584ede1181d226af6381a1c252c6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0d31584ede1181d226af6381a1c252c6">&#9670;&#160;</a></span>layout()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structizzi_1_1graph_1_1layout__result.html">layout_result</a> izzi::graph::layout </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structizzi_1_1graph_1_1graph__document.html">graph_document</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>document</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div id="dynsection-3" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Here is the call graph for this function:</div>
+<div id="dynsection-3-summary" class="dynsummary" style="display:block;">
+</div>
+<div id="dynsection-3-content" class="dyncontent" style="display:none;">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="namespaceizzi_1_1graph_a0d31584ede1181d226af6381a1c252c6_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
 
 </div>
 </div>
@@ -161,6 +824,52 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+</div>
+</div>
+<a id="a80fb81eb8cbe8c1399bc8b3ab70199ba" name="a80fb81eb8cbe8c1399bc8b3ab70199ba"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a80fb81eb8cbe8c1399bc8b3ab70199ba">&#9670;&#160;</a></span>authoring_schema_version</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string_view izzi::graph::authoring_schema_version = &quot;izzi.graph/1&quot;</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a836a8e4490148a548d873dc7083ba7ef" name="a836a8e4490148a548d873dc7083ba7ef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a836a8e4490148a548d873dc7083ba7ef">&#9670;&#160;</a></span>resolved_schema_version</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string_view izzi::graph::resolved_schema_version</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<b>Initial value:</b><div class="fragment"><div class="line">                                                      =</div>
+<div class="line"><span class="stringliteral">&quot;izzi.graph-resolved/1&quot;</span></div>
+</div><!-- fragment -->
 </div>
 </div>
 </div><!-- contents -->

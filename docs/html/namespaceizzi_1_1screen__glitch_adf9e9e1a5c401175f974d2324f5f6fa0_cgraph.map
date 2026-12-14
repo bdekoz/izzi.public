@@ -1,0 +1,29 @@
+<map id="izzi::screen_glitch::parse_json" name="izzi::screen_glitch::parse_json">
+<area shape="rect" id="Node000001" title="Parse a complete recipe; reject missing, unknown, duplicate or invalid fields." alt="" coords="5,204,124,241"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi_1_1screen__glitch_1_1json.html#ac4fd349f273d79efb43792389376b7dd" title=" " alt="" coords="545,26,664,62"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="68,203,80,168,100,124,130,81,149,62,170,47,215,27,262,13,310,6,359,3,452,9,533,24,528,26,452,14,359,8,311,11,263,18,216,32,173,52,152,66,134,84,105,127,85,170,73,205"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi_1_1screen__glitch_1_1json.html#a7c5408f2e448461f8042c5a050fe8b36" title=" " alt="" coords="192,62,310,98"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="77,202,116,156,142,131,170,108,181,104,178,108,173,113,145,135,120,160,82,205"/>
+<area shape="rect" id="Node000004" href="$namespaceizzi_1_1screen__glitch_1_1json.html#aee81e8912cabda0403f6b01919ebb10c" title=" " alt="" coords="172,123,331,160"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="107,202,195,164,192,168,110,206"/>
+<area shape="rect" id="Node000006" href="$namespaceizzi_1_1screen__glitch_1_1json.html#a8d177e2d580ead7967141233762c1450" title=" " alt="" coords="379,168,497,205"/>
+<area shape="poly" id="edge12_Node000001_Node000006" title=" " alt="" coords="124,214,365,191,363,196,125,219"/>
+<area shape="rect" id="Node000009" href="$namespaceizzi_1_1screen__glitch_1_1json.html#af69749f89c7e359d4bed8d41ae58b24e" title=" " alt="" coords="545,230,664,266"/>
+<area shape="poly" id="edge13_Node000001_Node000009" title=" " alt="" coords="124,223,531,242,529,247,124,228"/>
+<area shape="rect" id="Node000010" href="$namespaceizzi_1_1screen__glitch_1_1json.html#ac86c5b9402ab6a79aefe26c01462fb96" title=" " alt="" coords="192,286,310,322"/>
+<area shape="poly" id="edge11_Node000001_Node000010" title=" " alt="" coords="109,239,196,278,191,280,109,244"/>
+<area shape="rect" id="Node000011" href="$namespaceizzi_1_1screen__glitch.html#ac4a58dbc3f54fefdf17ec64c9088df83" title=" " alt="" coords="192,347,310,384"/>
+<area shape="poly" id="edge14_Node000001_Node000011" title=" " alt="" coords="80,239,120,285,145,310,173,332,182,339,177,339,170,337,142,314,116,289,79,244"/>
+<area shape="rect" id="Node000012" href="$namespaceizzi_1_1screen__glitch.html#a3006c74b2269a53540efeadba24e6b33" title=" " alt="" coords="192,408,310,445"/>
+<area shape="poly" id="edge15_Node000001_Node000012" title=" " alt="" coords="74,239,110,314,138,357,173,394,181,402,176,401,170,398,134,360,105,317,72,244"/>
+<area shape="rect" id="Node000005" href="$namespaceizzi_1_1screen__glitch_1_1json.html#af6f1292bd67b8c554e35dfc15d6022da" title=" " alt="" coords="379,83,497,120"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="330,122,366,116,361,118,332,127"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="329,158,367,168,361,169,330,163"/>
+<area shape="poly" id="edge7_Node000006_Node000002" title=" " alt="" coords="460,166,568,74,572,71,463,170"/>
+<area shape="poly" id="edge9_Node000006_Node000006" title=" " alt="" coords="407,167,404,159,409,150,421,144,438,142,457,144,469,153,464,153,455,149,438,147,422,149,413,153,410,159,412,169"/>
+<area shape="rect" id="Node000007" href="$namespaceizzi_1_1screen__glitch_1_1json.html#a4e8a08fe2fe9a045959e5edf6927ba7e" title=" " alt="" coords="545,107,664,144"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="489,165,541,148,536,151,491,170"/>
+<area shape="rect" id="Node000008" href="$namespaceizzi_1_1screen__glitch_1_1json.html#a4677d6bef739deada182578c80f1f0c5" title=" " alt="" coords="545,168,664,205"/>
+<area shape="poly" id="edge8_Node000006_Node000008" title=" " alt="" coords="497,184,533,186,527,187,498,189"/>
+<area shape="poly" id="edge10_Node000006_Node000009" title=" " alt="" coords="490,203,541,223,536,224,490,208"/>
+</map>

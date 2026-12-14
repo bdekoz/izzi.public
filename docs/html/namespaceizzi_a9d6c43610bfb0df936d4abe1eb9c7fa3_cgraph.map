@@ -1,0 +1,40 @@
+<map id="izzi::radial_text_cw" name="izzi::radial_text_cw">
+<area shape="rect" id="Node000001" title="Text with typography, arranged cw around points (x,y) on a circle." alt="" coords="5,112,129,136"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi.html#aee7e05a40429d8f41ee0485d092fc4ca" title="Append text rotated about its own anchor." alt="" coords="177,112,291,136"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="128,121,164,123,159,125,130,126"/>
+<area shape="rect" id="Node000003" href="$group__elements.html#ad2a387bd4100b4791fbfd271a59e3fbe" title=" " alt="" coords="339,78,463,114"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="291,112,326,108,322,110,292,117"/>
+<area shape="rect" id="Node000005" href="$namespaceizzi.html#a083df9ad5fc7994945f3c566027666fb" title="Return rotated text with a central baseline." alt="" coords="348,139,455,162"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="291,130,335,139,330,140,292,136"/>
+<area shape="rect" id="Node000004" href="$group__elements.html#a4d4b95e3acbfbb1ba5423a70e1cffde6" title=" " alt="" coords="511,84,658,108"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="463,93,498,95,493,96,464,98"/>
+<area shape="rect" id="Node000006" href="$structizzi_1_1transform.html#adbeb4d2802a48a2d43948a1cab3622bf" title=" " alt="" coords="514,135,655,158"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="455,147,501,148,496,149,456,152"/>
+<area shape="rect" id="Node000007" href="$namespaceizzi.html#aab4ecd9287376af015c0bbf2efe81669" title="Return a finished text element that the caller can add to a drawing." alt="" coords="535,183,634,206"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="454,160,523,179,518,179,454,166"/>
+<area shape="rect" id="Node000008" href="$group__elements.html#a0c29ec3e13ac4968c9649642ed84eef3" title="Either serialize immediately (as below), or create data structure that adds data to data_vec and then..." alt="" coords="706,115,823,152"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="623,179,657,168,693,158,699,156,659,173,624,185"/>
+<area shape="rect" id="Node000017" href="$group__elements.html#gac5f79a3b885b4696fbbc080ecfa3a3e7" title=" " alt="" coords="706,176,823,213"/>
+<area shape="poly" id="edge19_Node000007_Node000017" title=" " alt="" coords="634,192,693,194,688,195,634,197"/>
+<area shape="rect" id="Node000018" href="$group__elements.html#a290955eed924a913e38cf4f5819d62f6" title=" " alt="" coords="706,238,823,274"/>
+<area shape="poly" id="edge20_Node000007_Node000018" title=" " alt="" coords="622,204,697,232,691,232,621,210"/>
+<area shape="rect" id="Node000009" href="$structizzi_1_1typography.html#a19d16e775df98a37f49c08a5ba62526d" title=" " alt="" coords="871,54,1008,90"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="818,112,868,97,873,95,820,117"/>
+<area shape="rect" id="Node000010" href="$namespaceizzi.html#a6b973e4796232ac01bd54aaa26a9cff5" title="Convert point_2t to string." alt="" coords="1093,5,1188,29"/>
+<area shape="poly" id="edge18_Node000008_Node000010" title=" " alt="" coords="779,112,817,74,842,54,870,39,923,22,978,13,1031,9,1081,12,1075,12,1031,14,979,18,924,27,872,44,845,59,820,78,782,117"/>
+<area shape="rect" id="Node000012" href="$group__elements.html#ada2c56e210f80f1255ea67e6c0095465" title=" " alt="" coords="878,115,1002,152"/>
+<area shape="poly" id="edge11_Node000008_Node000012" title=" " alt="" coords="823,131,865,133,860,133,824,136"/>
+<area shape="rect" id="Node000014" href="$namespaceizzi.html#ab92881901dcfe07f39368ec8a6fa7362" title="Escape unescaped data for a double&#45;quoted XML attribute value." alt="" coords="1273,177,1436,201"/>
+<area shape="poly" id="edge15_Node000008_Node000014" title=" " alt="" coords="822,149,871,161,974,175,1077,183,1260,191,1254,191,1077,188,973,180,871,166,822,155"/>
+<area shape="rect" id="Node000016" href="$namespaceizzi.html#a06ec4ecf10549022351639204ecba5f8" title="Escape unescaped data for an XML text node." alt="" coords="1286,227,1422,250"/>
+<area shape="poly" id="edge16_Node000008_Node000016" title=" " alt="" coords="801,149,872,183,978,207,1086,223,1187,232,1273,238,1268,238,1186,237,1085,228,977,213,870,188,800,155"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="1008,51,1077,34,1083,33,1009,56"/>
+<area shape="rect" id="Node000011" href="$structizzi_1_1typography.html#a222c62278fc7c1ae5fe99a1edc89f8c1" title=" " alt="" coords="1077,54,1204,90"/>
+<area shape="poly" id="edge10_Node000009_Node000011" title=" " alt="" coords="1008,69,1064,72,1059,72,1009,74"/>
+<area shape="rect" id="Node000013" href="$group__elements.html#a775ed6b2fd051d8b548446c57ff97c22" title="Common transforms include rotate(180)." alt="" coords="1056,115,1225,152"/>
+<area shape="poly" id="edge12_Node000012_Node000013" title=" " alt="" coords="1002,131,1043,133,1038,133,1002,136"/>
+<area shape="poly" id="edge13_Node000013_Node000014" title=" " alt="" coords="1214,149,1294,173,1289,173,1213,155"/>
+<area shape="rect" id="Node000015" href="$namespaceizzi_1_1detail.html#a55b8b485b381040b925e7434b5e45f94" title="Escape unescaped character data at its XML serialization boundary. Existing entity spellings are data..." alt="" coords="1484,203,1634,226"/>
+<area shape="poly" id="edge14_Node000014_Node000015" title=" " alt="" coords="1436,197,1471,203,1466,203,1436,202"/>
+<area shape="poly" id="edge17_Node000016_Node000015" title=" " alt="" coords="1423,228,1466,225,1471,225,1423,233"/>
+</map>

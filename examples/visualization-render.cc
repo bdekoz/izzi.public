@@ -13,7 +13,7 @@ int
 main(int argc, char* argv[])
 {
   using namespace std;
-  using namespace svg;
+  using namespace izzi;
 
   const bool emit_json = argc == 3 && string_view(argv[1]) == "--emit-json";
   if (argc != 2 && !emit_json)

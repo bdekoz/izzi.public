@@ -1,0 +1,7 @@
+<map id="izzi::iframe_element" name="izzi::iframe_element">
+<area shape="rect" id="Node000001" title="iframe HTML object embedded in SVG container. NB: HTML elements video/audio/iframe/canvas can be used..." alt="" coords="7,149,139,172"/>
+<area shape="rect" id="Node000002" href="$group__elements.html#structizzi_1_1foreign__element" title=" " alt="" coords="5,77,141,101"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="75,114,76,149,70,147,71,118"/>
+<area shape="rect" id="Node000003" href="$group__elements.html#structizzi_1_1element__base" title="Abstract base class for all SVG Elements." alt="" coords="11,5,135,29"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="74,42,76,77,70,76,72,47"/>
+</map>

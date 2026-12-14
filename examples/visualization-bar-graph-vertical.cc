@@ -3,8 +3,8 @@
 int
 main()
 {
-  svg::visualization_document histogram;
-  histogram.kind = svg::visualization_kind::bar_histogram;
+  izzi::visualization_document histogram;
+  histogram.kind = izzi::visualization_kind::bar_histogram;
   histogram.title = "2.12 [0.17, 63.69]";
   histogram.description =
     "Twenty-bin example of the Alien: Earth media-object size distribution "
@@ -41,6 +41,6 @@ main()
     { 60.509040454, 63.685033487, 1 },
   };
 
-  svg::emit_bar_histogram(histogram, "visualization-bar-graph-vertical");
+  izzi::emit_bar_histogram(histogram, "visualization-bar-graph-vertical");
   return 0;
 }

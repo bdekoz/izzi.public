@@ -6,7 +6,7 @@
 #include <fstream>
 #include <iostream>
 
-namespace vg=svg::video_glitch;
+namespace vg=izzi::video_glitch;
 namespace fs=std::filesystem;
 constexpr unsigned counts[]{0,1,2,4,8,16};
 

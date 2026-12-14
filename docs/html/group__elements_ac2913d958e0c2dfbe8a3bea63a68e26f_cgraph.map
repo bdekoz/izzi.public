@@ -1,0 +1,13 @@
+<map id="izzi::radial_gradient::start_element" name="izzi::radial_gradient::start_element">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,27,135,64"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi.html#ab92881901dcfe07f39368ec8a6fa7362" title="Escape unescaped data for a double&#45;quoted XML attribute value." alt="" coords="183,5,346,29"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="135,33,169,30,164,32,136,38"/>
+<area shape="rect" id="Node000004" href="$group__elements.html#a87df89985109bf7cac7e60a5940afe4c" title=" " alt="" coords="193,54,336,90"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="135,51,180,59,174,60,135,57"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi_1_1detail.html#a55b8b485b381040b925e7434b5e45f94" title="Escape unescaped character data at its XML serialization boundary. Existing entity spellings are data..." alt="" coords="394,5,544,29"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="346,15,381,17,376,17,346,20"/>
+<area shape="rect" id="Node000005" href="$group__elements.html#a29d410e2f1946c5b611cf1bf99898d10" title=" " alt="" coords="408,54,530,90"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="336,69,396,72,390,72,336,74"/>
+<area shape="rect" id="Node000006" href="$group__elements.html#ad09e864731e6b171b04ad40794a886f2" title=" " alt="" coords="592,54,714,90"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="530,69,579,72,574,72,530,74"/>
+</map>

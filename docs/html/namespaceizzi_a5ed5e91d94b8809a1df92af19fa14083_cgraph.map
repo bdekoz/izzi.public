@@ -1,0 +1,5 @@
+<map id="izzi::swarm_metadata_kusama_values" name="izzi::swarm_metadata_kusama_values">
+<area shape="rect" id="Node000001" title="Convert the normalized age counts in an aggregate to Kusama values." alt="" coords="5,5,147,42"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi.html#aac370da5402608d5fc87dde93c6c695f" title="Convert metadata counts to the value map consumed by Kusama graphs." alt="" coords="195,5,336,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="147,21,182,23,177,24,147,26"/>
+</map>

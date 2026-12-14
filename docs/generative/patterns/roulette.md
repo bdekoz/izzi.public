@@ -15,8 +15,8 @@ cusps in the 5:2 row. Farther out it forms loops.
 
 | Result | Header and call |
 | --- | --- |
-| Open curve along a line | [izzi-svg-curves-roulette.h](../../html/izzi-svg-curves-roulette_8h.html) supplies `svg::trochoid_config` and `svg::make_trochoid_path`. |
-| Closed curve or samples | Use `svg::roulette_kind` with `svg::roulette_config` and `svg::make_roulette_path` or `svg::sample_roulette`. |
+| Open curve along a line | [izzi-svg-curves-roulette.h](../../html/izzi-svg-curves-roulette_8h.html) supplies `izzi::trochoid_config` and `izzi::make_trochoid_path`. |
+| Closed curve or samples | Use `izzi::roulette_kind` with `izzi::roulette_config` and `izzi::make_roulette_path` or `izzi::sample_roulette`. |
 | One curve in a registered ink plate | [izzi-svg-guilloche.h](../../html/namespaceizzi_1_1guilloche.html) supplies `izzi::guilloche::roulette_spec` with its own `izzi::guilloche::roulette_kind`. |
 
 Both enums have `epitrochoid` and `hypotrochoid` members. Use the type
@@ -41,9 +41,9 @@ initial angle by 0.06 radians between lines.
 
 int main()
 {
-  const svg::roulette_config curve{5, 2, 3, 0, 192};
-  const auto points = svg::sample_roulette(
-      {100, 100}, 14, svg::roulette_kind::hypotrochoid, curve);
+  const izzi::roulette_config curve{5, 2, 3, 0, 192};
+  const auto points = izzi::sample_roulette(
+      {100, 100}, 14, izzi::roulette_kind::hypotrochoid, curve);
   if (points.size() != 385) return 1;
 
   namespace g = izzi::guilloche;

@@ -16,6 +16,22 @@ at render time.
 | Build or check shadow fonts | Python with `venv` and pip, the pinned fontTools, Pillow and skia-pathops packages, and HarfBuzz’s `hb-shape`. The Make recipes prepare the Python environment. [Build and verify all three editions](workflow/visual/tool_shadow_type.md#rebuild-and-verify) |
 | Documentation release checks and API reference | GNU Make, CMake, Python 3 and a C++20 compiler for the guide examples. The API reference uses Doxygen 1.16.1 and Graphviz. The small noon specimens can be viewed in a browser and regenerated with fontTools and the three shipped 13:00 OTFs. [Release checks and API generation](building.md#documentation-checks-and-api-generation) · [Noon specimens](workflow/visual/tool_shadow_type.md#compare-the-noon-shadows) |
 
+## PDF manual
+
+The [PDF build](building.md#pdf-manual) uses GNU Make, Git, the API tools
+above and Python 3 with Python-Markdown, lxml, ReportLab, Pillow, Pycairo
+and PyGObject. Install the librsvg 2.0 and Poppler 0.18 introspection
+bindings, Fontconfig, DejaVu Sans and Sans Mono, and Droid Sans Fallback
+for Japanese. Use Poppler's `pdfinfo`, `pdftotext` and `pdftoppm` to inspect
+pages. Mermaid diagrams use Node.js, Mermaid CLI 11.16.0 and Chrome or
+Chromium. The [workflow guide](workflow/index.md#provenance-and-diagram-files)
+documents the three shared illustrations.
+
+The December 13 build used Python 3.15.2, Python-Markdown 3.11, lxml 6.1.1,
+ReportLab 5.1.0, Pillow 12.3.0 and Poppler 26.08.0. These are tested versions.
+The PDF uses the local SVG renderer and embeds the fonts it uses. The
+diagram renderer can reuse cached SVGs when its inputs and tools match.
+
 ## Portrait and print adapters (November 2026)
 
 The installed [portrait core](generative/raster_transformations.md#portrait-engraving) is standard-library C++20. The

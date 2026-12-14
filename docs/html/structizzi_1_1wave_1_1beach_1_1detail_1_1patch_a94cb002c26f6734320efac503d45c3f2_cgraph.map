@@ -1,0 +1,7 @@
+<map id="izzi::wave::beach::detail::patch::swash" name="izzi::wave::beach::detail::patch::swash">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,36,140,73"/>
+<area shape="rect" id="Node000002" href="$structizzi_1_1wave_1_1beach_1_1detail_1_1patch.html#a23ccb6def9ecc82fff27310a2db67b5f" title=" " alt="" coords="190,5,316,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="140,40,177,36,172,38,141,45"/>
+<area shape="rect" id="Node000003" href="$structizzi_1_1wave_1_1beach_1_1detail_1_1patch.html#a3267baa9be08af7c4829d7de6aa18d29" title=" " alt="" coords="188,67,319,103"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="140,63,175,71,170,72,140,68"/>
+</map>

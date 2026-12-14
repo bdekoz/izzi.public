@@ -2,11 +2,11 @@
 
 
 void
-draw_spectrum(svg::svg_element& obj, const svg::color_qis& spktrm,
-	      const svg::point_2t po)
+draw_spectrum(izzi::svg_element& obj, const izzi::color_qis& spktrm,
+	      const izzi::point_2t po)
 {
   using namespace std;
-  using namespace svg;
+  using namespace izzi;
 
   typography typo = k::default_typo;
   typo._M_size = 24;
@@ -43,7 +43,7 @@ void
 test_color(std::string ofile)
 {
   using namespace std;
-  using namespace svg;
+  using namespace izzi;
 
   // Output file.
   svg_element obj(ofile, k::letter_096_v);

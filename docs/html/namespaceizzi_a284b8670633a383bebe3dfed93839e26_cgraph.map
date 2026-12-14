@@ -1,0 +1,5 @@
+<map id="izzi::make_path_arc_closed" name="izzi::make_path_arc_closed">
+<area shape="rect" id="Node000001" title="Make closed path between two points and the center of a circle of radius r. Points like: get_circumfe..." alt="" coords="5,5,134,42"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi.html#a6b973e4796232ac01bd54aaa26a9cff5" title="Convert point_2t to string." alt="" coords="182,12,276,36"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="134,21,169,23,164,24,134,26"/>
+</map>

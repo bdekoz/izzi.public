@@ -1,0 +1,47 @@
+<map id="izzi::point_to_ring_halo" name="izzi::point_to_ring_halo">
+<area shape="rect" id="Node000001" title="Draws a ring centered at origin of radius r, with outer and inner radial gradient of blurspace in eac..." alt="" coords="5,255,152,278"/>
+<area shape="rect" id="Node000002" href="$group__elements.html#abce14fdec4647ed06acd6ba777154bf1" title=" " alt="" coords="208,125,334,162"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="91,252,137,214,198,172,210,167,207,171,201,177,141,218,96,256"/>
+<area shape="rect" id="Node000007" href="$group__elements.html#ad2a387bd4100b4791fbfd271a59e3fbe" title=" " alt="" coords="209,64,334,101"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="84,253,127,187,160,147,198,111,207,107,204,111,201,115,164,150,131,190,89,255"/>
+<area shape="rect" id="Node000009" href="$group__elements.html#a4ab39aee7d0cdad0b42876691b4f9574" title=" " alt="" coords="607,36,732,73"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="80,253,90,212,112,155,128,124,147,96,171,70,198,49,247,27,298,12,352,5,405,3,507,12,595,31,590,33,507,17,405,8,352,10,299,17,249,32,201,54,174,74,151,99,132,127,117,157,96,214,85,255"/>
+<area shape="rect" id="Node000010" href="$group__elements.html#ga7b99ce0abeb4694b1f1ec44bf4999149" title=" " alt="" coords="208,187,334,223"/>
+<area shape="poly" id="edge10_Node000001_Node000010" title=" " alt="" coords="117,252,198,227,195,231,120,256"/>
+<area shape="rect" id="Node000011" href="$group__elements.html#ga8b970f241ab5459d7874b2e6c93c0ca7" title=" " alt="" coords="207,432,336,469"/>
+<area shape="poly" id="edge11_Node000001_Node000011" title=" " alt="" coords="87,276,131,343,164,382,201,418,208,424,203,424,198,422,160,386,127,346,86,281"/>
+<area shape="rect" id="Node000015" href="$group__elements.html#a840cbf2fc86e983696b3179c6f300525" title=" " alt="" coords="200,309,343,346"/>
+<area shape="poly" id="edge15_Node000001_Node000015" title=" " alt="" coords="118,276,199,303,195,305,119,281"/>
+<area shape="rect" id="Node000016" href="$group__elements.html#a6c78749a015f02ba32884b076721c40e" title=" " alt="" coords="208,371,334,407"/>
+<area shape="poly" id="edge16_Node000001_Node000016" title=" " alt="" coords="93,276,141,314,201,356,211,363,206,364,198,361,137,319,94,281"/>
+<area shape="rect" id="Node000017" href="$group__elements.html#a85a635c29f96b068cd3136261cc267d5" title=" " alt="" coords="207,493,336,530"/>
+<area shape="poly" id="edge17_Node000001_Node000017" title=" " alt="" coords="84,276,100,316,123,370,157,428,178,455,201,479,206,485,201,484,198,483,174,458,153,431,119,372,95,318,83,281"/>
+<area shape="rect" id="Node000021" href="$group__elements.html#a0fc2073aa49122ac6d25650c3a018d30" title=" " alt="" coords="200,248,343,285"/>
+<area shape="poly" id="edge21_Node000001_Node000021" title=" " alt="" coords="151,264,186,265,182,268,153,269"/>
+<area shape="rect" id="Node000003" href="$group__elements.html#ada2c56e210f80f1255ea67e6c0095465" title=" " alt="" coords="402,125,526,162"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="334,141,389,142,384,145,336,146"/>
+<area shape="rect" id="Node000004" href="$group__elements.html#a775ed6b2fd051d8b548446c57ff97c22" title="Common transforms include rotate(180)." alt="" coords="585,125,754,162"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="526,141,572,143,567,145,528,146"/>
+<area shape="rect" id="Node000005" href="$namespaceizzi.html#ab92881901dcfe07f39368ec8a6fa7362" title="Escape unescaped data for a double&#45;quoted XML attribute value." alt="" coords="802,132,965,156"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="754,141,788,143,783,144,755,146"/>
+<area shape="rect" id="Node000006" href="$namespaceizzi_1_1detail.html#a55b8b485b381040b925e7434b5e45f94" title="Escape unescaped character data at its XML serialization boundary. Existing entity spellings are data..." alt="" coords="1013,132,1163,156"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="965,141,1000,143,995,144,966,146"/>
+<area shape="rect" id="Node000008" href="$group__elements.html#a4d4b95e3acbfbb1ba5423a70e1cffde6" title=" " alt="" coords="391,71,537,94"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="333,80,378,81,373,84,335,85"/>
+<area shape="poly" id="edge9_Node000009_Node000005" title=" " alt="" coords="716,71,842,125,836,126,716,76"/>
+<area shape="rect" id="Node000012" href="$group__elements.html#ga679ca9b55a0bbf1f72d5f6b7567b3376" title=" " alt="" coords="392,432,536,469"/>
+<area shape="poly" id="edge12_Node000011_Node000012" title=" " alt="" coords="336,448,380,450,374,451,337,453"/>
+<area shape="rect" id="Node000013" href="$group__elements.html#ga97925ad8d0987ab10b9d9b44a5b27380" title=" " alt="" coords="609,432,730,469"/>
+<area shape="poly" id="edge13_Node000012_Node000013" title=" " alt="" coords="536,448,596,450,591,451,537,453"/>
+<area shape="rect" id="Node000014" href="$group__elements.html#a28e850c11b1d5e155c499baf20225249" title=" " alt="" coords="823,432,944,469"/>
+<area shape="poly" id="edge14_Node000013_Node000014" title=" " alt="" coords="731,448,810,450,804,451,731,453"/>
+<area shape="rect" id="Node000018" href="$group__elements.html#a87df89985109bf7cac7e60a5940afe4c" title=" " alt="" coords="392,493,536,530"/>
+<area shape="poly" id="edge18_Node000017_Node000018" title=" " alt="" coords="336,509,380,512,374,512,337,514"/>
+<area shape="rect" id="Node000019" href="$group__elements.html#a29d410e2f1946c5b611cf1bf99898d10" title=" " alt="" coords="609,493,730,530"/>
+<area shape="poly" id="edge19_Node000018_Node000019" title=" " alt="" coords="536,509,596,512,591,512,536,514"/>
+<area shape="rect" id="Node000020" href="$group__elements.html#ad09e864731e6b171b04ad40794a886f2" title=" " alt="" coords="823,493,944,530"/>
+<area shape="poly" id="edge20_Node000019_Node000020" title=" " alt="" coords="731,509,810,512,804,512,731,514"/>
+<area shape="poly" id="edge22_Node000021_Node000005" title=" " alt="" coords="342,249,391,240,572,207,753,172,821,159,816,160,754,177,573,212,391,245,344,254"/>
+<area shape="rect" id="Node000022" href="$namespaceizzi.html#a6b973e4796232ac01bd54aaa26a9cff5" title="Convert point_2t to string." alt="" coords="417,255,511,278"/>
+<area shape="poly" id="edge23_Node000021_Node000022" title=" " alt="" coords="343,264,404,265,399,267,344,269"/>
+</map>

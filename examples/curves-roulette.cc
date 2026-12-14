@@ -23,7 +23,7 @@ struct experiment
 {
   // A missing kind selects the straight-line trochoid API. The two enum
   // values select the public centered-roulette API directly.
-  std::optional<svg::roulette_kind> kind;
+  std::optional<izzi::roulette_kind> kind;
   std::size_t fixed_radius;
   std::size_t rolling_radius;
   std::string_view label;
@@ -40,21 +40,21 @@ constexpr std::array point_distance_ratios {
 // family rather than being mislabeled as the named special case.
 constexpr std::array experiments {
   experiment {std::nullopt, 0, 1, "line trochoid"},
-  experiment {svg::roulette_kind::epitrochoid, 1, 1,
+  experiment {izzi::roulette_kind::epitrochoid, 1, 1,
               "epi 1:1 (cardioid at d/r=1)"},
-  experiment {svg::roulette_kind::epitrochoid, 2, 1,
+  experiment {izzi::roulette_kind::epitrochoid, 2, 1,
               "epi 2:1 (nephroid at d/r=1)"},
-  experiment {svg::roulette_kind::epitrochoid, 3, 1, "epi 3:1"},
-  experiment {svg::roulette_kind::epitrochoid, 5, 2, "epi 5:2"},
-  experiment {svg::roulette_kind::epitrochoid, 11, 7, "epi 11:7"},
-  experiment {svg::roulette_kind::hypotrochoid, 2, 1,
+  experiment {izzi::roulette_kind::epitrochoid, 3, 1, "epi 3:1"},
+  experiment {izzi::roulette_kind::epitrochoid, 5, 2, "epi 5:2"},
+  experiment {izzi::roulette_kind::epitrochoid, 11, 7, "epi 11:7"},
+  experiment {izzi::roulette_kind::hypotrochoid, 2, 1,
               "hypo 2:1 (Tusi at d/r=1)"},
-  experiment {svg::roulette_kind::hypotrochoid, 3, 1,
+  experiment {izzi::roulette_kind::hypotrochoid, 3, 1,
               "hypo 3:1 (deltoid at d/r=1)"},
-  experiment {svg::roulette_kind::hypotrochoid, 4, 1,
+  experiment {izzi::roulette_kind::hypotrochoid, 4, 1,
               "hypo 4:1 (astroid at d/r=1)"},
-  experiment {svg::roulette_kind::hypotrochoid, 5, 2, "hypo 5:2"},
-  experiment {svg::roulette_kind::hypotrochoid, 11, 7, "hypo 11:7"},
+  experiment {izzi::roulette_kind::hypotrochoid, 5, 2, "hypo 5:2"},
+  experiment {izzi::roulette_kind::hypotrochoid, 11, 7, "hypo 11:7"},
 };
 
 constexpr double label_width = 285;
@@ -132,7 +132,7 @@ make_trochoid_experiment(const experiment& value,
                          const double distance_ratio,
                          const double left, const double top)
 {
-  svg::trochoid_config config;
+  izzi::trochoid_config config;
   config.rolling_radius = static_cast<double>(value.rolling_radius);
   config.point_distance = distance_ratio * config.rolling_radius;
   config.turns = 3;
@@ -146,11 +146,11 @@ make_trochoid_experiment(const experiment& value,
   const double y_span = std::max(2 * config.point_distance, 0.25);
   const double scale = std::min(inner_width / x_span,
                                 inner_height / y_span);
-  const svg::point_2t origin {
+  const izzi::point_2t origin {
     left + cell_padding + scale * config.point_distance,
     top + cell_height / 2 + scale * config.rolling_radius,
   };
-  return svg::make_trochoid_path(origin, scale, config);
+  return izzi::make_trochoid_path(origin, scale, config);
 }
 
 std::string
@@ -161,7 +161,7 @@ make_centered_experiment(const experiment& value,
   if (!value.kind)
     throw std::logic_error("centered roulette experiment has no kind");
 
-  svg::roulette_config config;
+  izzi::roulette_config config;
   config.fixed_radius = value.fixed_radius;
   config.rolling_radius = value.rolling_radius;
   config.point_distance
@@ -171,17 +171,17 @@ make_centered_experiment(const experiment& value,
   const double fixed = static_cast<double>(config.fixed_radius);
   const double rolling = static_cast<double>(config.rolling_radius);
   const double center_radius
-    = *value.kind == svg::roulette_kind::epitrochoid
+    = *value.kind == izzi::roulette_kind::epitrochoid
         ? fixed + rolling : fixed - rolling;
   const double extent = center_radius + config.point_distance;
   const double inner_size
     = std::min(cell_width, cell_height) - 2 * cell_padding;
   const double scale = inner_size / (2 * extent);
-  const svg::point_2t origin {
+  const izzi::point_2t origin {
     left + cell_width / 2,
     top + cell_height / 2,
   };
-  return svg::make_roulette_path(origin, scale, *value.kind, config);
+  return izzi::make_roulette_path(origin, scale, *value.kind, config);
 }
 
 std::string
@@ -200,11 +200,11 @@ experiment_title(const experiment& value, const double distance_ratio)
   title += ", tracing distance d/r=" + number(distance_ratio);
   if (value.kind)
     {
-      svg::roulette_config config;
+      izzi::roulette_config config;
       config.fixed_radius = value.fixed_radius;
       config.rolling_radius = value.rolling_radius;
       title += ", closure turns="
-               + std::to_string(svg::roulette_completion_turns(config));
+               + std::to_string(izzi::roulette_completion_turns(config));
     }
   else
     title += ", sampled turns=3";
@@ -214,58 +214,58 @@ experiment_title(const experiment& value, const double distance_ratio)
 void
 validate_public_api()
 {
-  const svg::point_2t origin {0, 0};
+  const izzi::point_2t origin {0, 0};
 
-  svg::trochoid_config trochoid;
+  izzi::trochoid_config trochoid;
   trochoid.rolling_radius = 2;
   trochoid.point_distance = 2;
-  if (svg::make_trochoid_path(origin, 1, trochoid)
-      != svg::make_cycloid_path(origin, 1, trochoid))
+  if (izzi::make_trochoid_path(origin, 1, trochoid)
+      != izzi::make_cycloid_path(origin, 1, trochoid))
     throw std::runtime_error("cycloid wrapper changed the canonical curve");
 
-  svg::roulette_config closure;
+  izzi::roulette_config closure;
   closure.fixed_radius = 111;
   closure.rolling_radius = 70;
-  if (svg::roulette_completion_turns(closure) != 70)
+  if (izzi::roulette_completion_turns(closure) != 70)
     throw std::runtime_error("roulette ratio did not reduce to 111:70");
 
-  svg::roulette_config centered;
+  izzi::roulette_config centered;
   centered.fixed_radius = 11;
   centered.rolling_radius = 7;
   centered.point_distance = 7;
-  if (svg::make_epitrochoid_path(origin, 1, centered)
-      != svg::make_epicycloid_path(origin, 1, centered))
+  if (izzi::make_epitrochoid_path(origin, 1, centered)
+      != izzi::make_epicycloid_path(origin, 1, centered))
     throw std::runtime_error("epicycloid wrapper changed the canonical curve");
 
   centered.fixed_radius = 4;
   centered.rolling_radius = 1;
   centered.point_distance = 1;
-  if (svg::make_hypotrochoid_path(origin, 1, centered)
-      != svg::make_hypocycloid_path(origin, 1, centered))
+  if (izzi::make_hypotrochoid_path(origin, 1, centered)
+      != izzi::make_hypocycloid_path(origin, 1, centered))
     throw std::runtime_error("hypocycloid wrapper changed the canonical curve");
 
-  svg::roulette_config invalid_centered;
+  izzi::roulette_config invalid_centered;
   invalid_centered.fixed_radius = 0;
   expect_invalid_argument(
-    [&] { (void)svg::roulette_completion_turns(invalid_centered); },
+    [&] { (void)izzi::roulette_completion_turns(invalid_centered); },
     "zero fixed radius");
 
   invalid_centered.fixed_radius = 1;
   invalid_centered.rolling_radius = 1;
   expect_invalid_argument(
     [&] {
-      (void)svg::make_hypotrochoid_path(origin, 1, invalid_centered);
+      (void)izzi::make_hypotrochoid_path(origin, 1, invalid_centered);
     },
     "non-interior hypotrochoid circle");
 
-  svg::trochoid_config invalid_trochoid;
+  izzi::trochoid_config invalid_trochoid;
   invalid_trochoid.samples_per_turn = 7;
   expect_invalid_argument(
-    [&] { (void)svg::make_trochoid_path(origin, 1, invalid_trochoid); },
+    [&] { (void)izzi::make_trochoid_path(origin, 1, invalid_trochoid); },
     "undersampled trochoid");
   expect_invalid_argument(
     [&] {
-      (void)svg::make_trochoid_path(
+      (void)izzi::make_trochoid_path(
         origin, std::numeric_limits<double>::infinity());
     },
     "non-finite output scale");
@@ -276,16 +276,16 @@ render_parameter_grid(const std::string& output_name)
 {
   validate_public_api();
 
-  const svg::area<> canvas {
+  const izzi::area<> canvas {
     label_width + point_distance_ratios.size() * cell_width,
     header_height + experiments.size() * cell_height,
   };
-  svg::svg_element document(
+  izzi::svg_element document(
     output_name,
     "Trochoid, epitrochoid, and hypotrochoid parameter explorer",
     canvas);
 
-  svg::defs_element definitions;
+  izzi::defs_element definitions;
   definitions.start_element();
   for (std::size_t row = 0; row != experiments.size(); ++row)
     for (std::size_t column = 0;
@@ -302,20 +302,20 @@ render_parameter_grid(const std::string& output_name)
   document.add_element(definitions);
 
   const std::array ink_colors {
-    svg::color_qi {44, 74, 88},
-    svg::color_qi {52, 85, 130},
-    svg::color_qi {68, 77, 145},
-    svg::color_qi {91, 70, 143},
-    svg::color_qi {117, 68, 130},
-    svg::color_qi {143, 68, 108},
-    svg::color_qi {151, 82, 76},
-    svg::color_qi {145, 105, 55},
-    svg::color_qi {112, 126, 52},
-    svg::color_qi {70, 133, 72},
-    svg::color_qi {39, 126, 105},
+    izzi::color_qi {44, 74, 88},
+    izzi::color_qi {52, 85, 130},
+    izzi::color_qi {68, 77, 145},
+    izzi::color_qi {91, 70, 143},
+    izzi::color_qi {117, 68, 130},
+    izzi::color_qi {143, 68, 108},
+    izzi::color_qi {151, 82, 76},
+    izzi::color_qi {145, 105, 55},
+    izzi::color_qi {112, 126, 52},
+    izzi::color_qi {70, 133, 72},
+    izzi::color_qi {39, 126, 105},
   };
 
-  svg::group_element grid;
+  izzi::group_element grid;
   grid.start_element("roulette-parameter-grid");
   grid.add_raw(text_markup(label_width - 12, header_height - 18,
                            "curve / radius ratio", "end", 12));
@@ -362,16 +362,16 @@ render_parameter_grid(const std::string& output_name)
             throw std::runtime_error(
               "invalid roulette path data in " + id);
 
-          const svg::style curve_style {
-            svg::color::none, 0, ink_colors[row], 0.92, 1.05,
+          const izzi::style curve_style {
+            izzi::color::none, 0, ink_colors[row], 0.92, 1.05,
           };
           const std::string clip_id
             = "clip-roulette-row-" + std::to_string(row)
               + "-column-" + std::to_string(column);
-          svg::group_element cell;
+          izzi::group_element cell;
           cell.start_element(id);
           cell.add_title(experiment_title(value, ratio));
-          cell.add_element(svg::make_path(
+          cell.add_element(izzi::make_path(
             path_data, curve_style, id + "-path", true,
             "clip-path=\"url(#" + clip_id
               + ")\" stroke-linecap=\"round\" "

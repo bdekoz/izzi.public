@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['yanagizome_0',['yanagizome',['../namespacesvg.html#a0e622bba4eee0e6528a9261d6aa251d1afa0951710e06bfbf3e367b128d765207',1,'svg']]]
+  ['yanagizome_0',['yanagizome',['../namespaceizzi.html#a1cb2d02dcd46dbd188c4118f5ddb4979afa0951710e06bfbf3e367b128d765207',1,'izzi']]]
 ];

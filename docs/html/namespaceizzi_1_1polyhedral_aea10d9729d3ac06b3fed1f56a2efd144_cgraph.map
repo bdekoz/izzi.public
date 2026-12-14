@@ -1,0 +1,7 @@
+<map id="izzi::polyhedral::recursive_slots" name="izzi::polyhedral::recursive_slots">
+<area shape="rect" id="Node000001" title="Recursive fixed&#45;area containers, not a pie/area partition of overlapping shares." alt="" coords="5,36,168,73"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi_1_1polyhedral.html#a3d5b39a6e3849d39a23e69951e744984" title="Four child triangles ordered by the parent&#39;s corners, then its center." alt="" coords="216,5,377,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="167,40,203,37,197,38,169,45"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi_1_1matrix__detail.html#a76a0da1c6731ad719ab0fb14f048f56d" title=" " alt="" coords="238,67,355,103"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="168,64,225,74,220,75,168,69"/>
+</map>

@@ -47,7 +47,7 @@
   </g>
 </defs>
 <script type="application/ecmascript">
-var viewWidth = 624;
+var viewWidth = 623;
 var viewHeight = 103;
 var sectionId = 'dynsection-20';
 </script>
@@ -153,9 +153,9 @@ var sectionId = 'dynsection-20';
 <!-- Node4 -->
 <g id="Node000004" class="node">
 <title>Node4</title>
-<g id="a_Node000004"><a xlink:href="namespacesvg.html#ac10e7d47d031b121174fc0e65232980f" target="_top" xlink:title="Convert point_2t to string.">
-<polygon fill="white" stroke="#666666" points="615.5,-89.62 544,-89.62 544,-71.88 615.5,-71.88 615.5,-89.62"/>
-<text xml:space="preserve" text-anchor="middle" x="579.75" y="-78.03" font-family="SourceSans" font-size="8.00">svg::to_string</text>
+<g id="a_Node000004"><a xlink:href="namespaceizzi.html#a6b973e4796232ac01bd54aaa26a9cff5" target="_top" xlink:title="Convert point_2t to string.">
+<polygon fill="white" stroke="#666666" points="614.75,-89.62 544,-89.62 544,-71.88 614.75,-71.88 614.75,-89.62"/>
+<text xml:space="preserve" text-anchor="middle" x="579.38" y="-78.03" font-family="SourceSans" font-size="8.00">izzi::to_string</text>
 </a>
 </g>
 </g>
@@ -163,8 +163,8 @@ var sectionId = 'dynsection-20';
 <g id="edge3_Node000003_Node000004" class="edge">
 <title>Node3&#45;&gt;Node4</title>
 <g id="a_edge3_Node000003_Node000004"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M508.4,-80.75C516.36,-80.75 524.58,-80.75 532.47,-80.75"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="532.21,-84.25 542.21,-80.75 532.21,-77.25 532.21,-84.25"/>
+<path fill="none" stroke="#63b8ff" d="M508.24,-80.75C516.27,-80.75 524.56,-80.75 532.5,-80.75"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="532.3,-84.25 542.3,-80.75 532.3,-77.25 532.3,-84.25"/>
 </a>
 </g>
 </g>

@@ -1,0 +1,26 @@
+<map id="izzi::video_glitch::parse_json" name="izzi::video_glitch::parse_json">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,251,118,287"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi_1_1video__glitch.html#a84515ea1be0e387648f40385c0a9ce73" title=" " alt="" coords="166,5,296,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="65,250,76,210,96,158,125,102,164,53,170,49,167,54,168,56,129,105,101,160,81,212,70,251"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi_1_1video__glitch.html#abb2bffa6a06ea94a40e5d77f39dff57f" title=" " alt="" coords="175,67,287,103"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="69,249,105,184,132,147,164,114,172,110,169,114,167,118,136,151,109,187,74,251"/>
+<area shape="rect" id="Node000004" href="$namespaceizzi_1_1video__glitch.html#a46bd3efe91289be3546275416b8e648b" title=" " alt="" coords="175,128,287,165"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="78,249,116,212,164,175,175,170,171,174,167,179,120,216,83,252"/>
+<area shape="rect" id="Node000005" href="$namespaceizzi_1_1video__glitch.html#a112a1484facacd8fd66975180d5846e3" title=" " alt="" coords="175,189,287,226"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="113,248,166,230,162,234,116,252"/>
+<area shape="rect" id="Node000006" href="$namespaceizzi_1_1video__glitch.html#ae97e10ec3f8fe0a09af604b18322ef41" title=" " alt="" coords="175,251,287,287"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="117,267,161,267,157,271,120,271"/>
+<area shape="rect" id="Node000007" href="$namespaceizzi_1_1video__glitch.html#a00502a2c2856d5530a60ca60f415fd2a" title=" " alt="" coords="170,312,292,349"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="114,285,166,305,161,307,115,291"/>
+<area shape="rect" id="Node000008" href="$namespaceizzi_1_1video__glitch.html#aa15b794bfa6e84427cd94e7c9d9cd7ae" title=" " alt="" coords="175,373,287,410"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="80,285,120,322,167,359,176,365,170,366,164,363,116,326,81,290"/>
+<area shape="rect" id="Node000010" href="$namespaceizzi_1_1video__glitch.html#a91325f9f4b15f0696690153300eef6b8" title=" " alt="" coords="175,435,287,471"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="72,285,109,351,136,387,167,420,173,426,168,426,164,424,132,391,105,354,71,290"/>
+<area shape="rect" id="Node000011" href="$namespaceizzi_1_1video__glitch.html#a61f584ceb99dbb066acdfdfecfd9242a" title=" " alt="" coords="175,496,287,533"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="67,285,81,326,101,378,129,433,168,482,171,487,166,486,164,485,125,436,96,380,76,328,67,290"/>
+<area shape="rect" id="Node000009" href="$namespaceizzi_1_1video__glitch.html#aa9a7e3bad889d32fd6ca8516315c8748" title=" " alt="" coords="344,404,456,441"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="287,399,332,409,326,410,288,405"/>
+<area shape="poly" id="edge12_Node000011_Node000009" title=" " alt="" coords="272,493,295,481,353,450,359,448,297,486,274,498"/>
+<area shape="rect" id="Node000012" href="$namespaceizzi_1_1video__glitch.html#af7d0bd2d8e8f34d175cd978a71888bf4" title=" " alt="" coords="344,496,456,533"/>
+<area shape="poly" id="edge11_Node000011_Node000012" title=" " alt="" coords="288,512,331,514,326,514,288,517"/>
+</map>

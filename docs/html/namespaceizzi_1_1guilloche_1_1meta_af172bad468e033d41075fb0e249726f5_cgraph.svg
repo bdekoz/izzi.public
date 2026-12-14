@@ -125,9 +125,9 @@ var sectionId = 'dynsection-13';
 <!-- Node4 -->
 <g id="Node000004" class="node">
 <title>Node4</title>
-<g id="a_Node000004"><a xlink:href="namespacesvg.html#ac10e7d47d031b121174fc0e65232980f" target="_top" xlink:title="Convert point_2t to string.">
-<polygon fill="white" stroke="#666666" points="515.12,-106.62 443.62,-106.62 443.62,-88.88 515.12,-88.88 515.12,-106.62"/>
-<text xml:space="preserve" text-anchor="middle" x="479.38" y="-95.03" font-family="SourceSans" font-size="8.00">svg::to_string</text>
+<g id="a_Node000004"><a xlink:href="namespaceizzi.html#a6b973e4796232ac01bd54aaa26a9cff5" target="_top" xlink:title="Convert point_2t to string.">
+<polygon fill="white" stroke="#666666" points="514.75,-106.62 444,-106.62 444,-88.88 514.75,-88.88 514.75,-106.62"/>
+<text xml:space="preserve" text-anchor="middle" x="479.38" y="-95.03" font-family="SourceSans" font-size="8.00">izzi::to_string</text>
 </a>
 </g>
 </g>
@@ -135,8 +135,8 @@ var sectionId = 'dynsection-13';
 <g id="edge3_Node000003_Node000004" class="edge">
 <title>Node3&#45;&gt;Node4</title>
 <g id="a_edge3_Node000003_Node000004"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M382.3,-97.75C398.46,-97.75 416.35,-97.75 432.28,-97.75"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="431.96,-101.25 441.95,-97.75 431.95,-94.25 431.96,-101.25"/>
+<path fill="none" stroke="#63b8ff" d="M382.3,-97.75C398.59,-97.75 416.65,-97.75 432.67,-97.75"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="432.4,-101.25 442.4,-97.75 432.4,-94.25 432.4,-101.25"/>
 </a>
 </g>
 </g>

@@ -1,0 +1,9 @@
+<map id="izzi::element_base::store_element" name="izzi::element_base::store_element">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,67,130,103"/>
+<area shape="rect" id="Node000002" href="$group__elements.html#a28e850c11b1d5e155c499baf20225249" title=" " alt="" coords="190,5,312,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="123,64,182,46,177,49,126,69"/>
+<area shape="rect" id="Node000003" href="$group__elements.html#ad09e864731e6b171b04ad40794a886f2" title=" " alt="" coords="190,67,312,103"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="130,82,177,84,172,86,130,88"/>
+<area shape="rect" id="Node000004" href="$group__elements.html#a4d4b95e3acbfbb1ba5423a70e1cffde6" title=" " alt="" coords="178,128,324,152"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="130,101,197,122,192,124,130,106"/>
+</map>

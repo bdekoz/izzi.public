@@ -1,0 +1,5 @@
+<map id="izzi::detect_collision" name="izzi::detect_collision">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,138,29"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi.html#a4c1ce1fce50947b81c6e1f974b00643d" title="Find cartesian distance between two 2D points." alt="" coords="186,5,336,29"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="138,15,173,17,168,17,138,20"/>
+</map>

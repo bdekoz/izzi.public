@@ -74,13 +74,13 @@ struct hamonshu_config
   unsigned first_page = 0;
   unsigned last_page = 0;
   unsigned motif = 0;
-  svg::hamonshu::motif_config form;
+  izzi::hamonshu::motif_config form;
 };
 
 struct roulette_config
 {
-  svg::roulette_kind kind = svg::roulette_kind::hypotrochoid;
-  svg::roulette_config form;
+  izzi::roulette_kind kind = izzi::roulette_kind::hypotrochoid;
+  izzi::roulette_config form;
 };
 
 struct transition_config
@@ -419,9 +419,9 @@ parse_config(const std::filesystem::path& path)
       const std::string kind
         = required_string(source, "kind", "/transition/roulette");
       if (kind == "epitrochoid")
-        form.kind = svg::roulette_kind::epitrochoid;
+        form.kind = izzi::roulette_kind::epitrochoid;
       else if (kind == "hypotrochoid")
-        form.kind = svg::roulette_kind::hypotrochoid;
+        form.kind = izzi::roulette_kind::hypotrochoid;
       else
         fail("/transition/roulette/kind is not supported");
       form.form.fixed_radius
@@ -813,33 +813,33 @@ make_curve_path(const study_config& config)
     {
       const hamonshu_config& requested = *config.transition.hamonshu;
       const auto match = std::find_if(
-        svg::hamonshu::pattern_specs.begin(),
-        svg::hamonshu::pattern_specs.end(),
-        [&](const svg::hamonshu::pattern_spec& candidate) {
+        izzi::hamonshu::pattern_specs.begin(),
+        izzi::hamonshu::pattern_specs.end(),
+        [&](const izzi::hamonshu::pattern_spec& candidate) {
           return candidate.first_page == requested.first_page
                  && candidate.last_page == requested.last_page
                  && candidate.motif == requested.motif;
         });
-      require(match != svg::hamonshu::pattern_specs.end(),
+      require(match != izzi::hamonshu::pattern_specs.end(),
               "requested Hamonshu pattern is not in the catalogue");
-      const svg::hamonshu::pattern_box box {
+      const izzi::hamonshu::pattern_box box {
         0,
         config.canvas.safe.top,
         static_cast<double>(config.canvas.width),
         static_cast<double>(config.canvas.height)
           - config.canvas.safe.bottom,
       };
-      return svg::hamonshu::make_motif_path(*match, box, requested.form);
+      return izzi::hamonshu::make_motif_path(*match, box, requested.form);
     }
 
   require(config.transition.roulette.has_value(),
           "roulette configuration is missing");
   const roulette_config& requested = *config.transition.roulette;
-  const svg::point_2t center {
+  const izzi::point_2t center {
     config.canvas.width / 2.0,
     config.canvas.height / 2.0,
   };
-  return svg::make_roulette_path(center, 70.0, requested.kind,
+  return izzi::make_roulette_path(center, 70.0, requested.kind,
                                  requested.form);
 }
 

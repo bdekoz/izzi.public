@@ -2,6 +2,9 @@
 
 [Manual](../index.md) › [Visualization](generative/visualization/index.md)
 
+The [`izzi::graph` reference](html/namespaceizzi_1_1graph.html) covers
+graph layout, JSON conversion and guilloche synthesis.
+
 [`src/izzi-svg-graph.h`](https://bdekoz.github.io/izzi.public/docs/html/izzi-svg-graph_8h.html)
 separates graph data, layout
 specification, deterministic layout, and rendering. It currently provides
@@ -9,7 +12,7 @@ typed radial-orbit and flattened linear-chord data/specifications and produces
 a renderer-neutral scene with stable IDs, geometry, marginal totals, reading
 order, accessibility intent, and structured diagnostics. The retained compact
 MMRL orbit language is available as
-`svg::graph::radial_orbit_spec::mmrl_defaults()` and the named `kusama`
+`izzi::graph::radial_orbit_spec::mmrl_defaults()` and the named `kusama`
 preset.
 
 [`src/izzi-svg-graph-json.h`](https://bdekoz.github.io/izzi.public/docs/html/izzi-svg-graph-json_8h.html)

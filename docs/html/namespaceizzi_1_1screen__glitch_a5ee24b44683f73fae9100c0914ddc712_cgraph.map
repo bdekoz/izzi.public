@@ -1,0 +1,8 @@
+<map id="izzi::screen_glitch::density_markup" name="izzi::screen_glitch::density_markup">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,60,124,97"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi_1_1level__set.html#aefc4cdbf52fbfe9051cc348afb14a092" title=" " alt="" coords="172,29,299,66"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="123,65,159,61,154,63,125,70"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi_1_1screen__glitch.html#ac4a58dbc3f54fefdf17ec64c9088df83" title=" " alt="" coords="176,91,294,127"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="124,86,164,95,158,96,124,92"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="203,28,201,20,206,11,217,5,235,3,255,5,267,14,262,14,253,10,235,8,219,10,209,15,206,20,208,30"/>
+</map>

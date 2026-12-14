@@ -79,7 +79,8 @@ $(function() {
 <div class="textblock"><p><a class="anchor" id="md_README"></a></p>
 <p>Izzi is a header-only C++20 library for constructing geometry, composing patterns and data graphics, and drawing them in <a href="https://www.w3.org/TR/SVG2/">SVG</a>.</p>
 <h1>Install and try it</h1>
-<p>Start with the <a href="https://bdekoz.github.io/izzi.public/docs/prerequisites.html">prerequisites</a> and the <a href="https://bdekoz.github.io/izzi.public/docs/installing.html">installation walkthrough</a>. The walkthrough installs the headers and schemas in a local prefix, builds a separate CMake consumer linked to <span class="tt">izzi::izzi</span> and prints <span class="tt">Cube has 6 faces</span>.</p>
+<p>Start with the <a href="https://bdekoz.github.io/izzi.public/docs/prerequisites.html">prerequisites</a> and the <a href="https://bdekoz.github.io/izzi.public/docs/installing.html">installation walkthrough</a>. The walkthrough installs the headers and schemas in a local prefix, builds a separate CMake consumer linked to the CMake target <span class="tt"><a class="el" href="namespaceizzi.html#a3fc74b91abb87211d7f4ac33bd0669e5a81b1a151f9b1283329007d7adf4ee304">izzi::izzi</a></span> and prints <span class="tt">Cube has 6 faces</span>.</p>
+<p>Izzi 5 puts drawing, geometry and graph APIs under one C++ namespace. Use <span class="tt"><a class="el" href="group__elements.html#structizzi_1_1svg__element">izzi::svg_element</a></span> for a drawing and <span class="tt"><a class="el" href="structizzi_1_1graph_1_1graph__document.html">izzi::graph::graph_document</a></span> for a graph. <a href="https://bdekoz.github.io/izzi.public/docs/installing.html#migrating-from-izzi-4">Migrate a version 4 program</a>.</p>
 <p>For a first drawing, <a href="https://bdekoz.github.io/izzi.public/docs/generative/forms.html#from-three-points-to-a-solid">plot three points and draw a tetrahedron</a>. The <a href="https://bdekoz.github.io/izzi.public/docs/examples/index.html">examples gallery</a> pairs finished SVGs with the C++ programs that made them.</p>
 <h1>Find a guide</h1>
 <ul>
@@ -88,6 +89,8 @@ $(function() {
 <li><a href="https://bdekoz.github.io/izzi.public/docs/building.html">Building and testing</a> lists targets for the library, examples and release checks. <a href="https://bdekoz.github.io/izzi.public/docs/using.html">Using Izzi</a> describes the visual and audio workflows.</li>
 <li><a href="https://bdekoz.github.io/izzi.public/docs/development/index.html">Development</a> records decisions, verification and work still under review.</li>
 </ul>
+<h1>Build the manual locally</h1>
+<p>Run <span class="tt">make docs-doxygen</span> to refresh the <a href="index.html">C++ API reference</a>. Run <span class="tt">make docs-pdf</span> to refresh it and build the complete manual at <span class="tt">outputs/izzi-manual.pdf</span>. See the <a href="https://bdekoz.github.io/izzi.public/docs/building.html#pdf-manual">PDF setup and checks</a>.</p>
 <h1>Publish the manual</h1>
 <p>The <a href="https://bdekoz.github.io/izzi.public/">public manual</a> is a curated snapshot of committed <span class="tt">HEAD</span>. It includes documentation, examples, schemas, publication configuration and root documentation. The source headers and local production files stay in the source checkout. The publisher maps header links to available API pages and leaves the names of excluded local artifacts as plain text. Missing public targets fail the link audit.</p>
 <p>Review a local snapshot first. After checking it, use the second command to publish the committed edition.</p>

@@ -1,0 +1,7 @@
+<map id="izzi::adjust_angle_rotation" name="izzi::adjust_angle_rotation">
+<area shape="rect" id="Node000001" title="Adjust angle above to CW/CCW orientation." alt="" coords="5,23,123,60"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi.html#a6d602a1798c0fed75d73c71446a53e7a" title="Zero degrees is top, going clockwise (cw)." alt="" coords="171,5,337,29"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="122,31,158,29,153,30,124,36"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi.html#a16345eb61cccc0dc19408e628336fe56" title="Zero degrees is top, going clockwise (cw)." alt="" coords="174,53,334,77"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="123,46,161,53,156,53,123,51"/>
+</map>

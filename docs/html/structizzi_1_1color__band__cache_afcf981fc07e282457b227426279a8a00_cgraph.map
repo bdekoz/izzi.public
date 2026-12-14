@@ -1,0 +1,40 @@
+<map id="izzi::color_band_cache::color_band_cache" name="izzi::color_band_cache::color_band_cache">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,231,151,268"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi.html#a9c2f6b59a48e05692fb06dc052ff5029" title="Forwarding function with explicit model and seed." alt="" coords="199,212,340,236"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="150,237,186,234,181,237,152,242"/>
+<area shape="rect" id="Node000005" href="$namespaceizzi.html#a1ab695fa7db3d83ba62563eb064598d5" title=" " alt="" coords="388,261,547,285"/>
+<area shape="poly" id="edge20_Node000001_Node000005" title=" " alt="" coords="151,251,374,265,371,270,151,256"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi.html#a23f8af3ac2159075f47911d3a14d348c" title="Legacy mutable working spectrum (default izzi hue palette). Kept for the ODR shared&#45;state contract in..." alt="" coords="400,212,536,236"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="340,221,387,223,381,225,341,226"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="320,234,405,256,400,258,320,239"/>
+<area shape="rect" id="Node000010" href="$namespaceizzi.html#aaf004e1ba16e21e4dd8cc06e88be3ef3" title=" " alt="" coords="388,108,547,132"/>
+<area shape="poly" id="edge10_Node000002_Node000010" title=" " alt="" coords="293,209,432,138,428,141,295,214"/>
+<area shape="rect" id="Node000004" href="$namespaceizzi.html#a5c565cf7d509f216e1b5f650121e711e" title="Explicit, pure spectrum selection by tag (constexpr; no hidden state)." alt="" coords="790,212,888,236"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="536,221,777,223,772,225,536,226"/>
+<area shape="poly" id="edge8_Node000005_Node000004" title=" " alt="" coords="507,283,553,294,609,303,670,305,729,295,775,272,812,247,816,245,778,277,730,300,670,310,609,308,552,300,507,288"/>
+<area shape="rect" id="Node000006" href="$namespaceizzi.html#a6b66990b06b6160eacc721edacb7733c" title="Gamma&#45;corrected weighted combine in linear&#45;light sRGB." alt="" coords="599,360,726,397"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="492,283,616,352,611,352,491,288"/>
+<area shape="rect" id="Node000009" href="$namespaceizzi.html#a6b973e4796232ac01bd54aaa26a9cff5" title="Convert point_2t to string." alt="" coords="615,261,710,285"/>
+<area shape="poly" id="edge9_Node000005_Node000009" title=" " alt="" coords="547,271,602,273,597,274,548,276"/>
+<area shape="rect" id="Node000007" href="$namespaceizzi.html#afaec4f7e78eb07b932e0dac518015abd" title="Linear&#45;light intensity (0..1) to sRGB gamma&#45;encoded channel." alt="" coords="778,391,901,414"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="726,384,765,392,760,392,726,390"/>
+<area shape="rect" id="Node000008" href="$namespaceizzi.html#af78cf973234ae8575ef797624df79e41" title="sRGB gamma&#45;encoded channel (0..1) to linear&#45;light intensity." alt="" coords="778,343,901,366"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="726,367,760,365,765,365,726,373"/>
+<area shape="rect" id="Node000011" href="$namespaceizzi.html#a759716dd77f8b44d890845e13d04590f" title="Forwarding function." alt="" coords="611,5,714,29"/>
+<area shape="poly" id="edge11_Node000010_Node000011" title=" " alt="" coords="485,105,533,73,594,39,611,34,607,36,597,44,536,78,488,110"/>
+<area shape="rect" id="Node000014" href="$namespaceizzi.html#a6d7f203f2945e460efb4bab7ded51017" title="Return a variant on saturation/value only." alt="" coords="595,53,730,77"/>
+<area shape="poly" id="edge14_Node000010_Node000014" title=" " alt="" coords="512,105,606,81,601,83,514,110"/>
+<area shape="rect" id="Node000015" href="$namespaceizzi.html#a81ae5bba87dd8e7258427c558f45b201" title="Loop through spectrum starting at position c (explicit spectrum). Iff klr is not found,..." alt="" coords="611,163,714,186"/>
+<area shape="poly" id="edge15_Node000010_Node000015" title=" " alt="" coords="513,130,606,158,600,158,513,135"/>
+<area shape="rect" id="Node000016" href="$structizzi_1_1color__qf.html#a75e35ee1ff23409512bd9811950e2038" title="Back to RGB https://www.rapidtables.com/convert/color/hsv&#45;to&#45;rgb.html." alt="" coords="608,102,717,138"/>
+<area shape="poly" id="edge17_Node000010_Node000016" title=" " alt="" coords="547,117,596,119,591,121,548,122"/>
+<area shape="rect" id="Node000012" href="$namespaceizzi.html#aadca0bc85233ba3013b9f73ac5632afc" title="Default compare distances from k1,k2 to black." alt="" coords="783,5,896,29"/>
+<area shape="poly" id="edge12_Node000011_Node000012" title=" " alt="" coords="714,15,770,16,764,18,715,20"/>
+<area shape="rect" id="Node000013" href="$namespaceizzi.html#a3c80a9af175ca36bb31c8761d360c9a8" title=" " alt="" coords="949,5,1091,29"/>
+<area shape="poly" id="edge13_Node000012_Node000013" title=" " alt="" coords="896,15,936,17,931,18,897,20"/>
+<area shape="poly" id="edge16_Node000015_Node000004" title=" " alt="" coords="708,184,782,207,777,207,708,190"/>
+<area shape="rect" id="Node000017" href="$structizzi_1_1color__qf.html#a90270a96457704737aac26925407c827" title="Convert HSV to RGB." alt="" coords="781,102,898,138"/>
+<area shape="poly" id="edge18_Node000016_Node000017" title=" " alt="" coords="717,117,768,119,763,120,717,122"/>
+<area shape="rect" id="Node000018" href="$structizzi_1_1color__qf.html#ae6912bc0a9af5956f7e61864208a2888" title="Value between 0.0 (black) and 1.0." alt="" coords="950,108,1090,132"/>
+<area shape="poly" id="edge19_Node000017_Node000018" title=" " alt="" coords="898,117,937,119,932,120,898,122"/>
+</map>

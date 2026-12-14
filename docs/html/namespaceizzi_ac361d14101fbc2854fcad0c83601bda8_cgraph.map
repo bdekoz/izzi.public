@@ -1,0 +1,7 @@
+<map id="izzi::to_point_in_matrix" name="izzi::to_point_in_matrix">
+<area shape="rect" id="Node000001" title="Default matrix position." alt="" coords="5,12,151,36"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi.html#ae61eefaf21a475f19dca7d83f5809915" title=" " alt="" coords="199,5,330,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="151,21,186,23,181,24,151,26"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi.html#a2c8fdeb0e81ce3b104b5655665f98542" title="Cell size 3x3 for n items with margin spacing on either size." alt="" coords="378,5,496,42"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="330,21,365,24,359,24,331,26"/>
+</map>

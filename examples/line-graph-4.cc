@@ -5,12 +5,12 @@
 // static local
 namespace {
 
-  //const svg::area<> a = { 1920, 1080 };
-const svg::area<> a = { 900, 600 };
-const svg::area<> aimg = { 200, 150 };
+  //const izzi::area<> a = { 1920, 1080 };
+const izzi::area<> a = { 900, 600 };
+const izzi::area<> aimg = { 200, 150 };
 
-svg::svg_element obj("line-graph-4", a);
-svg::point_2t cp = obj.center_point();
+izzi::svg_element obj("line-graph-4", a);
+izzi::point_2t cp = obj.center_point();
 
 }
 
@@ -18,7 +18,7 @@ void
 test_chart()
 {
   using namespace std;
-  using namespace svg;
+  using namespace izzi;
 
   // JSON location, offsets, fields.
   const string jdir("/home/bkoz/src/mozilla-a11y-data-visual-forms/data/");
@@ -41,8 +41,8 @@ test_chart()
   const style styl3 = { color::wcag_dgray, 0.0, color::wcag_dgray, 1.0, 1 };
 
   // Set graph styles.
-  //svg::select glayers { select::ticks | select::axis };
-  //svg::select glayers { select::ticks | select::vector };
+  //izzi::select glayers { select::ticks | select::axis };
+  //izzi::select glayers { select::ticks | select::vector };
 
   graph_rstate gs1 {
 		     select::vector,

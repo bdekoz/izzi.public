@@ -3,10 +3,10 @@
 #include <algorithm>
 
 void
-test_color(std::string s, const svg::colorband& cbp, const uint sizen)
+test_color(std::string s, const izzi::colorband& cbp, const uint sizen)
 {
-  using namespace svg;
-  const svg::area<> a = { 1920, 1080 };
+  using namespace izzi;
+  const izzi::area<> a = { 1920, 1080 };
 
   color_qis klrs = make_color_band(cbp, sizen);
 
@@ -24,16 +24,16 @@ test_color(std::string s, const svg::colorband& cbp, const uint sizen)
 	    });
 
   svg_element emb = display_color_qis(klrs, a, k::default_typo);
-  svg::svg_element obj(s, a);
+  izzi::svg_element obj(s, a);
   obj.add_element(emb);
 }
 
 
 int main()
 {
-  test_color("color-band-expand-to-larger-b", svg::cband_b, 100); // blue
-  test_color("color-band-expand-to-larger-o", svg::cband_o, 100); // orange
-  test_color("color-band-expand-to-larger-p", svg::cband_p, 100); // purple
-  test_color("color-band-expand-to-larger-r", svg::cband_r, 100); // red
+  test_color("color-band-expand-to-larger-b", izzi::cband_b, 100); // blue
+  test_color("color-band-expand-to-larger-o", izzi::cband_o, 100); // orange
+  test_color("color-band-expand-to-larger-p", izzi::cband_p, 100); // purple
+  test_color("color-band-expand-to-larger-r", izzi::cband_r, 100); // red
   return 0;
 }

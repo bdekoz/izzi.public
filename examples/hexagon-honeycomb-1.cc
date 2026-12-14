@@ -6,7 +6,7 @@ void
 test_hex(std::string ofile)
 {
   using namespace std;
-  using namespace svg;
+  using namespace izzi;
 
   area<> a = k::letter_096_v;
   svg_element obj(ofile, a);
@@ -35,7 +35,7 @@ test_hex(std::string ofile)
 void
 fill_variation(const int variant)
 {
-  using namespace svg;
+  using namespace izzi;
   const std::array<color,3> inks{color::red, color::blue, color::green};
   svg_element obj("hexagon-honeycomb-1-fill-0" + std::to_string(variant),
                   k::letter_096_v);

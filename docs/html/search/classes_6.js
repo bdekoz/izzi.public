@@ -1,20 +1,20 @@
 var searchData=
 [
-  ['gate_5fspec_0',['gate_spec',['../structsvg_1_1video__glitch_1_1film_1_1gate__spec.html',1,'svg::video_glitch::film']]],
-  ['geojson_5fmatrix_5foptions_1',['geojson_matrix_options',['../structsvg_1_1geojson__matrix__options.html',1,'svg']]],
-  ['geojson_5fmatrix_5fresult_2',['geojson_matrix_result',['../structsvg_1_1geojson__matrix__result.html',1,'svg']]],
-  ['ghost_3',['ghost',['../structsvg_1_1video__glitch_1_1ghost.html',1,'svg::video_glitch']]],
+  ['gate_5fspec_0',['gate_spec',['../structizzi_1_1video__glitch_1_1film_1_1gate__spec.html',1,'izzi::video_glitch::film']]],
+  ['geojson_5fmatrix_5foptions_1',['geojson_matrix_options',['../structizzi_1_1geojson__matrix__options.html',1,'izzi']]],
+  ['geojson_5fmatrix_5fresult_2',['geojson_matrix_result',['../structizzi_1_1geojson__matrix__result.html',1,'izzi']]],
+  ['ghost_3',['ghost',['../structizzi_1_1video__glitch_1_1ghost.html',1,'izzi::video_glitch']]],
   ['girih_5fbowtie_5fspec_4',['girih_bowtie_spec',['../structizzi_1_1tiling_1_1girih__bowtie__spec.html',1,'izzi::tiling']]],
   ['glow_5fspec_5',['glow_spec',['../structizzi_1_1keyframes_1_1glow__spec.html',1,'izzi::keyframes']]],
   ['glyph_6',['glyph',['../structizzi_1_1text__overlay_1_1glyph.html',1,'izzi::text_overlay']]],
   ['glyph_5fornament_5fspec_7',['glyph_ornament_spec',['../structizzi_1_1guilloche_1_1glyph__ornament__spec.html',1,'izzi::guilloche']]],
-  ['gradient_5felement_8',['gradient_element',['../group__elements.html#structsvg_1_1gradient__element',1,'svg']]],
+  ['gradient_5felement_8',['gradient_element',['../group__elements.html#structizzi_1_1gradient__element',1,'izzi']]],
   ['graph_5fcomposite_5fspec_9',['graph_composite_spec',['../structizzi_1_1graph_1_1graph__composite__spec.html',1,'izzi::graph']]],
-  ['graph_5fdocument_10',['graph_document',['../structsvg_1_1graph_1_1graph__document.html',1,'svg::graph']]],
-  ['graph_5fjson_5fcontext_11',['graph_json_context',['../structsvg_1_1graph_1_1graph__json__context.html',1,'svg::graph']]],
-  ['graph_5fjson_5fresult_12',['graph_json_result',['../structsvg_1_1graph_1_1graph__json__result.html',1,'svg::graph']]],
-  ['graph_5frstate_13',['graph_rstate',['../structsvg_1_1graph__rstate.html',1,'svg']]],
-  ['graph_5fscene_14',['graph_scene',['../structsvg_1_1graph_1_1graph__scene.html',1,'svg::graph']]],
+  ['graph_5fdocument_10',['graph_document',['../structizzi_1_1graph_1_1graph__document.html',1,'izzi::graph']]],
+  ['graph_5fjson_5fcontext_11',['graph_json_context',['../structizzi_1_1graph_1_1graph__json__context.html',1,'izzi::graph']]],
+  ['graph_5fjson_5fresult_12',['graph_json_result',['../structizzi_1_1graph_1_1graph__json__result.html',1,'izzi::graph']]],
+  ['graph_5frstate_13',['graph_rstate',['../structizzi_1_1graph__rstate.html',1,'izzi']]],
+  ['graph_5fscene_14',['graph_scene',['../structizzi_1_1graph_1_1graph__scene.html',1,'izzi::graph']]],
   ['grid_5fplan_15',['grid_plan',['../structizzi_1_1tiling_1_1detail_1_1grid__plan.html',1,'izzi::tiling::detail']]],
-  ['group_5felement_16',['group_element',['../group__elements.html#structsvg_1_1group__element',1,'svg']]]
+  ['group_5felement_16',['group_element',['../group__elements.html#structizzi_1_1group__element',1,'izzi']]]
 ];

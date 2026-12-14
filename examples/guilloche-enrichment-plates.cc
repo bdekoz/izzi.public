@@ -223,7 +223,7 @@ int main(int argc,char** argv){
   }
   constexpr std::array<const char*,7> crops{"flow","eddy","arc","crest","foam","weave","fan"};
   for(std::size_t i=0;i<7;++i){
-    const auto& form=svg::hamonshu::water_interpretations[i];
+    const auto& form=izzi::hamonshu::water_interpretations[i];
     w.emit(std::string(form.id),"water",geom("water_field",",\"form\":\""+std::string(form.form)+"\",\"span\":250"),
       std::string("sources/")+crops[i]+".jpg");
   }

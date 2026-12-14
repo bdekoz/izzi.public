@@ -1,7 +1,7 @@
 var searchData=
 [
-  ['ultramarine_0',['ultramarine',['../namespacesvg.html#a0e622bba4eee0e6528a9261d6aa251d1ae5f4b215ed23da020835202065e395c4',1,'svg']]],
-  ['unset_1',['unset',['../structsvg_1_1typography.html#a93bca2e6c4e32784def555d27487f886ae2181b5014a67159cc230c8fe0d6c5b6',1,'svg::typography']]],
-  ['usuiro_2',['usuiro',['../namespacesvg.html#a0e622bba4eee0e6528a9261d6aa251d1a690a344a4907b2471aa61bbe91ee8797',1,'svg']]],
-  ['usumoegi_3',['usumoegi',['../namespacesvg.html#a0e622bba4eee0e6528a9261d6aa251d1ada2eaa7225fb08f6971264158c70f423',1,'svg']]]
+  ['ultramarine_0',['ultramarine',['../namespaceizzi.html#a1cb2d02dcd46dbd188c4118f5ddb4979ae5f4b215ed23da020835202065e395c4',1,'izzi']]],
+  ['unset_1',['unset',['../structizzi_1_1typography.html#a97038386552e09c234b61b8ade657871ae2181b5014a67159cc230c8fe0d6c5b6',1,'izzi::typography']]],
+  ['usuiro_2',['usuiro',['../namespaceizzi.html#a1cb2d02dcd46dbd188c4118f5ddb4979a690a344a4907b2471aa61bbe91ee8797',1,'izzi']]],
+  ['usumoegi_3',['usumoegi',['../namespaceizzi.html#a1cb2d02dcd46dbd188c4118f5ddb4979ada2eaa7225fb08f6971264158c70f423',1,'izzi']]]
 ];

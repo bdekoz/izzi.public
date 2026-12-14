@@ -1,0 +1,10 @@
+<map id="izzi::graph::json_detail::write_linear_layout" name="izzi::graph::json_detail::write_linear_layout">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,24,152,61"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi_1_1graph_1_1json__detail.html#ae59280d9b476529ec4c5da7c5f74d5fe" title=" " alt="" coords="394,27,540,63"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="141,21,199,9,273,3,346,9,398,22,393,22,346,14,273,8,200,14,142,26"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi_1_1graph_1_1json__detail.html#aaab3b271da0861925fd331040321a028" title=" " alt="" coords="200,24,346,61"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="152,40,187,42,182,43,153,45"/>
+<area shape="rect" id="Node000004" href="$namespaceizzi_1_1graph_1_1json__detail.html#a902b5b14a781cf60d5438c8832a0b3be" title=" " alt="" coords="200,85,346,122"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="139,59,200,79,195,81,139,64"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="335,82,387,69,393,68,336,87"/>
+</map>

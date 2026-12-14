@@ -28,7 +28,7 @@ Several charts require a typed adapter. A cast-age orbit weights its categories 
 
 Run `make visualization-check` with Node.js on the path. It builds the native CLI and runs each fixture through the CLI, the shipped WebAssembly module and the C++ JSON writer. The eight-column grid must remain one row, the two line series must retain their marks, and the HTML table must retain its header and cell order. Chart fixtures · Parity test
 
-In C++, pass a parsed JSON object to `svg::visualization_from_json` and write the resulting document with `svg::emit_visualization_json`. The CLI exposes the same round trip with `--emit-json`. It preserves the second series, table cells, grid columns, axis and marker settings, weekend spans and provenance. Omitted fields acquire the document defaults. [Reader and writer](../../html/izzi-svg-visualization_8h.html)
+In C++, pass a parsed JSON object to `izzi::visualization_from_json` and write the resulting document with `izzi::emit_visualization_json`. The CLI exposes the same round trip with `--emit-json`. It preserves the second series, table cells, grid columns, axis and marker settings, weekend spans and provenance. Omitted fields acquire the document defaults. [Reader and writer](../../html/izzi-svg-visualization_8h.html)
 
 ```sh
 build/cmake/tests/izzi_visualization_render --emit-json tests/data/visualization/two-series.json

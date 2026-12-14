@@ -1,0 +1,9 @@
+<map id="izzi::text_element::start_tspan_y" name="izzi::text_element::start_tspan_y">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,123,42"/>
+<area shape="rect" id="Node000002" href="$group__elements.html#a7918d109c388396df00514ce13394a7e" title="For text list output, use tspan for line breaks. This span creates a new horizontal line for every ts..." alt="" coords="171,5,288,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="123,21,158,23,153,24,123,26"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi.html#ab92881901dcfe07f39368ec8a6fa7362" title="Escape unescaped data for a double&#45;quoted XML attribute value." alt="" coords="336,12,499,36"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="288,21,323,24,317,24,288,26"/>
+<area shape="rect" id="Node000004" href="$namespaceizzi_1_1detail.html#a55b8b485b381040b925e7434b5e45f94" title="Escape unescaped character data at its XML serialization boundary. Existing entity spellings are data..." alt="" coords="547,12,698,36"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="499,21,534,24,529,24,500,26"/>
+</map>

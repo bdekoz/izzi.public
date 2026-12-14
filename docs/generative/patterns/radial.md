@@ -10,10 +10,10 @@ alpha60-swarm-metadata adapters.
 
 ## API surface
 
-- `svg::radial::detail` utilities: id/value maps (`id_value_umap`,
+- `izzi::radial::detail` utilities: id/value maps (`id_value_umap`,
   `value_id_ummap`), point hashing (`PointHash`, `PointEqual`), arc and
   direction-arc-glyph types, kusama-style fill composition.
-- `svg::graph::radial_orbit_spec` / `radial_dataset` consumed by the graph
+- `izzi::graph::radial_orbit_spec` / `radial_dataset` consumed by the graph
   module (from `graph-guilloche.h` usage).
 - `swarm_metadata_kusama_values` and `draw_swarm_metadata_kusama` adapt
   normalized age, country, and reviewed ethnicity counts to Kusama orbits.
@@ -39,7 +39,7 @@ glyphs.
 
 ## Triangle fills
 
-`svg::triangle_fills::project(recipe, placement)` constructs a surface and returns its visible faces in SVG paint order. The direct include is `izzi-svg-radial-fill-triangle.h`. Both `izzi-svg-radial.h` and `izzi-svg.h` also expose it. [Public header](../../html/izzi-svg-radial-fill-triangle_8h.html)
+`izzi::triangle_fills::project(recipe, placement)` constructs a surface and returns its visible faces in SVG paint order. The direct include is `izzi-svg-radial-fill-triangle.h`. Both `izzi-svg-radial.h` and `izzi-svg.h` also expose it. [Public header](../../html/izzi-svg-radial-fill-triangle_8h.html)
 
 | Recipe | Controls and defaults | Geometry |
 | --- | --- | --- |
@@ -54,18 +54,18 @@ glyphs.
 ```cpp
 #include <izzi-svg-radial-fill-triangle.h>
 
-svg::group_element make_crown()
+izzi::group_element make_crown()
 {
-  namespace tf = svg::triangle_fills;
+  namespace tf = izzi::triangle_fills;
   const tf::placement at{{120, 120}, 90, {0.25, -0.65}};
   const auto faces = tf::project(tf::polygon_crown{5, 0.55, 0.68}, at);
-  const svg::style ink{{210, 159, 81}, 1, {35, 54, 61}, 1, 0.85};
+  const izzi::style ink{{210, 159, 81}, 1, {35, 54, 61}, 1, 0.85};
   return tf::render(faces, ink);
 }
 ```
 {% endraw %}
 
-Add this group with `svg_element::add_element`. For per-face paint, `render(faces, painter)` calls `painter(svg::path_element&, const projected_face&)`. Each face carries a stable source `id`, a `ring`, a camera-space unit `normal`, and vertices containing SVG x, SVG y and camera-space z in model units. Larger z is closer. Lattice shells start at 1 and each three consecutive IDs belong to one cell. Crown ID 0 is the roof in ring 0. The side triangles have odd IDs and the trapezoids have positive even IDs, all in ring 1. Sheet IDs are 0 and 1 in ring 0.
+Add this group with `svg_element::add_element`. For per-face paint, `render(faces, painter)` calls `painter(izzi::path_element&, const projected_face&)`. Each face carries a stable source `id`, a `ring`, a camera-space unit `normal`, and vertices containing SVG x, SVG y and camera-space z in model units. Larger z is closer. Lattice shells start at 1 and each three consecutive IDs belong to one cell. Crown ID 0 is the roof in ring 0. The side triangles have odd IDs and the trapezoids have positive even IDs, all in ring 1. Sheet IDs are 0 and 1 in ring 0.
 
 The lattice and crown show outward-facing facets. The sheet renderer puts the far part of sheet 1 behind sheet 0 and its near part in front. The two pieces share ID 1. Their `open_seam` lets SVG close the fill while stroking only the original perimeter. At zero tilt, sheet 1 paints last. A face viewed precisely edge-on has zero painted area and is omitted.
 
@@ -77,24 +77,24 @@ To fill a single equilateral triangle with whole cells, project a `triangular_fi
 ```cpp
 #include <izzi-svg-radial-fill-triangle.h>
 
-svg::group_element make_triangle_sector()
+izzi::group_element make_triangle_sector()
 {
-  namespace tf = svg::triangle_fills;
+  namespace tf = izzi::triangle_fills;
   const auto faces = tf::project(tf::triangular_field{{5, 0, 1}, 0}, {{20, 155}, 140});
-  return tf::render(faces, [](svg::path_element& path, const tf::projected_face& face) {
-    const svg::color_qi fill = face.ring % 2 ? svg::color_qi{43, 137, 134}
-                                             : svg::color_qi{214, 154, 72};
+  return tf::render(faces, [](izzi::path_element& path, const tf::projected_face& face) {
+    const izzi::color_qi fill = face.ring % 2 ? izzi::color_qi{43, 137, 134}
+                                             : izzi::color_qi{214, 154, 72};
     path.add_style({fill, 1, {35, 54, 61}, 1, 0.6});
   });
 }
 ```
 {% endraw %}
 
-| Additional call in `svg::triangle_fills` | Controls and result |
+| Additional call in `izzi::triangle_fills` | Controls and result |
 | --- | --- |
 | `project(nested_contours{levels, ratio}, at)` | Defaults to five levels and a ratio of 0.5. Supply at least one level and a ratio in (0, 0.5]. The ordered faces carry the nesting depth in both `id` and `ring`. A ratio of 0.5 puts each tip at its parent's edge midpoint. An unrepresentably small model radius raises `std::underflow_error`. |
 | `render(circular_aperture{center_spacing, ring_radius}, center, radius, clip_id, rings, frame)` | The disk lies in the SVG plane. Both controls are positive multiples of the disk radius and default to 0.95 and 0.76. The returned group includes its circular clip. Give each instance its own ID using letters, digits, dots, hyphens or underscores. The last two arguments are SVG styles. |
-| `spherical_edges(mesh, steps_per_edge, at)` | Returns one open `svg::vrange` per visible edge in mesh edge order. The model origin is the sphere center. Each arc has `steps_per_edge + 1` points, including its exact visible endpoints. Supply at least one step and finite, nonzero vertex directions. Coincident directions and point-only rim contacts give no stroke. Antipodal directions raise `std::invalid_argument`. |
+| `spherical_edges(mesh, steps_per_edge, at)` | Returns one open `izzi::vrange` per visible edge in mesh edge order. The model origin is the sphere center. Each arc has `steps_per_edge + 1` points, including its exact visible endpoints. Supply at least one step and finite, nonzero vertex directions. Coincident directions and point-only rim contacts give no stroke. Antipodal directions raise `std::invalid_argument`. |
 | `net_strip(mesh, at)` | Unfolds a triangular-faced convex mesh, centers its planar bounds and scales its longer span to twice the placement radius before camera rotation. Paint the returned faces by their original mesh ID or reference one user-space gradient across the hinges. |
 | `spherical_edge_paths(mesh, steps_per_edge, at)` | Each visible arc carries the two source vertex IDs in `vertices` and its clipped open polyline in `points`. Sampling, order and coordinates match `spherical_edges`. |
 | `polar_cells(polar_grid)` | Returns `band`, `sector`, `half`, analytic model `area` and sampled SVG `outline` for each cell. Use at least three sectors, one band, one curve step and an inner radius in [0, 1). Set `law` to `radial_law::equal_area` or `equal_width`. The two independent flags alternate the half-turn and the diagonal on odd-numbered bands, counting from zero. |
@@ -106,16 +106,16 @@ For example, stroke a spherical frame with the existing polyline primitive.
 #include <izzi-svg-radial-fill-triangle.h>
 #include <izzi-svg-render-basics.h>
 
-svg::group_element make_spherical_frame()
+izzi::group_element make_spherical_frame()
 {
   namespace ph = izzi::polyhedra;
-  namespace tf = svg::triangle_fills;
+  namespace tf = izzi::triangle_fills;
   const auto mesh = ph::convex_mesh(ph::solid_id::icosahedron);
-  const svg::style pen{svg::color::none, 0, {35, 54, 61}, 1, 1.4};
-  svg::group_element group;
+  const izzi::style pen{izzi::color::none, 0, {35, 54, 61}, 1, 1.4};
+  izzi::group_element group;
   group.start_element();
   for (const auto& edge : tf::spherical_edges(mesh, 24, {{100, 100}, 80, {0.38, -0.27}}))
-    group.add_element(svg::make_polyline(edge, pen));
+    group.add_element(izzi::make_polyline(edge, pen));
   group.finish_element();
   return group;
 }

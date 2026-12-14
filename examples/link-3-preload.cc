@@ -6,7 +6,7 @@ void
 test_link(std::string ofile)
 {
   using namespace std;
-  using namespace svg;
+  using namespace izzi;
 
   // Raster image resource.
   const string isrc = "image/floor-angle-shadow-blur.jpg";

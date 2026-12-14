@@ -1,0 +1,11 @@
+<map id="izzi::review::extra::finish" name="izzi::review::extra::finish">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,64,121,101"/>
+<area shape="rect" id="Node000002" href="$group__elements.html#a0c2209c93048f13ab1b53c9f0f8a8232" title=" " alt="" coords="180,36,304,73"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="120,71,167,66,162,67,122,76"/>
+<area shape="rect" id="Node000005" href="$group__elements.html#a4d4b95e3acbfbb1ba5423a70e1cffde6" title=" " alt="" coords="169,97,315,121"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="121,88,156,95,151,96,121,94"/>
+<area shape="rect" id="Node000003" href="$group__elements.html#a1510b40ce30f4bf1606bbb0bd0ec428f" title="SVG element end boilerplate." alt="" coords="363,5,487,42"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="304,41,350,36,345,37,305,47"/>
+<area shape="rect" id="Node000004" href="$group__elements.html#a9b071c536f359a2a0a58226b754d5620" title=" " alt="" coords="363,67,487,103"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="304,62,351,72,345,72,304,67"/>
+</map>

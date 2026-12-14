@@ -1,0 +1,10 @@
+<map id="izzi::screen_glitch::emit_json" name="izzi::screen_glitch::emit_json">
+<area shape="rect" id="Node000001" title="Validate and serialize every composition and typed parameter field." alt="" coords="5,48,124,85"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi_1_1screen__glitch.html#a3006c74b2269a53540efeadba24e6b33" title=" " alt="" coords="172,5,290,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="123,49,159,41,154,44,125,54"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi_1_1screen__glitch_1_1json.html#a035a6f481f20eb564bf9c33a54b4d140" title=" " alt="" coords="172,91,290,127"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="124,79,159,90,154,90,124,84"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="200,89,197,81,202,72,213,66,231,64,250,67,262,76,257,75,248,72,231,69,215,71,206,76,202,82,204,92"/>
+<area shape="rect" id="Node000004" href="$namespaceizzi_1_1screen__glitch_1_1json.html#a4e8a08fe2fe9a045959e5edf6927ba7e" title=" " alt="" coords="338,91,456,127"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="290,106,325,109,320,109,290,112"/>
+</map>

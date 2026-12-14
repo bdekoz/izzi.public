@@ -4,7 +4,7 @@ void
 test_gblur(std::string ofile)
 {
   using namespace std;
-  using namespace svg;
+  using namespace izzi;
   using atype = svg_element::atype;
   
   const auto offset = 100;

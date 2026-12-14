@@ -1,8 +1,8 @@
 #include "izzi-svg.h"
 
-  const svg::area<> a = { 1920, 1080 };
-svg::svg_element obj("line-1", a);
-svg::point_2t cp = obj.center_point();
+  const izzi::area<> a = { 1920, 1080 };
+izzi::svg_element obj("line-1", a);
+izzi::point_2t cp = obj.center_point();
   auto [ x, y ] = cp;
 
   const auto linelen = 150;
@@ -11,7 +11,7 @@ void
 test_line()
 {
   using namespace std;
-  using namespace svg;
+  using namespace izzi;
 
   // WCAG Black/White/Gray
   const style styl1 = { color::wcag_lgray, 0.0, color::wcag_lgray, 1.0, 4 };
@@ -42,7 +42,7 @@ void
 test_line_2()
 {
   using namespace std;
-  using namespace svg;
+  using namespace izzi;
 
   // Line 1
   const point_2t p11 { x - linelen, y };

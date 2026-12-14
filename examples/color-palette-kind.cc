@@ -3,9 +3,9 @@
 void
 test_palette_kind(std::string ofile, const auto& spectrum)
 {
-  using namespace svg;
+  using namespace izzi;
 
-  const area<> a = svg::k::square8bis_096;
+  const area<> a = izzi::k::square8bis_096;
   svg_element obj(ofile, a);
 
   svg_element emb = display_color_qis(spectrum, a, k::default_typo);
@@ -15,7 +15,7 @@ test_palette_kind(std::string ofile, const auto& spectrum)
 
 int main()
 {
-  using namespace svg;
+  using namespace izzi;
 
   // One page per palette object behind the palette_kind selection tag
   // (Appendix B.2 of the 2026-08-14 color proposal).

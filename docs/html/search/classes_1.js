@@ -8,6 +8,6 @@ var searchData=
   ['bounds_5',['bounds',['../structizzi_1_1portrait_1_1detail_1_1bounds.html',1,'izzi::portrait::detail']]],
   ['braid_5fpoint_6',['braid_point',['../structizzi_1_1engraving_1_1braid__point.html',1,'izzi::engraving']]],
   ['braid_5frun_7',['braid_run',['../structizzi_1_1engraving_1_1braid__run.html',1,'izzi::engraving']]],
-  ['buffer_5fprogram_8',['buffer_program',['../structsvg_1_1screen__glitch_1_1buffer__program.html',1,'svg::screen_glitch']]],
+  ['buffer_5fprogram_8',['buffer_program',['../structizzi_1_1screen__glitch_1_1buffer__program.html',1,'izzi::screen_glitch']]],
   ['bundle_5fspec_9',['bundle_spec',['../structizzi_1_1edge__tension_1_1bundle__spec.html',1,'izzi::edge_tension']]]
 ];

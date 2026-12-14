@@ -1,25 +1,23 @@
 <map id="izzi::polyhedra::unfold" name="izzi::polyhedra::unfold">
-<area shape="rect" id="Node000001" title="Return the planar faces in mesh order. Use unfold_with_hinges() for fold adjacency." alt="" coords="5,213,151,237"/>
-<area shape="rect" id="Node000002" href="$namespaceizzi_1_1polyhedra.html#ae1211f5bf5220a498258a268305259e8" title="Isometric face placement and the spanning tree of edges that stay joined." alt="" coords="199,207,344,244"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="150,223,185,224,181,226,152,228"/>
-<area shape="rect" id="Node000003" href="$namespaceizzi_1_1polyhedra_1_1detail.html#a8040062808622c27c759f120fb8fbe19" title=" " alt="" coords="392,84,533,121"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="292,204,336,168,391,131,403,127,399,130,393,135,339,173,296,208"/>
-<area shape="rect" id="Node000008" href="$namespaceizzi_1_1polyhedra_1_1detail.html#ae41c2595fd92fcffe0b23c74af6da298" title=" " alt="" coords="392,146,533,182"/>
-<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="330,204,391,186,386,188,332,209"/>
-<area shape="rect" id="Node000009" href="$namespaceizzi_1_1polyhedra_1_1detail.html#a242e7f491705ca6d56134e2909bd9a87" title=" " alt="" coords="392,207,533,244"/>
-<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="344,223,379,225,374,226,345,228"/>
-<area shape="rect" id="Node000011" href="$namespaceizzi_1_1polyhedra_1_1detail.html#ace271656445971d587be522c2309a17d" title=" " alt="" coords="392,268,533,305"/>
-<area shape="poly" id="edge10_Node000002_Node000011" title=" " alt="" coords="331,241,391,263,386,263,331,247"/>
-<area shape="rect" id="Node000012" href="$namespaceizzi_1_1polyhedra_1_1detail.html#a94980f6e1b663993953f0b7135a5d668" title=" " alt="" coords="392,330,533,366"/>
-<area shape="poly" id="edge11_Node000002_Node000012" title=" " alt="" coords="295,242,339,278,393,315,403,323,398,322,391,319,336,282,293,247"/>
+<area shape="rect" id="Node000001" title="Return the planar faces in mesh order. Use unfold_with_hinges() for fold adjacency." alt="" coords="5,176,151,200"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi_1_1polyhedra.html#ae1211f5bf5220a498258a268305259e8" title="Isometric face placement and the spanning tree of edges that stay joined." alt="" coords="199,170,344,206"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="150,185,185,187,181,189,152,190"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi_1_1polyhedra_1_1detail.html#a8040062808622c27c759f120fb8fbe19" title=" " alt="" coords="392,47,533,84"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="292,167,336,131,391,94,403,90,399,92,393,98,339,135,296,171"/>
+<area shape="rect" id="Node000007" href="$namespaceizzi_1_1polyhedra_1_1detail.html#ae41c2595fd92fcffe0b23c74af6da298" title=" " alt="" coords="392,108,533,145"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="330,166,391,149,386,151,332,171"/>
+<area shape="rect" id="Node000008" href="$namespaceizzi_1_1polyhedra_1_1detail.html#a242e7f491705ca6d56134e2909bd9a87" title=" " alt="" coords="392,170,533,206"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="344,185,379,187,374,188,345,190"/>
+<area shape="rect" id="Node000010" href="$namespaceizzi_1_1polyhedra_1_1detail.html#ace271656445971d587be522c2309a17d" title=" " alt="" coords="392,231,533,268"/>
+<area shape="poly" id="edge9_Node000002_Node000010" title=" " alt="" coords="331,204,391,225,386,226,331,209"/>
+<area shape="rect" id="Node000011" href="$namespaceizzi_1_1polyhedra_1_1detail.html#a94980f6e1b663993953f0b7135a5d668" title=" " alt="" coords="392,292,533,329"/>
+<area shape="poly" id="edge10_Node000002_Node000011" title=" " alt="" coords="295,204,339,240,393,278,403,285,398,284,391,282,336,245,293,209"/>
 <area shape="rect" id="Node000004" href="$namespaceizzi_1_1polyhedra.html#a664045046efb6ffd67abde9fb7365260" title=" " alt="" coords="587,5,725,29"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="495,81,580,39,601,33,596,36,582,44,498,86"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="533,45,593,32,588,34,535,50"/>
 <area shape="rect" id="Node000005" href="$namespaceizzi_1_1polyhedra.html#a2cc9632af4654ad2721a3ae2da933d0f" title=" " alt="" coords="592,53,720,77"/>
-<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="533,86,580,79,575,81,535,91"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="533,63,579,65,574,66,534,68"/>
 <area shape="rect" id="Node000006" href="$namespaceizzi_1_1polyhedra.html#a36d10eb03c47079d96630c1614548d72" title=" " alt="" coords="591,101,721,125"/>
-<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="533,104,578,108,573,109,534,109"/>
-<area shape="rect" id="Node000007" href="$namespaceizzi_1_1polyhedra.html#a620ed77808534edd89ab2c82b7ec9d7c" title=" " alt="" coords="590,149,722,173"/>
-<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="525,119,602,144,597,145,525,124"/>
-<area shape="rect" id="Node000010" href="$namespaceizzi_1_1polyhedra.html#a3c40a6f24e305b77236c86de4903a33c" title="Convex separating&#45;axis test. A shared boundary has zero interior overlap." alt="" coords="581,207,731,244"/>
-<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="534,223,569,225,563,226,534,228"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="534,80,593,97,588,97,534,85"/>
+<area shape="rect" id="Node000009" href="$namespaceizzi_1_1polyhedra.html#a3c40a6f24e305b77236c86de4903a33c" title="Convex separating&#45;axis test. A shared boundary has zero interior overlap." alt="" coords="581,170,731,206"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="534,185,569,187,563,188,534,190"/>
 </map>

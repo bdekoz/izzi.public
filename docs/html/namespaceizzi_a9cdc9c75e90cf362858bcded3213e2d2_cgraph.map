@@ -1,0 +1,23 @@
+<map id="izzi::make_color_band_v2" name="izzi::make_color_band_v2">
+<area shape="rect" id="Node000001" title="Default&#45;seed convenience overload for the HSV model." alt="" coords="5,77,165,101"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi.html#aaf004e1ba16e21e4dd8cc06e88be3ef3" title=" " alt="" coords="213,77,372,101"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="164,87,200,88,195,90,165,92"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi.html#a759716dd77f8b44d890845e13d04590f" title="Forwarding function." alt="" coords="436,5,538,29"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="325,74,419,39,435,36,440,34,421,44,327,79"/>
+<area shape="rect" id="Node000006" href="$namespaceizzi.html#a6d7f203f2945e460efb4bab7ded51017" title="Return a variant on saturation/value only." alt="" coords="420,53,554,77"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="372,77,407,75,402,76,373,82"/>
+<area shape="rect" id="Node000007" href="$namespaceizzi.html#a81ae5bba87dd8e7258427c558f45b201" title="Loop through spectrum starting at position c (explicit spectrum). Iff klr is not found,..." alt="" coords="436,101,538,125"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="372,96,423,105,418,105,372,102"/>
+<area shape="rect" id="Node000009" href="$structizzi_1_1color__qf.html#a75e35ee1ff23409512bd9811950e2038" title="Back to RGB https://www.rapidtables.com/convert/color/hsv&#45;to&#45;rgb.html." alt="" coords="433,150,541,186"/>
+<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="325,99,428,143,423,143,324,104"/>
+<area shape="rect" id="Node000004" href="$namespaceizzi.html#aadca0bc85233ba3013b9f73ac5632afc" title="Default compare distances from k1,k2 to black." alt="" coords="604,5,717,29"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="538,15,591,17,586,18,539,20"/>
+<area shape="rect" id="Node000005" href="$namespaceizzi.html#a3c80a9af175ca36bb31c8761d360c9a8" title=" " alt="" coords="767,5,909,29"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="717,15,754,17,749,17,718,20"/>
+<area shape="rect" id="Node000008" href="$namespaceizzi.html#a5c565cf7d509f216e1b5f650121e711e" title="Explicit, pure spectrum selection by tag (constexpr; no hidden state)." alt="" coords="611,101,710,125"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="539,111,598,113,593,113,539,116"/>
+<area shape="rect" id="Node000010" href="$structizzi_1_1color__qf.html#a90270a96457704737aac26925407c827" title="Convert HSV to RGB." alt="" coords="602,150,719,186"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="542,165,590,168,584,168,542,170"/>
+<area shape="rect" id="Node000011" href="$structizzi_1_1color__qf.html#ae6912bc0a9af5956f7e61864208a2888" title="Value between 0.0 (black) and 1.0." alt="" coords="768,156,908,180"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="719,165,755,168,750,168,719,170"/>
+</map>

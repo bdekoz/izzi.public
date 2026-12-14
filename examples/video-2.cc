@@ -1,9 +1,9 @@
  #include "izzi-svg.h"
 
-using namespace svg;
+using namespace izzi;
 
 void
-augment_place(svg_element& obj, const point_2t pt, svg::style s, const space_type r)
+augment_place(svg_element& obj, const point_2t pt, izzi::style s, const space_type r)
 {
   auto c = make_circle(pt, s, r);
   obj.add_element(c);
@@ -23,9 +23,9 @@ void
 test_video(std::string ofile)
 {
   using namespace std;
-  using namespace svg;
+  using namespace izzi;
 
-  const svg::area<> page = { 1920, 1080 };
+  const izzi::area<> page = { 1920, 1080 };
   svg_element obj(ofile, page);
 
 

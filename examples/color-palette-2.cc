@@ -4,7 +4,7 @@ void
 test_color(std::string ofile)
 {
   using namespace std;
-  using namespace svg;
+  using namespace izzi;
 
   area<> a = k::letter_096_v;
   auto [ width, height ] = a;  

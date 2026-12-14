@@ -1,0 +1,7 @@
+<map id="izzi::color_qf::to_color_qi" name="izzi::color_qf::to_color_qi">
+<area shape="rect" id="Node000001" title="Back to RGB https://www.rapidtables.com/convert/color/hsv&#45;to&#45;rgb.html." alt="" coords="5,5,114,42"/>
+<area shape="rect" id="Node000002" href="$structizzi_1_1color__qf.html#a90270a96457704737aac26925407c827" title="Convert HSV to RGB." alt="" coords="162,5,278,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="114,21,149,23,144,24,114,26"/>
+<area shape="rect" id="Node000003" href="$structizzi_1_1color__qf.html#ae6912bc0a9af5956f7e61864208a2888" title="Value between 0.0 (black) and 1.0." alt="" coords="326,12,466,36"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="278,21,313,24,308,24,279,26"/>
+</map>

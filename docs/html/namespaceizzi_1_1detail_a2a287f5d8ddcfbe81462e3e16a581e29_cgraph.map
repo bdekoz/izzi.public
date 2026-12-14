@@ -1,0 +1,13 @@
+<map id="izzi::detail::make_histogram_tick_plan" name="izzi::detail::make_histogram_tick_plan">
+<area shape="rect" id="Node000001" title="Derive a deterministic histogram tick surface from the visible domain. Major steps are selected from ..." alt="" coords="5,89,140,126"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi_1_1detail.html#aac307c08c99344dac3855fdb9a04728f" title=" " alt="" coords="188,5,329,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="114,87,204,47,201,51,116,91"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi_1_1detail.html#ad30d64dec365780c2152c3d5a5539d50" title=" " alt="" coords="377,68,548,92"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="140,100,362,84,360,89,140,106"/>
+<area shape="rect" id="Node000004" href="$namespaceizzi_1_1detail.html#a63d3ae4736c80fd9441d3e02d8716fb3" title=" " alt="" coords="188,117,329,154"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="140,115,175,122,170,124,140,120"/>
+<area shape="rect" id="Node000005" href="$namespaceizzi_1_1detail.html#a708e09f0aadce9037b6a6d0a27862ad1" title=" " alt="" coords="188,179,329,215"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="110,124,189,164,202,172,197,172,186,169,108,129"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="328,40,405,63,399,64,328,45"/>
+<area shape="poly" id="edge6_Node000005_Node000003" title=" " alt="" coords="304,176,328,164,383,131,429,102,434,100,386,135,330,169,306,181"/>
+</map>

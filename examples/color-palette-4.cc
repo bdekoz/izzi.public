@@ -4,9 +4,9 @@ void
 test_color(std::string ofile)
 {
   using namespace std;
-  using namespace svg;
+  using namespace izzi;
 
-  area<> a = svg::k::square8bis_096;
+  area<> a = izzi::k::square8bis_096;
   svg_element obj(ofile, a);
 
   typography typo = k::default_typo;

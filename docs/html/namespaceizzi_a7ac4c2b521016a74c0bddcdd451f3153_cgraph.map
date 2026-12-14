@@ -1,0 +1,40 @@
+<map id="izzi::generate_path_points" name="izzi::generate_path_points">
+<area shape="rect" id="Node000001" title="Generate the path&#39;s sample points in path space (origin = segment start). Wave&#45;beach selects one conn..." alt="" coords="5,227,133,263"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi_1_1movement__detail.html#ad453aabfc66b851662b0f1214bff3926" title=" " alt="" coords="184,43,325,79"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="87,224,224,88,223,93,91,228"/>
+<area shape="rect" id="Node000004" href="$namespaceizzi_1_1hamonshu.html#a069f0113ad8edf394d018e14f7ae81f8" title="Generate one source&#45;indexed Hamonshu motif with explicit form parameters." alt="" coords="183,172,326,209"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="132,224,177,212,174,215,135,228"/>
+<area shape="rect" id="Node000005" href="$namespaceizzi.html#ae58900661136b27e2d3cd0f3edd44ec7" title="Parse polyline path data (&quot;M x y L x y ...&quot;) into sample points." alt="" coords="181,233,328,257"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="132,243,167,243,163,247,135,247"/>
+<area shape="rect" id="Node000006" href="$namespaceizzi_1_1surface__tension.html#add0ac505b7f77c4c95992e641b2be1be" title=" " alt="" coords="187,281,322,318"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="132,261,178,275,173,278,134,266"/>
+<area shape="rect" id="Node000019" href="$namespaceizzi.html#a5a36fe02e1bde102a35da0dcc4638043" title="Sample a trochoid from a circle rolling along a straight line." alt="" coords="186,342,322,366"/>
+<area shape="poly" id="edge19_Node000001_Node000019" title=" " alt="" coords="90,261,132,295,182,328,196,336,191,337,179,333,129,300,91,267"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi_1_1movement__detail.html#a66ad76fccc02b15d2dd9f7ed05ab011c" title=" " alt="" coords="386,5,527,42"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="324,46,373,38,369,41,327,50"/>
+<area shape="rect" id="Node000007" href="$namespaceizzi_1_1surface__tension_1_1detail.html#a27fd6ec09034da71a30d8c3e552fc7ca" title=" " alt="" coords="387,67,526,103"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="312,279,326,267,339,248,346,229,349,192,352,154,360,134,374,114,380,111,377,115,378,117,364,136,357,155,354,192,351,231,344,251,330,271,315,283"/>
+<area shape="rect" id="Node000008" href="$namespaceizzi_1_1surface__tension_1_1detail.html#ab201d9b8428148b89b1989951186061c" title=" " alt="" coords="376,128,537,165"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="310,279,326,267,343,245,349,222,356,199,374,175,382,171,379,175,378,179,361,201,354,224,347,247,330,271,313,283"/>
+<area shape="rect" id="Node000009" href="$namespaceizzi_1_1surface__tension_1_1detail.html#add1a59c73d79fee5099786726987df90" title=" " alt="" coords="390,189,524,226"/>
+<area shape="poly" id="edge8_Node000006_Node000009" title=" " alt="" coords="302,279,327,267,375,236,391,231,386,234,377,241,329,271,305,283"/>
+<area shape="rect" id="Node000010" href="$namespaceizzi_1_1surface__tension_1_1detail.html#acb63f5883ec4788a578a98c0656fad72" title=" " alt="" coords="381,251,532,287"/>
+<area shape="poly" id="edge9_Node000006_Node000010" title=" " alt="" coords="321,287,368,282,363,284,323,292"/>
+<area shape="rect" id="Node000011" href="$namespaceizzi_1_1surface__tension_1_1detail.html#a21a4c7e7417651aab6d154d4f809c8ca" title=" " alt="" coords="390,312,524,349"/>
+<area shape="poly" id="edge10_Node000006_Node000011" title=" " alt="" coords="322,307,377,317,372,319,323,312"/>
+<area shape="rect" id="Node000012" href="$namespaceizzi_1_1surface__tension_1_1detail.html#af599dc2234ea5906fb0e675d3b1b7d6d" title=" " alt="" coords="390,373,524,410"/>
+<area shape="poly" id="edge11_Node000006_Node000012" title=" " alt="" coords="303,316,329,328,377,359,391,367,386,367,375,363,327,333,304,321"/>
+<area shape="rect" id="Node000013" href="$namespaceizzi_1_1surface__tension_1_1detail.html#a8b3191a339d3b4b170e62da585742dbf" title=" " alt="" coords="388,435,525,471"/>
+<area shape="poly" id="edge12_Node000006_Node000013" title=" " alt="" coords="311,316,330,328,347,352,354,376,361,398,378,420,383,426,378,426,374,424,356,401,349,377,343,355,326,332,311,321"/>
+<area shape="rect" id="Node000017" href="$namespaceizzi_1_1surface__tension_1_1detail.html#a341a7449526947ca2835653bb46b5933" title=" " alt="" coords="390,496,524,533"/>
+<area shape="poly" id="edge17_Node000006_Node000017" title=" " alt="" coords="314,316,330,329,344,349,351,369,354,407,357,445,364,463,378,482,381,487,376,485,374,485,360,466,352,446,349,407,346,370,339,351,326,332,314,321"/>
+<area shape="rect" id="Node000018" href="$namespaceizzi_1_1surface__tension_1_1detail.html#a26c7ead170a6a971a0ddf361ddab1239" title=" " alt="" coords="390,557,524,594"/>
+<area shape="poly" id="edge18_Node000006_Node000018" title=" " alt="" coords="315,316,330,329,348,357,356,385,357,412,354,438,352,464,353,490,361,516,378,543,381,548,376,547,374,547,356,519,348,491,347,464,349,438,351,412,350,386,343,359,326,332,314,321"/>
+<area shape="rect" id="Node000014" href="$namespaceizzi_1_1surface__tension_1_1detail.html#a516defa50d0c2899ed23295079e6f473" title=" " alt="" coords="585,407,743,443"/>
+<area shape="poly" id="edge13_Node000013_Node000014" title=" " alt="" coords="525,441,573,437,567,438,526,446"/>
+<area shape="rect" id="Node000015" href="$namespaceizzi_1_1surface__tension_1_1detail.html#abd72cb7f2bb7dcf99d62fa965dbe57f8" title=" " alt="" coords="791,435,962,471"/>
+<area shape="poly" id="edge16_Node000013_Node000015" title=" " alt="" coords="525,452,585,453,743,453,778,455,772,456,743,458,585,458,526,457"/>
+<area shape="poly" id="edge14_Node000014_Node000015" title=" " alt="" coords="743,433,778,440,772,440,743,438"/>
+<area shape="rect" id="Node000016" href="$namespaceizzi_1_1surface__tension_1_1detail.html#a0c0ae19671736598b9c08a52d86d541b" title=" " alt="" coords="1010,435,1144,471"/>
+<area shape="poly" id="edge15_Node000015_Node000016" title=" " alt="" coords="962,450,997,453,992,453,962,456"/>
+</map>

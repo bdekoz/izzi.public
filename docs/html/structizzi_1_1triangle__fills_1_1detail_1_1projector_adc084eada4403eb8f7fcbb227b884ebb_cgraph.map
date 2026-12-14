@@ -1,0 +1,12 @@
+<map id="izzi::triangle_fills::detail::projector::exterior" name="izzi::triangle_fills::detail::projector::exterior">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,54,130,103"/>
+<area shape="rect" id="Node000002" href="$structizzi_1_1triangle__fills_1_1detail_1_1projector.html#aaaeac9d1faafbd15a6ddf315cd7f8b1f" title=" " alt="" coords="181,54,306,103"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="129,76,168,78,163,79,130,81"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi_1_1polyhedra.html#a7b90262788d1c9342df5b8228b93f45e" title=" " alt="" coords="357,5,499,29"/>
+<area shape="poly" id="edge4_Node000001_Node000003" title=" " alt="" coords="129,52,177,39,261,25,344,20,339,21,262,30,178,44,131,57"/>
+<area shape="rect" id="Node000005" href="$namespaceizzi_1_1polyhedra.html#a620ed77808534edd89ab2c82b7ec9d7c" title=" " alt="" coords="178,128,309,152"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="130,97,195,122,190,123,129,103"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="305,55,373,35,378,34,307,60"/>
+<area shape="rect" id="Node000004" href="$structizzi_1_1triangle__fills_1_1detail_1_1projector.html#a4a6fc070461ebd299066ba2f4e87af7a" title=" " alt="" coords="366,54,490,103"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="306,76,353,78,348,79,306,81"/>
+</map>

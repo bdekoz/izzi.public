@@ -5,7 +5,7 @@
 Headers: `src/izzi-svg-video-glitch.h` and
 `src/izzi-svg-video-glitch-json.h`.
 
-Namespace: `svg::video_glitch`. Contract: **`izzi.video-glitch/1`**.
+Namespace: `izzi::video_glitch`. Contract: **`izzi.video-glitch/1`**.
 
 Film effects are documented in [Film decay](film-decay.md). This page covers
 the `/1` tape, television and satellite engine recipes and vector studies.
@@ -64,7 +64,7 @@ setting. A numeric generation is never inferred from elapsed video time.
 ```cpp
 #include <izzi-svg-video-glitch.h>
 
-namespace vg = svg::video_glitch;
+namespace vg = izzi::video_glitch;
 
 vg::document doc;
 doc.seed = 20260926;

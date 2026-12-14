@@ -1,15 +1,15 @@
 #include "izzi-svg.h"
 
 using namespace std;
-using namespace svg;
+using namespace izzi;
 
 double rwidth = 25;
 double rheight = 200;
 auto rspace = 5;
 
 void
-draw_klr(svg::svg_element& obj, const svg::color_qi& klr,
-	 const svg::point_2t po, uint i)
+draw_klr(izzi::svg_element& obj, const izzi::color_qi& klr,
+	 const izzi::point_2t po, uint i)
 {
   const uint tsize = 24;
   typography typo = k::default_typo;

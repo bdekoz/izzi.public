@@ -18,7 +18,7 @@ int
 main(int argc, char* argv[])
 {
   using namespace std;
-  using namespace svg;
+  using namespace izzi;
 
   if (argc < 2)
     {

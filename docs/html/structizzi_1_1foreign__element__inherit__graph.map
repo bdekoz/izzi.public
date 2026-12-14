@@ -1,0 +1,11 @@
+<map id="izzi::foreign_element" name="izzi::foreign_element">
+<area shape="rect" id="Node000001" title=" " alt="" coords="160,77,295,101"/>
+<area shape="rect" id="Node000003" href="$group__elements.html#structizzi_1_1iframe__element" title="iframe HTML object embedded in SVG container. NB: HTML elements video/audio/iframe/canvas can be used..." alt="" coords="5,149,138,172"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="191,109,98,151,95,146,187,106"/>
+<area shape="rect" id="Node000004" href="$group__elements.html#structizzi_1_1object__element" title="HTML object embedded in SVG container. Unlike image_elements, object_elements are not locked down for..." alt="" coords="162,149,293,172"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="229,114,230,150,225,147,226,118"/>
+<area shape="rect" id="Node000005" href="$group__elements.html#structizzi_1_1video__element" title="video HTML object embedded in SVG container. NB: HTML elements video/audio/iframe/canvas can be used ..." alt="" coords="317,149,444,172"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="267,105,359,148,354,148,265,110"/>
+<area shape="rect" id="Node000002" href="$group__elements.html#structizzi_1_1element__base" title="Abstract base class for all SVG Elements." alt="" coords="165,5,290,29"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="229,42,230,78,225,75,226,47"/>
+</map>

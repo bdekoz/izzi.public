@@ -1,0 +1,16 @@
+<map id="izzi::screen_glitch::json::parse_parameters" name="izzi::screen_glitch::json::parse_parameters">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,55,165,91"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi_1_1screen__glitch_1_1json.html#af6f1292bd67b8c554e35dfc15d6022da" title=" " alt="" coords="213,12,331,49"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="164,52,200,46,195,49,166,57"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi_1_1screen__glitch_1_1json.html#a8d177e2d580ead7967141233762c1450" title=" " alt="" coords="213,97,331,134"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="165,89,200,98,195,100,165,94"/>
+<area shape="poly" id="edge6_Node000003_Node000003" title=" " alt="" coords="241,96,238,88,243,79,254,73,272,71,291,73,303,82,298,82,289,78,272,76,256,78,247,83,243,88,246,98"/>
+<area shape="rect" id="Node000004" href="$namespaceizzi_1_1screen__glitch_1_1json.html#a4e8a08fe2fe9a045959e5edf6927ba7e" title=" " alt="" coords="379,5,497,42"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="304,94,378,52,385,51,390,49,380,57,306,99"/>
+<area shape="rect" id="Node000005" href="$namespaceizzi_1_1screen__glitch_1_1json.html#ac4fd349f273d79efb43792389376b7dd" title=" " alt="" coords="379,67,497,103"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="331,102,367,98,362,99,332,107"/>
+<area shape="rect" id="Node000006" href="$namespaceizzi_1_1screen__glitch_1_1json.html#a4677d6bef739deada182578c80f1f0c5" title=" " alt="" coords="379,128,497,165"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="331,124,367,132,361,133,331,129"/>
+<area shape="rect" id="Node000007" href="$namespaceizzi_1_1screen__glitch_1_1json.html#af69749f89c7e359d4bed8d41ae58b24e" title=" " alt="" coords="379,189,497,226"/>
+<area shape="poly" id="edge7_Node000003_Node000007" title=" " alt="" coords="306,132,380,175,390,182,385,181,378,179,304,137"/>
+</map>

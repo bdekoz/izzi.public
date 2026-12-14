@@ -2,6 +2,7 @@
 #include "izzi-svg-polyhedral.h"
 #include "izzi-svg-independent-gauges.h"
 #include "izzi-swarm-series.h"
+#include "izzi-compat-svg.h" // Cartofreako's projection headers use the v4 spelling.
 #include "fuller-swarm-analysis.h"
 #include <chrono>
 #include <filesystem>
@@ -15,11 +16,11 @@
 namespace fs=std::filesystem;
 namespace pr=cart0freak0::projection_runtime;
 namespace cf=cart0freak0::fuller;
-using svg::matrix_detail::string_member;
-using svg::matrix_detail::number;
-using svg::matrix_detail::count;
-using svg::escape_xml_text;
-using svg::escape_xml_attribute;
+using izzi::matrix_detail::string_member;
+using izzi::matrix_detail::number;
+using izzi::matrix_detail::count;
+using izzi::escape_xml_text;
+using izzi::escape_xml_attribute;
 
 namespace {
 std::string esc(const std::string& s) {return escape_xml_text(s);}
@@ -88,15 +89,15 @@ long day(const std::string& date)
 struct window
 {
   int index=0;std::string period;long elapsed=0;
-  std::map<std::string,std::array<svg::matrix_row,2>> rows;
+  std::map<std::string,std::array<izzi::matrix_row,2>> rows;
 };
 struct title_data
 {
   std::string key;int cohort=0;long days=0;
-  svg::paired_swarm_dataset geo;svg::swarm_transfer_summary transfer;
+  izzi::paired_swarm_dataset geo;izzi::swarm_transfer_summary transfer;
   std::vector<cf::parent_summary> parents;
   std::vector<window> weeks;
-  std::vector<svg::swarm_transfer_prefix> transfer_prefixes;
+  std::vector<izzi::swarm_transfer_prefix> transfer_prefixes;
 };
 title_data load_title(const rapidjson::Value& input)
 {
@@ -105,8 +106,8 @@ title_data load_title(const rapidjson::Value& input)
     throw std::invalid_argument("unsafe collection key");
   const auto gp=string_member(input,"geojson"),cp=string_member(input,"cumulative");
   const auto g=read_geo(gp),c=read(cp);
-  t.geo=svg::paired_swarm_from_geojson(g,gp);t.transfer=svg::transfer_from_cumulative(c,cp);
-  svg::require_transfer_scope(t.transfer,t.geo.collection,t.geo.period);
+  t.geo=izzi::paired_swarm_from_geojson(g,gp);t.transfer=izzi::transfer_from_cumulative(c,cp);
+  izzi::require_transfer_scope(t.transfer,t.geo.collection,t.geo.period);
   if(t.key!=t.geo.collection)throw std::invalid_argument("manifest identity mismatch");
   t.days=day(t.geo.period.substr(14,10))-day(t.geo.period)+1;
   if(t.days<=0)throw std::invalid_argument("invalid observation interval");
@@ -116,7 +117,7 @@ title_data load_title(const rapidjson::Value& input)
   for(const auto& path:input["weeks"].GetArray())
     {
       const auto doc=read_geo(path.GetString());
-      const auto data=svg::paired_swarm_from_geojson(doc,path.GetString());
+      const auto data=izzi::paired_swarm_from_geojson(doc,path.GetString());
       if(data.collection!=t.key||data.resolution!=t.geo.resolution)throw std::invalid_argument("weekly identity/resolution mismatch");
       window w;w.period=data.period;w.index=doc["duration_index"].GetInt();w.elapsed=day(w.period)-day(t.geo.period);
       if(!indices.insert(w.index).second||w.elapsed<0)throw std::invalid_argument("duplicate or out-of-scope week");
@@ -125,7 +126,7 @@ title_data load_title(const rapidjson::Value& input)
     }
   std::sort(t.weeks.begin(),t.weeks.end(),[](const auto& a,const auto& b){return a.elapsed<b.elapsed;});
   if(input.HasMember("weekly_summary"))
-    t.transfer_prefixes=svg::transfer_prefixes_from_weekly(read(input["weekly_summary"].GetString()),t.key);
+    t.transfer_prefixes=izzi::transfer_prefixes_from_weekly(read(input["weekly_summary"].GetString()),t.key);
   return t;
 }
 
@@ -185,7 +186,7 @@ std::string geography(const title_data& t, const std::string& projection,std::ui
       const auto& r=t.geo.records[i];const auto p=pr::forward(context,{r.longitude,r.latitude});
       const auto x=30+sx*p.point.x,y=25+sy*p.point.y;
       const auto description=r.label+"; H3 "+r.id+"; downloaders "+count(r.roles[0].counts[0])+"; uploaders "+count(r.roles[1].counts[0])+"; "+t.geo.period;
-      const auto [gx,gy]=svg::swarm_lattice_address(i,3);
+      const auto [gx,gy]=izzi::swarm_lattice_address(i,3);
       out+="<g class=\"feature\" data-feature=\""+r.id+"\" data-grid-dx=\""+number(150+gx*300-x)+"\" data-grid-dy=\""+number(160+gy*170-y)+"\" data-detail=\""+attr(description)+"\" tabindex=\"0\" role=\"button\" aria-label=\"Select "+attr(description)+"\">";
       out+="<circle cx=\""+number(x)+"\" cy=\""+number(y)+"\" r=\"14\" fill=\"white\" stroke=\"#192b3c\"/>";
       for(int role=0;role<2;++role)
@@ -199,7 +200,7 @@ std::string geography(const title_data& t, const std::string& projection,std::ui
   return out+text(30,495,"1–6: shared matrix rows. Left bar: downloaders; right: uploaders. Height: log(1 + role count).")+"</svg>";
 }
 
-std::string history(const title_data& t,const svg::paired_swarm_record& r,bool share,long double count_max,long last)
+std::string history(const title_data& t,const izzi::paired_swarm_record& r,bool share,long double count_max,long last)
 {
   std::string out=svg_start(r.label+(share?" · VPN shares":" · role count history"),1000,360);
   const long double maximum=share?1:count_max;
@@ -212,7 +213,7 @@ std::string history(const title_data& t,const svg::paired_swarm_record& r,bool s
       for(const auto& w:t.weeks)
         {
           std::optional<long double> value;const auto it=w.rows.find(r.id);
-          if(it!=w.rows.end()) {if(share)value=svg::matrix_share(it->second[role],5);else if(it->second[role].counts[0])value=*it->second[role].counts[0];}
+          if(it!=w.rows.end()) {if(share)value=izzi::matrix_share(it->second[role],5);else if(it->second[role].counts[0])value=*it->second[role].counts[0];}
           if(!value){connected=false;continue;}
           const double x=100+860.0*w.elapsed/last,y=290-(maximum?240.0*(*value)/maximum:0);
           if(connected&&w.elapsed-previous==7)out+=line(px,py,x,y,color);
@@ -224,12 +225,12 @@ std::string history(const title_data& t,const svg::paired_swarm_record& r,bool s
   return out+"</svg>";
 }
 
-std::string gauges(const title_data& t,const svg::paired_swarm_record& r)
+std::string gauges(const title_data& t,const izzi::paired_swarm_record& r)
 {
-  std::vector<svg::independent_gauge> values;
+  std::vector<izzi::independent_gauge> values;
   for(int role=0;role<2;++role)for(std::size_t m=1;m<t.geo.metrics.size();++m)
-    values.push_back({std::string(role?"U · ":"D · ")+t.geo.metrics[m].label,svg::matrix_share(r.roles[role],m)});
-  return svg::render_independent_gauges(values,r.label+" · D downloader / U uploader independent shares");
+    values.push_back({std::string(role?"U · ":"D · ")+t.geo.metrics[m].label,izzi::matrix_share(r.roles[role],m)});
+  return izzi::render_independent_gauges(values,r.label+" · D downloader / U uploader independent shares");
 }
 
 const std::string style=R"CSS(
@@ -263,7 +264,7 @@ std::string next(const std::string& previous,const std::string& following)
 std::string hierarchy(const title_data& t)
 {
   std::set<std::string> selected;for(std::size_t i=0;i<std::min(std::size_t(6),t.geo.records.size());++i)selected.insert(t.geo.records[i].id);
-  std::map<std::string,const svg::paired_swarm_record*> records;for(const auto& r:t.geo.records)records.emplace(r.id,&r);
+  std::map<std::string,const izzi::paired_swarm_record*> records;for(const auto& r:t.geo.records)records.emplace(r.id,&r);
   std::string out="<p>Resolution-3 parents containing the six shared rows. Every retained child contributes once; projection faces do not change membership. Totals are sums of source feature observations, not distinct people.</p>";
   for(const auto& p:t.parents)
     {
@@ -274,7 +275,7 @@ std::string hierarchy(const title_data& t)
       std::string table="<table><caption>Parent "+p.id+" children, full retained membership</caption><thead><tr><th scope=\"col\">H3 / place</th><th scope=\"col\">Downloaders</th><th scope=\"col\">Uploaders</th></tr></thead><tbody>";
       for(std::size_t i=0;i<p.members.size();++i)
         {
-          const auto& r=*records.at(p.members[i]);const auto [x,y]=svg::swarm_lattice_address(i,6);
+          const auto& r=*records.at(p.members[i]);const auto [x,y]=izzi::swarm_lattice_address(i,6);
           const auto detail=r.label+"; H3 "+r.id+"; downloaders "+count(r.roles[0].counts[0])+"; uploaders "+count(r.roles[1].counts[0]);
           grid+="<g class=\"feature\" data-feature=\""+r.id+"\" tabindex=\"0\" role=\"button\" aria-label=\"Select "+attr(detail)+"\" data-detail=\""+attr(detail)+"\"><rect x=\""+std::to_string(15+x*160)+"\" y=\""+std::to_string(15+y*70)+"\" width=\"145\" height=\"60\" fill=\"white\" stroke=\"#175c84\"/>"+text(22+x*160,38+y*70,std::to_string(i+1)+" D "+count(r.roles[0].counts[0]),13)+text(22+x*160,58+y*70,"U "+count(r.roles[1].counts[0]),13)+"</g>";
           table+="<tr><th scope=\"row\">"+esc(r.label)+"<br>"+r.id+"</th><td>"+count(r.roles[0].counts[0])+"</td><td>"+count(r.roles[1].counts[0])+"</td></tr>";
@@ -300,7 +301,7 @@ std::string temporal(const title_data& t,long double count_max,long last)
           table+="<tr><th scope=\"row\">"+esc(w.period)+" / "+std::to_string(w.elapsed)+"</th>";
           const auto it=w.rows.find(r.id);
           for(int role=0;role<2;++role)table+="<td>"+(it==w.rows.end()?"N/A (not retained)":count(it->second[role].counts[0]))+"</td>";
-          for(int role=0;role<2;++role)table+="<td>"+(it==w.rows.end()?"N/A":svg::matrix_detail::percent(svg::matrix_share(it->second[role],5)))+"</td>";
+          for(int role=0;role<2;++role)table+="<td>"+(it==w.rows.end()?"N/A":izzi::matrix_detail::percent(izzi::matrix_share(it->second[role],5)))+"</td>";
           table+="</tr>";
         }
       out+=table_wrap(table+"</tbody></table></details>");
@@ -330,18 +331,18 @@ std::string forms(const title_data& t)
   std::string out="<p>Reference record: "+esc(r.label)+" · H3 "+r.id+". The circular gauges expose nine independent shares for both roles. Each net binds downloader indicator shares to numbered faces, in the table order below, while its wireframe shows how those faces fit together. Shapes with fewer than nine faces show only the first indicators; remaining indicators stay available in the gauges and table. Extra faces are unbound. Equal-area containers do not make overlapping memberships additive.</p>";
   std::vector<std::optional<long double>> shares;
   std::string bindings="<table><caption>Contemporary face/recursive-slot bindings for "+esc(r.label)+"</caption><thead><tr><th scope=\"col\">Face or slot</th><th scope=\"col\">Indicator</th><th scope=\"col\">Downloader count</th><th scope=\"col\">Downloader share</th></tr></thead><tbody>";
-  for(std::size_t i=1;i<t.geo.metrics.size();++i){const auto share=svg::matrix_share(r.roles[0],i);shares.push_back(share);bindings+="<tr><th scope=\"row\">"+std::to_string(i)+"</th><td>"+esc(t.geo.metrics[i].label)+"</td><td>"+count(r.roles[0].counts[i])+"</td><td>"+svg::matrix_detail::percent(share)+"</td></tr>";}
+  for(std::size_t i=1;i<t.geo.metrics.size();++i){const auto share=izzi::matrix_share(r.roles[0],i);shares.push_back(share);bindings+="<tr><th scope=\"row\">"+std::to_string(i)+"</th><td>"+esc(t.geo.metrics[i].label)+"</td><td>"+count(r.roles[0].counts[i])+"</td><td>"+izzi::matrix_detail::percent(share)+"</td></tr>";}
   out+=table_wrap(bindings+"</tbody></table>");
   out+=frame(gauges(t,r),"Independent network membership gauges");
   out+="<div class=\"gallery\">";
   for(const std::string shape:{"tetrahedron","octahedron","icosahedron","cube","cuboctahedron"})
     {
-      const auto m=svg::polyhedral::convex_mesh(shape);
-      out+="<figure>"+svg::polyhedral::view(m,shape)+"<figcaption>"+shape+": "+std::to_string(m.vertices.size())+" vertices, "+std::to_string(m.edges.size())+" edges, "+std::to_string(m.faces.size())+" faces. Dashed edges are hidden.</figcaption></figure>";
-      out+="<figure>"+svg::polyhedral::net(m,shape+" · downloader profile",shares)+"<figcaption>"+shape+" connected net: independent downloader shares, 0–100% light-to-dark shading. White extra faces are unbound. Unknown values remain N/A in the binding table.</figcaption></figure>";
+      const auto m=izzi::polyhedral::convex_mesh(shape);
+      out+="<figure>"+izzi::polyhedral::view(m,shape)+"<figcaption>"+shape+": "+std::to_string(m.vertices.size())+" vertices, "+std::to_string(m.edges.size())+" edges, "+std::to_string(m.faces.size())+" faces. Dashed edges are hidden.</figcaption></figure>";
+      out+="<figure>"+izzi::polyhedral::net(m,shape+" · downloader profile",shares)+"<figcaption>"+shape+" connected net: independent downloader shares, 0–100% light-to-dark shading. White extra faces are unbound. Unknown values remain N/A in the binding table.</figcaption></figure>";
     }
   out+="</div>";
-  out+="<p>Recursive triangle and square layouts keep the same nine bindings. Two subdivision levels create sixteen fixed-size slots; slots 10–16 remain unbound. Shading is an independent 0–100% share, not an area proportional to traffic. These contemporary bindings are not claimed as archival metric definitions.</p><div class=\"gallery\"><figure>"+svg::polyhedral::recursive_slots(true,2,shares)+"<figcaption>Two-level triangular subdivision</figcaption></figure><figure>"+svg::polyhedral::recursive_slots(false,2,shares)+"<figcaption>Two-level square subdivision</figcaption></figure></div>";
+  out+="<p>Recursive triangle and square layouts keep the same nine bindings. Two subdivision levels create sixteen fixed-size slots; slots 10–16 remain unbound. Shading is an independent 0–100% share, not an area proportional to traffic. These contemporary bindings are not claimed as archival metric definitions.</p><div class=\"gallery\"><figure>"+izzi::polyhedral::recursive_slots(true,2,shares)+"<figcaption>Two-level triangular subdivision</figcaption></figure><figure>"+izzi::polyhedral::recursive_slots(false,2,shares)+"<figcaption>Two-level square subdivision</figcaption></figure></div>";
   return out;
 }
 std::string scenario(const title_data& t)
@@ -402,17 +403,17 @@ std::string build_study(const rapidjson::Value& study,const fs::path& output)
   out+=section("roles","Paired roles and network profiles","Read each row twice: once for downloaders and once for uploaders. Upper-left triangles encode counts; lower-right triangles show the share of that role's total. The nine network memberships overlap and must not be added into a whole. Both matrices use the same row ordering and count scale.");
   for(const auto& t:titles)
     {
-      svg::matrix_options options;options.embed_font=false;options.row_shift=0;options.count_maximum=shared_count_max;
+      izzi::matrix_options options;options.embed_font=false;options.row_shift=0;options.count_maximum=shared_count_max;
       std::string body="<p id=\"roles-"+t.key+"\">Selection: "+esc(t.geo.selection)+". Classification availability: "+esc(t.geo.availability)+".</p>";
       for(int role=0;role<2;++role)
         {
-          const auto doc=svg::paired_role_matrix(t.geo,role,6);auto image=svg::render_count_share_matrix(doc,options);
+          const auto doc=izzi::paired_role_matrix(t.geo,role,6);auto image=izzi::render_count_share_matrix(doc,options);
           const auto stem=id+"-"+t.key+(role?"-uploaders":"-downloaders");write(output/(stem+".svg"),image);
           replace_all(image,"matrix-missing",stem+"-missing");replace_all(image,"id=\"cell-","id=\""+stem+"-cell-");replace_all(image,"id=\"count-share-matrix","id=\""+stem+"-matrix");
           replace_all(image,"class=\"matrix-cell\"","class=\"matrix-cell\" role=\"button\"");
           replace_all(image,"role=\"img\"","role=\"group\"");
-          body+="<div class=\"matrix\">"+frame(image,"Paired-role matrix; scroll horizontally")+"</div><details><summary>Exact "+std::string(role?"uploader":"downloader")+" values and shares</summary>"+table_wrap(svg::render_count_share_table(doc))+"</details>";
-          svg::geojson_matrix_result review;review.matrix=svg::paired_role_matrix(t.geo,role,t.geo.records.size());review.data_version=t.geo.version;review.partition="hexagon";review.resolution=t.geo.resolution;review.source_features=t.geo.records.size();review.eligible_features=t.geo.records.size();write(output/(stem+".json"),svg::matrix_review_json(review));
+          body+="<div class=\"matrix\">"+frame(image,"Paired-role matrix; scroll horizontally")+"</div><details><summary>Exact "+std::string(role?"uploader":"downloader")+" values and shares</summary>"+table_wrap(izzi::render_count_share_table(doc))+"</details>";
+          izzi::geojson_matrix_result review;review.matrix=izzi::paired_role_matrix(t.geo,role,t.geo.records.size());review.data_version=t.geo.version;review.partition="hexagon";review.resolution=t.geo.resolution;review.source_features=t.geo.records.size();review.eligible_features=t.geo.records.size();write(output/(stem+".json"),izzi::matrix_review_json(review));
           body+="<p><a href=\""+stem+".svg\">Standalone SVG</a> · <a href=\""+stem+".json\">All retained reviewed rows (JSON)</a></p>";
         }
       out+=panel(t,body);

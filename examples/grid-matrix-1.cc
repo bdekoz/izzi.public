@@ -27,7 +27,7 @@ constexpr const bool activep[] =
 const uint metrics_active_n = std::count(std::begin(activep), std::end(activep), true);
 
 using namespace std;
-using namespace svg;
+using namespace izzi;
 
 /// Render progressive pageload glyph of expanding boxes, numbers
 void
@@ -75,15 +75,15 @@ render_fade_in_glyph(svg_element& obj, const double py)
 	  rect_element::data drb1 = { x, y, width, height };
 	  r1.start_element();
 	  r1.add_data(drb1);
-	  r1.add_style(svg::k::b_style);
+	  r1.add_style(izzi::k::b_style);
 	  r1.finish_element();
 	  obj.add_element(r1);
 
 	  // Metric number
-	  svg::typography typo = svg::k::hyperl_typo;
+	  izzi::typography typo = izzi::k::hyperl_typo;
 	  typo._M_size = 11;
-	  typo._M_align = svg::typography::align::left;
-	  typo._M_anchor = svg::typography::anchor::start;
+	  typo._M_align = izzi::typography::align::left;
+	  typo._M_anchor = izzi::typography::anchor::start;
 	  styled_text(obj, to_string(j + 1),
 		      make_tuple(x, y + height + 5 * delta), typo);
 
@@ -101,7 +101,7 @@ render_fade_in_glyph(svg_element& obj, const double py)
 
 /// Render progressive pageload glyph of expanding boxes, numbers
 void
-render_box_glyph(svg::svg_element& obj, const double py)
+render_box_glyph(izzi::svg_element& obj, const double py)
 {
   uint n = 10;
   const auto margin = 50;
@@ -124,8 +124,8 @@ render_box_glyph(svg::svg_element& obj, const double py)
 void
 test_grid()
 {
-  const svg::area<> a = { 1920, 1080 };
-  svg::svg_element obj("grid-matrix-1", a);
+  const izzi::area<> a = { 1920, 1080 };
+  izzi::svg_element obj("grid-matrix-1", a);
   render_fade_in_glyph(obj, 100);
 
   render_box_glyph(obj, 500);

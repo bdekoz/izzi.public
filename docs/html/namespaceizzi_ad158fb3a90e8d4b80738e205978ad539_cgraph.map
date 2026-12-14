@@ -1,0 +1,31 @@
+<map id="izzi::make_marker_x" name="izzi::make_marker_x">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,125,135,149"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi.html#a42a864ef12953144e4aad8daa781b68c" title="Base function for generating SVG markers in a defs section." alt="" coords="188,98,356,122"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="134,126,174,122,170,125,136,131"/>
+<area shape="rect" id="Node000006" href="$namespaceizzi.html#a59c079db16146734c3c27ad93954ffe3" title="Plus or x tilt mark as closed path that can be filled." alt="" coords="183,149,361,173"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="134,142,169,147,165,150,136,147"/>
+<area shape="rect" id="Node000003" href="$group__elements.html#adf6c80d5a32bcd16efaa01da3bb4e5fe" title=" " alt="" coords="591,5,716,42"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="294,96,345,70,408,46,494,30,578,24,573,26,495,35,410,52,347,75,296,100"/>
+<area shape="rect" id="Node000004" href="$group__elements.html#gada5dc5ae9670086f376ef4646f6b7d78" title=" " alt="" coords="409,61,543,98"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="354,95,397,91,392,93,356,100"/>
+<area shape="rect" id="Node000005" href="$group__elements.html#ac6f12b67c3504f46d2063fc8e3d8f25f" title=" " alt="" coords="409,123,543,159"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="355,120,397,128,392,129,356,125"/>
+<area shape="rect" id="Node000007" href="$namespaceizzi.html#a2ec83c4df172c62719692d3ebbfdf3a7" title="Draw path given serialized path data. Can be used to make pinstripes, ie top and bottom line layers...." alt="" coords="423,184,529,208"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="345,171,410,184,405,185,346,176"/>
+<area shape="poly" id="edge10_Node000007_Node000003" title=" " alt="" coords="525,181,542,170,553,156,560,142,566,113,571,84,578,68,589,53,592,53,596,50,593,56,582,71,576,85,571,114,565,144,558,159,545,174,527,186"/>
+<area shape="rect" id="Node000008" href="$group__elements.html#a556eaeaa17b1a0b111deef0abd764348" title="Either serialize immediately (as below), or create data structure that adds data to data_vec and then..." alt="" coords="592,67,715,103"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="521,181,542,169,557,156,566,143,575,129,590,114,594,113,599,110,593,118,579,132,570,146,561,160,545,174,523,186"/>
+<area shape="rect" id="Node000011" href="$group__elements.html#a10b09fbfa1dcf982d5df0bf442e53fe5" title=" " alt="" coords="591,128,716,165"/>
+<area shape="poly" id="edge11_Node000007_Node000011" title=" " alt="" coords="521,181,579,167,574,169,522,186"/>
+<area shape="rect" id="Node000012" href="$namespaceizzi.html#a6b973e4796232ac01bd54aaa26a9cff5" title="Convert point_2t to string." alt="" coords="798,162,892,186"/>
+<area shape="poly" id="edge15_Node000007_Node000012" title=" " alt="" coords="529,190,785,177,780,179,530,195"/>
+<area shape="rect" id="Node000013" href="$group__elements.html#ga260af4bf912595341893e360b4a008e6" title=" " alt="" coords="592,240,715,277"/>
+<area shape="poly" id="edge13_Node000007_Node000013" title=" " alt="" coords="512,205,588,234,582,234,512,211"/>
+<area shape="rect" id="Node000014" href="$group__elements.html#a008b956c4a9d98d8f1148ac412245a4c" title=" " alt="" coords="592,301,715,338"/>
+<area shape="poly" id="edge14_Node000007_Node000014" title=" " alt="" coords="491,205,536,244,593,287,601,294,596,293,590,291,532,248,490,210"/>
+<area shape="rect" id="Node000009" href="$namespaceizzi.html#ab92881901dcfe07f39368ec8a6fa7362" title="Escape unescaped data for a double&#45;quoted XML attribute value." alt="" coords="764,73,927,97"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="715,82,751,85,745,85,716,88"/>
+<area shape="rect" id="Node000010" href="$namespaceizzi_1_1detail.html#a55b8b485b381040b925e7434b5e45f94" title="Escape unescaped character data at its XML serialization boundary. Existing entity spellings are data..." alt="" coords="975,73,1125,97"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="927,82,962,85,957,85,927,88"/>
+<area shape="poly" id="edge12_Node000011_Node000012" title=" " alt="" coords="716,153,786,165,780,165,716,158"/>
+</map>

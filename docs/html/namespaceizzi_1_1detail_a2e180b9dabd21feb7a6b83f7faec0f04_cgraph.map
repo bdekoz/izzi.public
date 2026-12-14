@@ -1,0 +1,15 @@
+<map id="izzi::detail::swarm_canonical_age_value" name="izzi::detail::swarm_canonical_age_value">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,60,146,97"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi_1_1detail.html#a8ae24f6b8a7c3e5b94f05f7551f3de35" title=" " alt="" coords="206,5,328,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="141,57,193,44,189,47,143,62"/>
+<area shape="rect" id="Node000004" href="$namespaceizzi_1_1detail.html#a1efb253ac8ebb54b0f239939d1e1e1ef" title=" " alt="" coords="194,66,341,90"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="146,76,181,78,176,79,147,81"/>
+<area shape="rect" id="Node000005" href="$namespaceizzi_1_1detail.html#a75e5d6ffc868e98baafd39776cd7188f" title=" " alt="" coords="203,115,332,151"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="143,95,191,110,185,111,142,100"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi_1_1detail.html#a3fdc83a1e9ff04e9a785235e4075eff1" title=" " alt="" coords="389,5,511,42"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="329,21,376,23,371,24,330,26"/>
+<area shape="rect" id="Node000006" href="$namespaceizzi_1_1detail.html#a54f2ecd6561c412084ab5f46b6749a9f" title=" " alt="" coords="389,115,511,151"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="332,130,376,133,371,133,332,136"/>
+<area shape="rect" id="Node000007" href="$namespaceizzi_1_1detail.html#aafbc5d3ba500a7ba05d514fe84cc8b0c" title=" " alt="" coords="559,121,708,145"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="512,130,546,133,541,133,512,136"/>
+</map>

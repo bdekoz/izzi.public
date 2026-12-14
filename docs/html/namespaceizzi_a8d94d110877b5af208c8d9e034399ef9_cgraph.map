@@ -1,0 +1,43 @@
+<map id="izzi::make_path_marker" name="izzi::make_path_marker">
+<area shape="rect" id="Node000001" title="Make a polygon marker for line graphs." alt="" coords="5,273,154,297"/>
+<area shape="rect" id="Node000002" href="$group__elements.html#adf6c80d5a32bcd16efaa01da3bb4e5fe" title=" " alt="" coords="625,5,749,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="108,270,612,52,629,47,625,50,614,57,110,275"/>
+<area shape="rect" id="Node000003" href="$group__elements.html#a61690e2ef815310b93ad3e61e3d670b4" title=" " alt="" coords="217,444,342,481"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="95,295,249,433,244,435,93,300"/>
+<area shape="rect" id="Node000008" href="$namespaceizzi.html#a6ae46e73984bc321e118bd48e0540b6f" title="Center an polygon at this point. radius 4 is pixels to draw out from center point...." alt="" coords="202,273,357,297"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="153,283,188,284,184,286,155,287"/>
+<area shape="rect" id="Node000004" href="$group__elements.html#ad2a387bd4100b4791fbfd271a59e3fbe" title=" " alt="" coords="423,413,547,450"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="341,451,410,442,405,444,342,456"/>
+<area shape="rect" id="Node000006" href="$group__elements.html#ga39c5d43e7c3bf1fd78ffb4fea39237c9" title=" " alt="" coords="426,475,544,511"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="342,469,413,482,408,482,342,474"/>
+<area shape="rect" id="Node000007" href="$group__elements.html#a271ee3c57e8450b5377fd60ebe188abb" title=" " alt="" coords="426,536,544,573"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="317,479,406,521,422,530,416,529,404,526,316,484"/>
+<area shape="rect" id="Node000005" href="$group__elements.html#a4d4b95e3acbfbb1ba5423a70e1cffde6" title=" " alt="" coords="614,424,760,448"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="548,430,601,434,595,434,548,436"/>
+<area shape="rect" id="Node000009" href="$namespaceizzi.html#aa16881a47ee419f8f26c53b9e2fc982e" title="Angle in degrees." alt="" coords="412,236,559,273"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="356,271,398,266,394,269,358,276"/>
+<area shape="rect" id="Node000011" href="$namespaceizzi.html#a2ec83c4df172c62719692d3ebbfdf3a7" title="Draw path given serialized path data. Can be used to make pinstripes, ie top and bottom line layers...." alt="" coords="432,185,538,209"/>
+<area shape="poly" id="edge10_Node000008_Node000011" title=" " alt="" coords="302,270,404,221,432,213,427,216,406,226,305,275"/>
+<area shape="rect" id="Node000019" href="$namespaceizzi.html#a56668bd1e5eaec62439c6bb12ecfee45" title="Make single path segment." alt="" coords="417,297,553,334"/>
+<area shape="poly" id="edge20_Node000008_Node000019" title=" " alt="" coords="357,294,404,303,399,304,358,299"/>
+<area shape="rect" id="Node000020" href="$namespaceizzi.html#a16345eb61cccc0dc19408e628336fe56" title="Zero degrees is top, going clockwise (cw)." alt="" coords="405,358,565,382"/>
+<area shape="poly" id="edge21_Node000008_Node000020" title=" " alt="" coords="303,295,351,319,406,344,427,353,422,354,404,349,348,324,303,300"/>
+<area shape="rect" id="Node000010" href="$namespaceizzi.html#ab11cca65ad539c1e6703cabc75a7af30" title="Angle in radians." alt="" coords="613,363,761,399"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="546,271,567,283,583,300,592,316,600,332,615,348,621,355,616,354,612,352,596,335,587,319,579,303,564,287,546,276"/>
+<area shape="poly" id="edge14_Node000011_Node000002" title=" " alt="" coords="495,183,558,109,612,52,622,48,618,52,615,56,562,113,499,187"/>
+<area shape="rect" id="Node000012" href="$group__elements.html#a556eaeaa17b1a0b111deef0abd764348" title="Either serialize immediately (as below), or create data structure that adds data to data_vec and then..." alt="" coords="626,67,748,103"/>
+<area shape="poly" id="edge11_Node000011_Node000012" title=" " alt="" coords="505,183,612,120,637,110,632,112,615,125,508,187"/>
+<area shape="rect" id="Node000015" href="$group__elements.html#a10b09fbfa1dcf982d5df0bf442e53fe5" title=" " alt="" coords="625,179,749,215"/>
+<area shape="poly" id="edge15_Node000011_Node000015" title=" " alt="" coords="538,194,612,196,607,198,539,200"/>
+<area shape="rect" id="Node000016" href="$namespaceizzi.html#a6b973e4796232ac01bd54aaa26a9cff5" title="Convert point_2t to string." alt="" coords="843,157,938,181"/>
+<area shape="poly" id="edge19_Node000011_Node000016" title=" " alt="" coords="526,182,613,164,727,158,831,163,825,165,727,163,614,169,528,187"/>
+<area shape="rect" id="Node000017" href="$group__elements.html#ga260af4bf912595341893e360b4a008e6" title=" " alt="" coords="626,240,748,277"/>
+<area shape="poly" id="edge17_Node000011_Node000017" title=" " alt="" coords="527,207,613,235,608,236,527,212"/>
+<area shape="rect" id="Node000018" href="$group__elements.html#a008b956c4a9d98d8f1148ac412245a4c" title=" " alt="" coords="626,301,748,338"/>
+<area shape="poly" id="edge18_Node000011_Node000018" title=" " alt="" coords="538,207,567,222,583,238,592,255,600,271,615,287,622,293,616,293,612,291,596,274,587,257,579,241,564,226,538,212"/>
+<area shape="rect" id="Node000013" href="$namespaceizzi.html#ab92881901dcfe07f39368ec8a6fa7362" title="Escape unescaped data for a double&#45;quoted XML attribute value." alt="" coords="809,73,972,97"/>
+<area shape="poly" id="edge12_Node000012_Node000013" title=" " alt="" coords="748,82,796,84,790,86,749,88"/>
+<area shape="rect" id="Node000014" href="$namespaceizzi_1_1detail.html#a55b8b485b381040b925e7434b5e45f94" title="Escape unescaped character data at its XML serialization boundary. Existing entity spellings are data..." alt="" coords="1020,73,1170,97"/>
+<area shape="poly" id="edge13_Node000013_Node000014" title=" " alt="" coords="972,82,1007,84,1002,86,973,88"/>
+<area shape="poly" id="edge16_Node000015_Node000016" title=" " alt="" coords="749,186,830,177,825,178,750,191"/>
+</map>

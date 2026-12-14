@@ -28,8 +28,11 @@ cmake -S . -B build/local -G Ninja \
 cmake --build build/local
 ```
 
-The library target is `izzi::izzi`. It is a CMake `INTERFACE` target; consumers
-compile the headers directly.
+The library target is `izzi::izzi`. It is a CMake `INTERFACE` target and
+consumers compile the headers directly. Put public C++ declarations in
+`izzi` or its subject namespaces. Keep the global name `svg` available to
+callers. Only [the opt-in migration header](docs/installing.md#migrating-from-izzi-4)
+defines the old namespace alias.
 
 ## Run the baseline checks
 
@@ -49,6 +52,11 @@ checks on their own with the last command above. The August migration inventory
 records the original 23 failing header and ODR checks. The November release
 passed the full suite under both compilers.
 [Build guide](docs/building.md#documentation-checks-and-api-generation) · [August inventory](docs/development/sessions/20260808.milestone_0_baseline.md) · [November release verification](docs/development/sessions/20261116.release.md#verification-and-publication)
+
+Run `make docs-doxygen` after changing a documented header. Link new guides
+from their section index and add a Manual breadcrumb. Run `make docs-check`,
+then `make docs-pdf` to review the [printed chapter](docs/building.md#pdf-manual).
+Check its bookmark, links, tables and figures in `outputs/izzi-manual.pdf`.
 
 Run a focused test by name:
 

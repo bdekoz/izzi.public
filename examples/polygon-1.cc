@@ -2,9 +2,9 @@
 
 // static local
 namespace {
-const svg::area<> a = { 1920, 1080 };
-svg::svg_element obj("polygon-1", a);
-svg::point_2t cp = obj.center_point();
+const izzi::area<> a = { 1920, 1080 };
+izzi::svg_element obj("polygon-1", a);
+izzi::point_2t cp = obj.center_point();
 auto [ x, y ] = cp;
 const auto spacer = 50;
 const auto linelen = 150;
@@ -15,7 +15,7 @@ void
 test_polygon_1()
 {
   using namespace std;
-  using namespace svg;
+  using namespace izzi;
 
   // WCAG Black/White/Gray
   const style styl1 = { color::wcag_lgray, 0.0, color::wcag_lgray, 1.0, 4 };

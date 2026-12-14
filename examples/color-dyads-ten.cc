@@ -6,7 +6,7 @@
 int
 main()
 {
-  using namespace svg;
+  using namespace izzi;
   constexpr color_qi ground = color::asamablue;
   constexpr std::size_t n = 10;
   const auto inks = make_randoma11y_pairs(ground, n);

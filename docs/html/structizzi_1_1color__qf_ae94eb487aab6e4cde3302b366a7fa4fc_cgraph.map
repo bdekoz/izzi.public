@@ -1,0 +1,8 @@
+<map id="izzi::color_qf::tint_perceptual" name="izzi::color_qf::tint_perceptual">
+<area shape="rect" id="Node000001" title="Interpolated tinting algorithm from palette (ciecam16j70_palette)." alt="" coords="5,5,121,42"/>
+<area shape="rect" id="Node000002" href="$structizzi_1_1color__qf.html#ae6912bc0a9af5956f7e61864208a2888" title="Value between 0.0 (black) and 1.0." alt="" coords="333,12,473,36"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="121,19,169,18,285,18,320,21,315,22,285,24,169,24,122,25"/>
+<area shape="rect" id="Node000003" href="$structizzi_1_1color__qf.html#a90270a96457704737aac26925407c827" title="Convert HSV to RGB." alt="" coords="169,33,285,70"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="121,31,156,39,151,39,121,36"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="285,40,315,38,320,37,286,45"/>
+</map>

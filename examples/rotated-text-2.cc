@@ -4,10 +4,10 @@ void
 test_text(std::string ofile)
 {
   using namespace std;
-  using namespace svg;
+  using namespace izzi;
 
   // Inject text characteristics.
-  using align = svg::typography::align;
+  using align = izzi::typography::align;
 
   area<> a = k::letter_096_v;
   svg_element obj(ofile, a);

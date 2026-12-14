@@ -14,7 +14,7 @@ lines. The circles stay in the same places in all three drawings.
 
 | From left to right | What you choose | How the drawing uses it |
 | --- | --- | --- |
-| **Color** | One paint. A named `svg::color` has an RGB value expressed as `svg::color_qi`. | Every ring uses `color::asamablue` (`#0189FF`). |
+| **Color** | One paint. A named `izzi::color` has an RGB value expressed as `izzi::color_qi`. | Every ring uses `color::asamablue` (`#0189FF`). |
 | **Color band** | A starting color and a span of related palette entries. A seed makes the sequence repeatable. | `make_color_band(cband_b, 9, band_model::rgb, 42)` gives each ring its own blue. |
 | **Color dyad** | Two colors with distinct roles, background and foreground. | Asama blue becomes the ground. The lines use `#2F0A36`, its saved partner at 4.95:1 contrast. |
 
@@ -26,7 +26,7 @@ the marks and the ground from one drawing to the next.
 
 ## Choose a palette
 
-`svg::spectrum<svg::palette_kind::izzi>()` selects the Izzi palette. Each tag selects a compile-time table. The counts below include repeated entries and stop before the trailing `color::none` sentinel. The example passes the entire table to the swatch renderer, so its SVG also has a position for the sentinel. Palette definitions · [Swatch example](../../../examples/color-palette-kind.cc)
+`izzi::spectrum<izzi::palette_kind::izzi>()` selects the Izzi palette. Each tag selects a compile-time table. The counts below include repeated entries and stop before the trailing `color::none` sentinel. The example passes the entire table to the swatch renderer, so its SVG also has a position for the sentinel. Palette definitions · [Swatch example](../../../examples/color-palette-kind.cc)
 
 | Palette | Selection tag | Entries before the sentinel |
 | --- | --- | ---: |
@@ -59,11 +59,11 @@ RGB values alone cannot predict cartridge use.
 
 ## Color dyads
 
-Use `svg::make_randoma11y_pair(blue)` to get the saved foreground for a
-palette color. Use `svg::make_randoma11y_pairs(blue, 10)` to try ten
+Use `izzi::make_randoma11y_pair(blue)` to get the saved foreground for a
+palette color. Use `izzi::make_randoma11y_pairs(blue, 10)` to try ten
 foregrounds on the same ground. Both work offline.
 
-[Lookup example and missing colors](color.md#use-a-color-dyad) · [Dyad API](../../html/izzi-svg-color-dyad_8h.html) · [Background and foreground fields](../../html/structsvg_1_1color__dyad.html)
+[Lookup example and missing colors](color.md#use-a-color-dyad) · [Dyad API](../../html/izzi-svg-color-dyad_8h.html) · [Background and foreground fields](../../html/structizzi_1_1color__dyad.html)
 
 ![Plum rings and type on Asama blue, blue on plum, and plum on blue at half opacity over white](../../image/color-dyads.svg)
 
@@ -128,7 +128,7 @@ Save this as `generative_colors.cc`. The right panel uses
 
 int main()
 {
-  using namespace svg;
+  using namespace izzi;
   svg_element page("generative_colors", {720, 220});
   const color_qi blue = color::asamablue;
   const auto band = make_color_band(cband_b, 9, band_model::rgb, 42);

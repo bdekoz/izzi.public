@@ -1,13 +1,13 @@
 #include "izzi-svg.h"
 
 using namespace std;
-using namespace svg;
+using namespace izzi;
 
 const style s = { color::gray50, 1.0, color::black, 1.0, 2 };
 const auto r = 120;
 
 void
-test_path_demi_circle(svg::svg_element& obj)
+test_path_demi_circle(izzi::svg_element& obj)
 {
   const point_2t origin = obj.center_point();
   auto [ x, y ] = origin;
@@ -37,7 +37,7 @@ test_path_demi_circle(svg::svg_element& obj)
 }
 
 void
-test_center_mark(svg::svg_element& obj)
+test_center_mark(izzi::svg_element& obj)
 {
   const point_2t origin = obj.center_point();
   auto [ x, y ] = origin;

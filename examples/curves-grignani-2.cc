@@ -6,7 +6,7 @@ void
 test_curve(std::string ofile)
 {
   using namespace std;
-  using namespace svg;
+  using namespace izzi;
 
   // Keep the full six-column grid on a study-sized page.
   area<> a = {1900, 1500};

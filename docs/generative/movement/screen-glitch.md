@@ -2,7 +2,7 @@
 
 [Manual](../../../index.md) › [Movement](index.md)
 
-`svg::screen_glitch` is the common composition API for **film, VCR,
+`izzi::screen_glitch` is the common composition API for **film, VCR,
 TV-broadcast and satellite** effects. The same native descriptors feed the
 library review, its parameter studies, wild compositions and encoded reels.
 Include `izzi-svg-screen-glitch.h` for C++, or
@@ -10,7 +10,7 @@ Include `izzi-svg-screen-glitch.h` for C++, or
 
 Start with the [runnable example](../../../examples/screen-glitch/main.cc), the
 [complete JSON recipe](../../../examples/screen-glitch/recipe.json), or the
-[`svg::screen_glitch` API reference](../../html/namespacesvg_1_1screen__glitch.html).
+[`izzi::screen_glitch` API reference](../../html/namespaceizzi_1_1screen__glitch.html).
 
 Use [Movement](index.md) to set the camera path and layer
 timing. Choose the film or signal effects here, then follow the
@@ -34,8 +34,8 @@ order describes what happens to a particular picture.
   controls, C++ usage, JSON recipes and parameter studies.
 
 For composition here, use a `film-material` stage with a
-`svg::video_glitch::film::document`, or an `analog-chain` stage with a
-`svg::video_glitch::document`. The film-material engine uses
+`izzi::video_glitch::film::document`, or an `analog-chain` stage with a
+`izzi::video_glitch::document`. The film-material engine uses
 `izzi.video-glitch/2`; the analog chain uses `izzi.video-glitch/1`, including
 the historical `film-damage` effect. Both are nested inside the common
 `izzi.screen-glitch/1` recipe.
@@ -63,15 +63,15 @@ build/screen-glitch-docs/example build/screen-glitch-docs/from-json \
   examples/screen-glitch/recipe.json
 ```
 
-For installed consumers, follow [Installing and consuming](../../installing.md)
-and link `izzi::izzi`; include the screen header explicitly. The minimal
-stationary example is:
+Follow [Installing and consuming](../../installing.md) to link the CMake
+target `izzi::izzi`. This stationary example includes the screen header
+and uses `izzi::screen_glitch` directly.
 
 ```cpp
 #include <izzi-svg-screen-glitch-json.h>
 #include <fstream>
 
-namespace sg = svg::screen_glitch;
+namespace sg = izzi::screen_glitch;
 int main()
 {
   sg::document recipe;
@@ -168,18 +168,18 @@ narrower bounds and different defaults than the typed engine itself.
 
 | Operation | C++ controls type | JSON `parameters` |
 | --- | --- | --- |
-| `film-material` | `svg::video_glitch::film::document` | Complete `izzi.video-glitch/2` document; see [Film decay](film-decay.md). |
-| `analog-chain` | `svg::video_glitch::document` | Complete `izzi.video-glitch/1` document; see [Video glitch](video-glitch.md) and [Film decay](film-decay.md). |
+| `film-material` | `izzi::video_glitch::film::document` | Complete `izzi.video-glitch/2` document; see [Film decay](film-decay.md). |
+| `analog-chain` | `izzi::video_glitch::document` | Complete `izzi.video-glitch/1` document; see [Video glitch](video-glitch.md) and [Film decay](film-decay.md). |
 | `analog-reception` | `sg::reception` | Complete reception fields, including `kind`. |
 | `native-receiver` | `sg::digital_receiver` | Complete receiver fields, including `profile` and `policy`. |
 | `player-buffer` | `sg::player_buffer` | Complete throughput, buffer and event fields. |
 | `crt-shutdown` | `sg::crt_shutdown` | Complete decay, persistence and terminal black-hold fields. |
 | `codec` | `sg::codec_request` | Unavailable: validation rejects real codec requests. |
 
-Here `sg` aliases `svg::screen_glitch`. Match `operation` to the controls type;
+Here `sg` aliases `izzi::screen_glitch`. Match `operation` to the controls type;
 the `family` label alone does not select the operation. Stage defaults select
 `film-material`; set both fields when authoring another operation. The
-[API reference](../../html/namespacesvg_1_1screen__glitch.html)
+[API reference](../../html/namespaceizzi_1_1screen__glitch.html)
 shows the native structs and their initializer defaults. The
 [composition schema](../../../schemas/izzi.screen-glitch-1.schema.json) gives
 the individual native parameter bounds.
@@ -499,5 +499,5 @@ Run this command from the repository root to rebuild and check the reference
 locally.
 
 ```sh
-make docs-api
+make docs-doxygen
 ```

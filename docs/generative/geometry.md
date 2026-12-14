@@ -38,12 +38,12 @@ The four subject headers appear directly in `izzi-geometry.h`. The umbrella also
 | --- | --- |
 | `izzi-geometry.h` | One include for composing the geometry families and placing them on an SVG drawing. |
 | `izzi-points.h` | 2D and 3D point types, point ranges, distances, and coordinate helpers. |
-| `izzi-curves.h` | Sample a roulette with `svg::sample_roulette`, or draw one of the four curve families. |
-| `izzi-polygons.h` | Create a styled `polygon_element` from a point range with `svg::make_polygon` or `svg::make_polygon_marker`. |
+| `izzi-curves.h` | Sample a roulette with `izzi::sample_roulette`, or draw one of the four curve families. |
+| `izzi-polygons.h` | Create a styled `polygon_element` from a point range with `izzi::make_polygon` or `izzi::make_polygon_marker`. |
 | `izzi-polyhedra.h` | Standard-library-only C++20 geometry in `izzi::polyhedra`. Enumerate solid types, construct a mesh, compute a polar or a net, or inspect an ordered star face. Includes the circuit API. |
 | `izzi-polyhedral-circuits.h` | Construct checked planar loops and compute frontmost fills and visible edge intervals with the standard library alone. |
 | `izzi-polyhedral-mesh.h` | Lightweight vertex, mesh, and camera types used by render-basics. Including render-basics alone keeps the coordinate catalog out of that translation unit. |
-| `izzi-svg-polyhedral.h` | SVG group adapters and the existing `svg::polyhedral::view` and `net` entry points. Existing qualified mesh calls also work. |
+| `izzi-svg-polyhedral.h` | SVG group adapters, `izzi::polyhedral::view` and `izzi::polyhedral::net`. The adapter also exposes the mesh types from `izzi::polyhedra`. |
 
 A renderer can use the established `origin, style, radius` order and the usual `add_element` composition. The typed overload accepts a catalog ID. The mesh overload lets a caller construct a solid once and draw it at several sizes or camera angles. Radius is a uniform display scale in SVG units. A catalog model's farthest vertex is one unit from its origin. Camera yaw and pitch are in radians. The group renderer offers all edges, visible edges, or dashed hidden edges for convex models. [Drawing helpers](../html/izzi-svg-render-basics_8h.html) · [Catalog and SVG overloads](../html/izzi-svg-polyhedral_8h.html)
 
@@ -53,20 +53,20 @@ A renderer can use the established `origin, style, radius` order and the usual `
 int main()
 {
   namespace p = izzi::polyhedra;
-  svg::svg_element page("solids", {510, 340});
-  const svg::style ink{svg::color::white, 0, svg::color::black, 1, 1.5};
-  page.add_element(svg::make_polyhedron({90, 90}, ink, 65,
+  izzi::svg_element page("solids", {510, 340});
+  const izzi::style ink{izzi::color::white, 0, izzi::color::black, 1, 1.5};
+  page.add_element(izzi::make_polyhedron({90, 90}, ink, 65,
       p::solid_id::truncated_icosahedron, "Truncated icosahedron"));
-  page.add_element(svg::make_polyhedron({250, 90}, ink, 65,
+  page.add_element(izzi::make_polyhedron({250, 90}, ink, 65,
       p::solid_id::rhombic_dodecahedron, "Rhombic dodecahedron",
       {0.4, 0.35}, p::edge_mode::dashed_hidden));
   const auto j92 = p::johnson_mesh(92);
-  page.add_element(svg::make_polyhedron({410, 90}, ink, 65, j92, "J92"));
+  page.add_element(izzi::make_polyhedron({410, 90}, ink, 65, j92, "J92"));
 
   const auto star = p::star_prism(7, 3, 1.0);
-  page.add_element(svg::make_star_face({90, 250}, ink, 60, star, 0,
+  page.add_element(izzi::make_star_face({90, 250}, ink, 60, star, 0,
                                        p::face_fill::evenodd));
-  page.add_element(svg::make_polyhedron({250, 250}, ink, 65, star, "{7/3} prism"));
+  page.add_element(izzi::make_polyhedron({250, 250}, ink, 65, star, "{7/3} prism"));
 }
 ```
 
@@ -135,12 +135,12 @@ int main()
       {{{{0,1,2,3}}}, {{{4,5,6,7}}}});
   const p::camera front{0,0}, turned{-std::atan(0.5),0};
   const auto rule = p::face_fill::evenodd;
-  const std::array colors{svg::color_qi{125,205,186}, svg::color_qi{247,180,98}};
-  const svg::style ink{svg::color::white, 1, svg::color::black, 1, 1.5};
-  svg::svg_element page("crossings", {480, 200});
-  page.add_element(svg::make_opaque_polyhedron({120,100}, ink, 50, sheets,
+  const std::array colors{izzi::color_qi{125,205,186}, izzi::color_qi{247,180,98}};
+  const izzi::style ink{izzi::color::white, 1, izzi::color::black, 1, 1.5};
+  izzi::svg_element page("crossings", {480, 200});
+  page.add_element(izzi::make_opaque_polyhedron({120,100}, ink, 50, sheets,
                                                "Front", front, rule, colors));
-  page.add_element(svg::make_opaque_polyhedron({360,100}, ink, 70, sheets,
+  page.add_element(izzi::make_opaque_polyhedron({360,100}, ink, 70, sheets,
                                                "Turned", turned, rule, colors));
 
   for (const auto& run : p::project_edge_visibility(sheets, front, rule))
@@ -181,7 +181,7 @@ int main()
       {4,1,{6,7}}, {2,0,{0,1}}, {2,3,{1,5}}, {3,4,{2,6}}, {4,5,{3,7}}};
   const auto layout = p::unfold_with_hinges(box, tree);
   std::ofstream out("box-net.svg");
-  out << svg::polyhedral::net(box, tree, "Fold the box");
+  out << izzi::polyhedral::net(box, tree, "Fold the box");
   return out && layout.hinges.size() == 5 ? 0 : 1;
 }
 ```

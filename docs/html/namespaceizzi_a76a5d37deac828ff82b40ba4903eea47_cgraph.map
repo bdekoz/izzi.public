@@ -1,0 +1,17 @@
+<map id="izzi::fade_from_color_seq" name="izzi::fade_from_color_seq">
+<area shape="rect" id="Node000001" title="Start rectangle as transparent, fade to color." alt="" coords="5,134,164,158"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi.html#ac7a16de19b0d72cf05949e76ddf2aa93" title=" " alt="" coords="212,134,357,158"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="164,144,198,145,193,147,165,149"/>
+<area shape="rect" id="Node000003" href="$group__elements.html#a6eab7247cc329f181f710c1bf8b118e9" title="Either serialize immediately (as below), or create data structure that adds data to data_vec and then..." alt="" coords="420,5,537,42"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="298,132,343,94,404,52,412,51,416,48,406,57,346,98,301,136"/>
+<area shape="rect" id="Node000004" href="$group__elements.html#a10b09fbfa1dcf982d5df0bf442e53fe5" title=" " alt="" coords="416,67,540,103"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="323,131,406,108,401,109,325,136"/>
+<area shape="rect" id="Node000006" href="$group__elements.html#ga5118e84e63967d3dcfd4b76effbd9709" title=" " alt="" coords="420,128,537,165"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="357,144,407,146,401,147,358,149"/>
+<area shape="rect" id="Node000007" href="$group__elements.html#a5f84f67d428f336f90604eb213daff5f" title=" " alt="" coords="420,189,537,226"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="325,156,407,184,402,185,324,161"/>
+<area shape="rect" id="Node000008" href="$group__elements.html#a4d4b95e3acbfbb1ba5423a70e1cffde6" title=" " alt="" coords="405,250,551,274"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="299,156,345,195,406,236,420,245,415,244,404,241,342,199,298,161"/>
+<area shape="rect" id="Node000005" href="$namespaceizzi.html#a6b973e4796232ac01bd54aaa26a9cff5" title="Convert point_2t to string." alt="" coords="599,73,694,97"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="540,82,586,85,581,85,541,88"/>
+</map>

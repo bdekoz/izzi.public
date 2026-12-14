@@ -10,7 +10,7 @@ engraving when you need control over the physical size and spacing of marks.
 
 | Task | How to start | Example or reference |
 | --- | --- | --- |
-| Place an image | Give `svg::image_element` a source, position, width and height. Keep a relative image file with its SVG. | [Placement example](../../examples/image-1.cc) · [SVG elements](../html/izzi-svg-elements_8h.html) |
+| Place an image | Give `izzi::image_element` a source, position, width and height. Keep a relative image file with its SVG. | [Placement example](../../examples/image-1.cc) · [SVG elements](../html/izzi-svg-elements_8h.html) |
 | Try engraving without a photograph | Use five bands of luminance and a mask covering the whole image. | [Draw five tones](#draw-five-tones) |
 | Engrave a photograph | Supply decoded luminance, a subject mask and a crop. Choose a recipe and a print width. | [Portrait engraving](#portrait-engraving) · [Renderer revisions](#renderer-revisions) · [C++ example](#example-call) |
 | Adjust the marks | Set the mix of dots, lines and crosshatching. Compare the effects of width, contour emphasis and flow. | [Tapered cut controls](#tapered-cut-controls) · [Parameter proofs](#exploration-design) |
@@ -132,7 +132,7 @@ and paint are separate. The core takes decoded planes and performs no file I/O.
 | Installed header | Responsibility | Reference |
 | --- | --- | --- |
 | [izzi-portrait.h](../html/izzi-portrait_8h.html) | Borrowed image views, owned preparation, specifications, validation and resolution | [Core API](../html/izzi-portrait_8h.html) |
-| [izzi-svg-portrait.h](../html/izzi-svg-portrait_8h.html) | SVG documents and fragments with `svg::color_qi` paint | [SVG adapter](../html/izzi-svg-portrait_8h.html) |
+| [izzi-svg-portrait.h](../html/izzi-svg-portrait_8h.html) | SVG documents and fragments with `izzi::color_qi` paint | [SVG adapter](../html/izzi-svg-portrait_8h.html) |
 
 The Python adapters read recipes and write JSON receipts. A C++
 `izzi-portrait-json.h` adapter and solid shadow masses remain proposals.
@@ -165,7 +165,7 @@ std::string make_portrait(p::source_view source, p::pixel_rect crop)
   const auto geometry = p::resolve(prepared, spec);
 
   p::paint_spec paint;
-  paint.ink = svg::color::rurikon;
+  paint.ink = izzi::color::rurikon;
   p::svg_options output;
   output.id_prefix = "v01-front-face-a";
   output.title = "De Kosnik anniversary portrait";
@@ -177,7 +177,7 @@ For the anniversary's 1000-unit-wide trim, set `units_per_mm` to
 `1000 / 155.956` and translate the fragment into place. This converts
 millimeters to the host's drawing units. Give every instance a distinct
 `id_prefix`, including for accessible titles and descriptions. For palette
-trials, choose inks from `svg::spectrum<svg::palette_kind::izzi_hue>()`,
+trials, choose inks from `izzi::spectrum<izzi::palette_kind::izzi_hue>()`,
 excluding the `none` sentinel.
 
 The first anniversary adapter
@@ -848,13 +848,13 @@ namespace izzi::portrait {
 
 struct layer_ink {
   std::string layer_id;
-  svg::color_qi color {svg::color::black};
+  izzi::color_qi color {izzi::color::black};
 };
 
 struct paint_spec {
-  svg::color_qi ink {svg::color::black};
+  izzi::color_qi ink {izzi::color::black};
   std::vector<layer_ink> overrides;
-  std::optional<svg::color_qi> paper; // Absent means transparent background.
+  std::optional<izzi::color_qi> paper; // Absent means transparent background.
 };
 
 struct svg_options {

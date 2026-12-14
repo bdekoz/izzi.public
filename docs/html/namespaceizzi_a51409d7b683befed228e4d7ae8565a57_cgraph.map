@@ -1,0 +1,11 @@
+<map id="izzi::paint_edges_with_char_index" name="izzi::paint_edges_with_char_index">
+<area shape="rect" id="Node000001" title="Paint an index mark on each edge of a square page." alt="" coords="5,60,148,97"/>
+<area shape="rect" id="Node000002" href="$group__elements.html#ad2a387bd4100b4791fbfd271a59e3fbe" title=" " alt="" coords="202,5,326,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="141,57,189,45,184,47,143,62"/>
+<area shape="rect" id="Node000004" href="$namespaceizzi.html#aab7a4004f3a0743edea7bb2923c6e736" title="Create rect_element at origin." alt="" coords="213,66,314,90"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="148,76,201,78,195,79,148,81"/>
+<area shape="rect" id="Node000005" href="$structizzi_1_1style.html#a617ae7fdfe4f17ef0fb9e6d2c453da4b" title="Convenience function to set all colors at once." alt="" coords="196,114,332,138"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="148,94,203,110,197,110,148,99"/>
+<area shape="rect" id="Node000003" href="$group__elements.html#a4d4b95e3acbfbb1ba5423a70e1cffde6" title=" " alt="" coords="380,12,526,36"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="326,21,367,23,362,24,327,26"/>
+</map>

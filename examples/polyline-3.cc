@@ -5,9 +5,9 @@
 // static local
 namespace {
 
-const svg::area<> a = { 1920, 1080 };
-svg::svg_element obj("polyline-3", a);
-svg::point_2t cp = obj.center_point();
+const izzi::area<> a = { 1920, 1080 };
+izzi::svg_element obj("polyline-3", a);
+izzi::point_2t cp = obj.center_point();
 
 const auto spacer = 50;
 const auto linelen = 150;
@@ -15,10 +15,10 @@ const auto linelen = 150;
 }
 
 
-svg::vrange
-make_points_at(const svg::point_2t p)
+izzi::vrange
+make_points_at(const izzi::point_2t p)
 {
-  using svg::point_2t;
+  using izzi::point_2t;
 
   auto [ x, y ] = p;
   const point_2t p0 { x + spacer * 0, y };
@@ -31,7 +31,7 @@ make_points_at(const svg::point_2t p)
   const point_2t p7 { x + spacer * 7, y };
   const point_2t p8 { x + spacer * 8, y + 2 * spacer };
   const point_2t p9 { x + spacer * 9, y - spacer };
-  svg::vrange points { p0, p1, p2, p3, p4, p5, p6, p7, p8, p9 };
+  izzi::vrange points { p0, p1, p2, p3, p4, p5, p6, p7, p8, p9 };
   return points;
 }
 
@@ -39,7 +39,7 @@ void
 test_polyline()
 {
   using namespace std;
-  using namespace svg;
+  using namespace izzi;
 
   // WCAG Black/White/Gray
   const style styl1 = { color::wcag_lgray, 0.0, color::wcag_lgray, 1.0, 4 };
@@ -74,7 +74,7 @@ test_polyline()
 
 int main()
 {
-  svg::make_markers(obj);
+  izzi::make_markers(obj);
   test_polyline();
   return 0;
 }

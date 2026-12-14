@@ -1,0 +1,13 @@
+<map id="izzi::graph::json_detail::reject_unknown_members" name="izzi::graph::json_detail::reject_unknown_members">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,67,176,103"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi_1_1graph_1_1json__detail.html#a22ad2f806c3ba5a1be1f959a295ed1d0" title=" " alt="" coords="224,5,370,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="154,64,221,46,216,48,156,69"/>
+<area shape="rect" id="Node000004" href="$namespaceizzi_1_1graph_1_1json__detail.html#acf7d83915ba25b72704cfdf3f857c496" title=" " alt="" coords="224,67,370,103"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="175,82,211,84,206,86,176,88"/>
+<area shape="rect" id="Node000006" href="$namespaceizzi_1_1graph_1_1json__detail.html#a0763538d40a15faccc8bb51b0f05e593" title=" " alt="" coords="224,128,370,165"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="155,101,221,122,216,124,154,107"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi_1_1graph_1_1json__detail.html#ab0eb6cb1969fc1c82b6adbd5dc014198" title=" " alt="" coords="418,5,564,42"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="370,21,405,23,400,24,371,26"/>
+<area shape="rect" id="Node000005" href="$namespaceizzi_1_1graph_1_1detail.html#a101c375bf32ae015b44f2c911594b099" title=" " alt="" coords="432,67,550,103"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="370,82,419,85,414,85,371,88"/>
+</map>

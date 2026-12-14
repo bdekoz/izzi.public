@@ -145,17 +145,21 @@ axes and capabilities. Authored scenes are defined in
 `examples.data/review/compositions.json` and resolved against that catalog.
 The Python layer does not maintain a second control registry.
 
-When registering a new family, add two distinct `wild_profiles` recipes and
-explicit two- and three-family crossover entries in `recipes`. Check authored
-coverage against the current native catalog before rendering the full book:
+When adding an example, header or include fragment, list it in the native
+form's `source_files` or classify its role and family in
+`examples.data/review/source-inventory.json`. When registering a new family,
+add two distinct `wild_profiles` recipes and explicit two- and three-family
+crossover entries in `recipes`. Check both the source inventory and authored
+coverage against the native catalog before rendering the full book.
 
 ```sh
 python3 tests/examples-workflows.py AuthoredCompositionTests
 ```
 
-If a composition build reports `INCOMPLETE`, inspect `failures` in its
-`coverage.json`. Missing family coverage can fail the book after every scene
-renders successfully; the last printed scene name does not identify that gap.
+If either book reports `INCOMPLETE`, inspect `failures` in its
+`coverage.json`. The last progress line identifies the last completed
+study or scene. A source audit can fail even when every plate renders.
+The terminal lists unclassified or removed files and uncovered families.
 
 Worker caches include compiler identity, flags and recursive include
 fingerprints. Render identities include native inputs, worker/source hashes,
@@ -212,6 +216,10 @@ are local artifacts; they do not promote visual baselines or imply human
 acceptance.
 
 ## Historical delivery
+
+The [December 13 form book](../development/sessions/20261213.documentation_review_6_namespaces.md#form-study-export)
+passed with 397 forms, 1,263 study plates and 7,599 unique renders. Its
+1,266-page compact PDF includes a cover and two contents pages.
 
 The [September 30 delivery record](../development/sessions/20260930.make_examples_review_2.md#11-delivery-status)
 preserves the catalog counts, compiler checks, PDFs, reels and review status

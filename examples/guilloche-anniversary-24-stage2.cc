@@ -48,9 +48,9 @@ std::string pattern(std::string name,double w,double h) {
 }
 int main(int argc,char** argv)try {
   if(argc==2&&std::string_view(argv[1])=="palette") {
-    const std::pair<const char*,svg::color> colors[]={{"duboisbrown3",svg::color::duboisbrown3},{"benitobi",svg::color::benitobi},{"wisteria",svg::color::wisteria},{"murasaki",svg::color::murasaki},{"ivory",svg::color::ivory},{"rokusho",svg::color::rokusho},{"asagiiro",svg::color::asagiiro},{"goldenrod",svg::color::goldenrod},{"dutchorange",svg::color::dutchorange},{"goldenyellow",svg::color::goldenyellow},{"rurikon",svg::color::rurikon},{"ruriiro",svg::color::ruriiro},{"sohi",svg::color::sohi},{"gold",svg::color::gold},{"midori",svg::color::midori},{"aotakeiro",svg::color::aotakeiro},{"hiwamoegi",svg::color::hiwamoegi},{"futaai",svg::color::futaai}};
-    const auto& hues=svg::spectrum<svg::palette_kind::izzi_hue>();std::cout<<"{\n";bool comma=false;
-    for(auto [name,c]:colors){svg::color_qi q(c);if(c==svg::color::none||std::find(hues.begin(),hues.end(),q)==hues.end())throw std::runtime_error("color outside izzi_hue");if(comma)std::cout<<",\n";comma=true;std::cout<<'"'<<name<<"\":["<<q.r<<','<<q.g<<','<<q.b<<']';}std::cout<<"\n}\n";return 0;
+    const std::pair<const char*,izzi::color> colors[]={{"duboisbrown3",izzi::color::duboisbrown3},{"benitobi",izzi::color::benitobi},{"wisteria",izzi::color::wisteria},{"murasaki",izzi::color::murasaki},{"ivory",izzi::color::ivory},{"rokusho",izzi::color::rokusho},{"asagiiro",izzi::color::asagiiro},{"goldenrod",izzi::color::goldenrod},{"dutchorange",izzi::color::dutchorange},{"goldenyellow",izzi::color::goldenyellow},{"rurikon",izzi::color::rurikon},{"ruriiro",izzi::color::ruriiro},{"sohi",izzi::color::sohi},{"gold",izzi::color::gold},{"midori",izzi::color::midori},{"aotakeiro",izzi::color::aotakeiro},{"hiwamoegi",izzi::color::hiwamoegi},{"futaai",izzi::color::futaai}};
+    const auto& hues=izzi::spectrum<izzi::palette_kind::izzi_hue>();std::cout<<"{\n";bool comma=false;
+    for(auto [name,c]:colors){izzi::color_qi q(c);if(c==izzi::color::none||std::find(hues.begin(),hues.end(),q)==hues.end())throw std::runtime_error("color outside izzi_hue");if(comma)std::cout<<",\n";comma=true;std::cout<<'"'<<name<<"\":["<<q.r<<','<<q.g<<','<<q.b<<']';}std::cout<<"\n}\n";return 0;
   }
   if(argc!=5)throw std::runtime_error("usage: guilloche-anniversary-24-stage2 FAMILY WIDTH HEIGHT OUTPUT (or palette)");
   std::ofstream out(argv[4]);out<<pattern(argv[1],std::stod(argv[2]),std::stod(argv[3]));if(!out)throw std::runtime_error("cannot write pattern");

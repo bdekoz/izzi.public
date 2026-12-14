@@ -7,7 +7,7 @@ void
 test_movement(std::string ofile)
 {
   using namespace std;
-  using namespace svg;
+  using namespace izzi;
 
   movement_document doc;
   doc.viewport = { 1920, 1080 };

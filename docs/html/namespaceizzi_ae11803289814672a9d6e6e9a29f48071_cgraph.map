@@ -1,0 +1,32 @@
+<map id="izzi::make_star_face" name="izzi::make_star_face">
+<area shape="rect" id="Node000001" title="Draw one face front&#45;on with SVG&#39;s explicit winding rule." alt="" coords="5,220,137,244"/>
+<area shape="rect" id="Node000002" href="$group__elements.html#a556eaeaa17b1a0b111deef0abd764348" title="Either serialize immediately (as below), or create data structure that adds data to data_vec and then..." alt="" coords="373,5,495,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="73,219,85,183,107,135,139,86,160,64,183,45,225,26,270,15,315,11,359,13,355,15,315,16,271,20,227,31,186,50,163,68,143,89,111,138,90,185,78,220"/>
+<area shape="rect" id="Node000005" href="$group__elements.html#ad2a387bd4100b4791fbfd271a59e3fbe" title=" " alt="" coords="187,60,311,97"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="79,218,121,166,150,135,183,107,193,103,189,107,186,111,154,139,125,170,83,221"/>
+<area shape="rect" id="Node000007" href="$group__elements.html#adf6c80d5a32bcd16efaa01da3bb4e5fe" title=" " alt="" coords="187,121,311,158"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="92,217,183,168,196,164,193,167,186,173,96,221"/>
+<area shape="rect" id="Node000008" href="$group__elements.html#a10b09fbfa1dcf982d5df0bf442e53fe5" title=" " alt="" coords="187,183,311,219"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="136,218,174,213,170,216,138,223"/>
+<area shape="rect" id="Node000010" href="$group__elements.html#ga2dd5aa847c9477ed86357c7aae00316c" title=" " alt="" coords="185,244,313,281"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="136,240,172,247,167,250,138,246"/>
+<area shape="rect" id="Node000012" href="$group__elements.html#ga260af4bf912595341893e360b4a008e6" title=" " alt="" coords="188,305,310,342"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="94,241,186,291,197,298,192,298,183,295,94,247"/>
+<area shape="rect" id="Node000013" href="$group__elements.html#adb9842aafa3b1eca9daa1b1b98f55e15" title="For groups of elements that have the same name." alt="" coords="185,367,313,403"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="81,241,125,294,154,324,186,352,194,359,188,359,183,356,150,328,121,297,81,247"/>
+<area shape="rect" id="Node000015" href="$group__elements.html#a008b956c4a9d98d8f1148ac412245a4c" title=" " alt="" coords="188,428,310,465"/>
+<area shape="poly" id="edge15_Node000001_Node000015" title=" " alt="" coords="78,242,117,321,148,370,187,414,191,419,186,418,183,418,143,373,112,324,76,247"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi.html#ab92881901dcfe07f39368ec8a6fa7362" title="Escape unescaped data for a double&#45;quoted XML attribute value." alt="" coords="555,193,719,217"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="488,40,509,52,544,83,576,117,622,180,617,180,572,120,540,86,506,56,488,45"/>
+<area shape="rect" id="Node000004" href="$namespaceizzi_1_1detail.html#a55b8b485b381040b925e7434b5e45f94" title="Escape unescaped character data at its XML serialization boundary. Existing entity spellings are data..." alt="" coords="767,193,917,217"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="718,202,754,205,749,205,719,208"/>
+<area shape="rect" id="Node000006" href="$group__elements.html#a4d4b95e3acbfbb1ba5423a70e1cffde6" title=" " alt="" coords="361,66,507,90"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="310,76,348,77,343,80,313,81"/>
+<area shape="rect" id="Node000009" href="$namespaceizzi.html#a6b973e4796232ac01bd54aaa26a9cff5" title="Convert point_2t to string." alt="" coords="387,189,481,213"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="311,198,374,200,369,202,312,204"/>
+<area shape="rect" id="Node000011" href="$group__elements.html#a749cac31e936460720bd967e908c41d0" title=" " alt="" coords="370,244,498,281"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="313,260,357,261,352,263,314,265"/>
+<area shape="rect" id="Node000014" href="$group__elements.html#ad23f324db07f074af5e8e6a293a2e2e9" title=" " alt="" coords="370,336,498,373"/>
+<area shape="poly" id="edge13_Node000013_Node000014" title=" " alt="" coords="313,372,357,367,352,368,314,377"/>
+<area shape="poly" id="edge14_Node000014_Node000003" title=" " alt="" coords="459,333,605,227,610,225,462,338"/>
+</map>

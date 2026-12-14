@@ -93,7 +93,7 @@ var searchData=
   ['j91_90',['j91',['../namespaceizzi_1_1polyhedra.html#a0d796f54d97c447ef77110c96a0ab608a696ad093fc61a643056bcd1fe0a8cba7',1,'izzi::polyhedra']]],
   ['j92_91',['j92',['../namespaceizzi_1_1polyhedra.html#a0d796f54d97c447ef77110c96a0ab608a22148a7e55d1a2f1201840cacfb71206',1,'izzi::polyhedra']]],
   ['johnson_92',['johnson',['../namespaceizzi_1_1polyhedra.html#ad973f6745cf39c421e9dc8436db28203a79ab945544e5bc017a2317b6146ed3aa',1,'izzi::polyhedra']]],
-  ['jp_93',['jp',['../namespacesvg.html#a1b02070a985c92aaea4bcedce5aafbc9a55add3d845bfcd87a9b0949b0da49c0a',1,'svg']]],
-  ['justify_94',['justify',['../structsvg_1_1typography.html#a93bca2e6c4e32784def555d27487f886a9e7ace81eb5d8c8e66d15edcaf439d42',1,'svg::typography']]],
-  ['justifyall_95',['justifyall',['../structsvg_1_1typography.html#a93bca2e6c4e32784def555d27487f886a3f2b21ddc845ed5532058dfe97c79e54',1,'svg::typography']]]
+  ['jp_93',['jp',['../namespaceizzi.html#a3fc74b91abb87211d7f4ac33bd0669e5a55add3d845bfcd87a9b0949b0da49c0a',1,'izzi']]],
+  ['justify_94',['justify',['../structizzi_1_1typography.html#a97038386552e09c234b61b8ade657871a9e7ace81eb5d8c8e66d15edcaf439d42',1,'izzi::typography']]],
+  ['justifyall_95',['justifyall',['../structizzi_1_1typography.html#a97038386552e09c234b61b8ade657871a3f2b21ddc845ed5532058dfe97c79e54',1,'izzi::typography']]]
 ];

@@ -6,7 +6,7 @@ void
 test_curve(std::string ofile)
 {
   using namespace std;
-  using namespace svg;
+  using namespace izzi;
 
   // This is a six-column study, not a letter-sized illustration.
   area<> a = {2450, 2550};

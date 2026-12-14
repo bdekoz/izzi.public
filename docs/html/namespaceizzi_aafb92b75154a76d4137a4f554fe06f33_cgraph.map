@@ -1,0 +1,9 @@
+<map id="izzi::adjust_angle_at_orbit_for_distance" name="izzi::adjust_angle_at_orbit_for_distance">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,27,145,64"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi.html#a4c1ce1fce50947b81c6e1f974b00643d" title="Find cartesian distance between two 2D points." alt="" coords="193,5,343,29"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="144,32,180,30,174,31,146,38"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi.html#aa16881a47ee419f8f26c53b9e2fc982e" title="Angle in degrees." alt="" coords="194,54,342,90"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="145,52,182,59,177,60,145,57"/>
+<area shape="rect" id="Node000004" href="$namespaceizzi.html#ab11cca65ad539c1e6703cabc75a7af30" title="Angle in radians." alt="" coords="391,54,538,90"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="342,69,378,72,373,72,342,74"/>
+</map>

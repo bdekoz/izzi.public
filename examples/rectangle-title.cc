@@ -4,7 +4,7 @@ void
 test_title(std::string ofile)
 {
   using namespace std;
-  using namespace svg;
+  using namespace izzi;
 
   area<> a = k::a5_096_v;
   svg_element obj(ofile, a);

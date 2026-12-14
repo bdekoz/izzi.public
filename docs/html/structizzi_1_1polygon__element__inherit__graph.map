@@ -1,0 +1,5 @@
+<map id="izzi::polygon_element" name="izzi::polygon_element">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,77,147,101"/>
+<area shape="rect" id="Node000002" href="$group__elements.html#structizzi_1_1element__base" title="Abstract base class for all SVG Elements." alt="" coords="14,5,138,29"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="78,43,79,77,73,76,74,46"/>
+</map>

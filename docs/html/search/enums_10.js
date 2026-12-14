@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['visualization_5fkind_0',['visualization_kind',['../namespacesvg.html#a85424dde0d1dcd35e40a82ff8ef874c2',1,'svg']]]
+  ['visualization_5fkind_0',['visualization_kind',['../namespaceizzi.html#a6a859c4659e0b230e1d83445f06456c8',1,'izzi']]]
 ];

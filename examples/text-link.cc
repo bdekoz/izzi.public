@@ -4,7 +4,7 @@ void
 test_text(std::string ofile)
 {
   using namespace std;
-  using namespace svg;
+  using namespace izzi;
 
   area<> a = k::letter_096_v;
   const string url("https://bdekoz.github.io/izzi.public/");

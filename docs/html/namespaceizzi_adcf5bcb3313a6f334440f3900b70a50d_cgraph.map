@@ -1,0 +1,33 @@
+<map id="izzi::make_marker_circle" name="izzi::make_marker_circle">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,288,158,312"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi.html#a94683650775f5a5360fb2484c7a0c4ef" title="Make circle element." alt="" coords="235,134,345,158"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="98,285,259,165,260,170,101,289"/>
+<area shape="rect" id="Node000012" href="$namespaceizzi.html#a42a864ef12953144e4aad8daa781b68c" title="Base function for generating SVG markers in a defs section." alt="" coords="206,288,374,312"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="158,297,193,299,188,301,159,302"/>
+<area shape="rect" id="Node000016" href="$group__elements.html#a4d4b95e3acbfbb1ba5423a70e1cffde6" title=" " alt="" coords="217,336,363,360"/>
+<area shape="poly" id="edge15_Node000001_Node000016" title=" " alt="" coords="136,309,223,331,218,333,136,315"/>
+<area shape="rect" id="Node000003" href="$group__elements.html#abce14fdec4647ed06acd6ba777154bf1" title=" " alt="" coords="426,5,552,42"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="305,132,355,95,421,52,433,48,429,51,423,57,358,99,308,136"/>
+<area shape="rect" id="Node000008" href="$group__elements.html#a10b09fbfa1dcf982d5df0bf442e53fe5" title=" " alt="" coords="427,67,551,103"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="330,132,415,107,411,110,332,136"/>
+<area shape="rect" id="Node000010" href="$group__elements.html#ga7b99ce0abeb4694b1f1ec44bf4999149" title=" " alt="" coords="426,128,552,165"/>
+<area shape="poly" id="edge9_Node000002_Node000010" title=" " alt="" coords="345,144,413,145,408,147,346,149"/>
+<area shape="rect" id="Node000011" href="$group__elements.html#a6c78749a015f02ba32884b076721c40e" title=" " alt="" coords="426,189,552,226"/>
+<area shape="poly" id="edge10_Node000002_Node000011" title=" " alt="" coords="331,156,415,184,410,185,331,161"/>
+<area shape="rect" id="Node000004" href="$group__elements.html#ada2c56e210f80f1255ea67e6c0095465" title=" " alt="" coords="604,5,729,42"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="552,21,591,23,586,25,553,26"/>
+<area shape="rect" id="Node000005" href="$group__elements.html#a775ed6b2fd051d8b548446c57ff97c22" title="Common transforms include rotate(180)." alt="" coords="777,5,945,42"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="728,21,763,23,758,24,730,26"/>
+<area shape="rect" id="Node000006" href="$namespaceizzi.html#ab92881901dcfe07f39368ec8a6fa7362" title="Escape unescaped data for a double&#45;quoted XML attribute value." alt="" coords="993,12,1156,36"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="945,21,980,23,975,24,946,26"/>
+<area shape="rect" id="Node000007" href="$namespaceizzi_1_1detail.html#a55b8b485b381040b925e7434b5e45f94" title="Escape unescaped character data at its XML serialization boundary. Existing entity spellings are data..." alt="" coords="1204,12,1355,36"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="1156,21,1191,23,1186,24,1157,26"/>
+<area shape="rect" id="Node000009" href="$namespaceizzi.html#a6b973e4796232ac01bd54aaa26a9cff5" title="Convert point_2t to string." alt="" coords="619,73,714,97"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="551,82,606,84,601,86,552,88"/>
+<area shape="rect" id="Node000013" href="$group__elements.html#adf6c80d5a32bcd16efaa01da3bb4e5fe" title=" " alt="" coords="427,251,551,287"/>
+<area shape="poly" id="edge12_Node000012_Node000013" title=" " alt="" coords="371,285,414,280,409,282,372,290"/>
+<area shape="rect" id="Node000014" href="$group__elements.html#gada5dc5ae9670086f376ef4646f6b7d78" title=" " alt="" coords="422,312,556,349"/>
+<area shape="poly" id="edge13_Node000012_Node000014" title=" " alt="" coords="371,309,409,317,404,318,371,315"/>
+<area shape="rect" id="Node000015" href="$group__elements.html#ac6f12b67c3504f46d2063fc8e3d8f25f" title=" " alt="" coords="422,373,556,410"/>
+<area shape="poly" id="edge14_Node000012_Node000015" title=" " alt="" coords="346,309,375,321,400,340,424,359,433,366,428,365,420,363,397,344,373,326,345,315"/>
+</map>

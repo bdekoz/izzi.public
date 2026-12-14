@@ -1,0 +1,7 @@
+<map id="izzi::element_base::make_transform_attribute" name="izzi::element_base::make_transform_attribute">
+<area shape="rect" id="Node000001" title="Common transforms include rotate(180)." alt="" coords="5,5,174,42"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi.html#ab92881901dcfe07f39368ec8a6fa7362" title="Escape unescaped data for a double&#45;quoted XML attribute value." alt="" coords="222,12,385,36"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="174,21,209,23,203,24,174,26"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi_1_1detail.html#a55b8b485b381040b925e7434b5e45f94" title="Escape unescaped character data at its XML serialization boundary. Existing entity spellings are data..." alt="" coords="433,12,583,36"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="385,21,420,24,415,24,385,26"/>
+</map>

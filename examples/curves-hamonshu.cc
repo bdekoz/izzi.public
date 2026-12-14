@@ -14,7 +14,7 @@
 
 namespace {
 
-namespace hamonshu = svg::hamonshu;
+namespace hamonshu = izzi::hamonshu;
 
 constexpr const auto& selected_motifs
   = hamonshu::curated_motif_selections;
@@ -241,16 +241,16 @@ render_parameter_grid(const std::string& output_name)
 {
   validate_public_api();
 
-  const svg::area<> canvas {
+  const izzi::area<> canvas {
     label_width + curvature_ratios.size() * cell_width + 2 * page_margin,
     header_height + selected_motifs.size() * cell_height + 2 * page_margin,
   };
-  svg::svg_element document(
+  izzi::svg_element document(
     output_name,
     "Mori Yuzan Hamonshu volume 2: curated monochrome curvature explorer",
     canvas);
 
-  svg::defs_element definitions;
+  izzi::defs_element definitions;
   definitions.start_element();
   for (std::size_t row = 0; row != selected_motifs.size(); ++row)
     for (std::size_t column = 0;
@@ -266,11 +266,11 @@ render_parameter_grid(const std::string& output_name)
   definitions.finish_element();
   document.add_element(definitions);
 
-  const svg::style motif_style {
-    svg::color::none, 0, svg::color_qi {31, 66, 79}, 0.94, 0.82,
+  const izzi::style motif_style {
+    izzi::color::none, 0, izzi::color_qi {31, 66, 79}, 0.94, 0.82,
   };
 
-  svg::group_element grid;
+  izzi::group_element grid;
   grid.start_element("hamonshu-parameter-grid",
                      "translate(16 16)");
   grid.add_raw(text_markup(label_width - 12, header_height - 17,
@@ -351,7 +351,7 @@ render_parameter_grid(const std::string& output_name)
             = "clip-hamonshu-row-" + std::to_string(row)
               + "-column-" + std::to_string(column);
 
-          svg::group_element cell;
+          izzi::group_element cell;
           cell.start_element(id);
           cell.add_title(configuration_title(spec, config));
           const double center_x = left + cell_width / 2;
@@ -360,7 +360,7 @@ render_parameter_grid(const std::string& output_name)
             + std::to_string(center_x) + " " + std::to_string(center_y)
             + ") scale(" + std::to_string(fit) + ") translate("
             + std::to_string(-center_x) + " " + std::to_string(-center_y) + ")";
-          cell.add_element(svg::make_path(
+          cell.add_element(izzi::make_path(
             path_data, motif_style, id + "-path", true,
             "transform=\"" + transform
               + "\" vector-effect=\"non-scaling-stroke\" stroke-linecap=\"round\" "

@@ -78,9 +78,9 @@
 <!-- Node4 -->
 <g id="Node000004" class="node">
 <title>Node4</title>
-<g id="a_Node000004"><a xlink:href="namespacesvg.html#ac10e7d47d031b121174fc0e65232980f" target="_top" xlink:title="Convert point_2t to string.">
-<polygon fill="white" stroke="#666666" points="507.25,-68.62 435.75,-68.62 435.75,-50.88 507.25,-50.88 507.25,-68.62"/>
-<text xml:space="preserve" text-anchor="middle" x="471.5" y="-57.02" font-family="SourceSans" font-size="8.00">svg::to_string</text>
+<g id="a_Node000004"><a xlink:href="namespaceizzi.html#a6b973e4796232ac01bd54aaa26a9cff5" target="_top" xlink:title="Convert point_2t to string.">
+<polygon fill="white" stroke="#666666" points="506.88,-68.62 436.12,-68.62 436.12,-50.88 506.88,-50.88 506.88,-68.62"/>
+<text xml:space="preserve" text-anchor="middle" x="471.5" y="-57.02" font-family="SourceSans" font-size="8.00">izzi::to_string</text>
 </a>
 </g>
 </g>
@@ -88,8 +88,8 @@
 <g id="edge3_Node000003_Node000004" class="edge">
 <title>Node3&#45;&gt;Node4</title>
 <g id="a_edge3_Node000003_Node000004"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M373.27,-59.75C389.71,-59.75 407.98,-59.75 424.19,-59.75"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="424.07,-63.25 434.07,-59.75 424.07,-56.25 424.07,-63.25"/>
+<path fill="none" stroke="#63b8ff" d="M373.27,-59.75C389.85,-59.75 408.27,-59.75 424.59,-59.75"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="424.52,-63.25 434.52,-59.75 424.52,-56.25 424.52,-63.25"/>
 </a>
 </g>
 </g>

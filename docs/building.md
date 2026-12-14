@@ -2,8 +2,8 @@
 
 [Manual](../index.md)
 
-The library target is `izzi::izzi`. The canonical entry points are the
-Makefile wrappers:
+Link the CMake target `izzi::izzi`. In C++, qualify library names with
+`izzi::`, as in `izzi::svg_element`. The Makefile provides these wrappers.
 
 ```sh
 make configure          # cmake -S . -B build/cmake -DBUILD_TESTING=ON
@@ -142,7 +142,9 @@ Each layout has its own output directory and validation receipt. [Publication de
 make docs-check
 make docs-check MERMAID_CLI=/tmp/izzi-documentation-mermaid/node_modules/.bin/mmdc
 make docs-release-check
+make docs-doxygen
 make docs-api
+make docs-pdf
 ```
 
 `docs-check` follows links from the [manual home](../index.md) to every
@@ -161,6 +163,9 @@ It does not check external URLs or promise a complete Jekyll anchor emulation.
 CMake, Python 3 and the selected C++20 compiler. These tests also run in the
 ordinary `make check` suite and under each compiler in `make check-compilers`.
 
+- **PDF fixtures.** With the [PDF dependencies](dependencies.md#pdf-manual)
+  installed, the tests export a small manual, check its links and exercise
+  failure recovery. The full manual is built only on request.
 - **Make commands.** The check reads GNU Make’s expanded top-level rules and
   compares the named goals with the commands printed in this guide. An added
   goal needs a command here. A rename reports both the missing command and the
@@ -193,18 +198,22 @@ ordinary `make check` suite and under each compiler in `make check-compilers`.
   source on every gallery row. It parses the SVG to check local image, poster
   and video references in the published tree. [Rendered examples](examples/index.md#as-rendered-svg)
 
-`make docs-api` runs Doxygen once with `docs/izzi.doxygen` in a temporary
+`make docs-doxygen` runs Doxygen once with `docs/izzi.doxygen` in a temporary
 build directory. The build checks startup diagnostics and the warning log,
 then verifies the geometry, engraving, guilloche, portrait and tiling pages.
 It follows member links for palette selection, chart and movement JSON,
 histograms, triangle projection, tiling, rotated text and SVG images.
-For [Screen Glitch](html/namespacesvg_1_1screen__glitch.html), it checks
+For [Screen Glitch](html/namespaceizzi_1_1screen__glitch.html), it checks
 composition planning, JSON output and all four receiver overloads.
 
 The build audits HTML links before replacing `docs/html`. The receipt,
 logs and previous tree remain in the build directory. The API landing page
 links to the published manual, and header pages show paths relative to the
 project.
+
+`make docs-api` remains an alias for `make docs-doxygen`. Both commands
+use the working tree, including edits to headers and the README. Put the
+desired Doxygen executable on `PATH`. See [dependencies](dependencies.md#geometry-guilloche-and-signage).
 
 Use `scripts/publish-public-mirror.sh --dry-run` after committing the intended
 source to audit the curated public snapshot. The publisher checks the three
@@ -218,6 +227,55 @@ revision. On the [composition page](composition/index.md), follow a section link
 and compare both offset studies. In the [SVG gallery](examples/index.md#as-rendered-svg),
 open the drawing and the C++ source for each row. These checks catch stale
 pages and differences in rendered heading IDs that a file check can miss.
+
+## PDF manual
+
+Run these commands from the repository root. The first installs the
+diagram renderer locally for a machine with Chrome or Chromium.
+Skip it if `mmdc` is on `PATH`. Check the [PDF dependencies](dependencies.md#pdf-manual)
+before building.
+
+```sh
+PUPPETEER_SKIP_DOWNLOAD=1 npm install --prefix build/docs-tools --ignore-scripts @mermaid-js/mermaid-cli@11.16.0
+make docs-pdf
+```
+
+Open `outputs/izzi-manual.pdf`. Page one comes from the root
+[`index.md`](../index.md). Follow the linked contents or bookmarks to
+the guides, galleries, project notes, session archive and C++ reference.
+The book uses static illustrations for interactive material. It links to
+public pages for the controls. Optional local production artifacts may
+be unavailable on another machine.
+
+To choose a different file or Mermaid executable, use the overrides below.
+
+```sh
+make docs-pdf DOCS_PDF=outputs/izzi-review.pdf
+make docs-pdf MERMAID_CLI=/tmp/izzi-documentation-mermaid/node_modules/.bin/mmdc
+```
+
+`docs-pdf` first runs `docs-doxygen`, so it can change tracked files in
+`docs/html/`. In one invocation, even `make -j4 docs-api docs-doxygen docs-pdf`
+builds that reference just once. Both builds use local sources and leave
+publication to the caller.
+
+The PDF builder checks the source links and the finished book before
+replacing the previous PDF. Inspect `build/cmake/docs-pdf/receipt.json`
+for chapter pages, input hashes and checks. Set `DOCS_PDF_BUILD_DIR`
+to move this work directory. If a link or figure fails, correct the
+reported source and rerun the target. A failed PDF export leaves a
+successful API refresh in place.
+
+Allow several minutes for the full book. The [December 13 build](development/sessions/20261213.documentation_review_7_make_rules.md#implementation-and-verification)
+produced about 3,000 pages. Confirm the page count, inspect the fonts
+and preview the opening pages with Poppler.
+
+```sh
+pdfinfo outputs/izzi-manual.pdf
+pdffonts outputs/izzi-manual.pdf
+pdftotext -f 1 -l 2 outputs/izzi-manual.pdf -
+pdftoppm -f 1 -l 2 -scale-to 1200 -png outputs/izzi-manual.pdf build/cmake/docs-pdf/opening
+```
 
 ## Direct CMake and compiler checks
 

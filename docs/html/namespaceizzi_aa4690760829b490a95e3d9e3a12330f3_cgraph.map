@@ -1,0 +1,16 @@
+<map id="izzi::make_color_band_v1" name="izzi::make_color_band_v1">
+<area shape="rect" id="Node000001" title="Default&#45;seed convenience overload for the RGB model." alt="" coords="5,108,165,132"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi.html#a1ab695fa7db3d83ba62563eb064598d5" title=" " alt="" coords="213,83,372,106"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="164,107,200,106,195,107,165,113"/>
+<area shape="rect" id="Node000006" href="$namespaceizzi.html#a5c565cf7d509f216e1b5f650121e711e" title="Explicit, pure spectrum selection by tag (constexpr; no hidden state)." alt="" coords="434,132,532,156"/>
+<area shape="poly" id="edge7_Node000001_Node000006" title=" " alt="" coords="165,122,419,137,418,143,165,127"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi.html#a6b66990b06b6160eacc721edacb7733c" title="Gamma&#45;corrected weighted combine in linear&#45;light sRGB." alt="" coords="420,23,546,60"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="337,80,403,63,408,62,338,85"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="341,104,422,128,417,128,341,110"/>
+<area shape="rect" id="Node000007" href="$namespaceizzi.html#a6b973e4796232ac01bd54aaa26a9cff5" title="Convert point_2t to string." alt="" coords="436,84,530,108"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="372,92,423,95,418,96,373,98"/>
+<area shape="rect" id="Node000004" href="$namespaceizzi.html#afaec4f7e78eb07b932e0dac518015abd" title="Linear&#45;light intensity (0..1) to sRGB gamma&#45;encoded channel." alt="" coords="594,5,718,29"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="546,30,582,27,576,28,547,35"/>
+<area shape="rect" id="Node000005" href="$namespaceizzi.html#af78cf973234ae8575ef797624df79e41" title="sRGB gamma&#45;encoded channel (0..1) to linear&#45;light intensity." alt="" coords="594,53,718,77"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="547,47,582,54,576,55,547,53"/>
+</map>

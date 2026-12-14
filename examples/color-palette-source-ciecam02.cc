@@ -4,9 +4,9 @@ void
 test_color(std::string ofile, auto spectrum)
 {
   using namespace std;
-  using namespace svg;
+  using namespace izzi;
 
-  const area<> a = svg::k::square8bis_096;
+  const area<> a = izzi::k::square8bis_096;
   svg_element obj(ofile, a);
 
   svg_element emb = display_color_qis(spectrum, a, k::default_typo);
@@ -16,11 +16,11 @@ test_color(std::string ofile, auto spectrum)
 
 int main()
 {
-  auto spectrum = svg::ciecam02_palette;
+  auto spectrum = izzi::ciecam02_palette;
   test_color("color-palette-source-ciecam02", spectrum);
 
   auto spectrums(spectrum);
-  std::sort(spectrums.begin(), spectrums.end(), svg::color_qf_lt);
+  std::sort(spectrums.begin(), spectrums.end(), izzi::color_qf_lt);
   std::reverse(spectrums.begin(), spectrums.end());
   test_color("color-palette-source-ciecam02-sorted", spectrums);
   return 0;

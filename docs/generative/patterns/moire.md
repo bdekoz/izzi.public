@@ -6,7 +6,7 @@ Header: `src/izzi-svg-moire.h` (1698 lines).
 
 ## API surface
 
-- `svg::moire::point`, `path`, `api_version = "izzi-moire-1"`,
+- `izzi::moire::point`, `path`, `api_version = "izzi-moire-1"`,
   `geometry_provenance`.
 - Enums: `render_profile`, `field_kind`, `degeneration`, `blend_mode`,
   `diagnostic_severity`; `diagnostic`.

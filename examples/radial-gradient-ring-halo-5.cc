@@ -2,7 +2,7 @@
 #include "izzi-svg.h"
 
 using namespace std;
-using namespace svg;
+using namespace izzi;
 
 
 color bkgklr = color::wcag_lgray;

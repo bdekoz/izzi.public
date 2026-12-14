@@ -9,9 +9,9 @@ brings the following operations together.
 
 | Task | Input and result | Example |
 | --- | --- | --- |
-| Locate a mark | A pair of coordinates in `svg::point_2t` gives the center of a circle or an endpoint of a line. | [Point types](../html/izzi-points_8h.html) |
+| Locate a mark | A pair of coordinates in `izzi::point_2t` gives the center of a circle or an endpoint of a line. | [Point types](../html/izzi-points_8h.html) |
 | Trace a curve | A rolling circle produces sampled points or SVG path data. An oscillator can write path data directly. | [Roulette](patterns/roulette.md) · [Harmonograph](patterns/harmonograph.md) |
-| Close a boundary | `svg::make_polygon` joins an ordered range of vertices and closes the last edge. | [Polygon builders](../html/izzi-polygons_8h.html) · [Triangle fills](patterns/radial.md#triangle-fills) |
+| Close a boundary | `izzi::make_polygon` joins an ordered range of vertices and closes the last edge. | [Polygon builders](../html/izzi-polygons_8h.html) · [Triangle fills](patterns/radial.md#triangle-fills) |
 | Draw a solid | A catalog ID or a mesh supplies the vertices and faces. Select a camera for a view or unfold the faces for a net. | [Polyhedral geometry](geometry.md#header-names-and-call-sites) · [Interactive atlas](../../outputs/polyhedral-atlas/index.html) · [Print PDF](../../outputs/polyhedral-atlas/polyhedral-atlas.pdf) |
 
 ## From three points to a solid
@@ -28,7 +28,7 @@ a tetrahedron, a solid with four triangular faces. It has its own 3D vertices.
 
 int main()
 {
-  using namespace svg;
+  using namespace izzi;
   svg_element page("generative_forms", {420, 140});
   const style ink{color::white, 0, color::black, 1, 2};
   vrange triangle{{70, 20}, {20, 115}, {120, 115}};

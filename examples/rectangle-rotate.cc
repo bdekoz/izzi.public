@@ -7,7 +7,7 @@ void
 test_rectangles(std::string ofile)
 {
   using namespace std;
-  using namespace svg;
+  using namespace izzi;
   using atype = svg_element::atype;
 
   area<> a = k::letter_096_v;

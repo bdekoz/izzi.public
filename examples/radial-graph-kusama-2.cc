@@ -3,7 +3,7 @@
 
 
 using namespace std;
-using namespace svg;
+using namespace izzi;
 
 
 namespace {
@@ -21,7 +21,7 @@ init_render_state()
   rrange = { 0, 359 };
 
   // Default layer selections are  vector, glyph and text.
-  using select = svg::select;
+  using select = izzi::select;
   const select dviz = select::glyph | select::vector | select::text;
 
   // Set empty identifiers (aka "") to default layer selection and style.
@@ -33,9 +33,9 @@ void
 test_text(std::string ofile)
 {
   using namespace std;
-  using namespace svg;
+  using namespace izzi;
 
-  area<> a = svg::k::square8bis_096;
+  area<> a = izzi::k::square8bis_096;
   svg_element obj(ofile, a);
 
   typography typo = k::apercu_typo;
@@ -56,14 +56,14 @@ test_text(std::string ofile)
   const int radius = 16; // 50 if engc
   auto rspace = radius / 5;
 
-  svg::set_label_spaces(12); // For 6 point, space 6 min, all but pose 18
-  svg::set_min_ring_size(2); // For 6 point
-  svg::set_min_satellite_distance(2.85);
+  izzi::set_label_spaces(12); // For 6 point, space 6 min, all but pose 18
+  izzi::set_min_ring_size(2); // For 6 point
+  izzi::set_min_satellite_distance(2.85);
 
   // Direction glyph.
   if (true)
     {
-      style stylarc = svg::k::b_style;
+      style stylarc = izzi::k::b_style;
       stylarc.set_colors(color::wcag_lgray);
       stylarc._M_stroke_size = 1;
       const auto rrangeold = set_radial_range(20, 340);
@@ -78,7 +78,7 @@ test_text(std::string ofile)
     }
 
   // Put together data set.
-  svg::id_value_umap ivm;
+  izzi::id_value_umap ivm;
   ivm.insert(make_pair("a", 1));
   ivm.insert(make_pair("b", 2));
   ivm.insert(make_pair("c", 3));

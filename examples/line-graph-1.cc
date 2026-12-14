@@ -5,10 +5,10 @@
 // static local
 namespace {
 
-  //const svg::area<> a = { 1920, 1080 };
-const svg::area<> a = { 900, 600 };
-svg::svg_element obj("line-graph-1", a);
-svg::point_2t cp = obj.center_point();
+  //const izzi::area<> a = { 1920, 1080 };
+const izzi::area<> a = { 900, 600 };
+izzi::svg_element obj("line-graph-1", a);
+izzi::point_2t cp = obj.center_point();
 
 }
 
@@ -16,7 +16,7 @@ void
 test_chart()
 {
   using namespace std;
-  using namespace svg;
+  using namespace izzi;
 
   // WCAG Black/White/Gray
   const style styl1 = { color::wcag_lgray, 0.0, color::wcag_lgray, 1.0, 3 };
@@ -31,9 +31,9 @@ test_chart()
   const string f1("timestamp");
   const string f2("percent");
 
-  //svg::select glayers { select::ticks | select::axis };
-  //svg::select glayers { select::ticks | select::vector };
-  svg::select glayers { select::vector };
+  //izzi::select glayers { select::ticks | select::axis };
+  //izzi::select glayers { select::ticks | select::vector };
+  izzi::select glayers { select::vector };
 
   // Deserialize data.
   vrange vr1 = deserialize_json_array_object_field_n(jfile, afx, f1, f2);
@@ -59,7 +59,7 @@ test_chart()
 
 int main()
 {
-  svg::make_markers(obj);
+  izzi::make_markers(obj);
   test_chart();
   return 0;
 }

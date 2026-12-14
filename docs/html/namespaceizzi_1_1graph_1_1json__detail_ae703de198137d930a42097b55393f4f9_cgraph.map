@@ -1,0 +1,15 @@
+<map id="izzi::graph::json_detail::write_flow_data" name="izzi::graph::json_detail::write_flow_data">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,56,152,93"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi_1_1graph_1_1json__detail.html#ae59280d9b476529ec4c5da7c5f74d5fe" title=" " alt="" coords="394,26,540,62"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="106,53,148,30,199,11,248,4,299,4,347,10,393,21,388,22,346,15,298,9,249,9,200,16,151,34,109,58"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi_1_1graph_1_1json__detail.html#ae0c462a72b5a4114af7792b47bee3a1e" title=" " alt="" coords="200,26,346,62"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="152,60,187,57,182,59,153,66"/>
+<area shape="rect" id="Node000004" href="$namespaceizzi_1_1graph_1_1json__detail.html#aaab3b271da0861925fd331040321a028" title=" " alt="" coords="394,87,540,124"/>
+<area shape="poly" id="edge8_Node000001_Node000004" title=" " alt="" coords="108,91,151,115,200,133,249,140,298,140,346,134,388,128,393,128,347,139,299,145,248,146,199,139,148,120,107,96"/>
+<area shape="rect" id="Node000005" href="$namespaceizzi_1_1graph_1_1json__detail.html#a0c943c399d513a3590464d4cc4179533" title=" " alt="" coords="200,87,346,124"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="152,84,187,91,182,92,152,89"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="346,41,381,44,376,44,347,47"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="334,60,395,82,389,82,333,65"/>
+<area shape="poly" id="edge6_Node000005_Node000002" title=" " alt="" coords="333,84,389,68,395,67,334,89"/>
+<area shape="poly" id="edge7_Node000005_Node000004" title=" " alt="" coords="347,103,381,105,376,105,347,108"/>
+</map>

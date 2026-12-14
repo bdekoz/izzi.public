@@ -1,0 +1,4 @@
+<map id="izzi::wave::beach::make_path" name="izzi::wave::beach::make_path">
+<area shape="rect" id="Node000001" title="Emit SVG path data for izzi::make_path(). A blank patch yields an empty string." alt="" coords="5,29,132,66"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="44,28,42,20,46,11,55,5,69,3,83,5,93,14,87,14,81,10,68,8,57,10,50,14,48,20,49,29"/>
+</map>

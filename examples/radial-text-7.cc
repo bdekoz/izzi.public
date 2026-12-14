@@ -4,7 +4,7 @@ void
 test_arc(std::string ofile)
 {
   using namespace std;
-  using namespace svg;
+  using namespace izzi;
 
   //  typography typo = k::apercu_typo;
   typography typo = k::hyperl_typo;

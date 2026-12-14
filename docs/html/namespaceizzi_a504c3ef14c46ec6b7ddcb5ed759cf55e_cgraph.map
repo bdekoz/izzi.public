@@ -1,0 +1,4 @@
+<map id="izzi::swarm_lattice_address" name="izzi::swarm_lattice_address">
+<area shape="rect" id="Node000001" title="Integer coordinates, independent of floating point canonicalization." alt="" coords="5,29,128,66"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="43,28,41,20,44,11,53,5,67,3,81,5,90,14,85,14,79,10,66,8,55,10,49,14,46,20,48,29"/>
+</map>

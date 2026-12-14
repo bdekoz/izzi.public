@@ -1,0 +1,12 @@
+<map id="izzi::group_element::start_element" name="izzi::group_element::start_element">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,61,134,98"/>
+<area shape="rect" id="Node000002" href="$group__elements.html#a10b09fbfa1dcf982d5df0bf442e53fe5" title=" " alt="" coords="201,5,326,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="133,59,189,45,184,47,135,64"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi.html#a6b973e4796232ac01bd54aaa26a9cff5" title="Convert point_2t to string." alt="" coords="421,40,515,64"/>
+<area shape="poly" id="edge5_Node000001_Node000003" title=" " alt="" coords="134,73,406,53,405,59,134,78"/>
+<area shape="rect" id="Node000004" href="$namespaceizzi.html#ab92881901dcfe07f39368ec8a6fa7362" title="Escape unescaped data for a double&#45;quoted XML attribute value." alt="" coords="182,117,345,141"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="134,93,202,112,197,114,134,99"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="326,29,408,43,403,44,326,35"/>
+<area shape="rect" id="Node000005" href="$namespaceizzi_1_1detail.html#a55b8b485b381040b925e7434b5e45f94" title="Escape unescaped character data at its XML serialization boundary. Existing entity spellings are data..." alt="" coords="393,117,543,141"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="345,126,380,129,375,129,345,132"/>
+</map>

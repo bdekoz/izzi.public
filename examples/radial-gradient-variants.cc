@@ -9,7 +9,7 @@ void
 test_radial_gradient(std::string ofile)
 {
   using namespace std;
-  using namespace svg;
+  using namespace izzi;
 
   const auto offset = 100;
 

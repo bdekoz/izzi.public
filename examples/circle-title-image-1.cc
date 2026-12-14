@@ -1,12 +1,12 @@
 #include "izzi-svg.h"
 
-using namespace svg;
+using namespace izzi;
 
 void
 test_tooltip(svg_element& obj)
 {
   using namespace std;
-  using namespace svg;
+  using namespace izzi;
 
   point_2t cp = obj.center_point();
   auto [ x, y ] = cp;

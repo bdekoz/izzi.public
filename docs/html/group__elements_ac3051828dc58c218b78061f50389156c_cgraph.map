@@ -1,0 +1,17 @@
+<map id="izzi::group_element::start_element" name="izzi::group_element::start_element">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,89,134,126"/>
+<area shape="rect" id="Node000002" href="$group__elements.html#a10b09fbfa1dcf982d5df0bf442e53fe5" title=" " alt="" coords="182,5,306,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="108,87,192,47,189,51,111,91"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi.html#a6b973e4796232ac01bd54aaa26a9cff5" title="Convert point_2t to string." alt="" coords="391,40,485,64"/>
+<area shape="poly" id="edge8_Node000001_Node000003" title=" " alt="" coords="134,95,376,58,375,64,135,101"/>
+<area shape="rect" id="Node000004" href="$group__elements.html#ada2c56e210f80f1255ea67e6c0095465" title=" " alt="" coords="182,117,306,154"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="134,115,169,123,164,124,134,121"/>
+<area shape="rect" id="Node000006" href="$namespaceizzi.html#ab92881901dcfe07f39368ec8a6fa7362" title="Escape unescaped data for a double&#45;quoted XML attribute value." alt="" coords="570,152,734,176"/>
+<area shape="poly" id="edge7_Node000001_Node000006" title=" " alt="" coords="98,124,137,146,182,164,280,180,380,185,474,182,552,178,558,178,474,188,380,191,279,186,181,169,135,151,97,129"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="306,30,379,42,373,43,307,35"/>
+<area shape="rect" id="Node000005" href="$group__elements.html#a775ed6b2fd051d8b548446c57ff97c22" title="Common transforms include rotate(180)." alt="" coords="354,117,522,154"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="306,133,341,135,336,136,307,138"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="523,144,558,151,552,151,523,149"/>
+<area shape="rect" id="Node000007" href="$namespaceizzi_1_1detail.html#a55b8b485b381040b925e7434b5e45f94" title="Escape unescaped character data at its XML serialization boundary. Existing entity spellings are data..." alt="" coords="782,152,932,176"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="734,161,769,164,763,164,734,166"/>
+</map>

@@ -1,0 +1,9 @@
+<map id="izzi::make_rolling_ribbon" name="izzi::make_rolling_ribbon">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,47,120,84"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi.html#aad49a92349cbe03cc81d5c40c26cc893" title=" " alt="" coords="168,5,289,29"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="119,46,173,33,168,35,121,51"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi.html#a184a2189b9a2c299c7758f04f6aed108" title="Helper: Normalize a vector tuple." alt="" coords="178,53,279,77"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="120,63,164,64,159,66,120,68"/>
+<area shape="rect" id="Node000004" href="$namespaceizzi.html#ae2114f32fb92b67d0c622bf94e5c0ecd" title=" " alt="" coords="172,101,284,125"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="120,79,173,96,168,97,120,84"/>
+</map>

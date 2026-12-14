@@ -1,0 +1,7 @@
+<map id="izzi::video_glitch::from_guilloche_lines" name="izzi::video_glitch::from_guilloche_lines">
+<area shape="rect" id="Node000001" title="Line&#45;only adapter: native fills become outlines; circles are sampled with a bounded chord error...." alt="" coords="5,36,145,73"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi_1_1video__glitch.html#a0996bea13eb15ebdc86e82269ddeb618" title=" " alt="" coords="193,5,305,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="144,39,180,35,175,37,146,45"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi_1_1video__glitch.html#af7d0bd2d8e8f34d175cd978a71888bf4" title=" " alt="" coords="193,67,305,103"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="145,64,180,72,175,73,145,69"/>
+</map>

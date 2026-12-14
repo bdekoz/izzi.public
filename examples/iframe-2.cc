@@ -5,9 +5,9 @@ void
 test_iframe(std::string ofile)
 {
   using namespace std;
-  using namespace svg;
+  using namespace izzi;
 
-  svg_element obj(ofile, svg::k::letter_096_v);
+  svg_element obj(ofile, izzi::k::letter_096_v);
   auto cp = obj.center_point();
 
   area<> ai = {4032, 3024}; // image pixel size

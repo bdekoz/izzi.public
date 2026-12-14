@@ -3,9 +3,9 @@
 
 // static local
 namespace {
-const svg::area<> a = { 1920, 1080 };
-svg::svg_element obj("markers-3", a);
-svg::point_2t cp = obj.center_point();
+const izzi::area<> a = { 1920, 1080 };
+izzi::svg_element obj("markers-3", a);
+izzi::point_2t cp = obj.center_point();
 const auto [ cx, cy ] = cp;
 
 const auto spacer = 150;
@@ -13,10 +13,10 @@ const auto spacer = 150;
 
 
 void
-test_markers(const double x, const double y, const svg::style styl)
+test_markers(const double x, const double y, const izzi::style styl)
 {
   using namespace std;
-  using namespace svg;
+  using namespace izzi;
 
   const double radius = 250;
 
@@ -32,7 +32,7 @@ test_markers(const double x, const double y, const svg::style styl)
 
 int main()
 {
-  using namespace svg;
+  using namespace izzi;
 
   const style stylo = { color::wcag_lgray, 0.0, color::wcag_lgray, 1.0, 2 };
   test_markers(cx * .5, cy, stylo);

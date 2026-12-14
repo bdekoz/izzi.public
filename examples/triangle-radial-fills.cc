@@ -6,31 +6,31 @@
 #include <iostream>
 #include <numbers>
 
-namespace tf = svg::triangle_fills;
+namespace tf = izzi::triangle_fills;
 
 namespace {
-constexpr svg::color_qi ink{35, 54, 61}, teal{43, 137, 134}, ochre{214, 154, 72};
-constexpr svg::color_qi coral{185, 82, 62}, paper{249, 246, 237};
+constexpr izzi::color_qi ink{35, 54, 61}, teal{43, 137, 134}, ochre{214, 154, 72};
+constexpr izzi::color_qi coral{185, 82, 62}, paper{249, 246, 237};
 
-svg::group_element
+izzi::group_element
 flat_plan(const tf::drawing& faces, bool two_inks = false)
 {
-  return tf::render(faces, [=](svg::path_element& path, const tf::projected_face& face) {
+  return tf::render(faces, [=](izzi::path_element& path, const tf::projected_face& face) {
     const auto pen = two_inks && face.id == 1 ? coral : ink;
-    path.add_style({svg::color::none, 0, pen, 1, 1.15});
+    path.add_style({izzi::color::none, 0, pen, 1, 1.15});
   });
 }
 
-svg::group_element
-relief_print(const tf::drawing& faces, svg::color_qi pigment, bool two_inks = false)
+izzi::group_element
+relief_print(const tf::drawing& faces, izzi::color_qi pigment, bool two_inks = false)
 {
   const auto light = izzi::polyhedra::unit({-0.55, 0.55, 0.7});
-  return tf::render(faces, [&](svg::path_element& path, const tf::projected_face& face) {
+  return tf::render(faces, [&](izzi::path_element& path, const tf::projected_face& face) {
     const auto base = two_inks && face.id == 1 ? coral : pigment;
     const double facing = two_inks && face.normal[2] < 0 ? -1.0 : 1.0;
     const double diffuse = std::clamp(facing * izzi::polyhedra::dot(face.normal, light), -1.0, 1.0);
-    const auto shade = svg::combine_color_qi(ink, 0.65 - 0.35*diffuse, base, 1 + diffuse);
-    const auto fill = svg::combine_color_qi(shade, 1, paper, 0.38 * std::max(diffuse, 0.0));
+    const auto shade = izzi::combine_color_qi(ink, 0.65 - 0.35*diffuse, base, 1 + diffuse);
+    const auto fill = izzi::combine_color_qi(shade, 1, paper, 0.38 * std::max(diffuse, 0.0));
     path.add_style({fill, 1, ink, 1, 0.85});
   });
 }
@@ -92,7 +92,7 @@ void write_plate(std::ostream& out)
   // Every facet references the same user-space paint server.
   out << "<g stroke=\"#23363d\" stroke-width=\"0.6\">\n";
   out << tf::render(tf::project(tf::lattice_relief{3, 0, 1}, {{275, 637}, 80}),
-                    [](svg::path_element& path, const tf::projected_face&) {
+                    [](izzi::path_element& path, const tf::projected_face&) {
                       path.add_fill("wash");
                     }).str() << "</g>\n";
   out << "<rect x=\"471\" y=\"609\" width=\"238\" height=\"54\" fill=\"url(#crown-band)\"/>\n";

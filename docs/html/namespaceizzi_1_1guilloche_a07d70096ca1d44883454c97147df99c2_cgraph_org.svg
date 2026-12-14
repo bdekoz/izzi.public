@@ -1708,9 +1708,9 @@
 <!-- Node64 -->
 <g id="Node000064" class="node">
 <title>Node64</title>
-<g id="a_Node000064"><a xlink:href="namespacesvg.html#acb09147a4660e9ed01ecf52561143042" target="_top" xlink:title="Sample an automatically closed epi&#45; or hypotrochoid.">
-<polygon fill="white" stroke="#666666" points="755,-585.74 653.5,-585.74 653.5,-567.99 755,-567.99 755,-585.74"/>
-<text xml:space="preserve" text-anchor="middle" x="704.25" y="-574.14" font-family="SourceSans" font-size="8.00">svg::sample_roulette</text>
+<g id="a_Node000064"><a xlink:href="namespaceizzi.html#a597faa58a146594578a25b05ea8e3c0e" target="_top" xlink:title="Sample an automatically closed epi&#45; or hypotrochoid.">
+<polygon fill="white" stroke="#666666" points="754.62,-585.74 653.88,-585.74 653.88,-567.99 754.62,-567.99 754.62,-585.74"/>
+<text xml:space="preserve" text-anchor="middle" x="704.25" y="-574.14" font-family="SourceSans" font-size="8.00">izzi::sample_roulette</text>
 </a>
 </g>
 </g>

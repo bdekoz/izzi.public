@@ -1,0 +1,7 @@
+<map id="izzi::line_element::start_element" name="izzi::line_element::start_element">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,123,42"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi.html#ab92881901dcfe07f39368ec8a6fa7362" title="Escape unescaped data for a double&#45;quoted XML attribute value." alt="" coords="171,12,334,36"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="123,21,157,23,152,24,123,26"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi_1_1detail.html#a55b8b485b381040b925e7434b5e45f94" title="Escape unescaped character data at its XML serialization boundary. Existing entity spellings are data..." alt="" coords="382,12,532,36"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="334,21,369,24,364,24,334,26"/>
+</map>

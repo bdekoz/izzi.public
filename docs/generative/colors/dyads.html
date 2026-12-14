@@ -111,7 +111,7 @@ function show() {
   get("source").textContent = (label ? label + " · " : "") +
                               (source === metadata.generator ? "Generated with " : "Saved on ") +
                               source + (swapped ? " · reversed preview" : "");
-  get("code").textContent = "constexpr svg::color_dyad dyad{\n" +
+  get("code").textContent = "constexpr izzi::color_dyad dyad{\n" +
                             "  .background = {" + rgb(bg) + "},\n" +
                             "  .foreground = {" + rgb(fg) + "}\n};";
   get("copy").textContent = "Copy C++";

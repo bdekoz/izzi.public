@@ -1,3 +1,53 @@
 <map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
-<area shape="rect" id="Node000000" href="$structizzi_1_1film__decay__detail_1_1blister.html" title=" " alt="" coords="5,5,147,42"/>
+<area shape="rect" id="Node000000" href="$group__elements.html#structizzi_1_1element__base" title="Abstract base class for all SVG Elements." alt="" coords="5,413,130,437"/>
+<area shape="rect" id="Node000001" href="$group__elements.html#structizzi_1_1circle__element" title=" " alt="" coords="185,5,312,29"/>
+<area shape="poly" id="edge1_Node000000_Node000001" title=" " alt="" coords="66,398,69,327,84,232,98,180,117,130,143,82,176,39,195,27,192,32,180,43,147,85,122,132,103,182,89,233,75,328,71,398"/>
+<area shape="rect" id="Node000002" href="$group__elements.html#structizzi_1_1defs__element" title=" " alt="" coords="188,53,309,77"/>
+<area shape="poly" id="edge2_Node000000_Node000002" title=" " alt="" coords="67,397,73,335,90,252,104,208,123,164,146,124,176,87,195,75,192,80,179,91,151,127,127,167,109,210,95,253,79,335,72,398"/>
+<area shape="rect" id="Node000006" href="$group__elements.html#structizzi_1_1desc__element" title=" " alt="" coords="187,101,310,125"/>
+<area shape="poly" id="edge6_Node000000_Node000006" title=" " alt="" coords="69,397,78,343,96,273,128,200,150,165,176,135,196,123,193,128,179,139,154,169,133,202,101,275,83,344,74,398"/>
+<area shape="rect" id="Node000007" href="$group__elements.html#structizzi_1_1filter__element" title=" " alt="" coords="187,149,310,173"/>
+<area shape="poly" id="edge7_Node000000_Node000007" title=" " alt="" coords="71,397,83,351,103,294,133,235,153,207,176,183,197,171,194,176,179,187,157,211,138,238,108,296,88,353,77,398"/>
+<area shape="rect" id="Node000008" href="$group__elements.html#structizzi_1_1foreign__element" title=" " alt="" coords="181,197,316,221"/>
+<area shape="poly" id="edge8_Node000000_Node000008" title=" " alt="" coords="74,398,89,361,110,316,139,271,176,231,199,219,195,224,179,235,143,274,115,319,94,363,80,399"/>
+<area shape="rect" id="Node000012" href="$group__elements.html#structizzi_1_1group__element" title=" " alt="" coords="184,245,312,269"/>
+<area shape="poly" id="edge12_Node000000_Node000012" title=" " alt="" coords="80,398,118,339,145,307,176,279,201,268,197,272,179,283,149,310,122,342,84,401"/>
+<area shape="rect" id="Node000013" href="$group__elements.html#structizzi_1_1image__element" title=" " alt="" coords="183,293,314,317"/>
+<area shape="poly" id="edge13_Node000000_Node000013" title=" " alt="" coords="88,401,127,363,176,327,204,316,201,320,179,331,130,367,92,404"/>
+<area shape="rect" id="Node000014" href="$group__elements.html#structizzi_1_1line__element" title=" " alt="" coords="190,341,307,365"/>
+<area shape="poly" id="edge14_Node000000_Node000014" title=" " alt="" coords="107,404,177,375,211,364,208,367,179,380,111,408"/>
+<area shape="rect" id="Node000015" href="$group__elements.html#structizzi_1_1link__element" title=" " alt="" coords="190,389,306,413"/>
+<area shape="poly" id="edge15_Node000000_Node000015" title=" " alt="" coords="143,413,192,407,188,411,146,417"/>
+<area shape="rect" id="Node000016" href="$group__elements.html#structizzi_1_1marker__element" title=" " alt="" coords="181,437,316,461"/>
+<area shape="poly" id="edge16_Node000000_Node000016" title=" " alt="" coords="144,433,183,439,178,442,146,438"/>
+<area shape="rect" id="Node000017" href="$group__elements.html#structizzi_1_1path__element" title=" " alt="" coords="187,485,310,509"/>
+<area shape="poly" id="edge17_Node000000_Node000017" title=" " alt="" coords="109,441,179,471,212,484,207,486,177,476,110,447"/>
+<area shape="rect" id="Node000018" href="$group__elements.html#structizzi_1_1polygon__element" title=" " alt="" coords="178,533,319,557"/>
+<area shape="poly" id="edge18_Node000000_Node000018" title=" " alt="" coords="89,446,130,483,179,519,205,532,200,534,176,523,127,487,90,451"/>
+<area shape="rect" id="Node000019" href="$group__elements.html#structizzi_1_1polyline__element" title=" " alt="" coords="178,581,318,605"/>
+<area shape="poly" id="edge19_Node000000_Node000019" title=" " alt="" coords="82,448,122,509,149,540,179,567,201,580,196,581,176,571,145,544,118,512,82,454"/>
+<area shape="rect" id="Node000020" href="$group__elements.html#structizzi_1_1rect__element" title=" " alt="" coords="190,629,307,653"/>
+<area shape="poly" id="edge20_Node000000_Node000020" title=" " alt="" coords="77,449,94,488,115,532,143,576,179,615,200,628,194,629,176,619,139,580,110,534,89,490,77,454"/>
+<area shape="rect" id="Node000021" href="$group__elements.html#structizzi_1_1script__element" title=" " alt="" coords="185,677,312,701"/>
+<area shape="poly" id="edge21_Node000000_Node000021" title=" " alt="" coords="74,450,88,498,108,554,138,613,157,640,179,663,198,676,193,677,176,667,153,643,133,616,103,557,83,499,74,455"/>
+<area shape="rect" id="Node000022" href="$group__elements.html#structizzi_1_1svg__element" title=" " alt="" coords="190,725,306,749"/>
+<area shape="poly" id="edge22_Node000000_Node000022" title=" " alt="" coords="72,450,83,506,101,576,133,648,154,682,179,711,197,725,192,725,176,715,150,685,128,651,96,578,78,507,71,455"/>
+<area shape="rect" id="Node000023" href="$group__elements.html#structizzi_1_1text__element" title=" " alt="" coords="190,773,307,797"/>
+<area shape="poly" id="edge23_Node000000_Node000023" title=" " alt="" coords="70,450,79,515,95,597,109,641,127,684,151,724,179,759,197,773,191,773,176,763,146,727,123,686,104,643,90,598,73,516,70,455"/>
+<area shape="rect" id="Node000025" href="$group__elements.html#structizzi_1_1title__element" title=" " alt="" coords="189,821,308,845"/>
+<area shape="poly" id="edge25_Node000000_Node000025" title=" " alt="" coords="69,450,75,523,89,617,103,668,122,718,147,766,180,807,196,821,191,820,176,811,143,768,117,721,98,670,84,619,69,523,68,455"/>
+<area shape="rect" id="Node000003" href="$group__elements.html#structizzi_1_1gradient__element" title=" " alt="" coords="369,53,512,77"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="323,63,371,64,366,67,325,67"/>
+<area shape="rect" id="Node000004" href="$group__elements.html#structizzi_1_1linear__gradient" title="Linear gradients https://developer.mozilla.org/en&#45;US/docs/Web/SVG/Element/linearGradient." alt="" coords="562,29,692,53"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="526,52,564,48,559,51,529,56"/>
+<area shape="rect" id="Node000005" href="$group__elements.html#structizzi_1_1radial__gradient" title="Circular gradients https://developer.mozilla.org/en&#45;US/docs/Web/SVG/Element/radialGradient." alt="" coords="562,77,692,101"/>
+<area shape="poly" id="edge5_Node000003_Node000005" title=" " alt="" coords="526,74,564,80,559,82,528,79"/>
+<area shape="rect" id="Node000009" href="$group__elements.html#structizzi_1_1iframe__element" title="iframe HTML object embedded in SVG container. NB: HTML elements video/audio/iframe/canvas can be used..." alt="" coords="374,149,507,173"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="312,191,392,172,388,175,315,195"/>
+<area shape="rect" id="Node000010" href="$group__elements.html#structizzi_1_1object__element" title="HTML object embedded in SVG container. Unlike image_elements, object_elements are not locked down for..." alt="" coords="375,197,506,221"/>
+<area shape="poly" id="edge10_Node000008_Node000010" title=" " alt="" coords="330,207,377,208,372,211,333,212"/>
+<area shape="rect" id="Node000011" href="$group__elements.html#structizzi_1_1video__element" title="video HTML object embedded in SVG container. NB: HTML elements video/audio/iframe/canvas can be used ..." alt="" coords="377,245,504,269"/>
+<area shape="poly" id="edge11_Node000008_Node000011" title=" " alt="" coords="313,223,393,243,388,246,315,228"/>
+<area shape="rect" id="Node000024" href="$group__elements.html#structizzi_1_1text__path__element" title=" " alt="" coords="367,773,514,797"/>
+<area shape="poly" id="edge24_Node000023_Node000024" title=" " alt="" coords="323,783,369,785,364,785,323,788"/>
 </map>

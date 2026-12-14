@@ -4,9 +4,9 @@ void
 test_iframe(std::string ofile)
 {
   using namespace std;
-  using namespace svg;
+  using namespace izzi;
 
-  svg_element obj(ofile, svg::k::letter_096_v);
+  svg_element obj(ofile, izzi::k::letter_096_v);
 
   area<> ai = {403, 302};    
   const string isrc = "image/floor-angle-shadow-blur.jpg";

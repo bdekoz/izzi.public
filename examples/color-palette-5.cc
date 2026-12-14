@@ -4,9 +4,9 @@ void
 test_color_spectrum(std::string ofile)
 {
   using namespace std;
-  using namespace svg;
+  using namespace izzi;
 
-  area<> a = svg::k::square8bisb_096_v;
+  area<> a = izzi::k::square8bisb_096_v;
   svg_element obj(ofile, a);
 
   svg_element emb = display_color_qis(active_spectrum(), a, k::default_typo);

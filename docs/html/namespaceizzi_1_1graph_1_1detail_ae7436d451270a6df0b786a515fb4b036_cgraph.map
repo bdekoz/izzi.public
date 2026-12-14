@@ -1,0 +1,10 @@
+<map id="izzi::graph::detail::validate_radial_spec" name="izzi::graph::detail::validate_radial_spec">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,61,146,98"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi_1_1graph_1_1detail.html#a101c375bf32ae015b44f2c911594b099" title=" " alt="" coords="194,5,312,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="135,58,181,46,176,48,137,63"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi_1_1graph_1_1detail.html#ac541367ea045f092829f9c0101ed2a34" title=" " alt="" coords="360,89,478,126"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="146,83,346,99,343,104,146,88"/>
+<area shape="rect" id="Node000004" href="$namespaceizzi_1_1graph_1_1detail.html#a786ab49bd11c9b3db626e3e68af6f845" title=" " alt="" coords="194,117,312,154"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="136,96,181,112,176,113,136,101"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="312,123,342,121,347,120,313,128"/>
+</map>

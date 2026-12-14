@@ -1,0 +1,7 @@
+<map id="izzi::roulette_detail::path_from_points" name="izzi::roulette_detail::path_from_points">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,36,131,73"/>
+<area shape="rect" id="Node000002" href="$namespaceizzi.html#a56668bd1e5eaec62439c6bb12ecfee45" title="Make single path segment." alt="" coords="179,5,315,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="130,41,166,37,161,39,132,46"/>
+<area shape="rect" id="Node000003" href="$namespaceizzi_1_1roulette__detail.html#a78e33682efb2670580ad4d4307768272" title=" " alt="" coords="184,67,310,103"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="131,62,171,71,166,72,131,68"/>
+</map>
