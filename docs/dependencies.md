@@ -16,6 +16,27 @@ at render time.
 | Build or check shadow fonts | Python with `venv` and pip, the pinned fontTools, Pillow and skia-pathops packages, and HarfBuzz’s `hb-shape`. The Make recipes prepare the Python environment. [Build and verify all three editions](workflow/visual/tool_shadow_type.md#rebuild-and-verify) |
 | Documentation release checks and API reference | GNU Make, CMake, Python 3 and a C++20 compiler for the guide examples. The API reference uses Doxygen 1.16.1 and Graphviz. The small noon specimens can be viewed in a browser and regenerated with fontTools and the three shipped 13:00 OTFs. [Release checks and API generation](building.md#documentation-checks-and-api-generation) · [Noon specimens](workflow/visual/tool_shadow_type.md#compare-the-noon-shadows) |
 
+### Reproducing the Dutch Stage 7 font
+
+`make check` compares the rebuilt font, glyphs and specimens byte for byte
+with the archived files. Different GEOS versions can change the outlines.
+The December release used Python 3.11, NumPy 2.0.2, Pillow 12.3.0,
+fontTools 4.62.1 and Shapely 2.1.2 with GEOS 3.13.1 for this test.
+The builder also loads the system HarfBuzz library.
+
+By default the test uses the same Python as the rest of CTest. To use a
+separate environment for the font, set its interpreter when configuring
+the build. The main interpreter still needs CairoSVG for the media tests.
+
+```sh
+python3.11 -m venv build/font-env
+build/font-env/bin/python -m pip install numpy==2.0.2 Pillow==12.3.0 \
+  fonttools==4.62.1 shapely==2.1.2
+cmake -S . -B build/cmake -DBUILD_TESTING=ON \
+  -DIZZI_DUTCH_FONT_PYTHON_EXECUTABLE="$PWD/build/font-env/bin/python"
+make check
+```
+
 ## PDF manual
 
 The [PDF build](building.md#pdf-manual) uses GNU Make, Git, the API tools

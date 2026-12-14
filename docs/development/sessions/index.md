@@ -10,7 +10,7 @@ Choose a month to find a dated brief, plan or result. For the latest work on a s
 
 | Day | Records |
 | ---: | --- |
-| 13 | [Accessible color dyads](20261213.color-randoma11y-api-palette.md) · [Documentation review 5](20261213.documentation_review_5_restructure.md) · [Review 6 · C++ namespaces](20261213.documentation_review_6_namespaces.md) · [Review 7 · Doxygen and PDF Make rules](20261213.documentation_review_7_make_rules.md) |
+| 13 | [Izzi v5.20261213 release](20261213.release.md) · [Accessible color dyads](20261213.color-randoma11y-api-palette.md) · [Documentation review 5](20261213.documentation_review_5_restructure.md) · [Review 6 · C++ namespaces](20261213.documentation_review_6_namespaces.md) · [Review 7 · Doxygen and PDF Make rules](20261213.documentation_review_7_make_rules.md) |
 | 12 | [DeepSeek Flash on Ord](20261212.model_deepseek_flash_explore_v2.md) |
 | 11 | [Documentation review 4](20261211.documentation_review_4_restructure.md) · [Kusama controls v2](20261211.line_graph_hover_ux_kusama_v2.md) · [Wave families](20261211.wave_patterns_unified.md) · [Wave family plan](20261211.wave_patterns_unified_v1_plan.md) · [Former Hamonshū address](../../generative/patterns/hamonshu.md) |
 | 10 | [Botanical v4 audit](20261210.botanical_revisited_v4.md) · [Saguaro growth](20261210.botanical_v3_saguaro_revisited.md) · [Documentation review 3](20261210.documentation_review_3.md) · [Vertical podcast shorts](20261210.video_podcast_to_shorts.md) |

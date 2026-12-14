@@ -1,28 +1,94 @@
 # Changelog
 
-## Unreleased
+## v5.20261213 — 2026-12-13
 
-- Moved the C++ API from `svg::` to `izzi::`, including graph layout,
-  drawing and color. Request Izzi 5 and rebuild all consumers. Header
-  names and the CMake target are unchanged. The optional
-  `izzi-compat-svg.h` supports the previous spelling during migration.
-  [Migration guide](docs/installing.md#migrating-from-izzi-4)
+Izzi 5 brings drawing, geometry, color and graph layout into one C++
+namespace. You can now build a solid, unfold it for print and trace a
+pattern across its faces using the same mesh. The [polyhedral atlas](outputs/polyhedral-atlas/index.html)
+lets you rotate a model beside its flat net or face diagram.
 
-- Added `izzi::color_dyad` and offline RandomA11y foreground lookup for all 554 distinct palette and named colors. `make_randoma11y_pairs` finds additional high-contrast foregrounds across 24-bit RGB. [Color guide](docs/generative/colors/index.md#color-dyads) · [Browse the pairs](docs/generative/colors/dyads.html) · [Ten foregrounds on Asama blue](examples/color-dyads-ten.cc)
+### Upgrading from Izzi 4
 
-- Added checked multi-loop faces, opaque projection with visible edge intervals, and printable nets from directed hinge trees. Overlap errors identify both faces. [C++ guide](docs/generative/geometry.md#header-names-and-call-sites) · [New atlas plates](outputs/polyhedral-atlas/polyhedral-atlas.pdf#page=40)
+**The namespace change breaks binary compatibility.** Request
+`find_package(izzi 5 CONFIG REQUIRED)`, change the leading `svg::` to
+`izzi::` and rebuild every object and library that uses Izzi types.
+For example, `svg::graph::graph_document` becomes `izzi::graph::graph_document`.
+Keep your existing public headers, C++20 settings and `izzi::izzi` CMake target.
 
-- Added the Córdoba semicircle grille and Marrakech sixteen-petal rosette, bounded girih, Penrose and Ammann–Beenker patches, and clipping with paired physical-edge signatures on triangular nets. [Study, examples and C++ API](docs/generative/patterns/islamic-geometry.md#accepted-izzi-api)
+If a dependency still uses `svg::`, include `<izzi-compat-svg.h>` before
+that dependency while you migrate. The alias only changes the spelling.
+Regular headers leave the global name `svg` available to your program.
+[Migration guide](docs/installing.md#migrating-from-izzi-4)
 
-- Fixed oversized EPUB captions in Okular. The spread-sampler proof records
-  both print folds and shows the corrected reader page. The examples gallery
-  pairs fifteen SVGs with their C++ sources. [Sampler proof](docs/workflow/visual/tool_publication.md#spread-sampler-proof) · [SVG examples](docs/examples/index.md#as-rendered-svg)
+### Geometry and patterns
 
-- Added `izzi-geometry.h` for C++ drawings and `izzi-polyhedra.h` for native meshes, duals, and nets. The atlas illustrates 123 convex solids, four regular star polyhedra, and twelve star-prism parameter pairs. [Geometry guide](docs/generative/geometry.md) · [Print atlas](outputs/polyhedral-atlas/polyhedral-atlas.pdf)
-- Added fifteen AtkinsonNextEL signage fonts. Outside models a raised face, Incised shades an upright recessed face, and Incised-CCW90 shades the quarter-turned mounting. Each family spans five solar hours. [Fonts, specimens and build instructions](docs/workflow/visual/tool_shadow_type.md)
-- Added indexed cuts, compound eccentric curves, routed braids and relief ruling to the guilloche scene API. Plate paint now supports paper reserves and spatial ink transitions. Eight editable scenes demonstrate the controls on a layered 22 × 17 inch comparison sheet. [Authoring guide and examples](docs/generative/patterns/guilloche-expanded-field.md)
-- Added public noon specimens for all three signage families and a documentation release check for Make commands and the installed C++ examples. [Compare the specimens](docs/workflow/visual/tool_shadow_type.md#compare-the-noon-shadows)
-- Consolidated the API reference into one Doxygen build. It checks warnings and member links, including [Screen Glitch](docs/html/namespaceizzi_1_1screen__glitch.html), before installation. [Run the checks](docs/building.md#documentation-checks-and-api-generation)
+- [Build and unfold polyhedra](docs/generative/geometry.md#header-names-and-call-sites)
+  with `izzi-geometry.h` and `izzi-polyhedra.h`. Construct duals from native
+  meshes. The [41-page atlas](outputs/polyhedral-atlas/polyhedral-atlas.pdf)
+  covers 123 convex solids, four regular star polyhedra and twelve star-prism
+  parameter pairs. Opaque projection handles faces with multiple loops and
+  draws the visible parts of edges. Supply a [fold tree](docs/generative/geometry.md#supplying-a-fold-tree)
+  to choose the hinges of a printable net. Overlap errors identify both faces.
+- [Project triangle fills](docs/generative/patterns/radial.md#triangle-fills)
+  onto a drawing or clip girih, Penrose and Ammann–Beenker patches to a
+  triangular net. Compare both copies of a cut edge to see where the pattern
+  will meet after folding. The [tiling examples](docs/generative/patterns/islamic-geometry.md#accepted-izzi-api)
+  also introduce the Córdoba semicircle grille and Marrakech sixteen-petal rosette.
+- [Wave](docs/generative/patterns/wave.md) pairs Hamonshū water motifs with
+  eight new beach features, including cusps, rills and ripple marks.
+  The [saguaro study](docs/generative/patterns/saguaro-growth.md) follows
+  ordinary and crested plants from 30 to 300 years in color and engraved line.
+
+### Color and charts
+
+- Look up a foreground offline for any of **554 distinct palette and named
+  colors** with `izzi::make_randoma11y_pair`. The new [`izzi::color_dyad`](docs/generative/colors/index.md#color-dyads)
+  holds both paints. Each saved pair reaches at least 4.5:1 contrast in
+  opaque sRGB. `izzi::make_randoma11y_pairs` searches 24-bit RGB for more
+  choices. [Browse the pairs](docs/generative/colors/dyads.html)
+  or try [ten foregrounds on Asama blue](examples/color-dyads-ten.cc).
+- When several lines end together, the [Kusama title picker](docs/generative/visualization/kusama-and-chord.md#interactive-title-picker)
+  spreads their labels around the selection. Choose a series with a mouse,
+  touch or keyboard.
+- [Chart JSON](docs/generative/visualization/visualization.md#examples-and-checks)
+  now preserves secondary series, table cells, grid columns, axis settings,
+  markers and weekend spans on a round trip. The native and WebAssembly
+  renderers share the same reader.
+
+### Engraving, type and publishing
+
+- The [guilloche scene API](docs/generative/patterns/guilloche-expanded-field.md)
+  adds indexed cuts, compound eccentric curves, routed braids and relief
+  ruling. Leave areas of paper unprinted or move an ink transition without
+  moving the lines. Eight editable scenes accompany a 22 × 17 inch comparison sheet.
+- The [portrait renderer](docs/generative/raster_transformations.md#renderer-revisions)
+  now groups stipples, contour rows and tapered cuts under
+  `engraving-stipple-hatch/1`, `/2` and `/3`. Earlier recipe IDs and C++
+  factories still reproduce saved work.
+- Fifteen AtkinsonNextEL signage fonts model raised, recessed and
+  quarter-turned recessed letters at five solar hours. [Compare the noon shadows](docs/workflow/visual/tool_shadow_type.md#compare-the-noon-shadows)
+  on the same letters in all three mountings.
+- Fixed oversized EPUB captions in Okular. The [spread sampler](docs/workflow/visual/tool_publication.md#spread-sampler-proof)
+  shows the corrected reader page and both print folds.
+- The [vertical video tool](docs/workflow/visual/video-short-forms.md)
+  stacks three or four cameras in a 1080 × 1920 frame. It preserves the
+  original audio tracks in the master and writes an MP4 for delivery.
+
+### Manual and examples
+
+- Follow a form from placement to repetition and revision in
+  [Combinatorics & Composition](docs/composition/index.md). The
+  [examples gallery](docs/examples/index.md#as-rendered-svg) pairs 15 SVGs
+  with their C++ sources.
+- Fixed duplicate image references in the [compact example books](docs/examples/workflows.md#reading-and-exporting-the-books)
+  when several cells show the same frame. The crops retain their original pixels.
+- `make docs-doxygen` builds one API reference, including [Screen Glitch](docs/html/namespaceizzi_1_1screen__glitch.html).
+  `make docs-pdf` builds a [searchable manual](docs/building.md#pdf-manual)
+  with links and bookmarks. The [documentation release checks](docs/building.md#documentation-checks-and-api-generation)
+  verify the documented Make commands and compile the examples against a
+  relocated installation.
+
+[Release checks and rebuilt editions](docs/development/sessions/20261213.release.md)
 
 ## v4.20261116 — 2026-11-16
 
